@@ -423,20 +423,21 @@ The PDF retains its original page dimensions and vector text where available.
 ## Current status and batch order
 
 The source-selection gate and 16 conceptual boundaries are complete. Batch 1
-is active and not accepted. Its full native WIP is the
-[142-slide Google deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
-at the shared Drive root; current native revision `81I4pqOtZCYd2A`. The latest
-Google export is the Round 34 PDF with 142 pages, 5,278,199 bytes, and SHA256
-`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`. Rounds
-29–34 repaired selected pages in that same WIP. Round 40 set all speaker notes
-to 9 pt; native readback confirmed 339 runs across all 142 slides, including
-whitespace anchors on the 66 formerly empty note pages. Full-size Google
-review and structural reconciliation remain open. All 52 build dispositions
-are complete: 37 source slides expand into 198 cumulative states and 15 remain
-single static slides. Do not repeat content selection or start Batch 2 early.
-The detailed boundaries are in [BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md), and
-batch maps and acceptance records are maintained in
-[final-batches/](final-batches/).
+is active and not accepted. Round 43 integrated the full 272-slide candidate
+into the same native WIP in the shared Drive root. Round 45 reordered that WIP;
+native revision `iFundVtnBZdjXg` confirms all 272 IDs in candidate order.
+Round 47 exported the current Google PDF (272 pages, 7,810,323 bytes, SHA256
+`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and
+compared every page against the mapped Fall sources. It revealed defects that
+remain to be repaired; the Round 34 PDF is historical. Round 40 confirmed
+339 native 9 pt note runs on the original 142 slides. Round 46 verified all
+689 native runs across 272 slides at 9 pt, including 411 blank-note anchors;
+the [per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv)
+records the metadata. All 52 build dispositions are complete:
+37 source slides expand into 198 cumulative states and 15 remain static.
+Do not repeat content selection or start Batch 2 early. The fixed boundaries
+are in BATCH_BOUNDARIES.md; batch maps and acceptance records are maintained
+in final-batches/.
 
 The current local candidate is in ignored
 `out/.build/batch-01/round39-page24-repair/`. Its PPTX has 272 ordered slides
@@ -455,21 +456,46 @@ eight-slide native pilot verified the page 2–3 and page 27 states against
 exact Fall PDFs. The Round 40 package check added 117 blank-note anchors to a
 copy and confirmed 272 note pages at 9 pt without changing the slide map or
 order. The tracked [speaker-note helper](speaker_notes.py) is used by the
-batch builder and expander. This local candidate is not integrated into the
-Drive WIP. The user set
+batch builder and expander. Its 272-slide structure is now integrated into the
+same Drive WIP at revision `iFundVtnBZdjXg`; the slide order matches the
+candidate, while the full Google review remains open. The user set
 the Google Drive plugin to “Allow all tools”; no approval is pending. Project
 operations remain limited to the CS 408 folder.
 
-The notes-free native text readback has now been reconciled with the candidate:
-all 142 existing WIP slides map in order, and 130 candidate rows remain at 32
-insertion anchors. The reconciler corrected 14 provisional build-state
-matches; these are map alignments, not visual repairs. A small Slides API pilot
-verified duplicate with child-ID mapping, delete, and position operations; it
-did not modify the full WIP. The nine-slide test deck is
-[in Drive Pilots](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit).
-See the correspondence and insertion-gap maps in
-[final-batches/](final-batches/) and
-[reconcile_batch01_wip_candidate.py](reconcile_batch01_wip_candidate.py).
+The Round 41 full native page-element readback reconciled the original 142 WIP
+slides against all 272 candidate rows. It recursively included grouped text
+and native object IDs, corrected 28 algorithmic alignments, and used exact
+source-page visual review to resolve two image-mask ties. These 30 map
+alignments are provenance corrections, not visual repairs. Round 43 then
+integrated all 130 mapped build states and 617 phase-one edits into the same
+native WIP. The last confirmed readback has 272 unique expected slide IDs at
+revision `9XZgOPRlL04Qkg` before final ordering; Round 45's post-write readback
+at `iFundVtnBZdjXg` matches the candidate sequence. Round 47's 272-page Google
+PDF is the current visual-review baseline. The user-owned schedule object `p26` was not
+targeted and remains unchanged at candidate output 29. Round 46 verified all
+272 note pages, 272 speaker-note objects, and 689 native runs at 9 pt.
+
+The tracked planner emits one separate position request for each of the 272
+final IDs: 129 moves and 143 same-position no-ops. Round 44 sent a
+same-position request for Pilot slide `p1` at index 0; the API accepted it.
+Readback at revision `mwVhbcO6V10VyA` confirmed all 11 Pilot slide IDs stayed
+in their original order. The fresh WIP order readback at revision
+`9XZgOPRlL04Qkg` contains 272 unique expected IDs. The
+[live-order planner](plan_batch01_wip_reorder.py) simulated the candidate
+sequence from that readback and generated 129 moves and 143 no-ops; readback
+SHA256 `d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`.
+Round 45 applied the 129 moves and 143 no-ops; native readback confirmed the
+final order. Source/map alignment links each native slide to its source page
+and build state; it corrects provenance, not appearance, and does not count as
+a visual repair. Round 47 found a cover overlay at output 2, a wrapped title at
+30, a missing screenshot at 58, unexplained text at 59, recurring empty
+bullets, diagram issues at outputs 64–72, 210–216, and 240–246, and a wrapped
+Modeling Computations title at 166–192. Output 35's arrow direction needs
+high-resolution confirmation. Repair the same WIP, export a fresh post-repair
+Google PDF, and inspect changed pages and neighboring build states against the
+exact-revision sources. See the Round 43 and
+[Round 45 order record](SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback)
+and the consolidated conversion and repair lessons in the runbook.
 
 The initial unmatched-slide review sheets can be regenerated with
 [render_unmatched_contact_sheets.py](render_unmatched_contact_sheets.py). The

@@ -1,0 +1,24 @@
+{
+  "as_of": "2026-11-28",
+  "basis": "Exact source-PDF and slide-render review resolves build states whose successive image masks retain the same native page-element IDs and extracted text.",
+  "overrides": [
+    {
+      "wip_slide_object_id": "p128",
+      "wip_slide_number_at_recording": 128,
+      "candidate_output_slide": 216,
+      "source_filename": "02-408st-fault-error-failure.key",
+      "source_pdf_page": 65,
+      "source_build_state": "7/7",
+      "evidence": "Round 34 Google PDF page 128 shows both code callouts and matches exact Fall PDF page 65 and candidate output 216 (state 7/7). Candidate outputs 210–215 show progressively masked intermediate states and do not match the live WIP page."
+    },
+    {
+      "wip_slide_object_id": "p136",
+      "wip_slide_number_at_recording": 136,
+      "candidate_output_slide": 246,
+      "source_filename": "02-408st-fault-error-failure.key",
+      "source_pdf_page": 73,
+      "source_build_state": "7/7",
+      "evidence": "Round 34 Google PDF page 136 shows the complete Scientific Method diagram and matches exact Fall PDF page 73 and candidate output 246 (state 7/7). Candidate outputs 240–245 show progressively masked intermediate states and do not match the live WIP page."
+    }
+  ]
+}

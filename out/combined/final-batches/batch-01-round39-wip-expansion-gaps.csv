@@ -32,8 +32,8 @@ candidate_output_slide,row_type,source_filename,source_pdf_page,source_build_sta
 99,source_build_state,02-408st-fault-error-failure.key,6,1/3,1230316,68,69
 100,source_build_state,02-408st-fault-error-failure.key,6,2/3,1232266,68,69
 102,source_build_state,02-408st-fault-error-failure.key,7,1/4,1486313,69,70
-106,source_pdf_page_candidate,02-408st-fault-error-failure.key,8,,,72,73
-107,source_pdf_page_candidate,02-408st-fault-error-failure.key,9,,,72,73
+103,source_build_state,02-408st-fault-error-failure.key,7,2/4,1236551;1236551;1236551,69,70
+104,source_build_state,02-408st-fault-error-failure.key,7,3/4,1236551;1236551,69,70
 110,source_build_state,02-408st-fault-error-failure.key,12,1/3,1321061,74,75
 111,source_build_state,02-408st-fault-error-failure.key,12,2/3,1321061;1321061,74,75
 119,source_build_state,02-408st-fault-error-failure.key,19,1/3,1372105,81,82
@@ -44,7 +44,7 @@ candidate_output_slide,row_type,source_filename,source_pdf_page,source_build_sta
 128,source_build_state,02-408st-fault-error-failure.key,23,4/5,1301208,85,86
 133,source_build_state,02-408st-fault-error-failure.key,27,1/4,1409948,89,90
 134,source_build_state,02-408st-fault-error-failure.key,27,2/4,1409968,89,90
-136,source_build_state,02-408st-fault-error-failure.key,27,4/4,1409969,90,91
+135,source_build_state,02-408st-fault-error-failure.key,27,3/4,1428776,89,90
 139,source_build_state,02-408st-fault-error-failure.key,30,1/7,1339444,92,93
 140,source_build_state,02-408st-fault-error-failure.key,30,2/7,1339405,92,93
 141,source_build_state,02-408st-fault-error-failure.key,30,3/7,1339403,92,93
@@ -67,8 +67,8 @@ candidate_output_slide,row_type,source_filename,source_pdf_page,source_build_sta
 163,source_build_state,02-408st-fault-error-failure.key,35,7/8,1615048,97,98
 166,source_build_state,02-408st-fault-error-failure.key,37,1/5,1654399,99,100
 167,source_build_state,02-408st-fault-error-failure.key,37,2/5,1654399;1736946,99,100
-191,source_pdf_page_candidate,02-408st-fault-error-failure.key,58,,,122,123
-192,source_pdf_page_candidate,02-408st-fault-error-failure.key,59,single final static state,1694881,122,123
+168,source_build_state,02-408st-fault-error-failure.key,37,3/5,1654399;1737138,99,100
+169,source_build_state,02-408st-fault-error-failure.key,37,4/5,1654399;1737029,99,100
 193,source_build_state,02-408st-fault-error-failure.key,60,1/9,1678600,122,123
 194,source_build_state,02-408st-fault-error-failure.key,60,2/9,1746800;1679272,122,123
 195,source_build_state,02-408st-fault-error-failure.key,60,3/9,1746801;1681034,122,123
@@ -81,12 +81,12 @@ candidate_output_slide,row_type,source_filename,source_pdf_page,source_build_sta
 206,source_build_state,02-408st-fault-error-failure.key,64,2/5,1523253,126,127
 207,source_build_state,02-408st-fault-error-failure.key,64,3/5,1523254,126,127
 208,source_build_state,02-408st-fault-error-failure.key,64,4/5,1523255,126,127
-211,source_build_state,02-408st-fault-error-failure.key,65,2/7,1754351;1754342;1754340,128,129
-212,source_build_state,02-408st-fault-error-failure.key,65,3/7,1754353;1754354;1754343,128,129
-213,source_build_state,02-408st-fault-error-failure.key,65,4/7,1754345,128,129
-214,source_build_state,02-408st-fault-error-failure.key,65,5/7,1754346;1754350,128,129
-215,source_build_state,02-408st-fault-error-failure.key,65,6/7,1754344,128,129
-216,source_build_state,02-408st-fault-error-failure.key,65,7/7,1754347;1754348,128,129
+210,source_build_state,02-408st-fault-error-failure.key,65,1/7,1754341;1754352;1754349,127,128
+211,source_build_state,02-408st-fault-error-failure.key,65,2/7,1754351;1754342;1754340,127,128
+212,source_build_state,02-408st-fault-error-failure.key,65,3/7,1754353;1754354;1754343,127,128
+213,source_build_state,02-408st-fault-error-failure.key,65,4/7,1754345,127,128
+214,source_build_state,02-408st-fault-error-failure.key,65,5/7,1754346;1754350,127,128
+215,source_build_state,02-408st-fault-error-failure.key,65,6/7,1754344,127,128
 218,source_build_state,02-408st-fault-error-failure.key,67,1/3,1516964;1516964,129,130
 219,source_build_state,02-408st-fault-error-failure.key,67,2/3,1516965,129,130
 222,source_build_state,02-408st-fault-error-failure.key,69,1/4,1521646,131,132
@@ -103,12 +103,12 @@ candidate_output_slide,row_type,source_filename,source_pdf_page,source_build_sta
 236,source_build_state,02-408st-fault-error-failure.key,72,1/4,1537103,134,135
 237,source_build_state,02-408st-fault-error-failure.key,72,2/4,1537128,134,135
 238,source_build_state,02-408st-fault-error-failure.key,72,3/4,1537106,134,135
-242,source_build_state,02-408st-fault-error-failure.key,73,3/7,1440291;1544063,137,138
-243,source_build_state,02-408st-fault-error-failure.key,73,4/7,1440287,137,138
-244,source_build_state,02-408st-fault-error-failure.key,73,5/7,1444498;1544064,137,138
-245,source_build_state,02-408st-fault-error-failure.key,73,6/7,1442715;1544061,137,138
-246,source_build_state,02-408st-fault-error-failure.key,73,7/7,1442554,137,138
-247,source_pdf_page_candidate,02-408st-fault-error-failure.key,74,single final static state,1565281;1565382,137,138
+240,source_build_state,02-408st-fault-error-failure.key,73,1/7,1544473;1544060,135,136
+241,source_build_state,02-408st-fault-error-failure.key,73,2/7,1442453;1544062,135,136
+242,source_build_state,02-408st-fault-error-failure.key,73,3/7,1440291;1544063,135,136
+243,source_build_state,02-408st-fault-error-failure.key,73,4/7,1440287,135,136
+244,source_build_state,02-408st-fault-error-failure.key,73,5/7,1444498;1544064,135,136
+245,source_build_state,02-408st-fault-error-failure.key,73,6/7,1442715;1544061,135,136
 248,source_build_state,02-408st-fault-error-failure.key,75,1/7,1452279,137,138
 249,source_build_state,02-408st-fault-error-failure.key,75,2/7,1452289,137,138
 250,source_build_state,02-408st-fault-error-failure.key,75,3/7,1452313,137,138

@@ -12,7 +12,11 @@ Slides copy and its PDF record what Google imported for that round. The
 Google-import evidence documented here includes Rounds 5–25 and Round 28,
 plus full-batch repair/export work in Rounds 29–35. Rounds 37–39 refreshed the
 local Batch 1 build map and source repairs; they made no full-batch Slides
-write. The latest WIP and PDF state is recorded at the end of this guide.
+write. Round 43 later integrated the mapped build states; Rounds 45–46 record
+the final native order and notes verification in the same WIP. Round 47
+exported the current 272-page Google PDF and completed an all-page first-pass
+source comparison. Current WIP and export evidence is recorded at the end of
+this guide.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
 page 2–3 states and three page 27 states in an 8-slide native pilot. Round 29
 repaired output pages 2 and 64 directly in the same full WIP. The fresh
@@ -40,8 +44,8 @@ runbook. Rounds 26–27 expanded the local candidate with page 2–3 and page 27
 states. Round 28 verified these eight states in a small native pilot. Round 37
 records the 272-slide local candidate and complete 52/52 build dispositions;
 Round 39 adds local repairs for Fault/Error PDF pages 24, 61, and 69. The
-candidate is not integrated into the same 142-slide full-batch WIP in the
-project root.
+Round 43 section below records their later structural integration into the
+same root WIP and its current intermediate order.
 
 **Connector check before the Round 23 full-deck upload (November 27, 2026):** read-only listing works
 for the exact shared project folder. The folder listing returned its `Pilots`
@@ -872,3 +876,108 @@ pending. Before any future approval request, first try to update the live
 itself blocked, use the platform's real approval flow rather than an ordinary
 chat request. Keep Drive operations serial, at least 5.5 seconds apart, and
 limited to the CS 408 project folder.
+
+## Batch 1 Drive state after Round 42
+
+The full Batch 1 WIP remains the same native Slides file in the project root,
+ID `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`, with 142 slides and
+revision `81I4pqOtZCYd2A` at the Round 42 verification. Drive metadata confirms
+it remains directly in the project root. No full-WIP write was made during
+Round 42. The Round 34 Google PDF remains the latest full export
+(142 pages, 5,278,199 bytes, SHA256
+`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`).
+
+Round 41 used the connected Slides readback with `presentation.slides` and
+`pageElements`, recursively collecting text and element IDs from grouped
+objects. Compact presentation-text readback can omit nested group text and
+mislead source/build-state alignment. The full readback, exact PDF renders,
+and ordered source map together confirm that all source pages are represented;
+the 130 current structural gaps are additional build states at 31 anchors.
+Thirty map corrections include two exact-source visual overrides: WIP slides
+128 and 136 match the final 7/7 states of Fault/Error pages 65 and 73 because
+the intermediate diagram masks retain the same element IDs and text. Only
+Introduction page 26 remains partial. The overrides are tracked in
+`batch-01-wip-visual-alignment-overrides.json`. The same 11-slide pilot in
+`Pilots` confirmed cloned grouped-object deletion and editable `deleteText`
+operations. Round 42 verified `deleteTableRow` on a duplicated grading-table
+slide, and verified `replaceImage` and `createImage` using a local image
+sidecar on two small pilot slides. Native readback confirmed the replacement
+and created image objects. These are operation tests, not proof of full-batch
+visual fidelity. The 130 manifest rows have been classified across hidden
+shapes, text paragraphs, drawing-object deletion, picture masks, and table
+rows; some rows contain more than one operation type. All target IDs match
+the current native slides except that the locally repaired Introduction page
+26 diagram image (object `350`) is absent from WIP slide 58. Candidate output
+72 contains the required 2048×736 image and its target geometry; create it
+only on state 9/9, and skip deletes for that absent object on states 1–7.
+The tracked dry-run planner
+[`prepare_batch01_wip_state_plan.py`](prepare_batch01_wip_state_plan.py) now
+emits 130 duplicates, 617 phase-one edits, and 129 single-slide position
+updates for 31 anchors, with 13 local image sidecars. The final planned order
+contains 272 unique slide IDs. Pilot checks also found that `deleteText(ALL)`
+can leave an empty bullet marker, so the zero-content object at candidate
+output 102 is deleted; multi-slide moves must use current deck order, so the
+plan uses one-slide position requests in simulated candidate order. No full
+WIP write has occurred. Before applying it, re-read the same root deck's
+metadata and revision, validate target IDs, and use the exact revision in
+`requiredRevisionId`. After each write set, wait at least 5.5 seconds before
+another Drive call. Continue using no shell downloader for Drive files or
+signed references.
+
+## Batch 1 Drive state after Rounds 45–47
+
+Drive metadata still identifies one native full-batch WIP in the project
+root: `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Its title remains
+`CS408 Batch 1 - WIP - needs fixes - 142 slides (Round 23)`; do not create a
+duplicate or rename it while it is unaccepted. A fresh native read returned
+272 slides at revision `9XZgOPRlL04Qkg`. The separate 617-request structural
+write returned 617 replies. Readback found every planned slide ID exactly
+once, including all 130 clones and new Introduction page 26 image
+`b1o072_image350` on state 9/9. The user-owned schedule slide is object `p26`;
+phase one did not target it.
+
+The WIP was reordered in Round 45. Its native readback at revision
+`iFundVtnBZdjXg` confirms all 272 slide IDs exactly match the candidate order;
+the schedule object `p26` is at output 29 and its content was not changed. The
+Round 34 Google PDF is still the last full export (142 pages, 5,278,199 bytes, SHA256
+`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`) and
+predates this write. The updated dry-run planner produces a separate reorder
+batch with all 272 final slide IDs exactly once: 129 actual moves followed by
+143 same-position no-ops. Round 44 sent a same-position request for Pilot
+slide `p1` at index 0, and Google accepted it. Readback at revision
+`mwVhbcO6V10VyA` returned the original sequence of all 11 Pilot slide IDs.
+The fresh Batch 1 WIP readback at revision `9XZgOPRlL04Qkg` contains all 272
+expected IDs. The tracked [live-order planner](plan_batch01_wip_reorder.py)
+validated the map and simulated 129 moves plus 143 no-ops from that exact
+sequence; readback SHA256 is
+`d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`, with
+the ignored plan at `out/.build/batch-01/round44-reorder-plan.json`. Round 45
+applied its 129 moves and 143 no-op requests in one guarded mutation after a
+fresh revision check. Native readback confirmed the resulting final order.
+Round 46's full native readback at revision `iFundVtnBZdjXg` verified all 272
+notes pages and speaker-note objects. All 689 note runs have explicit 9 pt
+font size, including 411 blank anchors; no run is missing or differently
+sized. The per-slide results are in
+[`batch-01-round45-native-note-audit.csv`](final-batches/batch-01-round45-native-note-audit.csv).
+
+Round 47 exported that native revision with the Slides export/render helper.
+The Google PDF has 272 pages, is 7,810,323 bytes, and has SHA256
+`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. The
+single export produced all 272 local PNGs; the helper's local rendering wait
+reported a timeout after the output files completed, so do not re-export this
+same revision to recover a local render. The saved render is under ignored
+`out/.build/batch-01/round47-google-export/`. The all-page first-pass review
+used the candidate source/build map and exact Fall PDFs on 34 contact sheets.
+It confirmed defects at outputs 2, 30, 58, 59, 64–72, 166–192, 210–216, and
+240–246, plus recurring empty bullets across many build-state pages. The
+user-owned schedule object `p26` is output 29; leave its content unchanged.
+The full findings and repair queue are in the
+[Round 47 runbook entry](SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
+Batch 1 remains unaccepted pending object-level diagnosis, repairs, a new
+post-repair export, and final exception recording.
+
+For recursive group readback, the Slides REST field is `elementGroup`; the
+connector rejected the guessed field path `pageElements.group.children`.
+Request the full presentation resource when an incomplete field mask would
+hide nested IDs. See the official
+[PageElement and Group schema](https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations.pages).

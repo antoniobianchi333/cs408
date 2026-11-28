@@ -1,24 +1,71 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-28
-**Status:** Batch 1 remains active and unaccepted. The existing native Google
-Slides WIP remains 142 ordered slides in the shared project root. Its latest
-verified native revision is `81I4pqOtZCYd2A`; the latest Google PDF is the
-Round 34 export with 142 pages, 5,278,199 bytes, and SHA256
-`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`. The
-Round 39 272-slide local candidate has not been integrated into that same WIP.
+**Updated:** 2026-11-28 23:01 UTC
+
+**Status:** Batch 1 remains active and unaccepted. The same native Google
+Slides WIP has all 272 planned slides in exact candidate order at revision
+`iFundVtnBZdjXg`. Round 47 exported that revision to a current 272-page Google
+PDF: 7,810,323 bytes, SHA256
+`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. Its 272
+rendered pages were compared on 34 contact sheets against the mapped Fall
+Introduction and Fault/Error PDFs. This is a first visual scan; confirmed
+defects need high-resolution follow-up and repair before acceptance. The older
+Round 34 142-page PDF is historical and no longer the latest export.
+
+Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
+confirmed 272 unique IDs match the expected candidate set. The tracked
+[live-order planner](combined/plan_batch01_wip_reorder.py) simulated 129 moves
+and 143 same-position no-ops. It wrote
+`out/.build/batch-01/round44-reorder-plan.json` from native-readback SHA256
+`d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`.
+This was the dry run used for Round 45. The 272-request write returned
+revision `iFundVtnBZdjXg`, and native readback exactly matched the final
+candidate order. Re-read metadata and revision before any future write.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
-states and 15 remain one static slide each. The current local candidate has
-272 ordered slides and 272 map rows. Its PPTX is 41,741,711 bytes, SHA256
+states and 15 remain one final static slide. The local candidate has 272
+ordered slides and 272 map rows. Its PPTX is 41,741,711 bytes, SHA256
 `3fc340887af03f12bd5669a4dbfe5453f5e4ea06714121e48c376df56f96c164`; its
-272-page local diagnostic PDF is 5,228,469 bytes, SHA256
+272-page diagnostic PDF is 5,228,469 bytes, SHA256
 `86b78b494deac683ab634a181623566c16b373859d1ef00da044b716e145cb53`. ZIP
-integrity, map order, slide relationships, and PDF page count pass. The full
-272-page local review was completed in Round 38; Round 39 rechecked the three
-changed page groups. Structural integration and full Google verification
-remain open, so the batch is not accepted and no repaired-slide percentage is
-reported.
+integrity, map order, slide relationships, and PDF page count pass. Linux
+LibreOffice substitutes fonts, so use Google rendering for font-sensitive
+review. Full current Google review has not established a repaired-slide
+percentage or remaining-defect count.
+
+Round 39 repaired Fault/Error PDF page 24 (candidate output 130), retaining
+its title as editable text while replacing only the image region. Page 61
+(output 202) has the exact Fall wording and fitted editable body; LibreOffice's
+substituted font wraps the first bullet one line more than the reference, with
+no overlap. Page 69 (outputs 224–225) has a repaired four-state layout. Before
+Round 43, the 142 original WIP slides were aligned to 142 candidate rows; the
+companion gap map recorded the other 130 build states at 31 anchors. Round 43
+integrated all 130. The 28 algorithmic map corrections and two exact-source
+image-mask ties are source/map alignments, not visual repairs.
+
+Round 40 confirmed 339 native 9 pt note runs on the original 142 slides,
+including whitespace anchors on the 66 formerly empty pages. Round 46's full
+native readback at `iFundVtnBZdjXg` verified all 272 notes pages, all notes
+objects, and 689 text runs; every run is explicitly 9 pt, with 411 blank-note
+anchors and no missing or differently sized runs. The per-slide metadata is
+in [the native notes audit](combined/final-batches/batch-01-round45-native-note-audit.csv).
+Never inspect notes visually. Round 45 applied 129 actual moves and 143
+same-position no-ops to the full WIP. Round 44 sent a same-position request for Pilot
+slide `p1` at index 0, and Google accepted it. Readback at revision
+`mwVhbcO6V10VyA` confirmed the original order of all 11 Pilot slides. A fresh
+272-ID WIP readback at revision `iFundVtnBZdjXg` exactly matches the expected
+candidate sequence. Round 47 confirmed these visual issues: output 2's cover
+overlay; output 30's wrapped title; blank screenshot on 58; unexplained text on
+59; empty bullet markers throughout many build states; missing/displaced
+diagram components in the Introduction page 26 and Fault/Error pages 65 and 73
+build sequences; and a wrapped Modeling Computations title across outputs
+166–192. Output 35's arrow direction needs high-resolution confirmation.
+Output 29 is user-owned schedule slide `p26` and must remain untouched. A
+comparable-slide defect count is not yet known. Make one consolidated repair
+pass after source/build causes are resolved, export a fresh Google PDF, inspect
+all changed slides and neighboring states, and complete the exception and
+acceptance record. No Batch 2 work starts before Batch 1 acceptance.
+Batch 2 cannot start until Batch 1 passes every gate.
 
 Round 39 adds a source repair for Fault/Error PDF page 24 (candidate output
 130), retaining the title as editable text and replacing only its image
@@ -28,35 +75,43 @@ wraps the first bullet one line more than the reference, without overlapping
 the state cards. Fault/Error page 69's four-state layout is also repaired in
 the local candidate (outputs 224–225). The current map is
 [`batch-01-round39-expanded-map.csv`](combined/final-batches/batch-01-round39-expanded-map.csv).
-The current WIP maps in order to 142 candidate rows. A tracked correspondence
-map covers all 142 WIP slides; its companion insertion-gap map records 130
-candidate rows at 32 WIP anchors. Together they cover all 272 candidate rows.
-A notes-free native text readback and the tracked
-[reconciler](combined/reconcile_batch01_wip_candidate.py) corrected 14
-provisional build-state matches. These maps now define the structural
-integration plan; native insertion is still open. The 14 corrections are
-source/build map alignments, not visual repairs; the full-page repair count is
-still unknown.
+Before Round 43, the 142 original WIP slides mapped in order to 142 candidate
+rows. The tracked correspondence map preserves that pre-integration alignment;
+the companion insertion-gap map records 130 build-state rows at 31 anchors.
+Together the maps cover all 272 candidate rows, now all present in the WIP.
+A full native page-element readback, including recursively collected group
+text and object IDs, and the tracked
+[reconciler](combined/reconcile_batch01_wip_candidate.py) corrected 28
+mappings relative to the initial Round 39 alignment; exact-source visual
+review corrected two image-mask ties, for 30 total. The current gap map has
+130 `source_build_state` rows at 31 insertion anchors. Every original source PDF page is represented in the current WIP. Before
+Round 43, Introduction page 26 was at state 8/9 and Fault/Error pages 65 and
+73 were at 7/7; Round 43 inserted the missing states, including the repaired
+page 26 diagram image. The overrides are recorded in
+[`batch-01-wip-visual-alignment-overrides.json`](combined/final-batches/batch-01-wip-visual-alignment-overrides.json).
+These mappings define structural integration, not visual repairs; the
+full-page repair count is still unknown.
 
 Round 40 set the existing WIP's speaker-note text to 9 pt on all 142 slides.
 Native readback confirmed 339 runs at 9 pt, including an ordinary-space run
 on each of the 66 previously empty notes pages. The notes-only write changed
 the revision to `81I4pqOtZCYd2A` without changing visible slide content or
-order, so the Round 34 PDF remains the latest slide export. The tracked
+order; as of Round 40, the Round 34 PDF was the latest slide export. The tracked
 [`speaker_notes.py`](combined/speaker_notes.py) helper and both local builders
 now add a 9 pt notes page to every slide, including slides without authored
 notes. Do not inspect notes visually. The 272-slide package check confirmed
 272 notes pages and 117 whitespace anchors; the map and slide order remain
-unchanged. The user-owned course schedule remains output page 26 in the current
-Google WIP and output page 29 in the local map; do not edit it.
+unchanged. The user-owned schedule is original WIP object p26; the final candidate maps it
+to output page 29. Phase one did not target it. Preserve its content and do not
+edit it.
 
-Round 40's small API pilot verified that `duplicateObject` with child-ID
-mapping, `deleteObject`, and `updateSlidesPosition` can insert a state in the
-correct order. This is pilot evidence only; full integration remains pending.
-No current Drive or LibreOffice approval is needed. The latest
-`codex_usage.py read` retry succeeded with `5h 95% left · weekly 75% left`.
-The first invocation exited during child-CLI startup; retry once before
-treating the usage helper as unavailable or requesting any permission.
+Round 40 and Round 41's small API pilots verified `duplicateObject` with
+child-ID mapping, grouped-object deletion, `deleteText` on an editable text
+box, and `updateSlidesPosition`. Round 42 also verified native
+`deleteTableRow`, `replaceImage` with a local image sidecar, and `createImage`
+with a local image sidecar on small pilot slides. Round 41's 11-slide pilot is at
+`1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0` (revision
+`OrbahhG7xWvjMw` at last readback). This is operation evidence; Round 43 has since integrated the structure. Round 45 final ordering and Round 46 native 9 pt speaker-note metadata verification are complete; full-batch visual verification remains open. Google Drive Allow All Tools and the session-wide LibreOffice authorization are active. The sandboxed `python3 codex_usage.py read` failed around 21:41 UTC while the Codex CLI loaded its status screen. After documenting the exact action in STATUS, the platform `require_escalated` command succeeded at 2026-11-28 21:49 UTC and returned `5h 75% left · weekly 71% left`. No permission is currently pending. If the helper fails again under the sandbox, update STATUS before requesting the actual platform escalation.
 
 Rounds 30–34 repaired and checked selected WIP pages in place, including
 pages 42–50, 64, 70, 87–90, 123–125, 132, and 139. The Round 28 eight-slide
@@ -430,7 +485,7 @@ behavior and for full-deck visual review.
 | 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
 | 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review). |
 | 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
-| 11 | **In progress.** Complete Batch 1 end to end: inspect every source/build candidate, finalize the map, expand meaningful states, repair, assemble, iteratively fix the full Google deck, export its PDF, inspect every page, and document acceptance. | Remaining estimate 4–8 working days · low | All 52 build-bearing slides are classified: 37 expand into 198 cumulative states and 15 are single static slides. The Round 39 local candidate has 272 ordered slides and map rows, passes ZIP/order checks, and is not integrated into the 142-slide Drive WIP. Its PPTX is 41,741,711 bytes (SHA256 `3fc340887af03f12bd5669a4dbfe5453f5e4ea06714121e48c376df56f96c164`); its 272-page local PDF is 5,228,469 bytes (SHA256 `86b78b494deac683ab634a181623566c16b373859d1ef00da044b716e145cb53`). The Round 39 map is [batch-01-round39-expanded-map.csv](combined/final-batches/batch-01-round39-expanded-map.csv). The [WIP correspondence map](combined/final-batches/batch-01-wip-round39-correspondence.csv) maps all 142 existing slides in order; the [insertion-gap map](combined/final-batches/batch-01-round39-wip-expansion-gaps.csv) records 130 candidate rows at 32 anchors, together covering all 272 rows. The [notes-free text reconciler](combined/reconcile_batch01_wip_candidate.py) corrected 14 provisional state matches; those were map fixes, not visual repairs. Round 40's API pilot proved the duplicate/map/delete/position sequence, so next integrate the 130 mapped rows into this same WIP. All 142 native slides now have 9 pt speaker notes; readback confirmed 339 runs at 9 pt, including 66 whitespace anchors for formerly empty notes. The local candidate builder and expander now ensure a notes page and 9 pt run for every slide; package validation confirmed 272 notes pages and 117 blank anchors. Fault/Error PDF page 24 (output 130) now has a source-matched image region and editable title; page 61 (output 202) has the exact Fall wording and fitted editable text; page 69 (outputs 224–225) is repaired through its four states. Full-page source review and structural integration remain open. The user owns the current WIP schedule slide at page 26; do not edit it. Do not start Batch 2 until every gate passes. |
+| 11 | **In progress.** Repair the current Batch 1 Google WIP, validate the edits, export/review the repaired deck, and record acceptance. | Remaining estimate 4–8 working days · low | All 52 build-bearing slides are classified (37 expand into 198 cumulative states; 15 remain static). The 272-row map and all 272 slides are integrated in candidate order at native revision `iFundVtnBZdjXg`; 689 native speaker-note runs across 272 notes pages are verified at 9 pt. Round 47 exported the current 272-page Google PDF (7,810,323 bytes, SHA256 `194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and compared every page with its mapped Fall source. The first-pass queue includes output 2 cover layering, output 30 title fit, output 58 missing screenshot, output 59 source/build ambiguity, recurring blank bullet residue, diagrams at 64–72, 210–216, and 240–246, and title fit across 166–192; output 35 arrow direction is an unconfirmed lead. Schedule object `p26` is user-owned at output 29 and must not be edited. Diagnose sources and native objects, make a consolidated repair pass, read back changed objects, export and inspect changed pages/build neighbors, then finish the map and exception/acceptance record. See the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md) and [Round 47 runbook](combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan). Do not start Batch 2 before acceptance. |
 | 12 | Complete Batches 2–16 in order, repeating the full Batch 1 workflow; start each only after the previous batch is accepted. | Initial estimate 1–3 working days per batch (15–45 days total) · low; recalibrate after Batch 1 | All 16 final decks are directly in the shared Drive root (above `Pilots`), with complete maps, native readbacks, reviewed Google PDFs, and current documentation. |
 | 13 | Use the no-curl large-PDF fallback only if a real batch export exceeds the direct response limit. | Conditional: 30–90 min if needed | Try the documented `files.download` LRO or authenticated browser route for that batch. Do not run a standalone size test and do not split a whole deck/topic just to fit the limit. |
 
@@ -503,8 +558,8 @@ behavior and for full-deck visual review.
 - The November 27 read-only listing of the designated Drive folder succeeded
   before the Round 23 full-batch upload: the visible root then contained only
   the `Pilots` subfolder, and the nested listing included the Round 17
-  Introduction page 17 pilot. The 142-slide Batch 1 WIP deck is now in the
-  shared root. Calls were serialized with more than five seconds between them.
+  Introduction page 17 pilot. The Batch 1 WIP deck was uploaded to the shared root before this checkpoint;
+  Round 43 has since integrated all 272 planned slides into the same deck. Calls were serialized with more than five seconds between them.
   This supersedes the earlier transient connector failure. See
   the [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#share-and-connect-the-folder).
 - The nine legacy editable files are only comparison material; do not assume
@@ -695,14 +750,18 @@ behavior and for full-deck visual review.
    scope. Refresh after major milestones and about hourly, including current
    usage percentages, current work/near-term plan, the full manual-conversion
    list, and the full PLAN.
-2. Integrate the 130 candidate rows in the gap map at their 32 insertion
-   anchors into the same native WIP. Use the verified duplicate/child-ID/delete
-   and position API sequence; preserve whole source/build order and leave the
-   user-owned schedule slide at WIP page 26 untouched. Estimate: 0.5–1.5
-   working days, including serial Drive calls and reconciliation.
-3. Read back all 272 native slide positions, relevant objects, map references,
-   and 9 pt speaker-note text. Export one fresh Google PDF and inspect every
-   page against the exact-revision Fall PDFs. Do not inspect notes visually.
+2. Round 45 completed the separate 272-slide position write using the
+   [live-order position plan](combined/plan_batch01_wip_reorder.py): 129 actual
+   single-slide moves followed by 143 same-position requests. At revision
+   `iFundVtnBZdjXg`, native readback confirms the exact final candidate
+   sequence and 272 unique IDs. The schedule object remains unchanged at
+   output 29. Before any later write, re-read metadata and revision and use a
+   fresh `requiredRevisionId`.
+3. Native order and 9 pt speaker-note metadata are verified; the per-slide
+   notes audit is in
+   [batch-01-round45-native-note-audit.csv](combined/final-batches/batch-01-round45-native-note-audit.csv).
+   Export one fresh Google PDF and inspect every page against the exact-revision
+   Fall PDFs. Do not inspect notes visually.
    Estimate: 2–4 working days for full-page source review.
 4. Repair visual differences found in that review in the same WIP, then export
    again after each repair set and verify affected pages. Estimate: 1–2

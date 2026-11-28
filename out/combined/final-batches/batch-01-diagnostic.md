@@ -23,20 +23,93 @@ selected pages in the same full WIP, including output pages 42–50, 64, 70,
 compared with exact Fall Introduction PDF page 16 in the Round 34 export. The
 Google PDF review has not yet counted all remaining repairs, so no current
 percentage or remaining-defect count is reported; the flagged pages are a
-review queue. The local 272-slide candidate remains unintegrated. The 142-slide
-WIP is at native revision `81I4pqOtZCYd2A`; the Round 34 PDF remains the latest
-slide export. Round 40's native notes readback confirmed 339 runs at 9 pt on
+review queue. Round 43 integrated the 272-slide candidate into the same WIP.
+Round 45 reordered it at native revision `iFundVtnBZdjXg`; a fresh readback
+matches all 272 IDs in candidate order. Round 47 exported the current WIP to a
+272-page Google PDF and compared every page against the mapped Fall sources.
+Round 40's native notes readback confirmed 339 runs at 9 pt on
 all 142 slides. The 66 formerly empty note pages now each contain one
 ordinary-space run. The Round 40 local package check confirmed 272 notes pages
 at 9 pt, including 117 blank-note anchors; the builder and expander create
 these automatically. Do not visually inspect notes.
 
-The same 142-slide WIP remains in the shared Drive root as
+## Round 47 visual scan
+
+The current Google export is 272 pages, 7,810,323 bytes, SHA256
+`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. It was
+rendered at 72 dpi and compared on 34 contact sheets against the matching Fall
+Introduction and Fault/Error PDFs through the Round 39 source/build map. This
+is a full-deck first-pass scan; high-resolution follow-up and repairs remain
+open.
+
+The scan confirmed a brown overlay behind two lines of cover text at output 2;
+the source places all three lines directly over its cover image. Output 30's
+title wraps although the source keeps it on one line. Output 58 is blank while
+Introduction PDF page 23 contains a webpage screenshot. Output 59 includes
+“Why test?” and extra “That’s how” text, although Introduction PDF page 24 has
+only the heading; verify the source build chronology before changing that
+slide. Empty bullet markers recur across many build states. Build diagrams
+show missing, displaced, or oversized lines/components at outputs 64–72
+(Introduction page 26), 210–216 (Fault/Error page 65), and 240–246
+(Fault/Error page 73). Modeling Computations titles wrap across outputs
+166–192. Output 35's arrow direction needs a high-resolution comparison and
+is not yet a confirmed defect. Output 29 is user-owned schedule object `p26`;
+preserve it unchanged.
+
+The export/render helper reported that its local render wait exceeded the
+30-second limit after the PDF and all 272 PNGs had been produced. The PDF and
+renders are saved under ignored `out/.build/batch-01/round47-google-export/`;
+do not repeat the Google export for this unchanged revision merely to recover
+from the helper's render-wait message. The export hash identifies the current
+QA baseline. Do not infer a repaired-slide percentage from source/map
+realignments or contact-sheet review; count visual repairs only after a defect
+is verified and fixed.
+
+Round 41 reconciled the full WIP against the complete candidate using
+recursive grouped-object text, native element IDs, and a global ordered
+alignment. It confirmed that every original source page was represented
+before integration; the 130 gap rows were build states, not missing source
+pages. Round 43 has since integrated those states. Round 45 completed final
+ordering; visual review remains open. Mapping here means matching each native
+slide to its source/build row. It repairs provenance, not slide appearance, so
+it is not counted as visual repair.
+
+Round 42 classified the operation data for every gap row. The 130 rows use
+editable paragraph trimming, shape or drawing-object deletion, progressive
+picture masks, and visible table-row prefixes; some states combine operations.
+Small native pilots confirmed `deleteTableRow`, `replaceImage`, and
+`createImage` with local image sidecars, in addition to duplicate/child-ID
+mapping, group deletion, editable `deleteText`, and slide positioning. Round
+43 applied all 130 duplicates and 617 phase-one edits to the same full WIP.
+Native readback confirms all 272 expected slide IDs exactly once at revision
+`9XZgOPRlL04Qkg`, including the locally repaired page 26 diagram on state 9/9.
+The user-owned schedule slide, object `p26`, was not targeted.
+
+The tracked [planner](../prepare_batch01_wip_state_plan.py) emits a separate
+272-request order set with each final slide ID exactly once: 129 moves followed
+by 143 same-position no-ops. Round 44 sent a same-position request for Pilot
+slide `p1` at index 0; the API accepted it. Readback at revision
+`mwVhbcO6V10VyA` confirmed the exact same 11 slide IDs in their original
+order. The no-op behavior is now verified for this position. A fresh 272-ID
+WIP readback at revision `9XZgOPRlL04Qkg` matches the candidate ID set. The
+[live-order planner](../plan_batch01_wip_reorder.py) simulated 129 moves and
+143 no-ops; input SHA256 is
+`d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`. Round 45
+applied 129 moves and 143 same-position no-ops to the full WIP. Native
+readback at `iFundVtnBZdjXg` matches all 272 planned IDs in candidate order;
+schedule object `p26` is at output 29 and its content was not changed. The Round 47 Google PDF is the latest full export (272 pages, 7,810,323 bytes,
+SHA256 `194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`).
+Round 46's full native metadata readback verified all 689 speaker-note runs at
+9 pt across 272 slides, including 411 blank-note anchors. The per-slide results
+are in [the audit CSV](batch-01-round45-native-note-audit.csv). Post-repair
+export, inspection of changed pages and adjacent states, and acceptance remain
+open. Batch 1 is not accepted.
+
+The same native WIP remains in the shared Drive root as
 [CS408 Batch 1 - WIP - needs fixes](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit);
-current native revision `81I4pqOtZCYd2A`. Its Round 34 Google PDF has 142
-pages, is 5,278,199 bytes, and has SHA256
-`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`. Full-size
-page-by-page review and repairs remain open; this export is not acceptance.
+current native revision `iFundVtnBZdjXg`; its slide count is 272 and its order
+matches the candidate. The Round 47 PDF is the current visual-review baseline, not acceptance
+evidence because its repair queue remains open.
 
 The separate [Round 28 build-state pilot](https://docs.google.com/presentation/d/1yVQs-RXPXoLUeMr8nnDLEsn-9jj6tHp7IW-tjVj_GuQ/edit)
 contains eight small test slides, not a second full-batch deck. Its native
@@ -71,35 +144,49 @@ The durable 272-row candidate map is
 provisional output map until structural integration, native Google readback,
 and full Google PDF review are complete.
 
-### Round 39 structural correspondence
+### Round 41 structural correspondence (supersedes the provisional Round 39 map)
 
-The 142-slide native WIP is an in-order subsequence of the 272-row candidate.
+At Round 41, before Round 43 integration, the 142-slide native WIP was an in-order subsequence of the 272-row candidate.
 The tracked
 [batch-01-wip-round39-correspondence.csv](batch-01-wip-round39-correspondence.csv)
-maps every WIP slide to one candidate output row; 140 matches use native text
-readback including nested group text, and two image-only slides are aligned by
-their source sequence. The
-[reconciler](../reconcile_batch01_wip_candidate.py) corrected 14 provisional
-state matches with an ordered, same-source-page comparison. For example, WIP
-slide 123 already contains the final 9/9 state for Fault/Error PDF page 60,
-while WIP slide 58 contains state 8/9 for Introduction page 26; these are now
-mapped to candidate outputs 201 and 71. The companion
+maps every WIP slide to one candidate output row. It uses full native
+`get_presentation` page-element readback, recursively includes text nested in
+groups, and records native element IDs. The compact text endpoint alone can
+omit grouped child text, so it is insufficient for exact state matching. The
+[reconciler](../reconcile_batch01_wip_candidate.py) aligns the complete WIP
+sequence against candidate rows, primarily by text and supplemented by
+native object-ID overlap. It corrected 28 mappings relative to the initial
+Round 39 correspondence, then exact-source visual review supplied two
+overrides, for 30 corrected mappings total. WIP slide 90 is the final 4/4
+state of Fault/Error PDF page 27, and WIP slide 137 is the final static slide
+for page 74. WIP slide 58 is state 8/9 for Introduction page 26; WIP slides
+128 and 136 are the final 7/7 states for Fault/Error pages 65 and 73. Their
+image masks retain the same native IDs and text, so this visual evidence was
+required. The companion
 [batch-01-round39-wip-expansion-gaps.csv](batch-01-round39-wip-expansion-gaps.csv)
 records the remaining 130 candidate rows and their before/after WIP anchors,
-grouped at 32 insertion points. The two maps together cover all 272 candidate
-rows. They define structural correspondence and insertion order; they do not
-claim the Google slides have already been inserted or that candidate rows
-have passed full native review. Output page 16's text remains editable inside
-native element groups; the earlier apparent missing-text result came from an
-incomplete API field mask.
+grouped at 31 insertion points. Every gap row is `source_build_state`; there
+are no missing source-page slides. The two maps together cover all 272
+candidate rows. Before Round 43, one expanded source group was partial:
+Introduction page 26 lacked states 1–7 and 9/9. Fault/Error pages 65 and 73
+already had their final 7/7 states in the WIP; states 1–6 on each were added
+in Round 43. At the end of Round 41, the maps defined structural correspondence
+and insertion order. Round 43 has since inserted all 130 build-state rows into
+the same Google deck. This paragraph records the pre-integration map; it is not
+a current outstanding task. Final order, full native review, and visual
+acceptance checks remain open.
 
-Next, translate the mapped state operations into same-presentation native
-Slides edits, verify a small isolated API pilot, then integrate the 130 rows
-into the existing WIP. For each duplicate, retain editable source elements and
-apply only the state-specific paragraph, shape, table-row, or picture-region
-changes recorded in the manifest. Keep the two source-deck boundaries and the
-user-owned schedule slide unchanged. After structural readback, establish the
-272-row order, export a fresh Google PDF, and review all pages.
+Round 41's 11-slide [Slides API pilot](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)
+confirmed that a cloned slide's grouped object can be removed and that
+`deleteText` can trim an editable text box to the requested paragraph while
+preserving its surviving text. Pilot revision was
+`OrbahhG7xWvjMw`; verify the current revision before using it again. These are
+operation checks, not full-batch integration. This was Round 41's next step;
+Round 43 has completed that structural integration. Round 44 verified a
+same-position request in the small Pilot without changing its order. Next,
+simulate and apply the separate 272-slide final reorder to the same WIP. Keep the source-deck
+boundaries and user-owned schedule unchanged. After structural readback,
+export a fresh Google PDF and review all pages.
 The two deck-divider slides initially imported blank because the builder
 omitted explicit DrawingML rectangle geometry on their text boxes. A two-slide
 pilot confirmed that `a:prstGeom` preserves their editable labels. The current
@@ -433,47 +520,31 @@ records for the native Google links and PDF renders.
 
 ## Next actions for this batch
 
-1. Review all 272 local candidate pages against exact Fall PDFs where
-   available, including the Introduction page 26 reveal sequence at outputs
-   64–72 and the text-layout repairs on Introduction page 26 and Fault/Error
-   pages 12 and 69. Record source gaps and unresolved exceptions.
-2. Preserve the complete source/build map and resolve any content or layout
-   defects found in the full local review. Keep both tables editable through
-   the page 77 row-by-row sequence; keep raster fallback limited to the three
-   documented corrupted diagram regions.
-3. Reconcile reviewed content and all 52 build dispositions into the same
-   full-size native WIP in the shared Drive root. Keep the user-owned course
-   schedule slide untouched. Read back native order and relevant objects,
-   export a fresh Google PDF, and compare every resulting page with the exact
-   source where available.
-4. Record repairs, remaining exceptions, source/build maps, native deck link,
-   PDF evidence, and acceptance date. Rename the WIP as accepted only after
-   every check passes; only then begin Batch 2.
+1. Re-read current WIP metadata and revision before writing; keep the same
+   native deck and use fresh slide and page-element IDs.
+2. Diagnose outputs 2, 30, 35, 58, 59, empty-bullet residues, the diagram
+   sequences at 64–72, 210–216, and 240–246, and title copies at 166–192
+   against the correct source/build state. Do not edit schedule object `p26`.
+3. Make one consolidated repair pass, favoring editable native objects. Read
+   back changed objects, export one new Google PDF, and inspect each repaired
+   page and adjacent state. If issues remain, perform one second consolidated
+   pass and repeat the affected-page review.
+4. Keep notes verification metadata-only. Finish the source/build map,
+   exception log, PDF evidence, and acceptance record. Do not start Batch 2
+   until every check passes.
 
 ## Open questions and acceptance blockers
 
-- Build classification is complete: 37 source slides expand into 198
-  cumulative static states and 15 build-bearing slides remain one final static
-  slide. The open structural task is to insert the 130 mapped candidate rows
-  at 32 anchors in the current WIP.
-- Does each current Fall PDF exactly match its `.key` revision? The Introduction
-  image discrepancy requires checking the package revision and embedded media.
-- Speaker-note sizing is confirmed at 9 pt for the current native WIP and local
-  candidate: every slide has a notes body, including a whitespace run on blank
-  notes pages. Verify native text-size metadata again after structural
-  integration; do not inspect notes visually.
-- The Round 40 nine-slide API pilot confirms `duplicateObject` with child ID
-  mapping, `deleteObject`, and `updateSlidesPosition` can add a slide in the
-  required place. Use the existing full WIP for integration; keep the test in
-  Drive `Pilots`.
-- The 14 source/map alignment corrections do not count as visual repairs. A
-  defensible repaired-slide count remains unknown until the full Google PDF is
-  reviewed page by page.
-- Has every Google-exported page been visually reviewed against the exact
-  reference? **Partially.** The current full PDF is exported, and contact
-  sheets cover all 142 pages. Full-size follow-up on flagged pages and the
-  confirmed fixes remain open. The user's brief visual check found about 90%
-  of pages looking fine; that is preliminary feedback, not acceptance.
-- The Introduction course schedule slide is not an open agent issue. The user
-  will update it directly; continue Batch 1 work without changing its schedule
-  text.
+- Round 47 exported the current 272-slide WIP and completed a first-pass
+  272-page comparison against the mapped Fall PDFs. Object-level diagnosis,
+  repairs, post-repair export/review, and acceptance remain open. A
+  repaired-slide percentage and final defect count are not yet established.
+- The user-owned schedule slide is object `p26`, now output 29. Do not edit its
+  content; record the user-owned exception as such in the acceptance report.
+- The 28 algorithmic and two image-mask source/map alignments are provenance
+  corrections, not visual repairs.
+- The blank output 58 and unexplained text on output 59 require source/build
+  chronology and native object checks before choosing a repair.
+- Missing exact-reference PDFs must be recorded when they affect the active
+  batch. `MANUALLYCONVERT.md` remains empty; Round 47 did not reveal a missing
+  source-page slide that requires a manual export.

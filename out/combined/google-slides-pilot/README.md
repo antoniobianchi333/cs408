@@ -16,6 +16,60 @@ The batch manifest is
 [`../editable-parts-manifest.json`](../editable-parts-manifest.json). Do not
 put a full batch deck in this pilot folder.
 
+## Round 41 grouped-object and editable-text pilot
+
+The 11-slide [Round 41 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)
+is a small disposable test in Drive `Pilots`, not a second full-batch deck.
+Revision `OrbahhG7xWvjMw` was the last readback. On duplicated slides, native
+Slides requests removed a grouped object and used `deleteText` to retain only
+the requested paragraph in an editable shape; surviving text and the new
+slide order read back as expected. This establishes an operation route for
+state variants with grouped objects or cumulative text. It does not prove the
+full-batch transformations or visual result. Recheck the pilot revision
+before any further test writes. See the
+[Round 41 runbook entry](../SLIDE_CONVERSION.md#round-41--full-native-map-reconciliation-and-state-edit-pilot).
+
+## Round 42 table and image operation pilot checks
+
+Round 42 used the existing two-slide Course Grading pilot in `Pilots` and a
+cloned table slide. `deleteTableRow` reduced the clone's table from four rows
+to three; native readback showed the original two-slide control remained
+unchanged. The Round 40/41 pilot also verified `replaceImage` on its existing
+test clone and `createImage` on slide `p8`, each using the same local PNG
+sidecar. Readback found the replacement image and the new object
+`r42CreatedImage`. A follow-up created two images from an ordered
+`image_uris` array in one request, confirming that multiple local sidecars can
+be supplied together. The position pilot also showed that a multi-slide move
+must list slides in their current deck order; the full-batch planner therefore
+simulates intermediate orders and uses one-slide moves. Finally,
+`deleteText(ALL)` left an empty bullet marker in a test, so the Batch 1 plan
+deletes its zero-content text object rather than retaining that residue.
+These checks establish that the API requests and sidecar transfer work; they
+do not establish full-batch visual fidelity. See the
+[Round 42 runbook entry](../SLIDE_CONVERSION.md#round-42--build-operation-classification-and-api-operation-tests).
+
+## Round 43–45 full-WIP integration and order verification
+
+Round 43 applied 130 slide duplicates and 617 phase-one edits to the full Batch
+1 WIP; these are full-batch operations, not pilot results. The WIP readback
+found all 272 planned slide IDs exactly once, including the final Introduction
+page 26 image state. Small pilots showed that slide moves must be simulated
+against the current order and that multi-slide move lists must follow their
+current sequence. In Round 44, Google accepted a same-position request for
+the first slide (`p1`, insertion index 0) in this 11-slide Pilot, using
+revision `ggunStuWmxChyg`; the write returned revision `mwVhbcO6V10VyA`.
+Readback at `mwVhbcO6V10VyA` returned all 11 slide IDs in the original order,
+confirming this same-position request is safe for the planned no-op entries.
+Round 45 then applied the separately simulated 272-request order plan to the
+full WIP after a fresh revision check. Google returned revision
+`iFundVtnBZdjXg`; native readback confirmed all 272 unique IDs in the exact
+candidate order. The user-owned schedule object `p26` is now at output 29 and
+its content was unchanged. Round 46's full native readback verified every
+speaker-note run on all 272 slides at 9 pt; see the per-slide audit in
+[`final-batches/batch-01-round45-native-note-audit.csv`](../final-batches/batch-01-round45-native-note-audit.csv).
+The full Google PDF is still stale, so visual QA remains open. See the Round
+43–46 records in the conversion runbook.
+
 ## Round 40 API and note-format pilot
 
 The nine-slide [Round 40 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)

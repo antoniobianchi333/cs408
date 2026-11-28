@@ -5,6 +5,21 @@
 Use this list only as a last resort, after checking existing PDFs and trying
 available conversion or rendering methods. If a manual export is requested,
 export the complete `.key` deck to PDF and preserve its original slide order.
+Round 41's Batch 1 reconciliation found no source-page slides missing from the
+current WIP; its 130 remaining rows are animation/build states, not requests
+for manual exports. This does not resolve reference-PDF coverage gaps in
+future batches; add a deck here only after the documented conversion options
+for that exact source have been exhausted.
+
+Round 42's operation audit classified the native operations for every
+remaining Batch 1 build state. Round 43 integrated those 130 states in the
+existing WIP and confirmed all mapped source pages are represented. Round 45
+set the native WIP to the final 272-row candidate order. Round 47 exported all
+272 pages from Google and compared them against the mapped Fall Introduction
+and Fault/Error PDFs; this revealed visual repairs to make, not missing source
+pages or a need for a manual Keynote export. No manual source-PDF export is
+requested. Round 44's Pilot ordering check likewise revealed no missing
+source PDF or manual-export need.
 
 ## Keynote files to export
 

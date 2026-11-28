@@ -1,35 +1,26 @@
 # Final 16-batch boundaries
 
 **Updated:** 2026-11-28
-**Status:** The 16 conceptual boundaries are fixed. Batch 1 is in progress and
-not accepted. Its 142-slide native WIP remains in the shared Drive root at
-revision `81I4pqOtZCYd2A`. The fresh Round 34 Google PDF is 5,278,199 bytes,
-has 142 pages, and has SHA256
-`f209ce582c79ec0934992b157639c6ead8b53ff237867988ba5e2641cc5f72aa`.
-Rounds 30–34 repaired selected pages in place; page 42 was compared with exact
-Fall Introduction PDF page 16 after the final heading adjustment. The Round
-39 local 272-slide candidate passes ZIP/order checks but remains unintegrated;
-all 52 build-bearing slides are classified. Thirty-seven source slides expand
-into 198 cumulative states and 15 no-expansion decisions retain one static
-slide. The candidate includes the Introduction PDF page 26 reveal sequence
-(outputs 64–72), local layout repairs on Introduction page 26 and Fault/Error
-pages 12 and 69, plus the new Fault/Error page 24 and 61 repairs at outputs
-130 and 202. Native readback now confirms 339 note runs at 9 pt across the
-142-slide WIP, including whitespace anchors on all 66 formerly empty note
-pages. A package check confirmed notes pages and 9 pt runs on all 272 local
-candidate slides, including 117 blank-note anchors. The current work log and open pages are in the
-[Batch 1 diagnostic](final-batches/batch-01-diagnostic.md); see the
-[Round 39 record](SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
-The notes-free text reconciler maps all 142 WIP slides to 142 candidate rows
-and places the remaining 130 rows at 32 insertion anchors. It corrected 14
-provisional build-state matches; the correspondence and gap maps are in
-[final-batches/](final-batches/), with the reusable
-[reconciler](reconcile_batch01_wip_candidate.py). The WIP still has not been
-structurally expanded. Do not start Batch 2 until Batch 1 passes its
-acceptance checks. The 14 corrected source/build-state matches are map
-alignment fixes, not visual repairs; no defensible repair count is available
-until full Google-page review is complete. The notes-only revision left slide
-order and the Round 34 visual PDF unchanged.
+**Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
+unaccepted. Its single native WIP is in the shared Drive root with 272 slide
+IDs at revision `iFundVtnBZdjXg`. Round 45 applied the 272-position request
+set (129 moves, 143 same-position no-ops); a fresh native readback confirms
+all 272 IDs exactly match the final candidate order. The user-owned schedule
+object `p26` is at output 29 and its content was not changed. The Round 34 PDF
+is historical. Round 47 exported the current 272-page Google PDF and compared
+all pages against the mapped Fall sources. It is 7,810,323 bytes, SHA256
+`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`; the
+scan found visual issues that still need repair, so Batch 1 is not accepted.
+Round 43 added all 130 mapped build states and 617 phase-one edits; all 52
+build-bearing slides are classified. The original 142 slides have verified 9
+pt notes; native note metadata for all 272 slides is now verified: full native
+readback found 689 runs at 9 pt and 411 blank-note anchors, recorded per
+slide in
+[the audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
+Source/map alignment means matching
+each native slide to its source page/build row; this fixes provenance, not
+visible defects, so it is not counted as visual repair. Do not start Batch 2
+until Batch 1 passes acceptance.
 
 ## Fixed rules
 
