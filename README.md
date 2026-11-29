@@ -110,8 +110,8 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Combined slide collection and source map](out/combined/README.md)
 - [Final 16-batch boundaries and deck/topic sequence](out/combined/BATCH_BOUNDARIES.md)
 - [Final batch workspace and acceptance records](out/combined/final-batches/README.md)
-- [Batch 1 current diagnostic and unresolved pages](out/combined/final-batches/batch-01-diagnostic.md)
-- [Batch 1 acceptance record and remaining exception](out/combined/final-batches/batch-01-acceptance.md)
+- [Batch 1 diagnostic, historical findings, and accepted status](out/combined/final-batches/batch-01-diagnostic.md)
+- [Batch 1 acceptance record](out/combined/final-batches/batch-01-acceptance.md)
 - [Local and Drive pilot artifact organization](out/combined/google-slides-pilot/README.md)
 - [Batch 1 Keynote order/build decoder](out/combined/audit_keynote_build_sequences.py),
   with [Introduction sequence audit](out/combined/final-batches/batch-01-introduction-build-sequences.csv)
@@ -289,7 +289,7 @@ slide repair. See the [Round 48 comment workflow](out/combined/SLIDE_CONVERSION.
 
 Google Drive “Allow all tools” and the session-wide project `libreoffice
 --headless` authorization are active. The usage helper succeeded through the
-platform escalation at 2026-11-29 18:39 UTC: `5h 93% left · weekly 62% left`.
+approved command prefix at 2026-11-29 18:58 UTC: `5h 91% left · weekly 61% left`.
 No approval is pending. The earlier sandbox attempt exited while the Codex CLI
 loaded its status screen; STATUS was updated before the successful escalation.
 

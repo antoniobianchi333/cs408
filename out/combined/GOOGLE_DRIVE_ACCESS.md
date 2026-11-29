@@ -1124,8 +1124,8 @@ the dependent operation.
 
 Google Drive “Allow all tools” and session-wide project
 `libreoffice --headless` authorization are active. The usage helper succeeded
-through platform escalation at 2026-11-29 18:39 UTC with `5h 93% left · weekly
-62% left`. The command prefix is approved for this session; no permission is
+through the approved command prefix at 2026-11-29 18:58 UTC with `5h 91% left · weekly
+61% left`. The command prefix is approved for this session; no permission is
 currently pending. The earlier sandbox `python3 codex_usage.py read` failure
 was recorded in STATUS before escalation. For a different future command,
 first update STATUS with the exact action and scope before requesting approval.

@@ -70,6 +70,8 @@ not alter the Drive WIP or its visual repairs.
 
 The chronological Round 48–57 records below retain their then-current findings. Their open queues and pending statuses are historical and are superseded by Round 58 above.
 
+### Historical pre-acceptance checkpoints (superseded by Round 58)
+
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.
 The user confirmed “my test comment 3” appeared on the slide and reconfirmed
@@ -197,8 +199,9 @@ across the 272 slides, including 411 blank-note anchors; see the linked
 per-slide audit CSV. Use the runbook's current Batch 1 checkpoint before
 continuing. Rounds 30–34 repaired selected pages, including page 42 after the
 final heading edit; the page was compared with exact Fall Introduction PDF
-page 16. Full-size Google review has not established a repaired-slide count;
-Batch 1 remains unaccepted. The user set the Google Drive plugin to
+page 16. At that checkpoint, full-size Google review had not established a
+repaired-slide count and Batch 1 remained unaccepted. Round 56b later completed
+the full review and Round 58 accepted the batch. The user set the Google Drive plugin to
 “Allow all tools”; no approval is pending, and project operations remain
 limited to the CS 408 folder. The two source-deck dividers were blank on the first import
 because their generated DrawingML text boxes lacked explicit rectangle
@@ -265,8 +268,8 @@ output page 18 was visually compared with the reference and matches closely.
 A one-slide Google pilot confirmed the local question list/banner import and
 editable text, then native fallback edits corrected the title sizing and the
 custom border's dotted style. That pilot's final Google PDF is one page and
-39,981 bytes; the integrated local title fix still needs verification in the
-full-batch import. The pilot is
+39,981 bytes; the integrated title fix was later verified in the full-batch
+import and reviewed before acceptance. The pilot is
 [in the shared Pilots folder](https://docs.google.com/presentation/d/1Gat0ZLl5w5iSrU4tDtZOgEEwQnvEIANW3pUV2vsqw48/edit).
 The following repair details record local checks on the pre-expansion
 111-page baseline; the active full-size Google WIP is the 142-slide deck
@@ -291,11 +294,7 @@ its local output page 100 in the pre-Round27 candidate (now page 102) was
 reviewed with the photo and both labels visible. Output page 18 (Introduction
 page 17) and page 102 have both been checked in the rebuilt local PDF. These
 were checks of the reproducible source candidate.
-The same full-size WIP was uploaded to the shared Drive root as a 142-slide deck; Round 43 later integrated its 130 build states, bringing it to 272 slides. It remains unaccepted.
-The Introduction course schedule slide is user-owned:
-leave it unchanged and continue other Batch 1 work; the user will make that
-edit directly. It is not an agent repair blocker.
-There is no accepted final batch yet; Batch 1's full-size WIP is in Drive.
+The same full-size WIP was uploaded to the shared Drive root as a 142-slide deck; Round 43 later integrated its 130 build states, bringing it to 272 slides. Round 58 accepted that same deck in place after the full review. The Introduction course schedule slide is user-owned; the user confirmed output 29 / `p26` is fine, so it remains unchanged and is not an open exception.
 
 ## Acceptance tracking
 

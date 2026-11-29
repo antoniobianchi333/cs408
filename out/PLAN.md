@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 18:39 UTC
+**Updated:** 2026-11-29 18:58 UTC
 
 ## Current status
 
@@ -22,17 +22,20 @@ dependency in STATUS and continue independent batch work. Close the project
 only after all 16 batches have passed their acceptance gates.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. The matching local sources and PDFs are present. Test Anatomy's 37-page
-PDF predates a later update in the Keynote, so map and inspect that delta; the
-complete 52-page Input Space Partitioning PDF is available. The next actions
-are source conversion, build classification, map creation, candidate assembly,
-local validation, upload of one `WIP - needs fixes` deck to the project root,
-native readback, Google PDF review, repairs, and acceptance. Each original deck
-and topic stays complete and ordered.
+decks. Both Keynotes have been converted to diagnostic PPTX and audited for
+source order and build markers. The 37-page Test Anatomy PDF predates its latest
+Keynote: the Keynote has a newer slide 6 with no PDF counterpart, so reconcile
+the existing Round 16 map with the current show tree. Input Space Partitioning
+has 52 active unskipped slides mapped in order; omit its five skipped nodes.
+Next create durable source/build maps and the two-divider manifest, classify
+meaningful states, and assemble the editable candidate. Then validate locally,
+upload one `WIP - needs fixes` deck to the project root, read back native order
+and objects, review every Google PDF page, repair, and accept. Keep each source
+deck and topic complete and ordered.
 
 Google Drive “Allow all tools” and session-wide project `libreoffice
 --headless` authorization are active. The usage helper succeeded through the
-platform escalation at 2026-11-29 18:39 UTC: `5h 93% left · weekly 62% left`.
+approved command prefix at 2026-11-29 18:58 UTC: `5h 91% left · weekly 61% left`.
 No approval is currently pending. The earlier sandbox failure is documented
 in STATUS and the Drive guide; the command prefix is now approved for the
 session. Before any different future command needs escalation, first update
@@ -356,6 +359,11 @@ project is moving to another machine, using these maintained docs and the
 current STATUS as sources. `GOAL.md` is user-owned and must not be changed
 unless the user explicitly asks.
 
+The main project README was moved from `out/README.md` to the repository-root
+[`README.md`](../README.md) on 2026-11-29. The short `out/README.md` pointer
+exists only to preserve the old link in user-owned `GOAL.md`; keep the root
+README as the maintained navigation hub and leave `GOAL.md` unchanged.
+
 **Working branch:** `spring+2027+bianchi`, based on the newest available
 course branch, `others/fall+2026` at `900304aa` (2026-11-15). Its selected
 documentation, scripts, and compact maps are being added; generated slide
@@ -435,7 +443,7 @@ batch size, API behavior, and review effort become measurable.
   allow it. Do not split a source deck or topic for size. A larger PDF triggers
   the documented no-curl LRO/browser fallback only for that actual batch; a
   standalone >10 MB transfer test is not a project gate.
-- Keep this plan, the root [README](README.md), and the runbook aligned with
+- Keep this plan, the root [README](../README.md), and the runbook aligned with
   verified evidence. The root README must link to every relevant project
   Markdown file, script, and artifact folder.
 
@@ -556,7 +564,7 @@ behavior and for full-deck visual review.
 
 ## Current open issues
 
-Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv). Do not infer a repaired-slide percentage from its review count. Batch 2 is active. Its Test Anatomy PDF predates the latest Keynote revision, so document the source delta and use the complete PDF as the best available baseline; the full Input Space Partitioning PDF is available. Other source-reference gaps below are deferred until their batches become active, not global blockers.
+Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv). Do not infer a repaired-slide percentage from its review count. Batch 2 is active. Its Test Anatomy PDF predates the latest Keynote revision, so document the source delta and use the complete PDF as the best available baseline; the full Input Space Partitioning PDF is available. Other source-reference gaps below are deferred until their batches become active, not global blockers. The retained diagnostic bullets are historical pilot findings or future-batch checks; they do not reopen accepted Batch 1 or block work outside the active batch.
 
 - Round 16 is accepted as a diagnostic pilot: all 38 pages have close review,
   and the final 5,101,352-byte Google PDF, page map, contact sheets, and
@@ -632,10 +640,9 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 - The nine legacy editable files are only comparison material; do not assume
   their boundaries match the new 16 conceptual batches.
 - The final source-selection decisions and 16-batch boundary outline are
-  recorded. Batch 1's active Keynote order and source/PDF alignment are
-  decoded; its final output map is not assembled because meaningful animation
-  states, visual repairs, and integrated Google checks remain. Finish Batch 1
-  before starting later batches.
+  recorded. Batch 1's source/build map, build expansion, visual review, native
+  readback, local package validation, and acceptance are complete. Batch 2 is
+  active; create its durable map and manifest before assembling the candidate.
 - The [Fall source crosswalk](combined/source-version-crosswalk.csv) references
   20 PDFs under `slides/f26-pdfs/`. They are present on
   the current checkout because `spring+2027+bianchi` is based on the Fall
@@ -812,9 +819,9 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 
 ## Next action
 
-1. Refresh the existing `STATUS` Doc with the acceptance, current Batch 2 work, latest available usage (16:32 UTC until the helper refresh is approved), complete `MANUALLYCONVERT.md`, and this complete plan. Preserve the required section order. Before requesting platform escalation for `python3 codex_usage.py read`, ensure STATUS records the exact operation, scope, and last successful usage figure.
-2. Convert the complete Fall `slides/03-408st-Test-Anatomy.key` and `slides/04-408st-input-space-partitioning.key` sources. Use `slides/f26-pdfs/03-408st-Test-Anatomy.pdf` and `slides/f26-pdfs/04-408st-input-space-partitioning.pdf` as the available full-deck references; document Test Anatomy's newer Keynote delta. Inspect source objects and builds, repair concrete conversion defects, create complete source/build maps and a two-divider manifest, then assemble the editable candidate.
-3. Run the existing package/order validation scripts, render and inspect the local candidate, then import one full Batch 2 deck to the project Drive root as `WIP - needs fixes`. Keep Drive calls at least 5.5 seconds apart. Read back native slide order and objects, export one fresh Google PDF, inspect every page against the best available exact-revision reference, repair in place, and record the acceptance evidence.
+1. Create Batch 2's durable maps and manifest. Reconcile the existing Round 16 Test Anatomy map to the current Keynote show tree, preserve the newer slide 6 without inventing a PDF page, and include only the 52 unskipped Input Space Partitioning slides. Classify meaningful cumulative build states and add both editable dividers.
+2. Assemble the editable Batch 2 candidate, repair concrete conversion defects, and run package/order validation. Render and inspect the local candidate against the best available source; document font-substitution limits and the Test Anatomy PDF revision delta.
+3. Import one full Batch 2 deck to the project Drive root as `WIP - needs fixes`. Keep Drive calls at least 5.5 seconds apart. Read back native slide order and objects, export one fresh Google PDF, inspect every page, repair the same WIP in place, and record acceptance evidence.
 4. Accept Batch 2 only after every gate passes; then start Batch 3. Continue this sequence through Batch 16. Keep speaker notes at 9 pt on every slide, including slides without authored notes; verify note font by native text metadata only. Never use a shell/network downloader for Drive files.
 
 When a batch needs a visual reference, first use a matching existing PDF or

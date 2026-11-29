@@ -4149,10 +4149,10 @@ Batch 2 is now active. Keep progressing through all 16 batches in order; a
 failed command or pending permission is a dependency to document and work
 around while independent tasks continue, not a reason to abandon the project.
 
-The latest successful usage read is `5h 97% left · weekly 62% left` at
-2026-11-29 16:32 UTC. A later sandbox read of `python3 codex_usage.py read`
-exited while the Codex CLI loaded its status screen. The current Google Drive
-and LibreOffice permissions are already active. Before any platform escalation
-for this usage command, update the live STATUS Doc with the exact command,
-scope, and last successful reading, as specified in the
+The latest successful usage read is `5h 91% left · weekly 61% left` at
+2026-11-29 18:58 UTC, using the session-approved command prefix. Google Drive
+“Allow all tools” and session-wide project LibreOffice authorization are
+active; no approval is pending. For any different future command that needs
+platform escalation, first update the live STATUS Doc with the exact action and
+scope, as specified in the
 [status-document procedure](../PLAN.md#required-live-status-document).
