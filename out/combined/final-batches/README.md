@@ -31,8 +31,8 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-29, after Round 52 review:** the same native
-WIP is in the project root with 272 slides at revision `YbHUrFZtRmlgDw`. A
+**Current checkpoint — 2026-11-29, after Round 53 review:** the same native
+WIP is in the project root with 272 slides at revision `7O2Fd3sWfHQUYA`. A
 fresh readback confirms 272 slides in candidate order. The user-owned schedule
 object `p26` remains at output 29, with content unchanged. Round 51 exported
 the repaired 272-page Google PDF (7,960,165 bytes, SHA256
@@ -49,19 +49,22 @@ surrounding diagram objects remain editable. Output 72's final diagram
 matches the source. The source PDF contains only the final state, so
 intermediate builds were assessed in decoded event order and cumulative
 progression. Round 52 reviewed outputs 210–216 against exact Fall Fault/Error
-PDF page 65 and found crop-mask gaps and clipped label fragments on outputs
-210–211. Those slides have an editable title and one diagram crop; the repair
-is localized to the crop/mask. Outputs 212–216 progress toward output 216,
-which matches the final PDF. No repair or new export occurred, so the
-seven-state sequence remains open. Local LibreOffice rendering of the
-unrepaired source PPTX slide also has severe connector/text overlaps, so the
-exact-source diagram crop remains the repair surface. The first shape-aware
-preview still showed gaps and was not uploaded. Follow-up on outputs 240–246
-and 166–192 remains open.
+PDF page 65 and found crop-mask gaps and clipped labels on outputs 210–211.
+Round 53 repaired the full 210–216 sequence in the same WIP by filtering the
+exact PDF's 127 SVG vector layers in decoded Keynote order. The diagram region
+is image-backed; all seven native titles remain editable. Native readback
+confirmed the image changes. The fresh Google PDF (272 pages, 7,959,011 bytes,
+SHA256 `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`)
+was rendered at 120 dpi for outputs 209–217 and inspected. Outputs 210–216
+show the seven cumulative states without gaps or clipped labels; output 216
+matches the exact Fall PDF. The helper's whole-deck PNG render timed out after
+137 pages, but the PDF is intact; the full-page sweep remains open. Follow-up
+on outputs 240–246 and 166–192 remains open.
 Batch 1 is unaccepted. Round 43 integrated 130 duplicates and 617 phase-one
 edits into the same WIP; the Round 34 PDF is historical. See the
-[Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
-and [Round 52 review](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
+[Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
+[Round 52 review](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
+and [Round 53 review](../SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.

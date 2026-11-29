@@ -424,18 +424,18 @@ The PDF retains its original page dimensions and vector text where available.
 
 The source-selection gate and 16 conceptual boundaries are complete. Batch 1
 is active and not accepted. The same native WIP is in the shared Drive root,
-with 272 slides at revision `YbHUrFZtRmlgDw`; the latest readback confirmed
-272 slides and the exact order. Round 51 exported the repaired Google PDF
-(272 pages, 7,960,165 bytes, SHA256
-`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`) and
-verified outputs 64–72 with the mapped exact Fall Introduction PDF page 26.
-Round 52 reviewed outputs 210–216 against exact Fall Fault/Error PDF page 65:
-outputs 210–211 contain mask-generated gaps and clipped label fragments,
-while output 216 matches the final source diagram. LibreOffice rendering of
-the unrepaired PPTX slide also has severe connector/text overlaps; keep the
-exact-source crop and repair its masks. A local shape-aware preview still had
-gaps and was not uploaded. This sequence is still open, and the Round 51 PDF
-remains the latest full Google export.
+with 272 slides at revision `7O2Fd3sWfHQUYA`; native readback confirms the
+candidate order. The user-owned schedule `p26` remains output 29. Round 53's
+fresh Google PDF has 272 pages, 7,959,011 bytes, SHA256
+`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+Outputs 210–216 were repaired with exact Fall PDF SVG layer filtering; their
+native titles remain editable. Pages 209–217 were inspected at 120 dpi against
+the exact source and decoded build order. The seven states have no remaining
+mask gaps or clipped labels, and output 216 matches the final source. The
+helper timed out after generating 137 of 272 PNGs, but the PDF is intact; the
+full-page sweep remains open. The remaining visual queue is outputs 240–246
+and title fit across 166–192. Batch 1 is not accepted. See the
+[Round 53 repair](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 Round 45 established final
 order, and Round 46 verified 689 speaker-note runs across 272 slides at 9 pt,
 including 411 blank-note anchors; see the
@@ -446,13 +446,12 @@ output 29 unchanged. The 16 fixed boundaries are in
 [BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md); maps and acceptance records are
 maintained in `final-batches/`.
 
-The current local candidate is in ignored
-`out/.build/batch-01/round39-page24-repair/`. Its PPTX has 272 ordered slides
-and 272 map rows, resolves all ordered slide references, and passes ZIP
-integrity; it is 41,741,711 bytes with SHA256
-`3fc340887af03f12bd5669a4dbfe5453f5e4ea06714121e48c376df56f96c164`. Its
-272-page diagnostic PDF is 5,228,469 bytes, SHA256
-`86b78b494deac683ab634a181623566c16b373859d1ef00da044b716e145cb53`. The
+The Round 39 local candidate and diagnostic PDF in
+`out/.build/batch-01/round39-page24-repair/` are the historical base for
+later repairs. Round 53's rebuilt local candidate is in ignored
+`out/.build/batch-01/round53-page65-vector-repair/batch-01-expanded-candidate.pptx`.
+It has 272 ordered slides, 272 map rows, valid ZIP integrity, and SHA256
+`fb55c8126a679fff53eb8258dc2dfa8a79f1defd7e07f81884b0fd976d58035f`. The
 current source/build map is
 [`batch-01-round39-expanded-map.csv`](final-batches/batch-01-round39-expanded-map.csv).
 Round 39 repaired local Fault/Error pages 24, 61, and 69 (outputs 130, 202,
@@ -466,7 +465,7 @@ order. The tracked [speaker-note helper](speaker_notes.py) is used by the
 batch builder and expander. Its 272-slide structure is now integrated into the
 same Drive WIP; Round 50 confirms repairs to outputs 35, 97, and 130 while the
 full Google review remains open. Round 51 also repaired and checked outputs
-64–72. The user set
+64–72; Round 53 repaired and checked outputs 210–216. The user set
 the Google Drive plugin to “Allow all tools”; no approval is pending. Project
 operations remain limited to the CS 408 folder.
 
@@ -479,7 +478,7 @@ integrated all 130 mapped build states and 617 phase-one edits into the same
 native WIP. The last confirmed pre-order readback has 272 unique expected
 slide IDs at revision `9XZgOPRlL04Qkg`; Round 45's post-write readback at
 `iFundVtnBZdjXg` matched the candidate sequence. The current native readback
-is revision `YbHUrFZtRmlgDw` with 272 slides. Round 51's 272-page Google PDF is
+is revision `7O2Fd3sWfHQUYA` with 272 slides. Round 53's 272-page Google PDF is
 the current visual-review baseline. Outputs 64–72 were checked at 120 dpi
 against exact Fall Introduction PDF page 26; output 72 matches the final
 reference, while intermediate states were checked against decoded build order
@@ -487,7 +486,10 @@ and cumulative progression because no per-build PDFs exist. Twelve editable
 test-oracle labels were repaired, sixteen off-slide paths removed, and the
 malformed feedback-loop arrow on outputs 64–71 replaced by a source-derived
 RGBA crop. The user-owned schedule object `p26` was not targeted and remains
-unchanged at candidate output 29. Round 46 verified all
+unchanged at candidate output 29. Round 53 checked outputs 210–216 at 120 dpi
+against exact Fall Fault/Error PDF page 65 and decoded Keynote progression;
+outputs 210–211 now have intact outlines and labels, and output 216 matches
+the reference. The map records focused review. Round 46 verified all
 272 note pages, 272 speaker-note objects, and 689 native runs at 9 pt.
 
 The tracked planner emits one separate position request for each of the 272
@@ -505,9 +507,9 @@ and build state; it corrects provenance, not appearance, and does not count as
 a visual repair. Round 49 confirmed the prior fixes on outputs 2, 30, 58, and
 59 and removed 276 blank bullets across 132 slides. Round 50 confirmed the
 repairs on output 35's arrows, output 97's figures, and output 130's image;
-output 131 matches its source. Round 51 closed output 64–72 review. Round 52
-identified crop-mask defects on outputs 210–211; repair and re-review all
-states 210–216. Then follow up outputs 240–246 and title fit across 166–192.
+output 131 matches its source. Round 51 closed output 64–72 review. Round 53
+closed focused review of states 210–216. The next work is outputs 240–246,
+title fit across 166–192, the final full-page sweep, and acceptance evidence.
 The user-owned schedule at output 29 remains
 untouched. Continue in the same WIP, export a fresh Google PDF after each
 consolidated repair set, and inspect changed pages and neighboring build states
@@ -518,9 +520,11 @@ and the consolidated conversion and repair lessons in the runbook.
 The initial unmatched-slide review sheets can be regenerated with
 [render_unmatched_contact_sheets.py](render_unmatched_contact_sheets.py). The
 current local Batch 1 repairs are implemented by
-[repair_batch01_introduction.py](repair_batch01_introduction.py) and
-[repair_batch01_fault_error.py](repair_batch01_fault_error.py); their evidence
-and limitations are recorded in the diagnostic and conversion runbook.
+[repair_batch01_introduction.py](repair_batch01_introduction.py),
+[repair_batch01_fault_error.py](repair_batch01_fault_error.py), and
+[repair_batch01_fault_error_page65_states.py](repair_batch01_fault_error_page65_states.py);
+their evidence and limitations are recorded in the diagnostic and conversion
+runbook.
 
 For every final batch, add a full-slide solid pale-yellow (`#FFF2CC`) editable
 divider before each original source deck. Center the exact filename in 24 pt

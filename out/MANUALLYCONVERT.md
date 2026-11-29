@@ -28,12 +28,13 @@ and cumulative sequence. No missing source reference or manual export is
 needed.
 
 Round 52 reviewed Fault/Error source slide 90 against exact Fall PDF page 65.
-The final diagram is present; its seven intermediate states are already mapped
-to decoded Keynote event order. Outputs 210–211 have crop-mask defects, not a
-missing source page. No manual Keynote export is needed for this repair. A
-local LibreOffice render of the unrepaired PPTX slide also has severe object
-overlaps; keep the source-PDF crop and correct its build masks rather than
-reusing that imported shape stack.
+Round 53 repaired and reviewed its seven mapped states using SVG vector-layer
+filtering from that exact PDF. The source page is available and no manual
+Keynote export is needed. The resulting Google PDF was exported and its 272
+pages confirmed; only outputs 209–217 have been focused-reviewed so far. A
+local LibreOffice render of the unrepaired PPTX slide has severe object
+overlaps. Keep the exact-source diagram crop and editable title; see the
+[Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 
 ## Keynote files to export
 

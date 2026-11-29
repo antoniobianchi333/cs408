@@ -3,27 +3,27 @@
 **Updated:** 2026-11-29
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
 unaccepted. Its single native WIP is in the shared Drive root with 272 slides
-at revision `YbHUrFZtRmlgDw`; native readback confirms the final order. The
+at revision `7O2Fd3sWfHQUYA`; native readback confirms the final order. The
 user-owned schedule object `p26` remains at output 29 and must stay unchanged.
-Round 52 review of outputs 210–216 found crop-mask artifacts on 210–211; the
-later states progress toward output 216, which matches exact Fall PDF page 65.
-The sequence remains open pending crop repair and a fresh Google export. A
-local render of the unrepaired source PPTX slide 90 also has severe connector
-and text overlaps, so retain the exact-source diagram crop and editable title;
-derive masks from rendered object extents and restore intersecting static
-strokes. The first shape-aware preview still had gaps and was not uploaded.
-The Round 34 PDF is historical. Round 51 exported the repaired WIP to a
-272-page Google PDF, 7,960,165 bytes, SHA256
-`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
+Round 53 repaired and focused-reviewed outputs 210–216 by filtering exact
+Fall PDF page 65 vector layers in decoded Keynote order, preserving the
+overlapping static diagram strokes. Their native titles remain editable. The
+fresh 272-page Google PDF is 7,959,011 bytes, SHA256
+`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`; outputs
+209–217 were inspected at 120 dpi. The export helper timed out after rendering
+137 pages, but the saved PDF is intact and affected pages were rendered
+directly from it. Full-deck review remains open. Round 51's prior PDF is
+historical. See the [Round 53 review](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 High-resolution follow-up confirms the repairs at outputs 35 (arrows), 64–71
 (diagram arrows, labels, and stray off-slide paths), 97 (figures inside the
 thought bubble), and 130 (single exact-source image); output 131 still matches
 its source, and output 72's final diagram matches the source. The full-page
 comparison and earlier repairs on outputs 2, 30, 58, and 59 and removal of
 276 empty bullets across 132 slides remain confirmed. Follow-up remains open
-for outputs 210–216, 240–246, and 166–192; Batch 1 is not accepted. See the
-[Round 51 review](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
-and [Round 52 review](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
+for outputs 240–246 and 166–192, plus the final post-repair full-deck sweep;
+Batch 1 is not accepted. See the [Round 51 review](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
+[Round 52 review](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
+and [Round 53 review](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 Round 43 added all 130 mapped build states and 617 phase-one edits; all 52
 build-bearing slides are classified. The original 142 slides have verified 9
 pt notes; native note metadata for all 272 slides is now verified: full native

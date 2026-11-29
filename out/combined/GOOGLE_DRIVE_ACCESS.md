@@ -16,7 +16,8 @@ write. Round 43 later integrated the mapped build states; Rounds 45–46 record
 the final native order and notes verification in the same WIP. Round 47
 completed the first full-deck visual scan; Round 49 recorded the pre-repair
 272-page comparison. Round 50 records the previous native fixes; Round 51
-records the latest native fixes and post-repair export. Rounds 48–50 also
+records the Introduction build repair, and Round 53 records the latest native
+Fault/Error repair and fresh export. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
 confirmation. Current WIP and export evidence is recorded at the end of this
 guide.
@@ -127,6 +128,12 @@ the sandbox with the approved command prefix (`5h 73% left · weekly 66% left`);
 no new permission was requested.
 The latest read on 2026-11-29 at 03:14 UTC succeeded the same way:
 `5h 70% left · weekly 65% left`.
+The latest successful usage read was at 04:12 UTC (`5h 98% left · weekly
+64% left`). After a sandbox attempt exited while the Codex CLI loaded its
+status screen, `python3 codex_usage.py read` succeeded through the available
+platform escalation path. No permission is pending. Google Drive and
+session-wide project LibreOffice access remain active. If the usage helper
+needs escalation again, update `STATUS` with its exact command and scope first.
 
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
@@ -1040,7 +1047,7 @@ explains that comments on Workspace editor files are unanchored. The native
 comment changes the presentation revision but does not alter slide content;
 do not count comment tests as slide repairs or acceptance evidence.
 
-## Batch 1 Drive state after Round 52 review
+## Batch 1 Drive state after Round 53 review
 
 The same 272-slide native WIP remains in the project root, directly above
 `Pilots`, with ID
@@ -1048,8 +1055,9 @@ The same 272-slide native WIP remains in the project root, directly above
 unaccepted title `CS408 Batch 1 - WIP - needs fixes - 142 slides (Round 23)`;
 do not create a duplicate or rename it. Before the Round 51 write, a fresh
 native read confirmed the same 272-slide candidate order and the user-owned
-`p26` schedule at output 29. The guarded native repair set returned revision
-`YbHUrFZtRmlgDw`; readback confirms the order and schedule remained unchanged.
+`p26` schedule at output 29. The Round 53 guarded native image repair returned
+revision `7O2Fd3sWfHQUYA`; readback confirmed the order, editable titles, and
+updated diagram images on outputs 210–216.
 
 Round 50 repaired and visually confirmed arrows on output 35, figures on 97,
 and the image on 130. Round 51 repaired outputs 64–71 and reviewed all states
@@ -1061,22 +1069,24 @@ matches the source. The fresh Round 51 Google PDF is 272 pages, 7,960,165
 bytes, SHA256
 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
 Outputs 64–72 were rendered at 120 dpi for review. Further build review
-remains open for outputs 210–216 and 240–246, and title fit across 166–192.
-Batch 1 remains unaccepted. See the
-[Round 51 runbook](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
+remains open for outputs 240–246 and title fit across 166–192, followed by the
+post-repair full-page sweep, exception log, and acceptance checks. Batch 1
+remains unaccepted. See the [Round 51 runbook](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
+[Round 52 diagnosis](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
+and [Round 53 repair](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 
-Round 52 re-read the same WIP metadata and native slides before any repair.
-The file remains directly in the project root, its title still includes
-“142 slides (Round 23),” and its native revision is still
-`YbHUrFZtRmlgDw` with 272 ordered slides. Outputs 210 and 211 each contain an
-editable title and one image crop; their crop masks visibly leave clipped
-label fragments and erase overlapping diagram strokes. No native write or new
-Google PDF export was made in Round 52. The latest full PDF remains the Round
-51 export. Keep all seven outputs 210–216 pending until a crop repair is
-read back and reviewed in a fresh full PDF. Continue in the same WIP; do not
-duplicate or move it to `Pilots`. See the
-[Round 52 runbook](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
-Local LibreOffice rendering of the unrepaired source PPTX slide 90 also has
-severe connector/text overlaps. Keep the source-PDF crop and repair the mask
-using rendered object footprints. The first local shape-aware preview still
-had gaps and was not uploaded.
+Round 53's fresh Google PDF contains 272 pages, is 7,959,011 bytes, and has
+SHA256 `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+The export/render helper used the bounded `include_base64: true` compatibility
+path, wrote the complete PDF locally, and started rendering. Its 30-second
+local render wait ended after 137 PNGs; `pdfinfo` confirmed the complete 272-
+page PDF. Outputs 209–217 were rendered directly from the saved PDF at 120
+dpi and reviewed against exact Fall Fault/Error PDF page 65 and the decoded
+Keynote event order. Outputs 210–216 now progress without crop gaps or clipped
+labels, and output 216 matches the final source. Do not repeat the Drive export
+just to render the rest: continue page-range rendering from this saved PDF
+unless the WIP changes. The raw imported PPTX shape stack remains unusable for
+this diagram because LibreOffice shows severe connector/text overlaps. The
+tracked `repair_batch01_fault_error_page65_states.py` script filters exact
+Fall PDF SVG layers, preserving overlapping static strokes; only the diagram
+region is image-backed and all seven native titles remain editable.

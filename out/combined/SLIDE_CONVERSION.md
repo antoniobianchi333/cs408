@@ -29,8 +29,10 @@ records the verified method for visible slide-anchored comments; [Round 49](#rou
 records the pre-repair full-deck comparison; [Round 50](#round-50--native-wip-repairs-and-post-repair-google-export)
 records the prior native repairs; [Round 51](#round-51--introduction-page-26-build-sequence-and-arrow-repair)
 records the nine-state Introduction page 26 repair and fresh Google PDF;
-[Round 52](#round-52--fault-error-page-65-build-mask-review) records the open
-page 65 build-mask defects. Batch 1 remains unaccepted.
+[Round 52](#round-52--fault-error-page-65-build-mask-review) records the
+original page 65 mask defects; [Round 53](#round-53--fault-error-page-65-vector-layer-repair)
+records their vector-layer repair, live WIP readback, fresh Google PDF, and
+focused review. Batch 1 remains unaccepted.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -239,6 +241,7 @@ another example before using it across a batch.
 | A full-page preview appears to omit or hide an object | Check the page at presentation size and crop the relevant region before diagnosing loss. Cross-check extracted PDF text and native object readback. A small or scaled preview alone is insufficient evidence that a diagram or border is absent. | The initial Round 10 full-page preview made the slide 155 diagram look absent. A crop and text extraction confirmed all boxes and labels were present in the Google PDF. |
 | A Google repair is visually correct but editability is uncertain | Read back native object types and representative text. For a claim that an object can be edited, separately make one reversible edit on a disposable copy and read it back. | Native text replacement and readback passed on a disposable Round 10 copy and on the requested Round 4 deck. A line-position change and restoration passed on a disposable Round 11 copy; the corresponding line-style update was rejected. See the [text edit record](GOOGLE_DRIVE_ACCESS.md#verified-live-text-edits) and [vector edit record](GOOGLE_DRIVE_ACCESS.md#verified-native-vector-object-edit). |
 | A diagram is intrinsically visual or survives no reliable native repair | First try rebuilding the affected lines, labels, or symbols as native editable objects. If that still fails, rasterize only the smallest meaning-bearing region and retain nearby text and labels as editable objects. | Rounds 8–10 recovered arrows and relation labels as native shapes/text. No whole-slide raster fallback was needed in these rounds. |
+| A diagram build has overlapping static and animated vectors | When native objects and rectangular masks cannot preserve the overlaps, inspect an exact-revision source-PDF SVG. Confirm its layer/group order against decoded animation events, remove only future layers for each static state, and keep the crop local to the complex diagram region; preserve surrounding editable text. Validate the source PDF hash, geometry, layer counts, decoded order, local previews, native readback, and fresh Google PDF. | Round 53 filtered 127 top-level SVG layers from exact Fall Fault/Error PDF page 65 to render seven RIPR states. This resolved gaps from rectangular masks while retaining each native title. This technique is source/revision-specific; do not infer build groups from SVG order without checking Keynote events. |
 
 For scale, group slides by recurring failure family and source layout, then
 apply the verified repair by a structural selector such as text, font,
@@ -3702,10 +3705,10 @@ confirmed:
   title `p87_i393` editable.
 - Output 131, Fault/Error PDF page 25, matches its source at high resolution.
 
-At the Round 49 checkpoint, continue detailed review of build-state sequences
+At the Round 49 checkpoint, the next detailed review items were build-state sequences
 at outputs 64–72, 210–216, and 240–246, and title fit across outputs 166–192.
-Round 51 later closed the outputs 64–72 sequence. The current open visual
-queue is outputs 210–216, 240–246, and title fit across outputs 166–192.
+Round 51 later closed outputs 64–72. This Round 49 queue was superseded by
+later review and is historical; the current queue is summarized in Round 53.
 Output 29 remains the user-owned schedule and must not be changed. Keep the
 same full WIP in the project root. After the next consolidated repair set,
 read back affected native objects, export one new Google PDF, inspect repaired
@@ -3803,7 +3806,7 @@ by the full post-repair page sweep, exception log, and acceptance checks. The
 defect count and repaired-slide percentage remain unknown. Batch 1 is
 unaccepted; do not start Batch 2.
 
-## Round 52 — Fault/Error page 65 build-mask review
+## Round 52 — Fault/Error page 65 build-mask review (historical; superseded by Round 53)
 
 **Recorded:** 2026-11-29. Fresh Drive metadata confirmed that the existing
 unaccepted WIP is still directly in the project root (ID
@@ -3840,9 +3843,58 @@ an already visible outline; inspect the crop at full size and preserve every
 visible underlying stroke. The review images are temporary under ignored
 `out/.build/batch-01/round52-review/`.
 
-The remaining Batch 1 queue is now: repair and re-review outputs 210–216,
-review outputs 240–246, then title fit across outputs 166–192, followed by the
-full-deck post-repair sweep and acceptance record. The existing Round 51 PDF
-remains the last full Google export. No repair percentage or final defect
-count is established. Keep the same root WIP, re-read metadata/revision before
-the next write, and do not begin Batch 2.
+At the end of Round 52, the next steps were to repair outputs 210–216 and
+export a new PDF. Round 53 completed that focused repair and review; see the
+current record below.
+
+## Round 53 — Fault/Error page 65 vector-layer repair
+
+**Recorded:** 2026-11-29. The same unaccepted native WIP remained in the
+project root. A revision-guarded Slides write replaced only the diagram image
+on outputs 210–216 and returned revision `7O2Fd3sWfHQUYA`. Native readback
+confirmed the 272-slide order, all seven updated image elements, and editable
+RIPR title text on each target slide. The user-owned schedule object `p26` at
+output 29 was not edited.
+
+The repair is reproducible with
+[`repair_batch01_fault_error_page65_states.py`](repair_batch01_fault_error_page65_states.py).
+It requires the exact Fall source
+`slides/f26-pdfs/02-408st-fault-error-failure.pdf` with SHA256
+`8926277856f81e65f5d6793af3b6ee24b39f4f9ffa01528b84c3ceebf0ed4412`, checks
+the 1024-by-768 point SVG geometry and 127 top-level `surface1` vector layers,
+then filters only later layers for each state in decoded Keynote group order.
+The crop begins at 160 pt from the top and covers the diagram region below the
+editable title. It preserves intersecting static outlines that rectangular
+object masks erased. The resulting seven diagram regions are image-backed;
+the slide titles and surrounding slide content remain native/editable. The
+script patches only image 655 on outputs 210–216, verifies ZIP integrity and
+slide order, reads the images back from the local PPTX package, and updates the
+local review map to mark the native check pending.
+
+The live Google image replacements were read back, and a fresh Google PDF was
+exported to ignored
+`out/.build/batch-01/round53-page65-google-export/presentation.pdf`. It has
+272 pages, is 7,959,011 bytes, and has SHA256
+`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`. The
+Slides helper materialized the full PDF using one bounded
+`include_base64: true` fetch. Its 120-dpi bulk render timed out after 137 PNGs;
+`pdfinfo` confirmed the saved PDF is intact. Outputs 209–217 were then rendered
+directly from that same PDF at 120 dpi, without another Drive call. Visual
+review confirmed outputs 210–211 have no remaining crop gaps or clipped
+“Infects”/“Propagates” fragments; outputs 210–216 follow the seven decoded
+cumulative states, and output 216 matches exact Fall PDF page 65. The updated
+[source/build map](final-batches/batch-01-round39-expanded-map.csv) and
+[build-expansion decision file](final-batches/batch-01-build-expansion.json)
+record the focused review. The exact PDF contains only the final state, so
+intermediate build fidelity is checked against Keynote event order and
+cumulative progression.
+
+The helper timeout is a local rendering wait, not an export failure. If it
+occurs again, inspect the already saved PDF with `pdfinfo`, count rendered
+pages, and render needed or remaining page ranges from that file. Do not repeat
+the Drive export unless the deck changes. Current remaining Batch 1 work is
+outputs 240–246, title fit across outputs 166–192, the final post-repair
+full-deck sweep, exception logging, and acceptance evidence. The helper
+generated 137 of 272 PNGs, and the full sweep has not yet been completed. No
+fixed-slide repair percentage or final defect count is established. Keep the
+same WIP and do not begin Batch 2.

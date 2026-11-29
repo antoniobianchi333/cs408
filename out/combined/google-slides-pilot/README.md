@@ -48,7 +48,7 @@ These checks establish that the API requests and sidecar transfer work; they
 do not establish full-batch visual fidelity. See the
 [Round 42 runbook entry](../SLIDE_CONVERSION.md#round-42--build-operation-classification-and-api-operation-tests).
 
-## Round 43–49 full-WIP integration, order, and visual QA
+## Round 43–51 full-WIP integration, order, and visual QA
 
 Round 43 applied 130 slide duplicates and 617 phase-one edits to the full Batch
 1 WIP; these are full-batch operations, not pilot results. The WIP readback
@@ -73,8 +73,8 @@ the pre-repair WIP at revision `qVgcaeWdTHOQnw` to a 272-page Google PDF
 `c6ce4c168b8b129318f186120fadff01a2ae8e22352480df03acc17e98701051`) and
 compared every page against mapped Fall sources. Round 50 repaired outputs
 35, 97, and 130 in the same native WIP. Round 51 then repaired outputs 64–71
-and reviewed outputs 64–72. The WIP now has 272 slides at revision
-`YbHUrFZtRmlgDw`; its current Google PDF is 272 pages, 7,960,165 bytes, SHA256
+and reviewed outputs 64–72. At the end of Round 51, the WIP had 272 slides at
+revision `YbHUrFZtRmlgDw`; the then-current Google PDF was 272 pages, 7,960,165 bytes, SHA256
 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`. Outputs
 64–72 were rendered at 120 dpi against Fall Introduction PDF page 26. Twelve
 editable labels were corrected, 16 off-slide custom paths were removed, and
@@ -90,16 +90,18 @@ results. Keep the same native WIP for repairs, keep test-only requests in
 [Round 51 runbook entry](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
 and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair).
 
-Round 52 reviewed the existing full WIP, not a pilot. Exact Fall Fault/Error
-PDF page 65 is available for outputs 210–216; outputs 210–211 have crop-mask
-gaps and clipped text fragments, while output 216 matches the final page.
-These seven map reviews remain open until a repair is read back and checked in
-a fresh Google export. Local LibreOffice rendering of the unrepaired source
-PPTX slide also has severe connector/text overlaps. Keep the exact-source crop,
-derive masks from rendered object footprints, and retain the editable title.
-The first shape-aware preview still had gaps and was not uploaded. No
-additional test deck is needed for this visual repair.
-See the [Round 52 runbook entry](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
+Round 52 reviewed the existing full WIP, not a pilot. Round 53 repaired and
+focused-reviewed outputs 210–216 in that same WIP. Exact Fall Fault/Error PDF
+page 65 contains 127 top-level SVG layers; filtering later build layers in
+decoded Keynote order preserves overlapping static strokes better than
+rectangular crop masks. The seven diagram regions are image-backed and their
+native titles remain editable. The fresh Google PDF contains 272 pages; direct
+120-dpi renders of outputs 209–217 confirm the repaired sequence and final
+state against the source. The export/render helper timed out after 137 full
+deck pages, but the PDF was saved intact and affected pages were rendered from
+it without another export. This is a full-WIP repair, not a new test deck. See
+the [Round 52 diagnosis](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review)
+and [Round 53 repair](../SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
 
 ## Round 40 API and note-format pilot
 

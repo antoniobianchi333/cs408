@@ -119,39 +119,28 @@ be able to:
    Prefer Fall sources wherever Fall covers a topic and include the six
    complete older-only units recorded in the older-topic audit.
 6. Batch 1 is active and not accepted. Keep the same native WIP in the shared
-   Drive root. A fresh 2026-11-29 readback confirmed 272 slides at revision
-   `YbHUrFZtRmlgDw`, with schedule object `p26` at output 29. Round 51
-   exported the repaired WIP to a 272-page Google PDF (7,960,165 bytes,
-   SHA256 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`).
-   Round 49 compared every page with its mapped exact Fall PDF. The earlier
-   repairs on outputs 2, 30, 58, and 59 and 276 blank-bullet removals across
-   132 slides are confirmed. Round 50 repaired arrows at 35, figures at 97,
-   and the image at 130; output 131 matches. The same native readback confirms
-   272 slides and the candidate order. Round 51 reviewed outputs 64–72 against
-   exact Fall Introduction PDF page 26: twelve editable labels were repaired,
-   16 stray paths removed, and the malformed arrow on outputs 64–71 replaced
-   by a source-derived RGBA crop. The final output 72 state matches the source;
-   intermediate states were checked for event order and cumulative progression.
-   Round 52 reviewed outputs 210–216 against exact Fall Fault/Error PDF page
-   65. Outputs 210–211 have crop-mask gaps through diagram outlines and
-   clipped “Infects”/“Propagates” fragments; each retains an editable title
-   and a single image crop. Local LibreOffice rendering of unrepaired source
-   slide 90 also has severe object overlaps, so keep the exact-source crop and
-   repair its masks from rendered object footprints. The first local
-   shape-aware preview still had gaps and was not uploaded. No live repair or
-   new export was made. Outputs 212–216
-   progress toward the final source-matching output 216. Keep the full family
-   open. Next review remains outputs 240–246 and title fit across 166–192. All
-   52 build dispositions are classified; 37
-   source slides expand into 198 cumulative states and 15 stay static. Round
-   46 verified all 689 native speaker-note runs across 272 slides at 9 pt.
-   Never inspect notes visually, never change schedule object `p26`, and do
-   not report a fixed-slide repair percentage before the full review and
-   exception log are complete. Inspect the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md)
-   and [PLAN.md](PLAN.md) before continuing. Batch 1 must pass every gate
-   before Batch 2 starts; continue in order through Batch 16.
-   The user confirmed native Slides `insertComment` created a visible slide 1
-   comment; the method and thread readback are in the Round 48 runbook entry.
+   Drive root. Its latest verified native readback has 272 slides at revision
+   `7O2Fd3sWfHQUYA`, with schedule object `p26` at output 29. Round 53's fresh
+   Google PDF has 272 pages, is 7,959,011 bytes, and has SHA256
+   `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+   Outputs 209–217 were rendered at 120 dpi; outputs 210–216 now show the
+   seven vector-layer-filtered states with no mask gaps or clipped labels, and
+   output 216 matches exact Fall Fault/Error PDF page 65. Their diagram images
+   are source-derived; all seven titles remain editable. See the tracked
+   [repair script](combined/repair_batch01_fault_error_page65_states.py),
+   [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair),
+   and [updated output map](combined/final-batches/batch-01-round39-expanded-map.csv).
+   The PDF is intact, but the helper's whole-deck PNG rendering timed out after
+   137 pages; the full post-repair page sweep remains open. Also review outputs
+   240–246 and title fit across 166–192, finish the exception and acceptance
+   records, and do not begin Batch 2 until every gate passes. All 52 build
+   dispositions are classified; 37 source slides expand into 198 cumulative
+   states and 15 stay static. Round 46 verified all 689 speaker-note runs
+   across 272 slides at 9 pt. Preserve schedule object `p26`, never inspect
+   speaker notes visually, and do not report a fixed-slide repair percentage
+   until the full review and exception log are complete. The user confirmed
+   native Slides `insertComment` created a visible slide 1 comment; its method
+   and thread readback are recorded in Round 48.
 7. Resolve missing source references as they affect the active batch; manual
    PDF exports are a last resort, and [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md)
    currently has no requests.

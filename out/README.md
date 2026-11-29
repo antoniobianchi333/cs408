@@ -176,7 +176,8 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   [batch-candidate builder](combined/build_batch_candidate.py) with its
   [Batch 1 input manifest](combined/final-batches/batch-01-inputs.json), plus
   [Batch 1 Introduction text repair](combined/repair_batch01_introduction.py),
-  [Batch 1 Fault/Error repairs](combined/repair_batch01_fault_error.py), and
+  [Batch 1 Fault/Error repairs](combined/repair_batch01_fault_error.py),
+  [Round 53 vector-layer build repair](combined/repair_batch01_fault_error_page65_states.py), and
   [Round 30 source-picture repair assets](combined/build_batch01_round30_repair_assets.py),
   [page 18 image/build reconstruction](combined/prepare_intro_page18_build.py),
   [current WIP order planner](combined/plan_batch01_wip_reorder.py), and
@@ -221,9 +222,12 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   shared Drive root.
 - [Current Round 51 Google export and page-review artifacts](.build/batch-01/round51d-google-export/)
   are ignored and regenerable from the documented Drive export workflow.
-- [Round 52 focused review images](.build/batch-01/round52-review/) are
-  ignored scratch for outputs 210–216 and exact Fall Fault/Error PDF page 65;
-  the Round 51 PDF remains the latest full Google export.
+- [Round 52 review images](.build/batch-01/round52-review/) are historical
+  ignored scratch for outputs 210–216 and exact Fall Fault/Error PDF page 65.
+- [Round 53 Google export and focused review images](.build/batch-01/round53-page65-google-export/)
+  contain the fresh 272-page PDF and 120-dpi renders for outputs 209–217.
+  The Google PDF is intact; the helper's bulk PNG render timed out after 137
+  pages. The remaining page sweep is still open.
 
 ## Current conversion status
 
@@ -242,24 +246,24 @@ Before requesting any permission in the future, first try to update `STATUS`
 with the exact blocked action and scope. If that write is itself blocked, use
 the platform's real approval flow rather than an ordinary chat request.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 52 review:** the same native WIP
+**Batch 1 checkpoint — 2026-11-29, after Round 53 review:** the same native WIP
 remains in the CS 408 project root with 272 slides at revision
-`YbHUrFZtRmlgDw`. The fresh readback confirmed 272 slides and final output
-positions: schedule object `p26` is output 29, arrows slide `p32` is output
-35, thought-bubble slide `p67` is output 97, image/title slide `p87` is
-output 130, and Introduction build states occupy outputs 64–72. Round 51
-exported the repaired WIP to a 272-page Google PDF (7,960,165 bytes, SHA256
-`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`).
-Round 49 compared every page against mapped Fall sources; Round 51 reviewed
-outputs 64–72 at 120 dpi against exact Fall Introduction PDF page 26. Round
-52 reviewed outputs 210–216 at 120 dpi against exact Fault/Error PDF page 65.
-Outputs 210–211 have visible crop-mask gaps through diagram outlines and
-clipped “Infects”/“Propagates” fragments; their native slides each contain an
-editable title and one diagram crop. Outputs 212–216 progress toward the final
-output 216, which matches the PDF. No repair or new export was made in Round
-52; all seven map reviews remain open. The unrepaired PPTX also renders with
-severe connector/text overlaps in LibreOffice, so retain the exact-source crop;
-the first shape-aware preview still had gaps and was not uploaded.
+`7O2Fd3sWfHQUYA`. The current title still says “142 slides (Round 23)”; this is
+the existing WIP, not a duplicate. The readback confirmed candidate order and
+the user-owned schedule object `p26` at output 29. The fresh Google PDF is 272
+pages, 7,959,011 bytes, SHA256
+`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+
+Round 53 replaced only the diagram image region on outputs 210–216. Filtering
+the exact Fall Fault/Error PDF page 65's SVG layers in decoded Keynote order
+preserves overlapping static diagram strokes; all seven native RIPR titles
+remain editable. Native readback confirmed the image replacements. Outputs
+209–217 were inspected at 120 dpi: the seven states now progress without mask
+gaps or clipped labels, and output 216 matches the exact source. The exporter
+saved the complete PDF, but its bulk renderer timed out after 137 PNGs; the
+affected pages were rendered directly from the saved PDF, with no second Drive
+export. See the [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair)
+and [page-65 repair script](combined/repair_batch01_fault_error_page65_states.py).
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
 states and 15 retain one static slide. The 272 slide/build rows are integrated
@@ -283,11 +287,12 @@ diagram matches the PDF. The source PDF shows only its final state, so the
 eight intermediate states were judged by decoded event order and cumulative
 progression. Further build-sequence review remains open for outputs 210–216
 and 240–246; the Modeling Computations title still needs fit review across
-outputs 166–192. The contact-sheet scan does not define a fixed-slide defect
-count or repair percentage. Batch 1 remains unaccepted pending the remaining
-review, exception recording, and acceptance evidence. See the
+outputs 166–192. The final full-page sweep, exception recording, and acceptance
+evidence remain open. The contact-sheet scan does not define a fixed-slide
+defect count or repair percentage. Batch 1 remains unaccepted. See the
 [Round 51 visual repair review](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
 [Round 52 mask review](combined/SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
+[Round 53 vector-layer review](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair),
 [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
 [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow),
 and [Round 39 source repairs](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
@@ -358,19 +363,24 @@ as a repair.
   are documented last resorts. The 36 pt page 68 label repair has passed a
   Google pilot, and the provisional candidate was rebuilt with that change;
   its output page 100 in the pre-Round27 candidate (now page 102) was reviewed.
-  Meaningful builds and their dispositions are complete. The 272-page local review and source-map reconciliation are complete. Round 45 set the same [working deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
+  Meaningful builds and their dispositions are complete. Round 49 compared
+  all 272 pages with mapped sources; the Round 53 post-repair full-page sweep
+  is still open. The source-map reconciliation is complete. Round 45 set the same [working deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
   to candidate order; its native readback at revision `iFundVtnBZdjXg` matched
-  all 272 IDs. Round 51 readback confirms 272 slides at revision
-  `YbHUrFZtRmlgDw`.
+  all 272 IDs. Round 53 readback confirms 272 slides at revision
+  `7O2Fd3sWfHQUYA`.
   Round 46 verified all 272 native notes pages and 689 note runs at 9 pt; the
   per-slide result is in [the audit CSV](combined/final-batches/batch-01-round45-native-note-audit.csv).
-  Round 51's post-repair Google export has 272 pages, is 7,960,165 bytes, and
-  has SHA256 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
-  Every page received a source comparison. Confirmed remaining issues are
-  build-sequence follow-up at outputs 210–216 and 240–246, plus title-fit
-  review across outputs 166–192. Outputs 35, 64–72, 97, and 130 have repairs
-  recorded and output 131 matches its source. See the
-  [Round 51 runbook](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair);
+  Round 49 compared every page against mapped Fall sources. Round 51's
+  historical post-repair export had 272 pages and SHA256
+  `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
+  Round 53's current export has 272 pages, is 7,959,011 bytes, and has SHA256
+  `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+  Focused review closed outputs 210–216; outputs 240–246 and title fit across
+  166–192 remain open, along with the current PDF's full-page source comparison.
+  Outputs 35, 64–72, 97, 130, and 210–216 have repairs recorded, and output
+  131 matches its source. See the
+  [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair);
   repaired-page count and acceptance remain open.
   Rounds 30–34 repaired selected pages; page 42's latest heading adjustment
   was checked against exact Fall Introduction PDF page 16. Before duplication,
@@ -462,7 +472,7 @@ as a repair.
   Google native readback confirmed 38 ordered editable slides and notes on
   every page. All 38 pages now have close visual review in the [page map](combined/google-slides-pilot/cs408-fall-test-anatomy-round16-map.csv)
   and [review folder](combined/google-slides-pilot/cs408-fall-test-anatomy-round16-review/).
-  The latest Google PDF is 5,101,352 bytes. Repairs preserved native text and
+  The Round 16 Google PDF is 5,101,352 bytes. Repairs preserved native text and
   shapes where possible: slide 1's unsupported gradient was removed and the
   brown banner restored; slide 2's verified empty bullets were removed and
   only the overflowing HW1 line was reduced to 33 pt; slides 4–5 use a

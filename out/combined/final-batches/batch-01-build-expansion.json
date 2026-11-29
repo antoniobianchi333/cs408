@@ -3207,9 +3207,9 @@
       "source_keynote_slide_order": 90,
       "reference_pdf_page": 65,
       "converted_pptx_slide": 90,
-      "decision": "The R-I-P-R model builds through seven click groups, combining each line or shape with automatic follow-up objects. The repaired diagram remains a source-PDF crop; progressively mask later decoded object bounds while each state reveals its cumulative source sequence.",
-      "build_status": "7 cumulative diagram states; all decoded build chunks remain ordered and mapped to their source object bounds.",
-      "review_status": "Exact Fall PDF final state and converted crop were compared. State-by-state crop masks are generated from decoded Keynote object bounds; every state still requires rendered and Google-import review.",
+      "decision": "The seven static states retain the original source-PDF diagram crop and editable title. Use exact PDF SVG layer filtering keyed to the decoded Keynote build groups; rectangular masks erase intersecting static strokes and are not used for these states.",
+      "build_status": "Seven cumulative static states are derived from exact Fall PDF vector layers and decoded Keynote group order.",
+      "review_status": "Round 53 passed focused native review in the same WIP. Native readback at revision 7O2Fd3sWfHQUYA confirms the updated diagram image on outputs 210–216 and editable RIPR titles. The fresh 272-page Google PDF (7,959,011 bytes; SHA256 82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c) was rendered at 120 dpi; outputs 209–217 were inspected against exact Fall PDF page 65 and decoded Keynote order. The seven states progress without gaps or clipped labels; output 216 matches the reference. Batch-wide review and acceptance remain open.",
       "states": [
         {
           "label": "1/7",
@@ -3218,90 +3218,9 @@
             "1754352",
             "1754349"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    165.951,
-                    499.52,
-                    0.0,
-                    50.933
-                  ],
-                  [
-                    173.265,
-                    525.512,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    25.294,
-                    551.953,
-                    281.314,
-                    150.052
-                  ],
-                  [
-                    274.216,
-                    477.38,
-                    217.794,
-                    99.926
-                  ],
-                  [
-                    459.625,
-                    352.677,
-                    281.314,
-                    150.052
-                  ],
-                  [
-                    303.206,
-                    596.566,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    703.154,
-                    382.528,
-                    34.82,
-                    80.324
-                  ],
-                  [
-                    720.564,
-                    464.34,
-                    0.0,
-                    153.761
-                  ],
-                  [
-                    745.87,
-                    593.558,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    283.016,
-                    614.93,
-                    267.517,
-                    140.951
-                  ],
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 1 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 1/7 after Keynote build group 1; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 210 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "2/7",
@@ -3310,72 +3229,9 @@
             "1754342",
             "1754340"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    274.216,
-                    477.38,
-                    217.794,
-                    99.926
-                  ],
-                  [
-                    459.625,
-                    352.677,
-                    281.314,
-                    150.052
-                  ],
-                  [
-                    303.206,
-                    596.566,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    703.154,
-                    382.528,
-                    34.82,
-                    80.324
-                  ],
-                  [
-                    720.564,
-                    464.34,
-                    0.0,
-                    153.761
-                  ],
-                  [
-                    745.87,
-                    593.558,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    283.016,
-                    614.93,
-                    267.517,
-                    140.951
-                  ],
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 2 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 2/7 after Keynote build group 2; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 211 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "3/7",
@@ -3384,102 +3240,18 @@
             "1754354",
             "1754343"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    703.154,
-                    382.528,
-                    34.82,
-                    80.324
-                  ],
-                  [
-                    720.564,
-                    464.34,
-                    0.0,
-                    153.761
-                  ],
-                  [
-                    745.87,
-                    593.558,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    283.016,
-                    614.93,
-                    267.517,
-                    140.951
-                  ],
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 3 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 3/7 after Keynote build group 3; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 212 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "4/7",
           "build_chunk_ids": [
             "1754345"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    720.564,
-                    464.34,
-                    0.0,
-                    153.761
-                  ],
-                  [
-                    745.87,
-                    593.558,
-                    0.0,
-                    0.0
-                  ],
-                  [
-                    283.016,
-                    614.93,
-                    267.517,
-                    140.951
-                  ],
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 4 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 4/7 after Keynote build group 4; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 213 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "5/7",
@@ -3487,66 +3259,18 @@
             "1754346",
             "1754350"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    283.016,
-                    614.93,
-                    267.517,
-                    140.951
-                  ],
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 5 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 5/7 after Keynote build group 5; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 214 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "6/7",
           "build_chunk_ids": [
             "1754344"
           ],
-          "operations": {
-            "picture_region_masks": [
-              {
-                "picture_shape_id": "655",
-                "padding_pt": 4,
-                "bounds_pt": [
-                  [
-                    792.584,
-                    618.098,
-                    215.623,
-                    140.616
-                  ],
-                  [
-                    972.104,
-                    714.129,
-                    34.824,
-                    41.151
-                  ]
-                ]
-              }
-            ]
-          },
-          "build_status": "R-I-P-R model diagram: cumulative static state 6 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "operations": {},
+          "build_status": "R-I-P-R model diagram: source-derived static state 6/7 after Keynote build group 6; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 215 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         },
         {
           "label": "7/7",
@@ -3555,8 +3279,8 @@
             "1754348"
           ],
           "operations": {},
-          "build_status": "R-I-P-R model diagram: cumulative static state 7 of 7; future build-object bounds are masked in the source-page diagram crop.",
-          "review_status": "Chunk order, target objects, and cumulative state grouping are mapped; exact Fall PDF comparison of every generated state and Google import remain open."
+          "build_status": "R-I-P-R model diagram: source-derived static state 7/7 after Keynote build group 7; later vector layers are omitted.",
+          "review_status": "Round 53 native Google output 216 inspected in the fresh 120-dpi 272-page export. The vector-layer state matches decoded Keynote progression with no mask gap or clipped label; the state sequence and final source page are confirmed. Batch-wide acceptance remains open."
         }
       ]
     },
