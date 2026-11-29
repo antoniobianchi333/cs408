@@ -121,7 +121,7 @@ Drive ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`, parent folder
   run on an empty body and explicitly styles every run to 9 pt. Confirm by
   native note-text readback only; do not inspect notes visually.
 
-## Current Batch 1 state (handoff snapshot: 2026-11-28, Round 48)
+## Current Batch 1 state (handoff snapshot: 2026-11-29, Round 50)
 
 The source-selection audit and 16 conceptual boundaries are complete. Use
 Fall 2026 sources wherever they cover a topic; include only the six complete
@@ -133,19 +133,21 @@ Google Slides WIP remains in the project Drive root:
 
 - Deck ID: 1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME
 - URL: https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit
-- Last confirmed native state: 272 slides at revision `iFundVtnBZdjXg`, in the
-  exact 272-row candidate order. A fresh native readback matched every
-  expected slide ID once. Re-read metadata and revision before further writes.
+- Last confirmed native state: 272 slides at revision `HN0_zciX8nlxsw`, in the
+  exact candidate order. A fresh readback on 2026-11-29 confirmed 272 slides;
+  object `p26` is output 29, `p32` is output 35, `p67` is output 97, and `p87`
+  is output 130. Re-read metadata and revision before every further write.
 - Its title still says 142 slides (Round 23); it is the same WIP, not a
   duplicate. Keep it in place and do not rename before acceptance.
-- Round 47 exported the current WIP to
-  `out/.build/batch-01/round47-google-export/presentation.pdf`: 272 pages,
-  7,810,323 bytes, SHA256
-  `194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`.
-  The 142-page Round 34 PDF is historical and cannot verify this WIP. Round 47
-  compared every page against the mapped Fall PDFs; confirmed issues and
-  high-resolution follow-up are recorded in the diagnostic and
-  [Round 47 runbook entry](out/combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
+- Round 50 exported the repaired WIP to
+  `out/.build/batch-01/round50-google-export/presentation.pdf`: 272 pages,
+  7,896,566 bytes, SHA256
+  `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
+  Round 49 compared every page against mapped Fall PDFs. Round 50 confirmed
+  repairs on outputs 35, 97, and 130 and confirmed output 131 remains correct.
+  Outputs 34–36, 96–98, and 129–132 were checked for continuity. The 142-page
+  Round 34 PDF is historical. Earlier repairs on outputs 2, 30, 58, and 59
+  and 276 blank-bullet removals across 132 slides remain confirmed.
   Round 48 confirmed that a visible slide comment must be created with native
   Slides `insertComment` on the page object ID; the user verified it on slide
   1. This comment did not change slide content or the review baseline. See the
@@ -160,37 +162,26 @@ object p26, was not targeted and maps to candidate output page 29. All 52
 build-bearing slides are classified: 37 expand into 198 cumulative states and
 15 remain one final static slide. Every original source PDF page is represented.
 
-The 272-request order plan lists each final slide ID once: 129 actual moves
-followed by 143 same-position no-ops. Round 44 sent the same-position request
-for Pilot slide `p1` at index 0; Google accepted it. Readback at revision
-`mwVhbcO6V10VyA` confirmed the original order of all 11 Pilot slides. Round 46
-used full native presentation metadata at revision `iFundVtnBZdjXg` to verify
-all 272 notes pages and speaker-note objects. All 689 native runs are
-explicitly 9 pt; none are missing or differently sized, and 411 are blank-note
-anchors. The per-slide counts are in
+The 272-request order plan listed every final slide ID once: 129 actual moves
+and 143 same-position no-ops. Round 44's Pilot control confirmed a
+same-position move was accepted. Round 46 verified all 272 notes pages and
+speaker-note objects; all 689 native runs are explicitly 9 pt, including 411
+blank-note anchors. The per-slide counts are in
 [`batch-01-round45-native-note-audit.csv`](out/combined/final-batches/batch-01-round45-native-note-audit.csv).
 Notes are verified by metadata only; never inspect them visually. Round 45
-applied all 272 position requests after a fresh WIP
-readback. The update returned revision `iFundVtnBZdjXg`; a second 272-slide
-readback exactly matched the candidate order. The user-owned schedule object
-`p26` is now at output 29 and its content was not changed. Round 47 produced
-the fresh 272-page Google PDF and compared all pages with the mapped Fall
-sources. Confirmed defects include a cover overlay (output 2), a title wrap
-(30), a blank screenshot (58), unexplained text (59), empty bullet markers
-across many builds, diagram geometry/content problems in Introduction page 26
-and Fault/Error pages 65 and 73 build sequences, and a wrapped Modeling
-Computations title across outputs 166–192. The scan did not establish a
-repaired-slide percentage or final defect count. Repairs, a fresh post-repair
-export, remaining exceptions, and acceptance remain open.
+applied the final positions and a second 272-slide readback matched candidate
+order. The user-owned schedule object `p26` is at output 29 and its content
+was not changed. Round 49 confirmed the earlier repairs on outputs 2, 30, 58,
+and 59 and the 276 blank-bullet removals. Round 50 repairs on outputs 35, 97,
+and 130 were verified against exact Fall sources; output 131 matches its
+source. Continue follow-up on build sequences at outputs 64–72, 210–216, and
+240–246 and title fit across 166–192. Batch 1
+remains unaccepted; do not report a fixed-slide repair percentage yet.
 
-For STATUS, the platform-escalated `python3 codex_usage.py read` succeeded at
-2026-11-28 23:19 UTC (`5h 96% left · weekly 69% left`). Sandboxed attempts
-around 22:53 and 23:13 UTC had failed while loading the Codex CLI status
-screen; the 23:13 failure was inadvertently triggered by shell backtick
-expansion in a search string. No permission is currently pending. If the
-helper fails in a future sandbox run, update STATUS with the exact blocked
-command and last successful value before using the platform escalation flow.
-This command permission is separate from Drive and LibreOffice permissions.
+For STATUS, `python3 codex_usage.py read` succeeded at 2026-11-29 01:01 UTC:
+`5h 84% left · weekly 67% left`. Its approved command prefix is active. No
+permission is currently pending. Before any future permission request, first
+try to update STATUS with the exact blocked action and scope.
 
 For conversion and repair rules, follow the consolidated
 [conversion runbook](out/combined/SLIDE_CONVERSION.md), the
@@ -200,16 +191,15 @@ the current [plan](out/PLAN.md). The live STATUS Doc is linked from
 
 ## Immediate work — finish Batch 1
 
-1. Read the diagnostic and Round 47 scan. Refresh Drive metadata and revision
-   before any write; continue in the same root WIP.
-2. Resolve the cover overlay, wrapped titles, missing screenshot, unexplained
-   text, empty bullet residue, and affected build diagrams. First determine
-   source-versus-conversion causes, preserve editability where possible, and
-   never edit schedule object `p26` (currently output 29).
-3. Read back changed objects, export one fresh Google PDF after the repair
-   set, and inspect repaired pages and neighboring build states against the
-   mapped exact Fall sources. Verify all 272 slides and 9 pt note metadata;
-   never inspect speaker notes visually.
+1. Read the Round 50 diagnostic and repair record. Refresh Drive metadata and
+   revision before any write; continue in the same root WIP.
+2. Repairs on outputs 35, 97, and 130 are complete and verified. Continue the
+   build/title follow-up in the diagnostic, and never edit schedule object
+   `p26` (currently output 29).
+3. After each consolidated repair set, read back changed objects, export one
+   fresh Google PDF, and inspect repaired pages and neighboring build states
+   against the mapped exact Fall sources. Verify all 272 slides and 9 pt note
+   metadata; never inspect speaker notes visually.
 4. Finish the defect/exception log and acceptance record. Start Batch 2 only
    after every Batch 1 check passes.
 

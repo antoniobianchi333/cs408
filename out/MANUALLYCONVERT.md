@@ -1,6 +1,6 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-28. No manual PDF exports are requested.
+**Last checked:** 2026-11-29. No manual PDF exports are requested.
 
 Use this list only as a last resort, after checking existing PDFs and trying
 available conversion or rendering methods. If a manual export is requested,
@@ -14,10 +14,12 @@ for that exact source have been exhausted.
 Round 42's operation audit classified the native operations for every
 remaining Batch 1 build state. Round 43 integrated those 130 states in the
 existing WIP and confirmed all mapped source pages are represented. Round 45
-set the native WIP to the final 272-row candidate order. Round 47 exported all
-272 pages from Google and compared them against the mapped Fall Introduction
-and Fault/Error PDFs; this revealed visual repairs to make, not missing source
-pages or a need for a manual Keynote export. No manual source-PDF export is
+set the native WIP to the final 272-row candidate order. Rounds 47 and 49
+exported all 272 pages from Google and compared them against the mapped Fall
+Introduction and Fault/Error PDFs. Round 49's full comparison revealed visual
+repairs to make, not missing source pages or a need for a manual Keynote
+export. Round 50's repairs used available exact Fall PDFs on every reviewed
+page and revealed no source-reference gap. No manual source-PDF export is
 requested. Round 44's Pilot ordering check likewise revealed no missing
 source PDF or manual-export need.
 

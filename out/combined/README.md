@@ -423,21 +423,20 @@ The PDF retains its original page dimensions and vector text where available.
 ## Current status and batch order
 
 The source-selection gate and 16 conceptual boundaries are complete. Batch 1
-is active and not accepted. Round 43 integrated the full 272-slide candidate
-into the same native WIP in the shared Drive root. Round 45 reordered that WIP;
-native revision `iFundVtnBZdjXg` confirms all 272 IDs in candidate order.
-Round 47 exported the current Google PDF (272 pages, 7,810,323 bytes, SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and
-compared every page against the mapped Fall sources. It revealed defects that
-remain to be repaired; the Round 34 PDF is historical. Round 40 confirmed
-339 native 9 pt note runs on the original 142 slides. Round 46 verified all
-689 native runs across 272 slides at 9 pt, including 411 blank-note anchors;
-the [per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv)
-records the metadata. All 52 build dispositions are complete:
-37 source slides expand into 198 cumulative states and 15 remain static.
-Do not repeat content selection or start Batch 2 early. The fixed boundaries
-are in BATCH_BOUNDARIES.md; batch maps and acceptance records are maintained
-in final-batches/.
+is active and not accepted. The same native WIP is in the shared Drive root,
+with 272 slides at revision `HN0_zciX8nlxsw`; a fresh 2026-11-29 readback
+confirmed 272 slides and the exact order. Round 50 exported the repaired Google
+PDF (272 pages, 7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`) and
+verified repaired pages with their mapped Fall sources. Round 45 established final
+order, and Round 46 verified 689 speaker-note runs across 272 slides at 9 pt,
+including 411 blank-note anchors; see the
+[per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
+All 52 build dispositions are complete: 37 source slides expand into 198
+cumulative states and 15 remain static. Keep the schedule object `p26` at
+output 29 unchanged. The 16 fixed boundaries are in
+[BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md); maps and acceptance records are
+maintained in `final-batches/`.
 
 The current local candidate is in ignored
 `out/.build/batch-01/round39-page24-repair/`. Its PPTX has 272 ordered slides
@@ -457,8 +456,8 @@ exact Fall PDFs. The Round 40 package check added 117 blank-note anchors to a
 copy and confirmed 272 note pages at 9 pt without changing the slide map or
 order. The tracked [speaker-note helper](speaker_notes.py) is used by the
 batch builder and expander. Its 272-slide structure is now integrated into the
-same Drive WIP at revision `iFundVtnBZdjXg`; the slide order matches the
-candidate, while the full Google review remains open. The user set
+same Drive WIP; Round 50 confirms repairs to outputs 35, 97, and 130 while the
+full Google review remains open. The user set
 the Google Drive plugin to “Allow all tools”; no approval is pending. Project
 operations remain limited to the CS 408 folder.
 
@@ -468,10 +467,11 @@ and native object IDs, corrected 28 algorithmic alignments, and used exact
 source-page visual review to resolve two image-mask ties. These 30 map
 alignments are provenance corrections, not visual repairs. Round 43 then
 integrated all 130 mapped build states and 617 phase-one edits into the same
-native WIP. The last confirmed readback has 272 unique expected slide IDs at
-revision `9XZgOPRlL04Qkg` before final ordering; Round 45's post-write readback
-at `iFundVtnBZdjXg` matches the candidate sequence. Round 47's 272-page Google
-PDF is the current visual-review baseline. The user-owned schedule object `p26` was not
+native WIP. The last confirmed pre-order readback has 272 unique expected
+slide IDs at revision `9XZgOPRlL04Qkg`; Round 45's post-write readback at
+`iFundVtnBZdjXg` matched the candidate sequence. The current native readback
+is revision `HN0_zciX8nlxsw` with 272 slides. Round 50's 272-page Google PDF is
+the current visual-review baseline. The user-owned schedule object `p26` was not
 targeted and remains unchanged at candidate output 29. Round 46 verified all
 272 note pages, 272 speaker-note objects, and 689 native runs at 9 pt.
 
@@ -487,13 +487,15 @@ SHA256 `d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`.
 Round 45 applied the 129 moves and 143 no-ops; native readback confirmed the
 final order. Source/map alignment links each native slide to its source page
 and build state; it corrects provenance, not appearance, and does not count as
-a visual repair. Round 47 found a cover overlay at output 2, a wrapped title at
-30, a missing screenshot at 58, unexplained text at 59, recurring empty
-bullets, diagram issues at outputs 64–72, 210–216, and 240–246, and a wrapped
-Modeling Computations title at 166–192. Output 35's arrow direction needs
-high-resolution confirmation. Repair the same WIP, export a fresh post-repair
-Google PDF, and inspect changed pages and neighboring build states against the
-exact-revision sources. See the Round 43 and
+a visual repair. Round 49 confirmed the prior fixes on outputs 2, 30, 58, and
+59 and removed 276 blank bullets across 132 slides. Round 50 confirmed the
+repairs on output 35's arrows, output 97's figures, and output 130's image;
+output 131 matches its source. Continue following up the build sequences at
+outputs 64–72, 210–216, and 240–246 and
+title fit across 166–192. The user-owned schedule at output 29 remains
+untouched. Continue in the same WIP, export a fresh Google PDF after each
+consolidated repair set, and inspect changed pages and neighboring build states
+against the exact-revision sources. See the Round 43 and
 [Round 45 order record](SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback)
 and the consolidated conversion and repair lessons in the runbook.
 

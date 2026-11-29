@@ -24,9 +24,11 @@ records the completed build classifications; [Round 39](#round-39--source-page-2
 records the local candidate and repair set; [Round 45](#round-45--full-wip-final-order-write-and-readback)
 records the completed native reorder; [Round 46](#round-46--native-speaker-notes-verification)
 records the complete native 9 pt notes check; [Round 47](#round-47--full-wip-google-export-and-visual-scan)
-records the current 272-page Google export and first-pass full-deck visual
-scan; [Round 48](#round-48--visible-native-slides-comment-workflow) records the
-verified method for slide-anchored Google comments. Batch 1 remains unaccepted.
+records the historical first-pass scan; [Round 48](#round-48--visible-native-slides-comment-workflow)
+records the verified method for visible slide-anchored comments; [Round 49](#round-49--full-wip-google-export-and-visual-scan)
+records the pre-repair full-deck comparison; [Round 50](#round-50--native-wip-repairs-and-post-repair-google-export)
+records the latest native repairs, readback, PDF evidence, and remaining
+follow-up queue. Batch 1 remains unaccepted.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -3448,7 +3450,12 @@ diagnostic and map.
   it to a full batch. Build duplicate/child-ID maps explicitly. DeleteText
   with ALL can leave an empty bullet marker; delete a truly empty object
   instead. For sidecar media, keep image_uris in the same order as the
-  matching image requests.
+  matching image requests. The native `replaceImage` request uses the exact
+  Google Slides API fields `imageObjectId`, `url`, and
+  `imageReplaceMethod`; `objectId` and `imageUrl` belong to other request
+  shapes and are invalid here. Set the `url` to the local image-path
+  placeholder and pass that same file through the connector's `image_uris`
+  sidecar parameter.
 - Complete all slide duplication and content edits before changing order. Read
   back the complete resulting slide set, then reorder in a separate guarded
   mutation. Simulate every position request from the live order; for a
@@ -3656,3 +3663,93 @@ test comment 3” in the slide UI; no additional write was needed.
 
 See [the Drive access guide's Slides comments section](GOOGLE_DRIVE_ACCESS.md#slides-comments)
 for the reusable request and the distinction from Drive file-level comments.
+
+## Round 49 — full WIP Google export and visual scan
+
+**Recorded:** 2026-11-29. A fresh native readback confirmed the same full Batch
+1 WIP in the project root, with 272 ordered slides at revision
+`qVgcaeWdTHOQnw`. The user-owned schedule object `p26` is output 29 and remains
+untouched. Native slide IDs `p32`, `p67`, and `p87` are outputs 35, 97, and
+130 respectively.
+
+The Google PDF contains 272 pages, is 7,882,102 bytes, and has SHA256
+`c6ce4c168b8b129318f186120fadff01a2ae8e22352480df03acc17e98701051`. All
+pages were compared on 34 contact sheets against mapped pages from the exact
+Fall Introduction and Fault/Error PDFs. The connected export/render helper
+produced the PDF and 245 of 272 page images before its 30-second local render
+wait expired. `pdftoppm` rendered the remaining 27 pages from the same local
+PDF; there was no second Google export. High-resolution pairs and the final
+page images are in ignored `out/.build/batch-01/round49-google-export/`.
+
+The Round 49 review confirmed that earlier repairs on outputs 2, 30, 58, and
+59 render as intended. Native readback found all 276 targeted whitespace-only
+bullet paragraphs unbulleted across 132 slides. High-resolution comparison
+confirmed:
+
+- Output 35, Introduction PDF page 14, has three reversed arrows. The exact
+  source arrows point right toward the portraits; reverse native shapes
+  `p32_i240`, `p32_i241`, and `p32_i242` horizontally while preserving their
+  bounding boxes. Keep the photos and editable title/credits.
+- Output 97, Fault/Error PDF page 4, has two human figures clipped at the top
+  of the thought bubble. The figures are editable text in nested object
+  `p67_i302`; move only that object down inside the bubble.
+- Output 130, Fault/Error PDF page 24, shows a three-frame collage while the
+  exact Fall PDF shows a single image. The tracked
+  [`repair_batch01_fault_error.py`](repair_batch01_fault_error.py) generates
+  the matching source crop. Replace only native image `p87_i394`; keep the
+  title `p87_i393` editable.
+- Output 131, Fault/Error PDF page 25, matches its source at high resolution.
+
+Continue detailed review of build-state sequences at outputs 64–72, 210–216,
+and 240–246, and title fit across outputs 166–192. Output 29 remains the
+user-owned schedule and must not be changed. Keep the same full WIP in the
+project root. After the next consolidated repair set, read back affected
+native objects, export one new Google PDF, inspect repaired pages and adjacent
+states against their exact sources, and record any remaining exceptions.
+Batch 1 remains unaccepted; no fixed-slide repair percentage has been
+reported.
+
+## Round 50 — native WIP repairs and post-repair Google export
+
+**Recorded:** 2026-11-29. The same native Batch 1 WIP was read at revision
+`qVgcaeWdTHOQnw` before writing. One revision-guarded five-request Slides
+batch repaired outputs 35, 97, and 130 in place and returned revision
+`HN0_zciX8nlxsw`. No duplicate or test deck was created; the schedule object
+`p26` at output 29 was not targeted.
+
+The three Introduction acknowledgment arrows on output 35 (`p32_i240`,
+`p32_i241`, `p32_i242`) were horizontally flipped while preserving their
+bounds. The nested editable figures in `p67_i302` on output 97 moved down
+457,200 EMU into the thought bubble. On output 130, image `p87_i394` was
+replaced with the exact Fall page 24 crop while heading `p87_i393` remained
+editable. Native readback confirmed the transforms, text, image object, and
+unchanged count/order of 272 slides.
+
+Two failed attempts made no changes: the connector's image-sidecar preflight
+rejected a mismatched local-image mapping, then Google rejected `objectId` as
+the target field for `replaceImage`. A fresh readback still returned the
+guarded pre-write revision. The successful request used the Google Slides
+REST fields `imageObjectId`, `url`, and `imageReplaceMethod: CENTER_CROP`,
+with the same single local PNG path in `image_uris`. The exact request shape
+is documented in Google's [Slides request schema](https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations/request).
+
+One fresh PDF export contains 272 pages, is 7,896,566 bytes, and has SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. The
+connector-backed helper materialized this PDF once. Its 30-second local
+render wait expired; all 272 PNGs were completed from that same saved PDF,
+with no second export. The ignored evidence is in
+`out/.build/batch-01/round50-google-export/`.
+
+High-resolution comparisons against exact Fall PDFs confirm the repaired
+outputs 35 (Introduction page 14), 97 (Fault/Error page 4), and 130
+(Fault/Error page 24). Output 131 (Fault/Error page 25) remains correct.
+Neighbors 34–36, 96–98, and 129–132 were inspected; exact-page comparisons
+also confirm outputs 34, 96, 98, 129, and 132 against source pages 13, 3, 5,
+23, and 26. Output 36 remains state 1/9; the full nine-state family was
+previously verified in the Round 18 native pilot. Updated per-slide review
+notes are in the tracked [Round 39 expanded map](final-batches/batch-01-round39-expanded-map.csv).
+
+Remaining review is focused on build sequences at outputs 64–72, 210–216,
+and 240–246, plus title fit across 166–192. The complete final-page sweep,
+exception log, and acceptance evidence remain open. Batch 1 is not accepted;
+do not begin Batch 2 before it passes the completion gate.

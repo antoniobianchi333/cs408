@@ -31,24 +31,26 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-28, after Rounds 47–48:** the same native
-WIP is in the project root with 272 slides at revision `iFundVtnBZdjXg`. The
-272-slide native readback exactly matches the final candidate order. Round 45
-applied 129 moves and 143 same-position no-ops after a fresh revision read.
-The user-owned schedule object `p26` is at output 29, with content unchanged.
-Round 47 exported the current 272-page Google PDF (7,810,323 bytes, SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and
-compared all pages against mapped Fall sources. This first-pass scan found
-visual defects; Batch 1 is not accepted. The 142-page Round 34 PDF is
-historical. Round 43
-applied 130 duplicates and 617 phase-one edits to the same WIP. Batch 1
-remains unaccepted.
+**Current checkpoint — 2026-11-29, after Round 50:** the same native
+WIP is in the project root with 272 slides at revision `HN0_zciX8nlxsw`. A
+fresh readback confirms 272 slides in candidate order. The user-owned schedule
+object `p26` remains at output 29, with content unchanged. Round 50 exported
+the repaired 272-page Google PDF (7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`). Round
+49 compared all pages against mapped Fall sources. The earlier repairs on
+outputs 2, 30, 58, and 59 and removal of 276 empty bullet paragraphs across
+132 slides were confirmed. Round 50 confirms that output 35's arrows, output
+97's thought-bubble figures, and output 130's single image now match their
+sources; output 131 remains correct. Follow-up on outputs 64–72, 210–216,
+240–246, and 166–192 remains open. Batch 1 is unaccepted. Round 43 integrated 130 duplicates and
+617 phase-one edits into the same WIP; the Round 34 PDF is historical.
 
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.
-The user confirmed “my test comment 3” appeared on the slide. Drive-level file
-comments did not appear there. This was annotation-only and did not change
-slide content or count as a repair. See the
+The user confirmed “my test comment 3” appeared on the slide and reconfirmed
+on 2026-11-29 that it is visible in the Slides UI. Drive-level file comments
+did not appear there. This was annotation-only and did not change slide
+content or count as a repair. See the
 [Round 48 runbook](../SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
 On 2026-11-29, the user reconfirmed they can see that comment in the Slides UI.
 
@@ -87,9 +89,9 @@ ignored output is `out/.build/batch-01/round44-reorder-plan.json`. Round 45
 applied that plan at revision `iFundVtnBZdjXg`; the fresh readback matches all
 272 IDs in candidate order. Round 46 verified the native note metadata at 9 pt;
 see the [per-slide note audit](batch-01-round45-native-note-audit.csv). Round
-47's repair queue is in the
-[diagnostic](batch-01-diagnostic.md#round-47-visual-scan) and
-[runbook](../SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
+49's latest findings are in the
+[diagnostic](batch-01-diagnostic.md#round-49-full-wip-scan-and-high-resolution-follow-up)
+and [runbook](../SLIDE_CONVERSION.md#round-49--full-wip-google-export-and-visual-scan).
 Repair the same WIP, export again, and inspect changed pages and neighboring
 states before acceptance. See the [Round 45 order record](../SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback),
 [Round 46 notes record](../SLIDE_CONVERSION.md#round-46--native-speaker-notes-verification),

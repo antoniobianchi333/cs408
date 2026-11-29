@@ -156,6 +156,8 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   [Round 39 expanded source/build map](combined/final-batches/batch-01-round39-expanded-map.csv),
   [WIP-to-candidate correspondence map (Round 41 contents)](combined/final-batches/batch-01-wip-round39-correspondence.csv),
   [WIP expansion-gap map (Round 41 contents)](combined/final-batches/batch-01-round39-wip-expansion-gaps.csv),
+  [native speaker-note audit](combined/final-batches/batch-01-round45-native-note-audit.csv),
+  [native source/build alignment overrides](combined/final-batches/batch-01-wip-visual-alignment-overrides.json),
   [full native WIP correspondence reconciler](combined/reconcile_batch01_wip_candidate.py),
   [dry-run native state-operation planner](combined/prepare_batch01_wip_state_plan.py),
   [speaker-note 9 pt and blank-note helper](combined/speaker_notes.py),
@@ -176,7 +178,9 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   [Batch 1 Introduction text repair](combined/repair_batch01_introduction.py),
   [Batch 1 Fault/Error repairs](combined/repair_batch01_fault_error.py), and
   [Round 30 source-picture repair assets](combined/build_batch01_round30_repair_assets.py),
-  [page 18 image/build reconstruction](combined/prepare_intro_page18_build.py)
+  [page 18 image/build reconstruction](combined/prepare_intro_page18_build.py),
+  [current WIP order planner](combined/plan_batch01_wip_reorder.py), and
+  [Round 49 source/output comparison renderer](combined/render_batch_review_contact_sheets.py)
 - [Legacy editable batch baselines](combined/) and their
   [batch manifest](combined/editable-parts-manifest.json). The manifest keeps
   the nine-part comparison mapping; generated PPTX/PDF inputs are rebuildable
@@ -215,6 +219,8 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   maps, manifests, and compact reports in `combined/`; keep only small live
   test decks in Drive `Pilots` and full-batch WIP/accepted native decks in the
   shared Drive root.
+- [Current Round 50 Google export and page-review artifacts](.build/batch-01/round50-google-export/)
+  are ignored and regenerable from the documented Drive export workflow.
 
 ## Current conversion status
 
@@ -233,68 +239,47 @@ Before requesting any permission in the future, first try to update `STATUS`
 with the exact blocked action and scope. If that write is itself blocked, use
 the platform's real approval flow rather than an ordinary chat request.
 
-**Batch 1 checkpoint — 2026-11-28, after Rounds 47–48:** the same native WIP remains in
-the project root with 272 slides at revision `iFundVtnBZdjXg`. Round 45's
-native readback confirmed all 272 slide IDs in exact candidate order. Round
-47 exported the current WIP to a 272-page Google PDF (7,810,323 bytes, SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and
-compared all 272 pages against their mapped Fall sources. The Round 34 PDF is
-historical; it predates structural integration.
+**Batch 1 checkpoint — 2026-11-29, after Round 50:** the same native WIP
+remains in the CS 408 project root with 272 slides at revision
+`HN0_zciX8nlxsw`. A fresh readback confirmed 272 slides and final output
+positions: schedule object `p26` is output 29, arrows slide `p32` is output
+35, thought-bubble slide `p67` is output 97, and the image/title slide `p87`
+is output 130. Round 50 exported the repaired WIP to a 272-page Google PDF
+(7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`).
+Round 49 compared every page against mapped Fall sources; Round 50 verified
+the repaired pages and adjacent build states.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
-states and 15 retain one static slide. The local candidate has 272 ordered
-slides and map rows, passes package/order checks, and has been structurally
-integrated into the same WIP. Its PPTX is 41,741,711 bytes, SHA256
-`3fc340887af03f12bd5669a4dbfe5453f5e4ea06714121e48c376df56f96c164`; the
-272-page local diagnostic PDF is 5,228,469 bytes, SHA256
-`86b78b494deac683ab634a181623566c16b373859d1ef00da044b716e145cb53`. The
-phase-one integration sent 617 requests and native readback confirms all 272
-planned slide IDs exactly once, including the repaired Introduction page 26
-image on state 9/9. The user-owned schedule object `p26` was not targeted and
-maps to candidate output page 29.
-
-The revised planner emitted a separate 272-request reorder set with each final
-slide ID exactly once: 129 actual moves followed by 143 same-position no-ops.
-Round 44 sent a same-position request for Pilot slide `p1` at index 0, and
-Google accepted it. Readback at revision `mwVhbcO6V10VyA` confirmed the same
-11 slide IDs in their original order. A fresh WIP readback at revision
-`9XZgOPRlL04Qkg` was the verified pre-write readback with 272 unique IDs. The
-[live-order planner](combined/plan_batch01_wip_reorder.py) simulated the
-candidate order and produced 129 moves plus 143 no-ops; readback SHA256
-`d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`. Round
-45 applied the requests; native readback at revision `iFundVtnBZdjXg` matches
-the candidate order, with `p26` unchanged at output 29. The original 142
-native slides have verified 9 pt notes (339 runs,
-including 66 whitespace anchors); the local package has 272 notes pages and
-117 blank anchors, but native note-style verification for the 130 clones is
-still open. The remaining states are mapped at 31 anchors; the source/map
-reconciliation corrected 28 algorithmic mappings and two exact-source visual
-ties. Source/map alignment means connecting each existing native slide to its
-source/build row; these provenance fixes do not repair visible slide defects.
-Round 46 verified all 272 native notes pages and speaker-note objects: 689
-runs are explicitly 9 pt, with 411 blank-note anchors and no missing or
-differently sized runs. The per-slide audit is
+states and 15 retain one static slide. The 272 slide/build rows are integrated
+in candidate order in the same WIP. Round 45 established that order, and
+Round 46 verified all 272 notes pages and 689 speaker-note runs at 9 pt,
+including 411 blank-note anchors. The per-slide audit is
 [batch-01-round45-native-note-audit.csv](combined/final-batches/batch-01-round45-native-note-audit.csv).
-Round 47 found the output 2 cover overlay, output 30 title wrap, blank image
-on 58, unexplained text on 59, recurring empty bullet markers, diagram issues
-across outputs 64–72, 210–216, and 240–246, and title wrapping across
-166–192. Output 35's arrow direction still needs high-resolution confirmation.
-Output 29 is the user-owned schedule object `p26` and must not be edited.
-Batch 1 remains unaccepted: object-level diagnosis, repairs, post-repair PDF
-review, exceptions, and acceptance evidence remain open. See the
-[Round 39 repair record](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs),
-[Round 40 notes/API verification](combined/SLIDE_CONVERSION.md#round-40--speaker-notes-and-structural-insertion-pilot),
-[Round 41 reconciliation](combined/SLIDE_CONVERSION.md#round-41--full-native-map-reconciliation-and-state-edit-pilot),
-[Round 42 operation checks](combined/SLIDE_CONVERSION.md#round-42--build-operation-classification-and-api-operation-tests),
-[Round 43 structural integration](combined/SLIDE_CONVERSION.md#round-43--phase-one-build-state-integration),
-[Round 45 final-order evidence](combined/SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback),
-[Round 46 notes verification](combined/SLIDE_CONVERSION.md#round-46--native-speaker-notes-verification), and
-[Round 47 visual scan](combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
-Round 48 confirmed that visible slide comments must use native Slides
-`insertComment`, not Drive file comments; the user verified the test comment
-appeared on slide 1. This annotation did not change slide content or repair
-status. See the [comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
-The user reconfirmed on 2026-11-29 that the comment is visible in the Slides UI.
+The user-owned schedule object `p26` remains untouched at output 29. Keep it
+unchanged.
+
+The earlier repairs on outputs 2, 30, 58, and 59 and removal of 276 blank
+bullet markers across 132 slides were read back and confirmed in Round 49.
+Round 50 repairs on outputs 35 (four editable arrows), 97 (editable figures
+inside the thought bubble), and 130 (exact single-frame image with editable
+heading) now match their Fall sources; output 131 also matches. Neighboring
+outputs 34–36, 96–98, and 129–132 were reviewed for continuity. Further
+build-sequence review remains open for outputs 64–72, 210–216, and 240–246;
+the Modeling Computations title still needs fit review across outputs
+166–192. The contact-sheet scan does not define a fixed-slide defect count or
+repair percentage. Batch 1 remains unaccepted pending the remaining review,
+exception recording, and acceptance evidence. See the
+[Round 50 visual repair review](combined/SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export),
+[Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
+[Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow),
+and [Round 39 source repairs](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
+
+The user confirmed on 2026-11-29 that native Slides `insertComment` created
+“my test comment 3” visibly on slide 1. Use that API with the target page
+object ID for future slide-anchored review comments; Drive file-level comments
+did not appear on the slide. The comment is annotation-only and does not count
+as a repair.
 
 - **Batch 1 is active; its full native WIP is the live repair surface in Google Drive.** Keep the local PPTX and maps as the reproducible source. Make confirmed visual-only fixes in the same native WIP; rebuild and reconcile locally when content, build states, order, or structure changes, or when a local repair is needed to preserve the intended result through import. The paired page 2 and page 68 tests support local source repairs for those cases; Round 17 and Round 25 show targeted native Google edits for import-specific differences. See the [documented route decision](combined/SLIDE_CONVERSION.md#full-batch-working-deck-workflow). The current Fall Introduction
   and Fault/Error/Failure Keynote sources convert to 92 and 108 LibreOffice
@@ -357,13 +342,17 @@ The user reconfirmed on 2026-11-29 that the comment is visible in the Slides UI.
   Google pilot, and the provisional candidate was rebuilt with that change;
   its output page 100 in the pre-Round27 candidate (now page 102) was reviewed.
   Meaningful builds and their dispositions are complete. The 272-page local review and source-map reconciliation are complete. Round 45 set the same [working deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
-  to candidate order; native revision `iFundVtnBZdjXg` confirms all 272 IDs.
+  to candidate order; its native readback at revision `iFundVtnBZdjXg` matched
+  all 272 IDs. Round 50 readback confirms 272 slides at revision
+  `HN0_zciX8nlxsw`.
   Round 46 verified all 272 native notes pages and 689 note runs at 9 pt; the
   per-slide result is in [the audit CSV](combined/final-batches/batch-01-round45-native-note-audit.csv).
-  Round 47's Google export has 272 pages, is 7,810,323 bytes, and has SHA256
-  `194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. All
-  pages received a first-pass source comparison. The repair queue is in the
-  [Round 47 runbook](combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan);
+  Round 50's post-repair Google export has 272 pages, is 7,896,566 bytes, and
+  has SHA256 `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
+  Every page received a source comparison. Confirmed remaining issues are
+  reversed arrows on output 35, clipped thought-bubble figures on 97, an
+  incorrect image on 130, plus build-sequence and title-fit follow-up. See the
+  [Round 50 runbook](combined/SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export);
   repaired-page count and acceptance remain open.
   Rounds 30–34 repaired selected pages; page 42's latest heading adjustment
   was checked against exact Fall Introduction PDF page 16. Before duplication,

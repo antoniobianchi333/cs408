@@ -1,20 +1,25 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 00:10 UTC
+**Updated:** 2026-11-29 01:02 UTC
 
 **Status:** Batch 1 remains active and unaccepted. The same native Google
-Slides WIP has all 272 planned slides in exact candidate order at revision
-`iFundVtnBZdjXg`. Round 47 exported that revision to a current 272-page Google
-PDF: 7,810,323 bytes, SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. Its 272
-rendered pages were compared on 34 contact sheets against the mapped Fall
-Introduction and Fault/Error PDFs. Most pages look acceptable at contact-sheet
-scale; issues are concentrated in a smaller repair queue. This first-pass
-scan is qualitative: confirmed defects need high-resolution follow-up and
-repair before acceptance. Round 48 verified the native Slides `insertComment`
-route for visible slide-anchored review comments; it did not change slide
-content or the repair queue. The older
-Round 34 142-page PDF is historical and no longer the latest export.
+Slides WIP has 272 slides in exact candidate order at revision
+`HN0_zciX8nlxsw`. A fresh full readback on 2026-11-29 confirmed 272 slides;
+the user-owned schedule object `p26` remains at output 29. Round 49 compared
+all 272 pages against their mapped Fall PDFs. Round 50 exported the repaired
+WIP to a 272-page Google PDF: 7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. Its
+high-resolution review confirmed repairs at outputs 35 (arrow directions),
+97 (figures now inside the thought bubble), and 130 (single exact-source
+image); output 131 remains correct. Outputs 34–36, 96–98, and 129–132 were
+checked for continuity, with exact-page comparison for the available Fall
+sources. The earlier repairs on outputs 2, 30, 58, and 59 and 276 blank-bullet
+removals across 132 slides remain confirmed. Follow-up remains open for build
+sequences 64–72, 210–216, and 240–246 and title fit across 166–192. No
+fixed-slide repair percentage is reported; Batch 1 remains unaccepted. Round 48 verified
+native Slides `insertComment` for visible slide-anchored annotations; the user
+reconfirmed “my test comment 3” is visible. The comment did not change slide
+content or repair status. The Round 34 142-page PDF is historical.
 
 Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
 confirmed 272 unique IDs match the expected candidate set. The tracked
@@ -489,7 +494,7 @@ behavior and for full-deck visual review.
 | 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
 | 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review). |
 | 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
-| 11 | **In progress.** Repair the current Batch 1 Google WIP, validate the edits, export/review the repaired deck, and record acceptance. | Remaining estimate 4–8 working days · low | All 52 build-bearing slides are classified (37 expand into 198 cumulative states; 15 remain static). The 272-row map and all 272 slides are integrated in candidate order at native revision `iFundVtnBZdjXg`; 689 native speaker-note runs across 272 notes pages are verified at 9 pt. Round 47 exported the current 272-page Google PDF (7,810,323 bytes, SHA256 `194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`) and compared every page with its mapped Fall source. The first-pass queue includes output 2 cover layering, output 30 title fit, output 58 missing screenshot, output 59 source/build ambiguity, recurring blank bullet residue, diagrams at 64–72, 210–216, and 240–246, and title fit across 166–192; output 35 arrow direction is an unconfirmed lead. Schedule object `p26` is user-owned at output 29 and must not be edited. Diagnose sources and native objects, make a consolidated repair pass, read back changed objects, export and inspect changed pages/build neighbors, then finish the map and exception/acceptance record. Round 48 verified the native `insertComment` workflow for visible slide comments; the test did not alter slide content. See the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md), [Round 47 visual review](combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan), and [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow). Do not start Batch 2 before acceptance. |
+| 11 | **In progress.** Repair the current Batch 1 Google WIP, validate the edits, export/review the repaired deck, and record acceptance. | Remaining estimate 3–6 working days · low | All 52 build-bearing slides are classified (37 expand into 198 cumulative states; 15 remain static). The native WIP has 272 ordered slides at revision `HN0_zciX8nlxsw`; 689 native speaker-note runs across 272 notes pages are verified at 9 pt. Round 50 exported 272 pages (7,896,566 bytes, SHA256 `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`) and checked the repaired pages against their exact Fall sources. Repairs on outputs 35, 97, and 130 now render correctly; output 131 matches. Earlier repairs on outputs 2, 30, 58, and 59 and 276 blank-bullet removals across 132 slides remain confirmed. Continue detailed repair/review of outputs 64–72, 210–216, 240–246, and title fit across 166–192. Output 29 is user-owned schedule object `p26`; preserve it. After each consolidated repair set, read back affected objects, export one fresh Google PDF, inspect repaired pages and neighboring build states, then finish the map, exceptions, and acceptance evidence. The native Slides `insertComment` method and visible slide anchor are verified; user confirmation is recorded in the Round 48 runbook entry. See the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md), [Round 50 visual repair review](combined/SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export), and [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow). Do not start Batch 2 before acceptance. |
 | 12 | Complete Batches 2–16 in order, repeating the full Batch 1 workflow; start each only after the previous batch is accepted. | Initial estimate 1–3 working days per batch (15–45 days total) · low; recalibrate after Batch 1 | All 16 final decks are directly in the shared Drive root (above `Pilots`), with complete maps, native readbacks, reviewed Google PDFs, and current documentation. |
 | 13 | Use the no-curl large-PDF fallback only if a real batch export exceeds the direct response limit. | Conditional: 30–90 min if needed | Try the documented `files.download` LRO or authenticated browser route for that batch. Do not run a standalone size test and do not split a whole deck/topic just to fit the limit. |
 
@@ -754,27 +759,24 @@ behavior and for full-deck visual review.
    scope. Refresh after major milestones and about hourly, including current
    usage percentages, current work/near-term plan, the full manual-conversion
    list, and the full PLAN.
-2. Round 45 completed the separate 272-slide position write using the
-   [live-order position plan](combined/plan_batch01_wip_reorder.py): 129 actual
-   single-slide moves followed by 143 same-position requests. At revision
-   `iFundVtnBZdjXg`, native readback confirms the exact final candidate
-   sequence and 272 unique IDs. The schedule object remains unchanged at
-   output 29. Before any later write, re-read metadata and revision and use a
-   fresh `requiredRevisionId`.
-3. Native order and 9 pt speaker-note metadata are verified; the per-slide
-   notes audit is in
-   [batch-01-round45-native-note-audit.csv](combined/final-batches/batch-01-round45-native-note-audit.csv).
-   Export one fresh Google PDF and inspect every page against the exact-revision
-   Fall PDFs. Do not inspect notes visually.
-   Estimate: 2–4 working days for full-page source review.
-4. Repair visual differences found in that review in the same WIP, then export
-   again after each repair set and verify affected pages. Estimate: 1–2
-   working days, depending on findings.
-5. Record repairs, exceptions, source/build mappings, native deck link, PDF
-   evidence, and acceptance date. Rename the WIP as accepted only after every
-   check passes; begin Batch 2 only after that gate. Keep `Pilots` for small
-   test sets. Estimate: 0.5 working day. Overall Batch 1 estimate remains
-   4–8 working days.
+2. Continue Batch 1 full-page follow-up in the same native WIP. Round 50 is
+   the current post-repair review: revision `HN0_zciX8nlxsw`, 272 ordered
+   slides, and a 272-page Google PDF at
+   `out/.build/batch-01/round50-google-export/presentation.pdf`. The user-owned
+   schedule object `p26` is output 29; do not edit it. Before every native
+   write, re-read Drive metadata, revision, slide order, and target object IDs,
+   then use a fresh `requiredRevisionId`.
+3. Review and repair in source order: build sequences at outputs 64–72,
+   210–216, and 240–246; title fit at 166–192. Gather concrete defects before
+   each consolidated repair set, read changed objects back, export one fresh
+   Google PDF, and inspect every changed page plus adjacent build states
+   against the exact Fall source. Do not visually inspect speaker notes.
+4. Finish the map and exception log, perform the final full-deck source
+   comparison and native readback, and record the evidence and acceptance
+   date. Keep the WIP title until every gate passes; only then rename it as
+   accepted and begin Batch 2. Keep `Pilots` for small isolated tests. The
+   Batch 1 estimate remains 3–6 working days; no repaired-slide percentage or
+   final defect count is established yet.
 
 When a batch needs a visual reference, first use a matching existing PDF or
 inspect the Keynote/source package and its builds. The PDF coverage audit

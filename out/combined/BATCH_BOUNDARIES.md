@@ -1,16 +1,19 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-11-28
+**Updated:** 2026-11-29
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
-unaccepted. Its single native WIP is in the shared Drive root with 272 slide
-IDs at revision `iFundVtnBZdjXg`. Round 45 applied the 272-position request
-set (129 moves, 143 same-position no-ops); a fresh native readback confirms
-all 272 IDs exactly match the final candidate order. The user-owned schedule
-object `p26` is at output 29 and its content was not changed. The Round 34 PDF
-is historical. Round 47 exported the current 272-page Google PDF and compared
-all pages against the mapped Fall sources. It is 7,810,323 bytes, SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`; the
-scan found visual issues that still need repair, so Batch 1 is not accepted.
+unaccepted. Its single native WIP is in the shared Drive root with 272 slides
+at revision `HN0_zciX8nlxsw`; a fresh readback confirms the final order. The
+user-owned schedule object `p26` remains at output 29 and must stay unchanged.
+The Round 34 PDF is historical. Round 50 exported the repaired WIP to a
+272-page Google PDF, 7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
+High-resolution follow-up confirms the repairs at output 35 (arrows), 97
+(figures inside the thought bubble), and 130 (single exact-source image);
+output 131 still matches its source. Round 49's full-page comparison and its
+earlier repairs on outputs 2, 30, 58, and 59 and removal of 276 empty bullets
+across 132 slides remain confirmed. Follow-up remains open for outputs 64–72,
+210–216, 240–246, and 166–192; Batch 1 is not accepted.
 Round 43 added all 130 mapped build states and 617 phase-one edits; all 52
 build-bearing slides are classified. The original 142 slides have verified 9
 pt notes; native note metadata for all 272 slides is now verified: full native

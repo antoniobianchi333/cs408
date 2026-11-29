@@ -48,7 +48,7 @@ These checks establish that the API requests and sidecar transfer work; they
 do not establish full-batch visual fidelity. See the
 [Round 42 runbook entry](../SLIDE_CONVERSION.md#round-42--build-operation-classification-and-api-operation-tests).
 
-## Round 43–47 full-WIP integration, order, and visual QA
+## Round 43–49 full-WIP integration, order, and visual QA
 
 Round 43 applied 130 slide duplicates and 617 phase-one edits to the full Batch
 1 WIP; these are full-batch operations, not pilot results. The WIP readback
@@ -67,15 +67,22 @@ candidate order. The user-owned schedule object `p26` is now at output 29 and
 its content was unchanged. Round 46's full native readback verified every
 speaker-note run on all 272 slides at 9 pt; see the per-slide audit in
 [`final-batches/batch-01-round45-native-note-audit.csv`](../final-batches/batch-01-round45-native-note-audit.csv).
-Round 47 exported the current Google WIP to a 272-page PDF and made a first-pass
-comparison of every page against mapped Fall sources. The scan found a repair
-queue involving cover layering, title fit, a missing screenshot, unexplained
-text, empty bullet residues, and build diagrams. These full-batch findings do
-not come from the small pilot decks. Use the same native WIP for confirmed
-visual-only repairs, keep test-only requests in `Pilots`, and export again
-after a consolidated repair pass. The current export hash and page-level queue
-are in the [Round 47 runbook entry](../SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan)
-and [Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-47-visual-scan).
+Round 47's first-pass full-deck comparison is historical. Round 49 exported
+the pre-repair WIP at revision `qVgcaeWdTHOQnw` to a 272-page Google PDF
+(7,882,102 bytes, SHA256
+`c6ce4c168b8b129318f186120fadff01a2ae8e22352480df03acc17e98701051`) and
+compared every page against mapped Fall sources. Round 50 repaired outputs
+35, 97, and 130 in the same native WIP, which now has 272 slides at revision
+`HN0_zciX8nlxsw`; its current Google PDF is 272 pages, 7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. The
+repairs preserve editable arrows, nested figures, and the page 130 title. The
+earlier fixes on outputs 2, 30, 58, and 59 and removal of 276 blank bullet
+paragraphs across 132 slides remain confirmed. Further build and title-fit
+review remains open. These are full-batch findings, not pilot results. Keep
+the same native WIP for repairs, keep test-only requests in `Pilots`, and
+export once after each consolidated repair set. See the
+[Round 50 runbook entry](../SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export)
+and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-50-native-wip-repairs-and-post-repair-google-export).
 
 ## Round 40 API and note-format pilot
 

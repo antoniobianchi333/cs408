@@ -14,9 +14,11 @@ plus full-batch repair/export work in Rounds 29–35. Rounds 37–39 refreshed t
 local Batch 1 build map and source repairs; they made no full-batch Slides
 write. Round 43 later integrated the mapped build states; Rounds 45–46 record
 the final native order and notes verification in the same WIP. Round 47
-exported the current 272-page Google PDF and completed an all-page first-pass
-source comparison. Current WIP and export evidence is recorded at the end of
-this guide.
+completed the first full-deck visual scan; Round 49 recorded the pre-repair
+272-page comparison. Round 50 records the latest native fixes and post-repair
+export. Rounds 48–50 also document the verified native Slides comment workflow
+and follow-up user confirmation. Current WIP and export evidence is recorded
+at the end of this guide.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
 page 2–3 states and three page 27 states in an 8-slide native pilot. Round 29
 repaired output pages 2 and 64 directly in the same full WIP. The fresh
@@ -931,7 +933,7 @@ metadata and revision, validate target IDs, and use the exact revision in
 another Drive call. Continue using no shell downloader for Drive files or
 signed references.
 
-## Batch 1 Drive state after Rounds 45–47
+## Batch 1 Drive state after Rounds 45–49
 
 Drive metadata still identifies one native full-batch WIP in the project
 root: `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Its title remains
@@ -967,21 +969,33 @@ font size, including 411 blank anchors; no run is missing or differently
 sized. The per-slide results are in
 [`batch-01-round45-native-note-audit.csv`](final-batches/batch-01-round45-native-note-audit.csv).
 
-Round 47 exported that native revision with the Slides export/render helper.
-The Google PDF has 272 pages, is 7,810,323 bytes, and has SHA256
-`194c88d6041aa3c52823ffadd16cb3e25f80809a71ea4ad8d784237bd27f3ecf`. The
-single export produced all 272 local PNGs; the helper's local rendering wait
-reported a timeout after the output files completed, so do not re-export this
-same revision to recover a local render. The saved render is under ignored
-`out/.build/batch-01/round47-google-export/`. The all-page first-pass review
-used the candidate source/build map and exact Fall PDFs on 34 contact sheets.
-It confirmed defects at outputs 2, 30, 58, 59, 64–72, 166–192, 210–216, and
-240–246, plus recurring empty bullets across many build-state pages. The
-user-owned schedule object `p26` is output 29; leave its content unchanged.
-The full findings and repair queue are in the
-[Round 47 runbook entry](SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
-Batch 1 remains unaccepted pending object-level diagnosis, repairs, a new
-post-repair export, and final exception recording.
+Round 47's export is historical. Round 49 exported the pre-repair WIP state at
+revision `qVgcaeWdTHOQnw` with the Slides export/render helper. The Round 49 Google PDF
+has 272 pages, is 7,882,102 bytes, and has SHA256
+`c6ce4c168b8b129318f186120fadff01a2ae8e22352480df03acc17e98701051`. It was
+rendered locally and compared on 34 contact sheets against every mapped page
+in the exact Fall Introduction and Fault/Error PDFs. The earlier repairs on
+outputs 2, 30, 58, and 59 read back as intended; 276 blank bullet paragraphs
+were removed from 132 slides and confirmed gone by native readback. The
+high-resolution comparison confirmed reversed arrows at output 35, clipped
+human figures at output 97, and an incorrect three-frame collage at output
+130; output 131 matches its source. Continue following up build sequences at
+outputs 64–72, 210–216, and 240–246 and title fit across outputs 166–192.
+The user-owned schedule object `p26` is output 29; preserve it unchanged.
+Round 50 superseded this visual baseline with the post-repair export and
+repairs to outputs 35, 97, and 130. The WIP remains unaccepted until the
+remaining review, final exception recording, and acceptance checks are
+complete. The full findings are in the
+[Round 49 runbook entry](SLIDE_CONVERSION.md#round-49--full-wip-google-export-and-visual-scan)
+and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
+
+For a native comment that must appear on a specific slide, use the native
+Slides `insertComment` request with the slide page object ID, pass the current
+revision, then read the thread back with `get_presentation_comments`. On
+2026-11-29 the user confirmed “my test comment 3” is visible on slide 1. Drive
+file-level comments did not appear on the slide. The example request and
+thread evidence are in [Slides comments](#slides-comments); annotation does
+not count as slide repair.
 
 For recursive group readback, the Slides REST field is `elementGroup`; the
 connector rejected the guessed field path `pageElements.group.children`.
@@ -1021,3 +1035,25 @@ documents the native workflow, and the [Drive comments guide](https://developers
 explains that comments on Workspace editor files are unanchored. The native
 comment changes the presentation revision but does not alter slide content;
 do not count comment tests as slide repairs or acceptance evidence.
+
+## Batch 1 Drive state after Round 50
+
+The same 272-slide native WIP remains in the project root, directly above
+`Pilots`, with ID
+`1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Metadata still shows the
+unaccepted title `CS408 Batch 1 - WIP - needs fixes - 142 slides (Round 23)`;
+do not create a duplicate or rename it. Before the Round 50 write, a fresh
+full read returned revision `qVgcaeWdTHOQnw`. The guarded native repair set
+returned `HN0_zciX8nlxsw`; readback confirms 272 slides remain in exact
+candidate order and the user-owned `p26` schedule remains at output 29.
+
+Round 50 repaired and visually confirmed arrows on output 35, figures on 97,
+and the image on 130, while preserving editable objects. The single fresh
+Google PDF is 272 pages, 7,896,566 bytes, SHA256
+`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. The
+same saved PDF was used to render all pages after the helper's local render
+wait expired. Outputs 35, 97, 130, and 131 were compared at high resolution
+with exact Fall PDF pages; neighboring states were reviewed as recorded in
+the [Round 50 runbook](SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export).
+Further build review remains open for outputs 64–72, 210–216, and 240–246,
+and title fit across 166–192. Batch 1 remains unaccepted.
