@@ -61,6 +61,49 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
+### Batch 2 current checkpoint — 2026-11-29, Round 61
+
+Batch 2 is active and not accepted. Its rebuilt 92-slide static candidate has
+two dividers, 38 unskipped Fall Test Anatomy slides, and 52 unskipped Fall
+Input Space slides. The page 2 agenda, page 3 graph, and page 8 portrait/text
+source repairs are integrated locally; the candidate outputs are 43, 44, and
+49. The 92-row candidate map is provisional because meaningful builds still
+need classification, expansion, and generated-state rows. The older Test
+Anatomy PDF has no exact page for one newer Keynote slide. Object crosswalks
+resolve 84/85 Test Anatomy chunks and 229/238 Input Space chunks; nine Input
+Space targets remain unmatched.
+
+The page 8 portrait/text source repair is in
+[`repair_batch02_inputspace_page8_portrait.py`](../repair_batch02_inputspace_page8_portrait.py)
+and verified in its small Google pilot. Google needed a native Source Sans Pro
+font/spacing repair after import. The page 2 bullet repair is in
+[`repair_batch02_inputspace_page2_bullets.py`](../repair_batch02_inputspace_page2_bullets.py);
+its small Google pilot confirms the editable two-level bullets and removal of
+empty paragraphs. These source repairs are integrated into the rebuilt local
+candidate.
+
+Round 61 repairs the page 3 graph with
+[`repair_batch02_inputspace_page3_graph.py`](../repair_batch02_inputspace_page3_graph.py).
+The exact Fall PDF arrow paths and arrowheads replace 23 malformed imported
+custom-arrow shapes as a transparent overlay; state nodes and all labels remain
+editable. Seven 14 pt legend labels now fit one line, and “Last Time” and
+“Today” are bold as in the source. The small native Google pilot is revision
+`gGykbex72iHF7A`; its two-page PDF is 100,642 bytes, SHA256
+`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`. Both
+pages were inspected. The only image fallback on this slide is the arrow
+region.
+
+The tracked candidate builder reports 92 ordered static slides and 9 pt
+speaker notes on every slide. Blank table frames remain on Input Space source
+slides 11, 13, 17, and 34, corresponding to outputs 52, 54, 58, and 75. Build
+classification, table repairs, the completed generated-slide map, and all
+full-batch Google acceptance checks remain open. No full Batch 2 WIP is in the
+project root. See the detailed
+[Batch 2 diagnostic](batch-02-diagnostic.md),
+[Round 59 page 8 repair](../SLIDE_CONVERSION.md#round-59--batch-2-input-space-page-8-portrait-and-text-repair),
+[Round 60 page 2 repair](../SLIDE_CONVERSION.md#round-60--batch-2-input-space-page-2-native-bullet-repair), and
+[Round 61 page 3 repair](../SLIDE_CONVERSION.md#round-61--batch-2-input-space-page-3-graph-repair-and-static-candidate-rebuild).
+
 The notes audit still records 689 native speaker-note runs at 9 pt across 272 slides, including blank-note anchors; notes are confirmed by metadata only, never visually.
 
 Round 57 passed local package and source/order reconciliation. The temporary

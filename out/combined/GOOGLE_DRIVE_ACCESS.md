@@ -1114,7 +1114,7 @@ hourly and after milestones, read its metadata before editing, and update it
 with the exact blocked action/scope before any permission request. Keep the
 order and full content requirements in [`PLAN.md`](../PLAN.md#required-live-status-document).
 
-## Current project state — 2026-11-29, Round 58
+## Historical project state — 2026-11-29, Round 58
 
 Batch 1 is accepted; Batch 2 is active. The accepted Batch 1 deck remains in
 the shared project root under the same ID and has 272 slides at revision
@@ -1138,3 +1138,91 @@ parent were verified after renaming it in place. No slide content changed, so
 the already checked 272-page Google PDF remains the visual evidence. See the
 [acceptance record](final-batches/batch-01-acceptance.md) and the
 [reusable conversion and repair method](SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method).
+
+## Historical project state — 2026-11-29, Round 59
+
+Batch 1 is accepted; Batch 2 is active and not accepted. The full Batch 2
+candidate and generated build-state map are still being prepared. The only
+Batch 2 Slides deck is a small `Pilots` test; no full Batch 2 WIP is in the
+project root. The [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md)
+tracks its maps, repairs, and open issues.
+
+Round 59 verified the editable Input Space source slide 8 repair in a fresh
+one-slide Google import. The local repair restores the exact Fall PDF portrait
+mask and corrected editable sentence/code geometry. Google substitutes Arial
+for Source Sans Pro during import; a revision-guarded native Slides update
+restored Source Sans Pro and paragraph spacing in the pilot. Its latest Google
+PDF is one page, 313,545 bytes, with SHA256
+`29531938f3f3ddd8bde6cb9e4f82664bca79e21b89f7ae79915689a4a38840a6`. This
+repair remains to be integrated into the complete candidate/WIP.
+
+Google Drive “Allow all tools” and session-wide project
+`libreoffice --headless` authorization are active; no approval is pending. The
+usage helper last succeeded at 2026-11-29 15:40:56 Indianapolis time with
+`5h 78% left · weekly 59% left`. A later read at 15:42:33 failed because the
+Codex CLI exited while loading its status screen; retry the reader at the next
+STATUS refresh. Continue using only the designated CS 408 project folder,
+keep Drive calls at least 5.5 seconds apart, and update STATUS with an
+Indianapolis-local timestamp and its full ordered contents about hourly and
+after milestones.
+
+## Current project state — 2026-11-29, Round 60
+
+Batch 1 is accepted; Batch 2 is active and not accepted. There is no full Batch
+2 deck in the project root. Its 92-slide static baseline still needs build
+classification/expansion and the generated-slide map. The page 8 portrait/text
+repair and page 2 agenda/bullet repair are separately verified in small
+`Pilots` decks, but neither repair is integrated into the complete baseline.
+Page 2's native two-level editable bullets, mixed-style text, and 9 pt notes
+were read back from the page 2 pilot; the fresh 2-page Google PDF was inspected
+against exact Fall PDF page 2. The [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md)
+tracks the remaining slide 3 diagram, table-frame, build-map, and full-WIP work.
+
+The page 2 pilot is
+[CS408 Batch 2 Input Space page 2 bullet repair pilot](https://docs.google.com/presentation/d/1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0/edit),
+ID `1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0`, native Google Slides,
+434,182 bytes, parent `Pilots`
+(`1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`), revision `dxUNREHTdb0Gyg` on slide
+`p2`. Its exported PDF is 2 pages, 47,534 bytes, SHA256
+`ca5e9cf25869c1554f942f96dae19026c8c55c489411b4a8d14934310cc38f2c`.
+Export used the installed Slides helper and bounded `include_base64: true`
+fetch wrapper; no shell/network downloader was used.
+
+Google Drive “Allow all tools” and session-wide project
+`libreoffice --headless` authorization are active; no approval is pending. The
+usage reader succeeded at `2026-11-29 16:07:27`
+(`America/Indiana/Indianapolis`) with `5h 75% left · weekly 59% left`. Keep
+Drive calls serial with at least 5.5 seconds between them and use only project
+folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`; small tests belong in its `Pilots`
+folder. Refresh STATUS about hourly and after milestones, keeping all sections
+in required order and the timestamp at the current Indianapolis local time
+with the timezone explicitly labeled. Before any future permission request,
+first try to update STATUS with the exact blocked operation and scope.
+
+## Current project state — 2026-11-29, Round 61
+
+Batch 1 is accepted; Batch 2 is active and not accepted. A rebuilt 92-slide
+static candidate includes the local repairs for Input Space source slides 2,
+3, and 8, at outputs 43, 44, and 49. Its source/build map still needs
+classification and expansion. No full Batch 2 WIP deck is in the project
+root. Four table frames remain open on source slides 11, 13, 17, and 34
+(outputs 52, 54, 58, and 75).
+
+Round 61 repaired the page 3 graph in the small native pilot
+[CS408 Batch 2 Input Space slide 3 graph repair v3](https://docs.google.com/presentation/d/14Y-9j4H1kWMH9viZ7MtkX6hjZm0WL-TonhmVLG9ME5Y/edit).
+Its latest revision is `gGykbex72iHF7A`, native Google Slides MIME type, and
+parent `Pilots` (`1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`). The fresh PDF has two
+pages, is 100,642 bytes, SHA256
+`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`. The
+Slides export/render helper fetched it using the bounded `include_base64: true`
+compatibility path; no curl or shell/network downloader was used. Native
+readback verified 14 pt Source Sans Pro legend labels and 41 pt bold,
+underlined “Last Time”/“Today” headings; both pages were inspected.
+
+The current STATUS Google Doc remains the same native file in the project
+root. Its latest refresh is 2026-11-29 17:09 EST
+(`America/Indiana/Indianapolis`), with no Drive or LibreOffice approval
+pending. `python3 codex_usage.py read` succeeded at 17:09 Indianapolis time
+with `5h 92% left · weekly 57% left`. Continue using only the project folder,
+space Drive calls by at least 5.5 seconds, and update STATUS about hourly and
+after major milestones in the required order.

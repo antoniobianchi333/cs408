@@ -41,7 +41,7 @@ The [batch boundary rules](out/combined/BATCH_BOUNDARIES.md) and
 [conversion runbook](out/combined/SLIDE_CONVERSION.md#round-24--batch-1-divider-import-and-visual-standard)
 record the implementation and import check.
 
-## Current progress — 2026-11-29, Round 58
+## Batch 1 acceptance milestone — 2026-11-29, Round 58
 
 Batch 1 is accepted; Batch 2 is active. The same native Google Slides deck was
 renamed in the shared project root to [CS408 Batch 1 - accepted - 272 slides
@@ -59,6 +59,57 @@ advancing independent work. Close the project only after every batch passes
 the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
+
+## Current progress — Batch 2, 2026-11-29 (Round 61)
+
+Batch 2 is active and not accepted. The rebuilt 92-slide static candidate
+contains two dividers, all 38 unskipped Test Anatomy slides, and all 52
+unskipped Input Space slides. The page 2 agenda, page 3 graph, and page 8
+portrait/text source repairs are integrated locally. These map to candidate
+outputs 43, 44, and 49. Meaningful build states still need classification and
+expansion, so the final generated-slide map and full native WIP are not ready.
+The older Test Anatomy PDF has no page for one newer Keynote slide. Current
+object crosswalks resolve 84/85 Test Anatomy and 229/238 Input Space build
+chunks; nine Input Space targets remain unmatched.
+
+The page 8 portrait and text repair is reproducible in
+[the local repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
+and verified in the fresh small
+[Google pilot](https://docs.google.com/presentation/d/1s_B6Y57KTJDqoAamm9EdJap0gzzqEp3basdQ6x_PdR0/edit)
+in `Pilots`. Native readback confirmed the sentence order, separate editable
+text and portrait, Source Sans Pro narrative text, and Source Code Pro code.
+Its Google PDF has one page, is 313,545 bytes, and has SHA256
+`29531938f3f3ddd8bde6cb9e4f82664bca79e21b89f7ae79915689a4a38840a6`.
+
+Input Space source slide 2 is repaired by the tracked
+[page 2 script](out/combined/repair_batch02_inputspace_page2_bullets.py) and
+verified in its two-slide
+[Google pilot](https://docs.google.com/presentation/d/1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0/edit)
+in `Pilots`. Native readback confirms editable agenda text, three visible
+native bullets at two levels, no blank bullet paragraphs, and 9 pt speaker
+notes. Its two-page Google PDF is 47,534 bytes, SHA256
+`ca5e9cf25869c1554f942f96dae19026c8c55c489411b4a8d14934310cc38f2c`.
+
+Input Space source slide 3 is repaired by the tracked
+[page 3 graph script](out/combined/repair_batch02_inputspace_page3_graph.py).
+It removes 23 malformed arrow shapes and uses a transparent arrow-only image
+overlay derived from exact Fall PDF page 3. The state nodes and all text stay
+editable. The seven 14 pt legend labels fit on one line, and “Last Time” and
+“Today” are bold as in the source. The two-slide native
+[repair pilot](https://docs.google.com/presentation/d/14Y-9j4H1kWMH9viZ7MtkX6hjZm0WL-TonhmVLG9ME5Y/edit)
+is in `Pilots`, at revision `gGykbex72iHF7A`. Its fresh two-page Google PDF
+is 100,642 bytes, SHA256
+`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`; both
+pages were visually inspected. The arrows remain the sole local image
+fallback on this slide.
+
+The local candidate builder confirms package integrity, 92 ordered slides,
+and 9 pt notes on every slide. Four imported table frames remain blank on
+source slides 11, 13, 17, and 34; these map to candidate outputs 52, 54, 58,
+and 75. Build classification/expansion and the complete output map remain
+open. There is no full Batch 2 WIP in the Drive root yet. See the
+[Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md) and
+[live plan](out/PLAN.md).
 
 # CS 408 Software Testing materials
 
@@ -116,6 +167,12 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Final batch workspace and acceptance records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic, historical findings, and accepted status](out/combined/final-batches/batch-01-diagnostic.md)
 - [Batch 1 acceptance record](out/combined/final-batches/batch-01-acceptance.md)
+- [Batch 2 current diagnostic and remaining work](out/combined/final-batches/batch-02-diagnostic.md)
+- [Batch 2 Input Space page 2 native-bullet repair](out/combined/repair_batch02_inputspace_page2_bullets.py)
+- [Batch 2 Input Space page 3 graph repair](out/combined/repair_batch02_inputspace_page3_graph.py)
+- [Batch 2 Input Space page 8 portrait and text repair](out/combined/repair_batch02_inputspace_page8_portrait.py)
+- [Batch 2 source inputs, page maps, build sequences, and object crosswalks](out/combined/final-batches/README.md)
+- [Batch 2 page 8 portrait and editable-text repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
 - [Local and Drive pilot artifact organization](out/combined/google-slides-pilot/README.md)
 - [Batch 1 Keynote order/build decoder](out/combined/audit_keynote_build_sequences.py),
   with [Introduction sequence audit](out/combined/final-batches/batch-01-introduction-build-sequences.csv)
@@ -167,6 +224,18 @@ remains user-owned and must not be edited unless the user says to do so.
   and [per-topic overlap summary](out/combined/fall-topic-overlap-summary.csv)
 - [Final batch workspace](out/combined/final-batches), including the
   [Batch 1 diagnostic findings](out/combined/final-batches/batch-01-diagnostic.md),
+  [Batch 2 diagnostic findings](out/combined/final-batches/batch-02-diagnostic.md),
+  [Batch 2 input manifest](out/combined/final-batches/batch-02-inputs.json),
+  [Test Anatomy page map](out/combined/final-batches/batch-02-test-anatomy-page-map.csv),
+  [Test Anatomy build sequence](out/combined/final-batches/batch-02-test-anatomy-build-sequences.csv),
+  [Test Anatomy build-object crosswalk](out/combined/final-batches/batch-02-test-anatomy-build-object-crosswalk.csv),
+  [Input Space page map](out/combined/final-batches/batch-02-input-space-page-map.csv),
+  [Input Space build sequence](out/combined/final-batches/batch-02-input-space-build-sequences.csv),
+  [Input Space build-object crosswalk](out/combined/final-batches/batch-02-input-space-build-object-crosswalk.csv),
+  [Batch 2 source-node audit](out/combined/final-batches/batch-02-source-node-audit.csv),
+  [Batch 2 Keynote build-object audit script](out/combined/audit_keynote_build_objects.py),
+  [Batch 2 page 2 native-bullet repair script](out/combined/repair_batch02_inputspace_page2_bullets.py),
+  [Batch 2 page 8 repair script](out/combined/repair_batch02_inputspace_page8_portrait.py),
   [Round 39 expanded source/build map](out/combined/final-batches/batch-01-round39-expanded-map.csv),
   [WIP-to-candidate correspondence map (Round 41 contents)](out/combined/final-batches/batch-01-wip-round39-correspondence.csv),
   [WIP expansion-gap map (Round 41 contents)](out/combined/final-batches/batch-01-round39-wip-expansion-gaps.csv),

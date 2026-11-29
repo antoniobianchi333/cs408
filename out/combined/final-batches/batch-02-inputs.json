@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "status": "Batch 2 is active. Durable maps preserve source Keynote order, all 52 selected Input Space Partitioning slides, all 38 unskipped Test Anatomy slides, and the one Test Anatomy slide absent from the September reference PDF. Build-state classification and full conversion review are in progress.",
+  "status": "Batch 2 is active and not accepted. Source maps cover 38 unskipped Fall Test Anatomy nodes and 52 unskipped Fall Input Space nodes; the 92-slide static baseline contains two dividers but still needs meaningful build classification, expansion, and a complete generated-slide map. The Test Anatomy PDF has no page for one newer Keynote slide. Current object crosswalks resolve 84/85 Test Anatomy and 229/238 Input Space build chunks; nine Input Space object targets remain unresolved. The page 8 portrait/text source repair is reproducible in repair_batch02_inputspace_page8_portrait.py and verified in a one-slide Pilots deck, with a native font/spacing correction required after Google substitutes Arial. The repair is not yet integrated into the full baseline. Other known defects: empty nested bullets on Input Space slide 2, lost curved arrows on slide 3, and blank table frames on slides 11, 13, 17, and 34. No full Batch 2 WIP is in the project root yet.",
   "decks": [
     {
       "source_filename": "03-408st-Test-Anatomy.key",

@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 19:14 UTC
+**Updated:** 2026-11-29 17:09 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -26,24 +26,53 @@ Treat every temporary failure as a dependency: continue independent work and
 resume the blocked step when it is available.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. Both Keynotes have been converted to diagnostic PPTX and audited for
-source order and build markers. The 37-page Test Anatomy PDF predates its latest
-Keynote: the Keynote has a newer slide 6 with no PDF counterpart, so reconcile
-the existing Round 16 map with the current show tree. Input Space Partitioning
-has 52 active unskipped slides mapped in order; omit its five skipped nodes.
-Next create durable source/build maps and the two-divider manifest, classify
-meaningful states, and assemble the editable candidate. Then validate locally,
-upload one `WIP - needs fixes` deck to the project root, read back native order
-and objects, review every Google PDF page, repair, and accept. Keep each source
-deck and topic complete and ordered.
+decks. The ordered page maps, build-sequence maps, source-node audit, and
+build-object crosswalks are present. A rebuilt 92-slide static candidate has
+two dividers, 38 unskipped Test Anatomy slides, and 52 unskipped Input Space
+slides. It includes the page 2 agenda, page 3 graph, and page 8 portrait/text
+source repairs; these map to candidate outputs 43, 44, and 49. Meaningful
+cumulative states still need classification and expansion, and this static
+candidate map is not the final generated-slide map. Test Anatomy has one newer
+Keynote slide without a September PDF page. Current object matching resolves
+84/85 Test Anatomy build chunks and 229/238 Input Space build chunks; nine
+Input Space targets remain unmatched, mostly picture, movie, group, and line
+objects.
 
-Google Drive “Allow all tools” and session-wide project `libreoffice
---headless` authorization are active. The usage helper succeeded through the
-approved command prefix at 2026-11-29 19:14 UTC: `5h 88% left · weekly 61% left`.
-No approval is currently pending. The earlier sandbox failure is documented
-in STATUS and the Drive guide; the command prefix is now approved for the
-session. Before any different future command needs escalation, first update
-STATUS with its exact action and scope.
+The page 8 Input Space repair is reproducible in
+[`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
+It restores the exact Fall PDF portrait mask and keeps the headline, sentence,
+and code in editable text/image objects. The one-slide Google pilot is
+[`round 3`](https://docs.google.com/presentation/d/1s_B6Y57KTJDqoAamm9EdJap0gzzqEp3basdQ6x_PdR0/edit).
+Its Source Sans Pro narrative and Source Code Pro code styles were verified;
+the source repair is now chained into the 92-slide static candidate.
+
+The page 2 agenda repair removes two whitespace-only paragraphs and restores
+a semantic two-level native bullet hierarchy. Its two-slide isolated Google
+pilot is
+[in `Pilots`](https://docs.google.com/presentation/d/1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0/edit).
+It was read back and visually checked against exact Fall PDF page 2; the
+source repair is integrated into the rebuilt static candidate.
+
+The page 3 repair removes 23 malformed imported arrow shapes and uses a
+transparent overlay derived from exact Fall PDF page 3 paths and arrowheads.
+State nodes and labels stay editable. A revision-guarded native Slides repair
+made all seven 14 pt legend labels fit on one line and restored bold “Last
+Time” and “Today” headings. The two-slide pilot is at revision
+`gGykbex72iHF7A`; its fresh two-page Google PDF is 100,642 bytes, SHA256
+`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`. Both
+pages were visually inspected. The arrow region is the slide's current
+object-level image fallback; the rest of the diagram remains editable.
+
+The local candidate builder verified 92 ordered slides and added 9 pt speaker
+notes to every slide. Four blank imported table frames remain on Input Space
+source slides 11, 13, 17, and 34 (candidate outputs 52, 54, 58, and 75).
+Meaningful builds, the complete output map, and these tables remain open; no
+full Batch 2 WIP is in the Drive root. Google Drive “Allow all tools” and
+session-wide project `libreoffice --headless` authorization are active; no
+permission is pending. At 17:09 Indianapolis time, the approved usage reader
+returned `5h 92% left · weekly 57% left`. Before any different future command
+needs platform escalation, first update STATUS with its exact action and
+scope.
 
 ## Historical Batch 1 work log
 
@@ -107,18 +136,17 @@ same-position no-ops to the full WIP. Round 44 sent a same-position request for 
 slide `p1` at index 0, and Google accepted it. Readback at revision
 `mwVhbcO6V10VyA` confirmed the original order of all 11 Pilot slides. A fresh
 272-ID WIP readback at revision `iFundVtnBZdjXg` exactly matches the expected
-candidate sequence. Round 47 confirmed these visual issues: output 2's cover
-overlay; output 30's wrapped title; blank screenshot on 58; unexplained text on
-59; empty bullet markers throughout many build states; missing/displaced
-diagram components in the Introduction page 26 and Fault/Error pages 65 and 73
-build sequences; and a wrapped Modeling Computations title across outputs
-166–192. Output 35's arrow direction needs high-resolution confirmation.
-Output 29 is user-owned schedule slide `p26` and must remain untouched. A
-comparable-slide defect count is not yet known. Make one consolidated repair
-pass after source/build causes are resolved, export a fresh Google PDF, inspect
-all changed slides and neighboring states, and complete the exception and
-acceptance record. No Batch 2 work starts before Batch 1 acceptance.
-Batch 2 cannot start until Batch 1 passes every gate.
+candidate sequence. Round 47's historical scan found these visual issues:
+output 2's cover overlay; output 30's wrapped title; blank screenshot on 58;
+unexplained text on 59; empty bullet markers throughout many build states;
+missing/displaced diagram components in the Introduction page 26 and
+Fault/Error pages 65 and 73 build sequences; and a wrapped Modeling
+Computations title across outputs 166–192. Output 35's arrow direction needed
+high-resolution confirmation. Output 29 was the user-owned schedule slide
+`p26` and remained untouched. This historical queue is superseded by Rounds
+49–58 and the [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md);
+these findings do not reopen Batch 1. Batch 2 is now active as recorded in the
+current status above and its [diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
 Round 39 adds a source repair for Fault/Error PDF page 24 (candidate output
 130), retaining the title as editable text and replacing only its image
@@ -566,7 +594,7 @@ behavior and for full-deck visual review.
 | 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review). |
 | 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
 | 11 | **Complete 2026-11-29.** Accept Batch 1 and update the in-place native deck title and records. | Complete · 0 min remaining | The 272-slide native deck is accepted in the project root. The user confirmed output 29 / `p26` is fine; no correction was needed. See the [acceptance record](combined/final-batches/batch-01-acceptance.md). |
-| 12 | **In progress.** Convert, repair, upload, and accept Batches 2–16 in order; Batch 2 is active. | Recalibrate after Batch 2; source conversion and mapping first · medium | Every batch must have its complete source/build map, local package checks, one full native deck in the project root, native order/object readback, full Google PDF review, documented repairs/exceptions, and acceptance before the next batch begins. Finish all 16; a plan, pilot, partial batch, or successful import is not completion. |
+| 12 | **In progress.** Convert, repair, upload, and accept Batches 2–16 in order; Batch 2 is active. | Batch 2: 14–28 active hours · low confidence; recalibrate after its acceptance | Every batch must have its complete source/build map, local package checks, one full native deck in the project root, native order/object readback, full Google PDF review, documented repairs/exceptions, and acceptance before the next batch begins. Finish all 16; a plan, pilot, partial batch, or successful import is not completion. |
 | 13 | Use the no-curl large-PDF fallback only if a real batch export exceeds the direct response limit. | Conditional: 30–90 min if needed | Try the documented `files.download` LRO or authenticated browser route for that batch. Do not run a standalone size test and do not split a whole deck/topic just to fit the limit. |
 
 ## Current open issues
@@ -826,10 +854,12 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 
 ## Next action
 
-1. Create Batch 2's durable maps and manifest. Reconcile the existing Round 16 Test Anatomy map to the current Keynote show tree, preserve the newer slide 6 without inventing a PDF page, and include only the 52 unskipped Input Space Partitioning slides. Classify meaningful cumulative build states and add both editable dividers.
-2. Assemble the editable Batch 2 candidate, repair concrete conversion defects, and run package/order validation. Render and inspect the local candidate against the best available source; document font-substitution limits and the Test Anatomy PDF revision delta.
-3. Import one full Batch 2 deck to the project Drive root as `WIP - needs fixes`. Keep Drive calls at least 5.5 seconds apart. Read back native slide order and objects, export one fresh Google PDF, inspect every page, repair the same WIP in place, and record acceptance evidence.
-4. Accept Batch 2 only after every gate passes; then start Batch 3. Continue this sequence through Batch 16. Keep speaker notes at 9 pt on every slide, including slides without authored notes; verify note font by native text metadata only. Never use a shell/network downloader for Drive files.
+1. Classify every build-bearing slide in Test Anatomy and Input Space, resolve the nine unmatched Input Space targets, reconcile the newer Test Anatomy Keynote slide with the older PDF, and decide which builds become ordered cumulative static states. **Estimate: 4–8 active hours.**
+2. Repair the four blank Input Space table frames on source slides 11, 13, 17, and 34 (candidate outputs 52, 54, 58, and 75), keeping cell text and table structure editable where practical. **Estimate: 2–4 active hours.**
+3. Expand meaningful builds, complete the generated-slide/divider map, and assemble the complete ordered candidate with the page 2, 3, and 8 repairs. Preserve the documented page 3 arrow-region image fallback. **Estimate: 4–8 active hours.**
+4. Validate local package relationships, slide order, map coverage, source/build order, and 9 pt speaker-note metadata. Render and compare the full local candidate where fonts permit. **Estimate: 2–4 active hours.**
+5. Upload one full Batch 2 deck to the shared Drive root as `WIP - needs fixes`; read back order and native objects, export a fresh Google PDF, inspect every page against exact references, repair the same WIP in place, and record acceptance evidence. **Estimate: 4–8 active hours, excluding Drive pacing and external wait time.**
+6. Accept Batch 2 only after every gate passes, then start Batch 3 and continue in order through Batch 16. Keep Drive calls at least 5.5 seconds apart; never use a shell/network downloader. Refresh this plan and STATUS after major changes and about hourly.
 
 When a batch needs a visual reference, first use a matching existing PDF or
 inspect the Keynote/source package and its builds. The PDF coverage audit

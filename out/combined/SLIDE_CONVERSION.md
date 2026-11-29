@@ -4157,3 +4157,167 @@ active; no approval is pending. For any different future command that needs
 platform escalation, first update the live STATUS Doc with the exact action and
 scope, as specified in the
 [status-document procedure](../PLAN.md#required-live-status-document).
+
+## Round 59 — Batch 2 Input Space page 8 portrait and text repair
+
+**Recorded:** 2026-11-29. Batch 2 remains active and not accepted. The source
+is `04-408st-input-space-partitioning.key`, page 8 of its exact Fall PDF, at
+candidate output 49. The first PPTX conversion retained a large rectangular
+poster image where the PDF uses a clipped portrait, and split the sentence
+across two left-aligned text boxes so “on Monday” overlapped the following
+phrase.
+
+The tracked
+[`repair_batch02_inputspace_page8_portrait.py`](repair_batch02_inputspace_page8_portrait.py)
+now repairs both defects in the source PPTX. It extracts the masked PDF SVG
+object `#image11` with its clip path as a transparent PNG and replaces only
+picture shape `433`. It keeps the sentence and code in editable text shapes
+`431` and `432`, moves “on Monday” into the second sentence line while
+preserving its green emphasis, shifts both boxes to the measured Fall
+coordinates, restores Source Sans Pro and Source Code Pro, and sets the code
+indent and paragraph spacing. The source image and text stay separate objects.
+
+The generated one-slide PPTX pilot exposed an important import boundary:
+Google converted the local Source Sans Pro typeface to Arial even when the
+PPTX used its full Google font-family name. A revision-guarded native Slides
+style update restored Source Sans Pro 36 pt on the two prose boxes, retained
+Source Code Pro at 27/30 pt for the code, and applied paragraph spacing that
+the import did not preserve. Readback of native slide `p1` confirmed text
+order, font families, font sizes, the code indent, and the separate image
+object. The local PPTX remains the repeatable content/geometry repair; the
+native update is the import-specific font/spacing repair to carry into the
+full WIP.
+
+The corrected local import is the small
+[Round 3 page 8 pilot](https://docs.google.com/presentation/d/1s_B6Y57KTJDqoAamm9EdJap0gzzqEp3basdQ6x_PdR0/edit)
+in `Pilots`, not a full-batch deck. Its latest native revision is
+`AzvqEQt6OYJ91A`. One fresh Google PDF was exported after the native repair;
+it has one page, is 313,545 bytes, and has SHA256
+`29531938f3f3ddd8bde6cb9e4f82664bca79e21b89f7ae79915689a4a38840a6`. Direct
+PDF text-box comparison to source page 8 shows the main lines and code aligned
+within about two points; the portrait crop matches the Fall image. The local
+PDF, PNGs, candidate PPTX, and isolated pilot PPTX are regenerable files under
+ignored `out/.build/batch-02/`.
+
+During the Round 2 import, a local XML insertion loop placed “Monday” after
+“and write some tests.” The native outline exposed the wrong order before the
+PDF export. The repair script now inserts all prefix runs at a fixed index in
+source order; Round 3 native readback confirms “on Monday and write some
+tests.” When inserting multiple DrawingML runs before an existing run, capture
+the insertion index once and increment it rather than recomputing the target
+index as the sibling list changes.
+
+This pilot proves only the page 8 repair path. The correction is not yet
+integrated into the 92-slide Batch 2 baseline, and no full Batch 2 WIP exists
+in the project root. At that checkpoint, the slide 2, slide 3, and table
+defects were still open; Round 60 below records the page 2 repair. Continue in
+order through all 16 batches; no reason is a good reason to stop before every
+batch passes acceptance.
+
+## Round 60 — Batch 2 Input Space page 2 native-bullet repair
+
+**Recorded:** 2026-11-29 16:07 Indianapolis time. Batch 2 remains active and
+not accepted. The source is `04-408st-input-space-partitioning.key`, source
+slide 2, exact Fall PDF page 2, candidate output 43. Its imported PPTX had two
+whitespace-only bullet paragraphs, empty DrawingML bullet-character values,
+and agenda text placed at an unnecessarily deep list level. The source wording
+and mixed bold/regular text runs were present and remained editable.
+
+The tracked
+[`repair_batch02_inputspace_page2_bullets.py`](repair_batch02_inputspace_page2_bullets.py)
+removes only the two empty paragraphs, restores the heading and three agenda
+items as a two-level native list, gives each paragraph a visible DrawingML
+bullet, and sets the measured source indents. It preserves the title, text
+objects, content, emphasis, and object editability. The local LibreOffice
+preview matches the Fall PDF's list spacing and hierarchy; the script is the
+reproducible source-PPTX repair to apply before full-candidate assembly.
+
+The repaired source slide and required divider were assembled into a 2-slide,
+491 KB pilot package. Local ZIP validation confirmed both slides, all internal
+relationships, and 9 pt note styles. The package was imported as native Google
+Slides presentation
+[CS408 Batch 2 Input Space page 2 bullet repair pilot](https://docs.google.com/presentation/d/1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0/edit)
+in `Pilots`; Drive metadata confirms native Slides MIME type, 434,182 bytes,
+and parent folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`. Native readback found two
+ordered slides, divider then page 2, and slide `p2` at revision
+`dxUNREHTdb0Gyg`. It confirms the 80 pt title, editable 41 pt heading and 37
+pt text, all three native bullets at heading/child levels, the bold `at 6p`
+and `tomorrow` runs, no blank list paragraphs, and 9 pt speaker notes.
+
+One fresh Google PDF was exported with the documented Slides helper and the
+bounded `include_base64: true` connector path. It is 2 pages, 47,534 bytes,
+SHA256 `ca5e9cf25869c1554f942f96dae19026c8c55c489411b4a8d14934310cc38f2c`.
+Both pilot pages were inspected. The divider uses the required pale-yellow
+background and exact filename/topic typography; slide 2's title, bullet
+hierarchy, wording, and spacing visually match exact Fall PDF page 2. This
+repair is still only a pilot and must be integrated into the full candidate.
+Other open Batch 2 work remains: classify and expand meaningful builds,
+resolve nine unmatched Input Space targets, repair the slide 3 curved-arrow
+diagram and table frames on source slides 11, 13, 17, and 34, complete the
+source/build/divider map, and create and verify the full native WIP in the
+project root.
+
+STATUS `Updated:` timestamps must use the current local time in
+`America/Indiana/Indianapolis` and explicitly label `EST` or `EDT` as
+applicable. The root README, PLAN, and Google Drive guide carry this rule; the
+live Google Doc was last refreshed at `2026-11-29 16:07 EST` and follows it.
+
+## Round 61 — Batch 2 Input Space page 3 graph repair and static candidate rebuild
+
+**Recorded:** 2026-11-29 17:09 Indianapolis time. Batch 2 remains active and
+not accepted. The source is `04-408st-input-space-partitioning.key`, source
+slide 3, exact Fall PDF page 3, candidate output 44. The initial Google import
+rendered its 23 curved transitions as malformed straight connectors that ran
+off-slide. Its state nodes, labels, and text were still present as separate
+editable objects.
+
+The tracked
+[`repair_batch02_inputspace_page3_graph.py`](repair_batch02_inputspace_page3_graph.py)
+extracts the 23 arrow paths and 23 arrowheads from the exact Fall PDF page 3,
+renders them to a transparent 2880-pixel-wide PNG, removes only the 23 broken
+custom-arrow shapes, and inserts that overlay at their former layer inside the
+editable graph group. Nodes, node labels, legend circles, agenda text, and
+other text remain native. This is the smallest reliable image fallback for the
+curves after the imported custom arrow geometry proved unreliable; the whole
+slide is not rasterized.
+
+The same script removes two whitespace-only paragraphs from the Game Plan
+agenda and restores its two-level native bullet list. It widens the six legend
+text boxes to 120 pt and clears their horizontal insets; it also clears the
+insets on the “Expected Final States” label. This preserves the source 14 pt
+text while providing enough line width. The first native pilot PDF revealed
+that Google import still wrapped three labels and the expected-final caption.
+Revision-guarded native geometry updates set the six legend boxes to 131.65 pt
+and the caption to 145 pt. Readback at revision `gGykbex72iHF7A` confirmed
+all seven labels retain 14 pt Source Sans Pro and fit on one line. It also
+revealed that Google had imported “Last Time” and “Today” as regular; native
+text-style repair restored their 41 pt bold Source Sans Pro with underline.
+
+The small native Slides pilot is
+[in `Pilots`](https://docs.google.com/presentation/d/14Y-9j4H1kWMH9viZ7MtkX6hjZm0WL-TonhmVLG9ME5Y/edit).
+Its current revision is `gGykbex72iHF7A`. The fresh Google PDF is two pages,
+100,642 bytes, SHA256
+`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`.
+Both pages were inspected. Page 1 follows the pale-yellow divider standard;
+page 2's arrows, state nodes, labels, and bold/underlined headings match the
+exact Fall PDF page 3. The temporary package and renders live in ignored
+`out/.build/batch-02/pilots/`.
+
+After this round, the page 2 bullet repair, page 3 graph repair, and page 8
+portrait/text repair were chained in that order into
+`out/.build/batch-02/repaired/input-space-pages2-3-8-repaired.pptx`. The
+tracked `build_batch_candidate.py` rebuilt a 92-slide ordered static candidate
+with two dividers and verified its package; it also added 9 pt speaker notes to
+all 92 slides, including 24 blank note pages. Its static output map is in the
+ignored `.build` directory and is not yet the generated-state map. The repair
+chain must run page 2, page 8, then page 3; starting the page 3 script directly
+from the original source would overwrite the prior two repairs. The full Batch
+2 WIP has not been uploaded to the project root.
+
+Next, classify builds, resolve nine unmatched Input Space object targets,
+repair the table frames on source slides 11, 13, 17, and 34 (candidate outputs
+52, 54, 58, and 75), build the complete output map, and expand all meaningful
+states. Then upload the full Batch 2 WIP, read back native order and objects,
+export a fresh Google PDF, inspect every page against the exact Fall sources,
+repair that same deck in place, and record the gate. No Batch 2 acceptance or
+full-batch WIP exists yet.
