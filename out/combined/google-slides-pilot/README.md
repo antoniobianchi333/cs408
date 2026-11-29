@@ -48,7 +48,7 @@ These checks establish that the API requests and sidecar transfer work; they
 do not establish full-batch visual fidelity. See the
 [Round 42 runbook entry](../SLIDE_CONVERSION.md#round-42--build-operation-classification-and-api-operation-tests).
 
-## Round 43–45 full-WIP integration and order verification
+## Round 43–47 full-WIP integration, order, and visual QA
 
 Round 43 applied 130 slide duplicates and 617 phase-one edits to the full Batch
 1 WIP; these are full-batch operations, not pilot results. The WIP readback
@@ -67,8 +67,15 @@ candidate order. The user-owned schedule object `p26` is now at output 29 and
 its content was unchanged. Round 46's full native readback verified every
 speaker-note run on all 272 slides at 9 pt; see the per-slide audit in
 [`final-batches/batch-01-round45-native-note-audit.csv`](../final-batches/batch-01-round45-native-note-audit.csv).
-The full Google PDF is still stale, so visual QA remains open. See the Round
-43–46 records in the conversion runbook.
+Round 47 exported the current Google WIP to a 272-page PDF and made a first-pass
+comparison of every page against mapped Fall sources. The scan found a repair
+queue involving cover layering, title fit, a missing screenshot, unexplained
+text, empty bullet residues, and build diagrams. These full-batch findings do
+not come from the small pilot decks. Use the same native WIP for confirmed
+visual-only repairs, keep test-only requests in `Pilots`, and export again
+after a consolidated repair pass. The current export hash and page-level queue
+are in the [Round 47 runbook entry](../SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan)
+and [Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-47-visual-scan).
 
 ## Round 40 API and note-format pilot
 

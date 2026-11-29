@@ -107,13 +107,20 @@ time and keep the same pacing before larger imports, exports, or readbacks.
 **Current-session authorization check (November 28, 2026):** listing the exact
 project folder works, and the native Google Doc `STATUS` has been read and
 edited there. The user changed the Google Drive plugin setting to “Allow all
-tools”; no approval is pending. This setting does not change the working
-scope: use Drive for this project only within the documented CS 408 folder.
-The separate session-wide authorization for project `libreoffice --headless`
-commands is active. Before requesting any future permission, first try to
-update `STATUS` with the exact blocked action and scope. If the write is itself
-blocked, use the platform's actual approval flow; do not send an ordinary chat
-approval question.
+tools”. This setting does not change the working scope: use Drive for this
+project only within the documented CS 408 folder. The separate session-wide
+authorization for project `libreoffice --headless` commands is active. The
+last sandbox success for the usage helper was at 22:46 UTC (`5h 66% left · weekly
+70% left`); sandboxed attempts around 22:53 and 23:13 UTC failed while the
+Codex CLI loaded its status screen. The 23:13 failure was inadvertently
+triggered by shell backtick expansion in a search string; avoid
+shell-interpreted backticks when searching for the helper. After STATUS
+recorded the failure, the platform-escalated `python3 codex_usage.py read`
+succeeded at 2026-11-28 23:19 UTC (`5h 96% left · weekly 69% left`). No
+permission is currently pending. The code-usage command escalation is distinct
+from Drive and LibreOffice authorization. If the helper fails in a future
+sandbox run, update STATUS with the exact blocked action, scope, and last
+successful reading before using the platform flow.
 
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
@@ -981,3 +988,36 @@ connector rejected the guessed field path `pageElements.group.children`.
 Request the full presentation resource when an incomplete field mask would
 hide nested IDs. See the official
 [PageElement and Group schema](https://developers.google.com/workspace/slides/api/reference/rest/v1/presentations.pages).
+
+## Slides comments
+
+For a comment that must visibly belong to a particular slide in the Slides
+editor, use the native Slides API `presentations.batchUpdate` request
+`insertComment`, with the slide's native page `objectId` and the comment text.
+Example request body:
+
+```json
+{"insertComment":{"content":"Review note","objectId":"p1"}}
+```
+
+Read the current presentation and revision first, submit the request through
+the connected Slides batch-update tool with the required revision, then read
+the thread back with `get_presentation_comments`. The returned page anchor
+should identify the intended native slide ID. On 2026-11-28, this was tested
+on Batch 1 slide `p1`: native Slides `insertComment` created “my test comment
+3”, its thread readback anchored it to page `p1`, and the user confirmed that
+the comment was visible on the slide. Thread ID:
+`doco.fbHy4JHq9mMdoEYDPEw30A`.
+
+Follow-up confirmation on 2026-11-29: the user again reported seeing “my test
+comment 3” in the slide UI. No new comment write was needed for this
+confirmation.
+
+Do not use the Drive file-comments tool for a slide-anchored comment. A prior
+Drive API comment (“my test comment 2”) was returned as a Drive-level thread
+with `anchor: null`; the user could not see it as a slide comment. Google's
+[Slides comment guide](https://developers.google.com/workspace/slides/api/guides/comments)
+documents the native workflow, and the [Drive comments guide](https://developers.google.com/workspace/drive/api/guides/manage-comments)
+explains that comments on Workspace editor files are unanchored. The native
+comment changes the presentation revision but does not alter slide content;
+do not count comment tests as slide repairs or acceptance evidence.

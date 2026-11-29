@@ -25,7 +25,8 @@ records the local candidate and repair set; [Round 45](#round-45--full-wip-final
 records the completed native reorder; [Round 46](#round-46--native-speaker-notes-verification)
 records the complete native 9 pt notes check; [Round 47](#round-47--full-wip-google-export-and-visual-scan)
 records the current 272-page Google export and first-pass full-deck visual
-scan. Batch 1 remains unaccepted.
+scan; [Round 48](#round-48--visible-native-slides-comment-workflow) records the
+verified method for slide-anchored Google comments. Batch 1 remains unaccepted.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -3576,7 +3577,11 @@ used as source/build evidence. Each output was compared with its mapped source
 page/build state; early states were not expected to show later build content.
 Contact-sheet coverage is a complete scan, but confirmed issues still need
 high-resolution source/native-object diagnosis and repair, so it is not an
-acceptance review and does not establish a repaired-slide percentage.
+acceptance review and does not establish a repaired-slide percentage. Most
+pages look acceptable at contact-sheet scale; the current issues are clustered
+in a smaller set of titles, image/content anomalies, blank-bullet residue, and
+several build-diagram sequences. This is a qualitative scan result, not a
+completed-repair count.
 
 ### Confirmed findings and unresolved leads
 
@@ -3624,3 +3629,30 @@ consolidated repair set, read back affected native objects, export one fresh
 Google PDF, inspect every changed page and adjacent build state, and update the
 map and exception log. Do not edit schedule object `p26`, inspect speaker
 notes visually, or start Batch 2 before acceptance.
+
+## Round 48 — visible native Slides comment workflow
+
+**Recorded:** 2026-11-28. The user requested a visible comment attached to the
+first slide of the existing 272-slide Batch 1 WIP. An earlier Drive
+file-comments request created “my test comment 2” as a Drive-level comment;
+the user did not see it on the slide, and the API readback had `anchor: null`.
+
+The working route is the native Slides API `insertComment` request sent
+through the connected presentation `batchUpdate` tool, targeting the native
+slide page object ID. After reading the current presentation, we sent:
+
+```json
+{"insertComment":{"content":"my test comment 3","objectId":"p1"}}
+```
+
+The request used the current revision. `get_presentation_comments` returned
+thread `doco.fbHy4JHq9mMdoEYDPEw30A`, with a page anchor for `p1`. The user
+confirmed that “my test comment 3” was visible on slide 1. This confirms the
+native API route and slide anchor for future slide comments. The comment is a
+review annotation, not slide content: this test did not change slide elements,
+order, or the visual-review status, and it is not a Batch 1 acceptance check.
+On 2026-11-29, the user independently followed up that they could now see “my
+test comment 3” in the slide UI; no additional write was needed.
+
+See [the Drive access guide's Slides comments section](GOOGLE_DRIVE_ACCESS.md#slides-comments)
+for the reusable request and the distinction from Drive file-level comments.

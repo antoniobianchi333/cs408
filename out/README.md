@@ -104,7 +104,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Batch 1 Round 30 repair-asset builder](combined/build_batch01_round30_repair_assets.py)
 - [Batch 1 live-order reorder planner](combined/plan_batch01_wip_reorder.py) — dry-run from a fresh 272-slide native readback; does not call Drive or edit Slides
 - [Conversion runbook, pilot logs, and reusable repair rules](combined/SLIDE_CONVERSION.md)
-- [Google Drive access and paced upload/export workflow](combined/GOOGLE_DRIVE_ACCESS.md)
+- [Google Drive access, paced upload/export workflow, and visible Slides comment method](combined/GOOGLE_DRIVE_ACCESS.md)
 
 ## Branch and restart policy
 
@@ -233,7 +233,7 @@ Before requesting any permission in the future, first try to update `STATUS`
 with the exact blocked action and scope. If that write is itself blocked, use
 the platform's real approval flow rather than an ordinary chat request.
 
-**Batch 1 checkpoint — 2026-11-28, Round 47:** the same native WIP remains in
+**Batch 1 checkpoint — 2026-11-28, after Rounds 47–48:** the same native WIP remains in
 the project root with 272 slides at revision `iFundVtnBZdjXg`. Round 45's
 native readback confirmed all 272 slide IDs in exact candidate order. Round
 47 exported the current WIP to a 272-page Google PDF (7,810,323 bytes, SHA256
@@ -290,6 +290,11 @@ review, exceptions, and acceptance evidence remain open. See the
 [Round 45 final-order evidence](combined/SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback),
 [Round 46 notes verification](combined/SLIDE_CONVERSION.md#round-46--native-speaker-notes-verification), and
 [Round 47 visual scan](combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
+Round 48 confirmed that visible slide comments must use native Slides
+`insertComment`, not Drive file comments; the user verified the test comment
+appeared on slide 1. This annotation did not change slide content or repair
+status. See the [comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
+The user reconfirmed on 2026-11-29 that the comment is visible in the Slides UI.
 
 - **Batch 1 is active; its full native WIP is the live repair surface in Google Drive.** Keep the local PPTX and maps as the reproducible source. Make confirmed visual-only fixes in the same native WIP; rebuild and reconcile locally when content, build states, order, or structure changes, or when a local repair is needed to preserve the intended result through import. The paired page 2 and page 68 tests support local source repairs for those cases; Round 17 and Round 25 show targeted native Google edits for import-specific differences. See the [documented route decision](combined/SLIDE_CONVERSION.md#full-batch-working-deck-workflow). The current Fall Introduction
   and Fault/Error/Failure Keynote sources convert to 92 and 108 LibreOffice

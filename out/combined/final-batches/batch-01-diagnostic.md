@@ -27,6 +27,12 @@ review queue. Round 43 integrated the 272-slide candidate into the same WIP.
 Round 45 reordered it at native revision `iFundVtnBZdjXg`; a fresh readback
 matches all 272 IDs in candidate order. Round 47 exported the current WIP to a
 272-page Google PDF and compared every page against the mapped Fall sources.
+Round 48 verified native Slides `insertComment` for visible slide-anchored
+comments; the user confirmed the test comment appeared on slide 1. This did
+not change slide content, repair status, or the latest visual-review PDF. See
+the [Round 48 comment workflow](../SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
+The user reconfirmed on 2026-11-29 that “my test comment 3” is visible in the
+Slides UI; no additional comment write was needed.
 Round 40's native notes readback confirmed 339 runs at 9 pt on
 all 142 slides. The 66 formerly empty note pages now each contain one
 ordinary-space run. The Round 40 local package check confirmed 272 notes pages
@@ -40,7 +46,10 @@ The current Google export is 272 pages, 7,810,323 bytes, SHA256
 rendered at 72 dpi and compared on 34 contact sheets against the matching Fall
 Introduction and Fault/Error PDFs through the Round 39 source/build map. This
 is a full-deck first-pass scan; high-resolution follow-up and repairs remain
-open.
+open. Most pages look acceptable at contact-sheet scale; the repair queue is
+concentrated in a smaller set of titles, image/content anomalies, recurring
+empty bullets, and three build-diagram sequences. This is not a fixed-slide
+percentage.
 
 The scan confirmed a brown overlay behind two lines of cover text at output 2;
 the source places all three lines directly over its cover image. Output 30's

@@ -31,7 +31,7 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-28, after Round 47 visual scan:** the same native
+**Current checkpoint — 2026-11-28, after Rounds 47–48:** the same native
 WIP is in the project root with 272 slides at revision `iFundVtnBZdjXg`. The
 272-slide native readback exactly matches the final candidate order. Round 45
 applied 129 moves and 143 same-position no-ops after a fresh revision read.
@@ -43,6 +43,14 @@ visual defects; Batch 1 is not accepted. The 142-page Round 34 PDF is
 historical. Round 43
 applied 130 duplicates and 617 phase-one edits to the same WIP. Batch 1
 remains unaccepted.
+
+Round 48 verified the visible comment workflow on slide 1: use native Slides
+`insertComment` with the page object ID, then read the comment thread back.
+The user confirmed “my test comment 3” appeared on the slide. Drive-level file
+comments did not appear there. This was annotation-only and did not change
+slide content or count as a repair. See the
+[Round 48 runbook](../SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
+On 2026-11-29, the user reconfirmed they can see that comment in the Slides UI.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
 states and 15 remain a single static slide. The local candidate has 272

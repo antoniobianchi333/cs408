@@ -42,7 +42,8 @@ Read these files before making changes:
 5. [`out/combined/BATCH_BOUNDARIES.md`](out/combined/BATCH_BOUNDARIES.md) — the
    completed 16-batch outline and whole-topic rules.
 6. [`out/combined/SLIDE_CONVERSION.md`](out/combined/SLIDE_CONVERSION.md) — conversion
-   and repair evidence, especially Rounds 24–47.
+   and repair evidence, especially Rounds 24–48, including the visible
+   native Slides comment method.
 7. [`out/combined/GOOGLE_DRIVE_ACCESS.md`](out/combined/GOOGLE_DRIVE_ACCESS.md) — Drive
    access, file organization, pacing, export, and no-curl rules.
 8. [`out/combined/final-batches/README.md`](out/combined/final-batches/README.md) and
@@ -120,7 +121,7 @@ Drive ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`, parent folder
   run on an empty body and explicitly styles every run to 9 pt. Confirm by
   native note-text readback only; do not inspect notes visually.
 
-## Current Batch 1 state (handoff snapshot: 2026-11-28, Round 47)
+## Current Batch 1 state (handoff snapshot: 2026-11-28, Round 48)
 
 The source-selection audit and 16 conceptual boundaries are complete. Use
 Fall 2026 sources wherever they cover a topic; include only the six complete
@@ -145,6 +146,12 @@ Google Slides WIP remains in the project Drive root:
   compared every page against the mapped Fall PDFs; confirmed issues and
   high-resolution follow-up are recorded in the diagnostic and
   [Round 47 runbook entry](out/combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
+  Round 48 confirmed that a visible slide comment must be created with native
+  Slides `insertComment` on the page object ID; the user verified it on slide
+  1. This comment did not change slide content or the review baseline. See the
+  [comment workflow](out/combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
+  The user reconfirmed on 2026-11-29 that “my test comment 3” is visible in
+  the Slides UI; this confirmation required no further Drive write.
 
 Round 43 applied 130 duplicates and 617 phase-one edits in place. Native
 readback found all 272 planned slide IDs exactly once, including the repaired
@@ -175,6 +182,15 @@ and Fault/Error pages 65 and 73 build sequences, and a wrapped Modeling
 Computations title across outputs 166–192. The scan did not establish a
 repaired-slide percentage or final defect count. Repairs, a fresh post-repair
 export, remaining exceptions, and acceptance remain open.
+
+For STATUS, the platform-escalated `python3 codex_usage.py read` succeeded at
+2026-11-28 23:19 UTC (`5h 96% left · weekly 69% left`). Sandboxed attempts
+around 22:53 and 23:13 UTC had failed while loading the Codex CLI status
+screen; the 23:13 failure was inadvertently triggered by shell backtick
+expansion in a search string. No permission is currently pending. If the
+helper fails in a future sandbox run, update STATUS with the exact blocked
+command and last successful value before using the platform escalation flow.
+This command permission is separate from Drive and LibreOffice permissions.
 
 For conversion and repair rules, follow the consolidated
 [conversion runbook](out/combined/SLIDE_CONVERSION.md), the
