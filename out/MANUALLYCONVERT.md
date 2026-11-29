@@ -21,7 +21,11 @@ repairs to make, not missing source pages or a need for a manual Keynote
 export. Round 50's repairs used available exact Fall PDFs on every reviewed
 page and revealed no source-reference gap. No manual source-PDF export is
 requested. Round 44's Pilot ordering check likewise revealed no missing
-source PDF or manual-export need.
+source PDF or manual-export need. Round 51 reviewed outputs 64–72 against the
+exact Fall Introduction PDF page 26; that PDF shows the final diagram only,
+so intermediate build states were evaluated in decoded Keynote event order
+and cumulative sequence. No missing source reference or manual export is
+needed.
 
 ## Keynote files to export
 

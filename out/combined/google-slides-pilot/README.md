@@ -72,17 +72,23 @@ the pre-repair WIP at revision `qVgcaeWdTHOQnw` to a 272-page Google PDF
 (7,882,102 bytes, SHA256
 `c6ce4c168b8b129318f186120fadff01a2ae8e22352480df03acc17e98701051`) and
 compared every page against mapped Fall sources. Round 50 repaired outputs
-35, 97, and 130 in the same native WIP, which now has 272 slides at revision
-`HN0_zciX8nlxsw`; its current Google PDF is 272 pages, 7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. The
-repairs preserve editable arrows, nested figures, and the page 130 title. The
-earlier fixes on outputs 2, 30, 58, and 59 and removal of 276 blank bullet
-paragraphs across 132 slides remain confirmed. Further build and title-fit
-review remains open. These are full-batch findings, not pilot results. Keep
-the same native WIP for repairs, keep test-only requests in `Pilots`, and
-export once after each consolidated repair set. See the
-[Round 50 runbook entry](../SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export)
-and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-50-native-wip-repairs-and-post-repair-google-export).
+35, 97, and 130 in the same native WIP. Round 51 then repaired outputs 64–71
+and reviewed outputs 64–72. The WIP now has 272 slides at revision
+`YbHUrFZtRmlgDw`; its current Google PDF is 272 pages, 7,960,165 bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`. Outputs
+64–72 were rendered at 120 dpi against Fall Introduction PDF page 26. Twelve
+editable labels were corrected, 16 off-slide custom paths were removed, and
+the malformed feedback-loop arrow on outputs 64–71 is a source-derived RGBA
+image crop. Output 72's final diagram matches the PDF. Because the PDF only
+shows the final diagram, the intermediate states were checked for decoded
+event order and cumulative progression. Earlier fixes on outputs 2, 30, 58,
+and 59 and removal of 276 blank bullet paragraphs across 132 slides remain
+confirmed. Further build and title-fit review remains open for outputs
+210–216, 240–246, and 166–192. These are full-batch findings, not pilot
+results. Keep the same native WIP for repairs, keep test-only requests in
+`Pilots`, and export once after each consolidated repair set. See the
+[Round 51 runbook entry](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
+and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair).
 
 ## Round 40 API and note-format pilot
 

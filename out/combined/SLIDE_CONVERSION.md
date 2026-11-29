@@ -27,8 +27,9 @@ records the complete native 9 pt notes check; [Round 47](#round-47--full-wip-goo
 records the historical first-pass scan; [Round 48](#round-48--visible-native-slides-comment-workflow)
 records the verified method for visible slide-anchored comments; [Round 49](#round-49--full-wip-google-export-and-visual-scan)
 records the pre-repair full-deck comparison; [Round 50](#round-50--native-wip-repairs-and-post-repair-google-export)
-records the latest native repairs, readback, PDF evidence, and remaining
-follow-up queue. Batch 1 remains unaccepted.
+records the prior native repairs; [Round 51](#round-51--introduction-page-26-build-sequence-and-arrow-repair)
+records the nine-state Introduction page 26 repair and fresh Google PDF.
+Batch 1 remains unaccepted.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -3753,3 +3754,48 @@ Remaining review is focused on build sequences at outputs 64–72, 210–216,
 and 240–246, plus title fit across 166–192. The complete final-page sweep,
 exception log, and acceptance evidence remain open. Batch 1 is not accepted;
 do not begin Batch 2 before it passes the completion gate.
+
+## Round 51 — Introduction page 26 build sequence and arrow repair
+
+**Recorded:** 2026-11-29. The same 272-slide Batch 1 WIP stayed in the project
+root. Before the Round 51 writes, its latest checked revision was
+`mhh9r_TSN1P47Q`; the user-owned schedule object `p26` at output 29 remained
+untouched. The final revision after the repair set is `YbHUrFZtRmlgDw`, with
+272 slides still in candidate order.
+
+Round 51 repaired the nine-state Introduction page 26 sequence at outputs
+64–72. On outputs 66–71, twelve editable test-oracle labels were set to 36 pt,
+centered, and vertically middle-aligned in 79 pt boxes so each label stays on
+one line. Two stray empty custom paths with off-slide bounds were removed from
+each of outputs 64–71. A third custom feedback-loop path had a malformed
+imported scale and crossed the “intent” bullet. The corrected source arrow was
+placed as one RGBA PNG image object on each of outputs 64–71 (`r51_fb64` through
+`r51_fb71`); its crop is at x=5 pt, y=440 pt, sized 85×120 pt. All surrounding
+text, boxes, arrows, labels, and checks remain native editable objects. Output
+72 was not changed; it retains the complete diagram crop from the exact Fall
+PDF.
+
+The first image attempt used an RGB-mode crop and produced an opaque black
+patch. The fresh Google export exposed the problem. The crop was regenerated
+in RGBA mode, filtered to retain only the gray feedback arrow, and replaced in
+place on all eight slides. Do not assign alpha to an RGB image; Google imports
+the result as opaque. The final crop also excludes the adjacent black-box edge.
+
+Native readback verified the label styles, deletion of the malformed paths,
+and each replacement image. One fresh Google export at revision
+`YbHUrFZtRmlgDw` contains 272 pages, is 7,960,165 bytes, and has SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`. The
+helper rendered all 272 pages at 36 dpi; outputs 64–72 were separately
+rendered at 120 dpi and reviewed in order against the exact Fall Introduction
+PDF page 26. The arrow now aligns beside the black-box, labels fit, and the
+nine static states progress in decoded Keynote build order. Output 72 matches
+the final source diagram. The exact Fall PDF depicts the final state, so the
+intermediate static states were checked against the decoded Keynote event
+sequence and their cumulative visible content; there are no per-build PDFs.
+Evidence is in ignored `out/.build/batch-01/round51d-google-export/`.
+
+Outputs 64–72 are no longer in the detailed visual repair queue. Remaining
+follow-up is outputs 210–216, 240–246, and title fit across 166–192, followed
+by the full post-repair page sweep, exception log, and acceptance checks. The
+defect count and repaired-slide percentage remain unknown. Batch 1 is
+unaccepted; do not start Batch 2.

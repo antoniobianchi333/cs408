@@ -3,17 +3,19 @@
 **Updated:** 2026-11-29
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
 unaccepted. Its single native WIP is in the shared Drive root with 272 slides
-at revision `HN0_zciX8nlxsw`; a fresh readback confirms the final order. The
+at revision `YbHUrFZtRmlgDw`; native readback confirms the final order. The
 user-owned schedule object `p26` remains at output 29 and must stay unchanged.
-The Round 34 PDF is historical. Round 50 exported the repaired WIP to a
-272-page Google PDF, 7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
-High-resolution follow-up confirms the repairs at output 35 (arrows), 97
-(figures inside the thought bubble), and 130 (single exact-source image);
-output 131 still matches its source. Round 49's full-page comparison and its
-earlier repairs on outputs 2, 30, 58, and 59 and removal of 276 empty bullets
-across 132 slides remain confirmed. Follow-up remains open for outputs 64–72,
-210–216, 240–246, and 166–192; Batch 1 is not accepted.
+The Round 34 PDF is historical. Round 51 exported the repaired WIP to a
+272-page Google PDF, 7,960,165 bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
+High-resolution follow-up confirms the repairs at outputs 35 (arrows), 64–71
+(diagram arrows, labels, and stray off-slide paths), 97 (figures inside the
+thought bubble), and 130 (single exact-source image); output 131 still matches
+its source, and output 72's final diagram matches the source. The full-page
+comparison and earlier repairs on outputs 2, 30, 58, and 59 and removal of
+276 empty bullets across 132 slides remain confirmed. Follow-up remains open
+for outputs 210–216, 240–246, and 166–192; Batch 1 is not accepted. See the
+[Round 51 review](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
 Round 43 added all 130 mapped build states and 617 phase-one edits; all 52
 build-bearing slides are classified. The original 142 slides have verified 9
 pt notes; native note metadata for all 272 slides is now verified: full native

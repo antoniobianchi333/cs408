@@ -31,19 +31,27 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-29, after Round 50:** the same native
-WIP is in the project root with 272 slides at revision `HN0_zciX8nlxsw`. A
+**Current checkpoint — 2026-11-29, after Round 51:** the same native
+WIP is in the project root with 272 slides at revision `YbHUrFZtRmlgDw`. A
 fresh readback confirms 272 slides in candidate order. The user-owned schedule
-object `p26` remains at output 29, with content unchanged. Round 50 exported
-the repaired 272-page Google PDF (7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`). Round
+object `p26` remains at output 29, with content unchanged. Round 51 exported
+the repaired 272-page Google PDF (7,960,165 bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`). Round
 49 compared all pages against mapped Fall sources. The earlier repairs on
 outputs 2, 30, 58, and 59 and removal of 276 empty bullet paragraphs across
 132 slides were confirmed. Round 50 confirms that output 35's arrows, output
 97's thought-bubble figures, and output 130's single image now match their
-sources; output 131 remains correct. Follow-up on outputs 64–72, 210–216,
-240–246, and 166–192 remains open. Batch 1 is unaccepted. Round 43 integrated 130 duplicates and
-617 phase-one edits into the same WIP; the Round 34 PDF is historical.
+sources; output 131 remains correct. Round 51 reviewed outputs 64–72 against
+the exact Fall Introduction PDF page 26. Twelve editable test-oracle labels
+were repaired, 16 off-slide custom paths were removed on outputs 64–71, and
+the feedback-loop arrow on those states is a source-derived RGBA crop; the
+surrounding diagram objects remain editable. Output 72's final diagram
+matches the source. The source PDF contains only the final state, so
+intermediate builds were assessed in decoded event order and cumulative
+progression. Follow-up on outputs 210–216, 240–246, and 166–192 remains open.
+Batch 1 is unaccepted. Round 43 integrated 130 duplicates and 617 phase-one
+edits into the same WIP; the Round 34 PDF is historical. See the
+[Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
 
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.
@@ -89,10 +97,10 @@ ignored output is `out/.build/batch-01/round44-reorder-plan.json`. Round 45
 applied that plan at revision `iFundVtnBZdjXg`; the fresh readback matches all
 272 IDs in candidate order. Round 46 verified the native note metadata at 9 pt;
 see the [per-slide note audit](batch-01-round45-native-note-audit.csv). Round
-49's latest findings are in the
-[diagnostic](batch-01-diagnostic.md#round-49-full-wip-scan-and-high-resolution-follow-up)
-and [runbook](../SLIDE_CONVERSION.md#round-49--full-wip-google-export-and-visual-scan).
-Repair the same WIP, export again, and inspect changed pages and neighboring
+49's historical baseline is superseded by the
+[Round 51 diagnostic](batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair)
+and [runbook](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
+Continue repairing the same WIP and inspect changed pages and neighboring
 states before acceptance. See the [Round 45 order record](../SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback),
 [Round 46 notes record](../SLIDE_CONVERSION.md#round-46--native-speaker-notes-verification),
 and the [current Batch 1 diagnostic](batch-01-diagnostic.md).

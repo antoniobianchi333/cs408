@@ -424,11 +424,12 @@ The PDF retains its original page dimensions and vector text where available.
 
 The source-selection gate and 16 conceptual boundaries are complete. Batch 1
 is active and not accepted. The same native WIP is in the shared Drive root,
-with 272 slides at revision `HN0_zciX8nlxsw`; a fresh 2026-11-29 readback
-confirmed 272 slides and the exact order. Round 50 exported the repaired Google
-PDF (272 pages, 7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`) and
-verified repaired pages with their mapped Fall sources. Round 45 established final
+with 272 slides at revision `YbHUrFZtRmlgDw`; the latest readback confirmed
+272 slides and the exact order. Round 51 exported the repaired Google PDF
+(272 pages, 7,960,165 bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`) and
+verified outputs 64–72 with the mapped exact Fall Introduction PDF page 26.
+Round 45 established final
 order, and Round 46 verified 689 speaker-note runs across 272 slides at 9 pt,
 including 411 blank-note anchors; see the
 [per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
@@ -457,7 +458,8 @@ copy and confirmed 272 note pages at 9 pt without changing the slide map or
 order. The tracked [speaker-note helper](speaker_notes.py) is used by the
 batch builder and expander. Its 272-slide structure is now integrated into the
 same Drive WIP; Round 50 confirms repairs to outputs 35, 97, and 130 while the
-full Google review remains open. The user set
+full Google review remains open. Round 51 also repaired and checked outputs
+64–72. The user set
 the Google Drive plugin to “Allow all tools”; no approval is pending. Project
 operations remain limited to the CS 408 folder.
 
@@ -470,9 +472,15 @@ integrated all 130 mapped build states and 617 phase-one edits into the same
 native WIP. The last confirmed pre-order readback has 272 unique expected
 slide IDs at revision `9XZgOPRlL04Qkg`; Round 45's post-write readback at
 `iFundVtnBZdjXg` matched the candidate sequence. The current native readback
-is revision `HN0_zciX8nlxsw` with 272 slides. Round 50's 272-page Google PDF is
-the current visual-review baseline. The user-owned schedule object `p26` was not
-targeted and remains unchanged at candidate output 29. Round 46 verified all
+is revision `YbHUrFZtRmlgDw` with 272 slides. Round 51's 272-page Google PDF is
+the current visual-review baseline. Outputs 64–72 were checked at 120 dpi
+against exact Fall Introduction PDF page 26; output 72 matches the final
+reference, while intermediate states were checked against decoded build order
+and cumulative progression because no per-build PDFs exist. Twelve editable
+test-oracle labels were repaired, sixteen off-slide paths removed, and the
+malformed feedback-loop arrow on outputs 64–71 replaced by a source-derived
+RGBA crop. The user-owned schedule object `p26` was not targeted and remains
+unchanged at candidate output 29. Round 46 verified all
 272 note pages, 272 speaker-note objects, and 689 native runs at 9 pt.
 
 The tracked planner emits one separate position request for each of the 272
@@ -490,9 +498,9 @@ and build state; it corrects provenance, not appearance, and does not count as
 a visual repair. Round 49 confirmed the prior fixes on outputs 2, 30, 58, and
 59 and removed 276 blank bullets across 132 slides. Round 50 confirmed the
 repairs on output 35's arrows, output 97's figures, and output 130's image;
-output 131 matches its source. Continue following up the build sequences at
-outputs 64–72, 210–216, and 240–246 and
-title fit across 166–192. The user-owned schedule at output 29 remains
+output 131 matches its source. Round 51 closed output 64–72 review. Continue
+following up the build sequences at outputs 210–216 and 240–246 and title fit
+across 166–192. The user-owned schedule at output 29 remains
 untouched. Continue in the same WIP, export a fresh Google PDF after each
 consolidated repair set, and inspect changed pages and neighboring build states
 against the exact-revision sources. See the Round 43 and

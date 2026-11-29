@@ -120,15 +120,19 @@ be able to:
    complete older-only units recorded in the older-topic audit.
 6. Batch 1 is active and not accepted. Keep the same native WIP in the shared
    Drive root. A fresh 2026-11-29 readback confirmed 272 slides at revision
-   `HN0_zciX8nlxsw`, with schedule object `p26` at output 29. Round 50
-   exported the repaired WIP to a 272-page Google PDF (7,896,566 bytes,
-   SHA256 `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`).
+   `YbHUrFZtRmlgDw`, with schedule object `p26` at output 29. Round 51
+   exported the repaired WIP to a 272-page Google PDF (7,960,165 bytes,
+   SHA256 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`).
    Round 49 compared every page with its mapped exact Fall PDF. The earlier
    repairs on outputs 2, 30, 58, and 59 and 276 blank-bullet removals across
    132 slides are confirmed. Round 50 repaired arrows at 35, figures at 97,
    and the image at 130; output 131 matches. The same native readback confirms
-   272 slides and the candidate order.
-   Further build review remains open for outputs 64–72, 210–216, 240–246, and
+   272 slides and the candidate order. Round 51 reviewed outputs 64–72 against
+   exact Fall Introduction PDF page 26: twelve editable labels were repaired,
+   16 stray paths removed, and the malformed arrow on outputs 64–71 replaced
+   by a source-derived RGBA crop. The final output 72 state matches the source;
+   intermediate states were checked for event order and cumulative progression.
+   Further build review remains open for outputs 210–216 and 240–246, and
    title fit across 166–192. All 52 build dispositions are classified; 37
    source slides expand into 198 cumulative states and 15 stay static. Round
    46 verified all 689 native speaker-note runs across 272 slides at 9 pt.

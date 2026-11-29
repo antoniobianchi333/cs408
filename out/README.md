@@ -219,7 +219,7 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   maps, manifests, and compact reports in `combined/`; keep only small live
   test decks in Drive `Pilots` and full-batch WIP/accepted native decks in the
   shared Drive root.
-- [Current Round 50 Google export and page-review artifacts](.build/batch-01/round50-google-export/)
+- [Current Round 51 Google export and page-review artifacts](.build/batch-01/round51d-google-export/)
   are ignored and regenerable from the documented Drive export workflow.
 
 ## Current conversion status
@@ -239,16 +239,16 @@ Before requesting any permission in the future, first try to update `STATUS`
 with the exact blocked action and scope. If that write is itself blocked, use
 the platform's real approval flow rather than an ordinary chat request.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 50:** the same native WIP
+**Batch 1 checkpoint — 2026-11-29, after Round 51:** the same native WIP
 remains in the CS 408 project root with 272 slides at revision
-`HN0_zciX8nlxsw`. A fresh readback confirmed 272 slides and final output
+`YbHUrFZtRmlgDw`. The fresh readback confirmed 272 slides and final output
 positions: schedule object `p26` is output 29, arrows slide `p32` is output
-35, thought-bubble slide `p67` is output 97, and the image/title slide `p87`
-is output 130. Round 50 exported the repaired WIP to a 272-page Google PDF
-(7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`).
-Round 49 compared every page against mapped Fall sources; Round 50 verified
-the repaired pages and adjacent build states.
+35, thought-bubble slide `p67` is output 97, image/title slide `p87` is
+output 130, and Introduction build states occupy outputs 64–72. Round 51
+exported the repaired WIP to a 272-page Google PDF (7,960,165 bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`).
+Round 49 compared every page against mapped Fall sources; Round 51 reviewed
+outputs 64–72 at 120 dpi against exact Fall Introduction PDF page 26.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
 states and 15 retain one static slide. The 272 slide/build rows are integrated
@@ -263,14 +263,19 @@ The earlier repairs on outputs 2, 30, 58, and 59 and removal of 276 blank
 bullet markers across 132 slides were read back and confirmed in Round 49.
 Round 50 repairs on outputs 35 (four editable arrows), 97 (editable figures
 inside the thought bubble), and 130 (exact single-frame image with editable
-heading) now match their Fall sources; output 131 also matches. Neighboring
-outputs 34–36, 96–98, and 129–132 were reviewed for continuity. Further
-build-sequence review remains open for outputs 64–72, 210–216, and 240–246;
-the Modeling Computations title still needs fit review across outputs
-166–192. The contact-sheet scan does not define a fixed-slide defect count or
-repair percentage. Batch 1 remains unaccepted pending the remaining review,
-exception recording, and acceptance evidence. See the
-[Round 50 visual repair review](combined/SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export),
+heading) match their Fall sources; output 131 also matches. Round 51 closed
+the focused review of outputs 64–72: twelve editable test-oracle labels were
+repaired, 16 off-slide custom paths were removed on outputs 64–71, and the
+malformed feedback-loop arrow on those states was replaced by a source-derived
+RGBA image while surrounding objects remain editable. Output 72's final
+diagram matches the PDF. The source PDF shows only its final state, so the
+eight intermediate states were judged by decoded event order and cumulative
+progression. Further build-sequence review remains open for outputs 210–216
+and 240–246; the Modeling Computations title still needs fit review across
+outputs 166–192. The contact-sheet scan does not define a fixed-slide defect
+count or repair percentage. Batch 1 remains unaccepted pending the remaining
+review, exception recording, and acceptance evidence. See the
+[Round 51 visual repair review](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
 [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
 [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow),
 and [Round 39 source repairs](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
@@ -343,16 +348,17 @@ as a repair.
   its output page 100 in the pre-Round27 candidate (now page 102) was reviewed.
   Meaningful builds and their dispositions are complete. The 272-page local review and source-map reconciliation are complete. Round 45 set the same [working deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
   to candidate order; its native readback at revision `iFundVtnBZdjXg` matched
-  all 272 IDs. Round 50 readback confirms 272 slides at revision
-  `HN0_zciX8nlxsw`.
+  all 272 IDs. Round 51 readback confirms 272 slides at revision
+  `YbHUrFZtRmlgDw`.
   Round 46 verified all 272 native notes pages and 689 note runs at 9 pt; the
   per-slide result is in [the audit CSV](combined/final-batches/batch-01-round45-native-note-audit.csv).
-  Round 50's post-repair Google export has 272 pages, is 7,896,566 bytes, and
-  has SHA256 `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
+  Round 51's post-repair Google export has 272 pages, is 7,960,165 bytes, and
+  has SHA256 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
   Every page received a source comparison. Confirmed remaining issues are
-  reversed arrows on output 35, clipped thought-bubble figures on 97, an
-  incorrect image on 130, plus build-sequence and title-fit follow-up. See the
-  [Round 50 runbook](combined/SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export);
+  build-sequence follow-up at outputs 210–216 and 240–246, plus title-fit
+  review across outputs 166–192. Outputs 35, 64–72, 97, and 130 have repairs
+  recorded and output 131 matches its source. See the
+  [Round 51 runbook](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair);
   repaired-page count and acceptance remain open.
   Rounds 30–34 repaired selected pages; page 42's latest heading adjustment
   was checked against exact Fall Introduction PDF page 16. Before duplication,

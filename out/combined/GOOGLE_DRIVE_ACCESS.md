@@ -15,10 +15,11 @@ local Batch 1 build map and source repairs; they made no full-batch Slides
 write. Round 43 later integrated the mapped build states; Rounds 45–46 record
 the final native order and notes verification in the same WIP. Round 47
 completed the first full-deck visual scan; Round 49 recorded the pre-repair
-272-page comparison. Round 50 records the latest native fixes and post-repair
-export. Rounds 48–50 also document the verified native Slides comment workflow
-and follow-up user confirmation. Current WIP and export evidence is recorded
-at the end of this guide.
+272-page comparison. Round 50 records the previous native fixes; Round 51
+records the latest native fixes and post-repair export. Rounds 48–50 also
+document the verified native Slides comment workflow and follow-up user
+confirmation. Current WIP and export evidence is recorded at the end of this
+guide.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
 page 2–3 states and three page 27 states in an 8-slide native pilot. Round 29
 repaired output pages 2 and 64 directly in the same full WIP. The fresh
@@ -1036,24 +1037,27 @@ explains that comments on Workspace editor files are unanchored. The native
 comment changes the presentation revision but does not alter slide content;
 do not count comment tests as slide repairs or acceptance evidence.
 
-## Batch 1 Drive state after Round 50
+## Batch 1 Drive state after Round 51
 
 The same 272-slide native WIP remains in the project root, directly above
 `Pilots`, with ID
 `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Metadata still shows the
 unaccepted title `CS408 Batch 1 - WIP - needs fixes - 142 slides (Round 23)`;
-do not create a duplicate or rename it. Before the Round 50 write, a fresh
-full read returned revision `qVgcaeWdTHOQnw`. The guarded native repair set
-returned `HN0_zciX8nlxsw`; readback confirms 272 slides remain in exact
-candidate order and the user-owned `p26` schedule remains at output 29.
+do not create a duplicate or rename it. Before the Round 51 write, a fresh
+native read confirmed the same 272-slide candidate order and the user-owned
+`p26` schedule at output 29. The guarded native repair set returned revision
+`YbHUrFZtRmlgDw`; readback confirms the order and schedule remained unchanged.
 
 Round 50 repaired and visually confirmed arrows on output 35, figures on 97,
-and the image on 130, while preserving editable objects. The single fresh
-Google PDF is 272 pages, 7,896,566 bytes, SHA256
-`c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`. The
-same saved PDF was used to render all pages after the helper's local render
-wait expired. Outputs 35, 97, 130, and 131 were compared at high resolution
-with exact Fall PDF pages; neighboring states were reviewed as recorded in
-the [Round 50 runbook](SLIDE_CONVERSION.md#round-50--native-wip-repairs-and-post-repair-google-export).
-Further build review remains open for outputs 64–72, 210–216, and 240–246,
-and title fit across 166–192. Batch 1 remains unaccepted.
+and the image on 130. Round 51 repaired outputs 64–71 and reviewed all states
+64–72 against the exact Fall Introduction PDF page 26. Twelve test-oracle
+labels remain editable; sixteen stray custom paths were removed; the malformed
+feedback-loop arrow on outputs 64–71 is a source-derived RGBA image crop.
+Surrounding diagram elements remain editable, and output 72's final diagram
+matches the source. The fresh Round 51 Google PDF is 272 pages, 7,960,165
+bytes, SHA256
+`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
+Outputs 64–72 were rendered at 120 dpi for review. Further build review
+remains open for outputs 210–216 and 240–246, and title fit across 166–192.
+Batch 1 remains unaccepted. See the
+[Round 51 runbook](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
