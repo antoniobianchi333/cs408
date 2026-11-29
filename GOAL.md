@@ -69,7 +69,7 @@ Complete Batch 1 before starting Batch 2, then proceed in order through Batch
   root; store small tests in `Pilots`.
 - Keep [`out/PLAN.md`](out/PLAN.md) current with ordered next steps and time estimates;
   refresh it about hourly during sustained work and after major changes. Update
-  the main [`out/README.md`](out/README.md) whenever project status or navigation
+  the main [`README.md`](README.md) whenever project status or navigation
   changes. The main README must link all relevant project Markdown, scripts,
   maps, and artifact folders.
 - Keep the live `STATUS` Google Doc in the project Drive root current about
