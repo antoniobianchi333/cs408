@@ -30,7 +30,7 @@ decks. The ordered page maps, build-sequence maps, source-node audit, and
 build-object crosswalks are present. A rebuilt 92-slide static candidate has
 two dividers, 38 unskipped Test Anatomy slides, and 52 unskipped Input Space
 slides. It includes the page 2 agenda, page 3 graph, and page 8 portrait/text
-source repairs; these map to candidate outputs 43, 44, and 49. Meaningful
+source repairs; these map to candidate outputs 42, 43, and 48. Meaningful
 cumulative states still need classification and expansion, and this static
 candidate map is not the final generated-slide map. Test Anatomy has one newer
 Keynote slide without a September PDF page. Current object matching resolves
@@ -65,7 +65,7 @@ object-level image fallback; the rest of the diagram remains editable.
 
 The local candidate builder verified 92 ordered slides and added 9 pt speaker
 notes to every slide. Four blank imported table frames remain on Input Space
-source slides 11, 13, 17, and 34 (candidate outputs 52, 54, 58, and 75).
+source slides 11, 13, 17, and 34 (candidate outputs 51, 53, 57, and 74).
 Meaningful builds, the complete output map, and these tables remain open; no
 full Batch 2 WIP is in the Drive root. Google Drive “Allow all tools” and
 session-wide project `libreoffice --headless` authorization are active; no
@@ -369,7 +369,9 @@ pending), the current 5-hour and weekly usage percentages from
 `MANUALLYCONVERT.md`, and the full contents of this plan. The status Doc
 belongs in the project root and is not a pilot artifact. Write its `Updated:`
 timestamp in current Indianapolis local time (`America/Indiana/Indianapolis`)
-and label that timezone explicitly. Before any future
+and label that timezone explicitly. Set every character in the STATUS Doc,
+including its headings and final paragraph mark, to Arial 8 pt. Bold and
+italic emphasis is allowed only if it keeps the same font and size. Before any future
 permission request, first try to update this Doc with the exact blocked action
 and scope. If that write is itself blocked, use the platform approval flow;
 do not send a substitute chat approval request.
@@ -855,7 +857,7 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 ## Next action
 
 1. Classify every build-bearing slide in Test Anatomy and Input Space, resolve the nine unmatched Input Space targets, reconcile the newer Test Anatomy Keynote slide with the older PDF, and decide which builds become ordered cumulative static states. **Estimate: 4–8 active hours.**
-2. Repair the four blank Input Space table frames on source slides 11, 13, 17, and 34 (candidate outputs 52, 54, 58, and 75), keeping cell text and table structure editable where practical. **Estimate: 2–4 active hours.**
+2. Repair the four blank Input Space table frames on source slides 11, 13, 17, and 34 (candidate outputs 51, 53, 57, and 74), keeping cell text and table structure editable where practical. **Estimate: 2–4 active hours.**
 3. Expand meaningful builds, complete the generated-slide/divider map, and assemble the complete ordered candidate with the page 2, 3, and 8 repairs. Preserve the documented page 3 arrow-region image fallback. **Estimate: 4–8 active hours.**
 4. Validate local package relationships, slide order, map coverage, source/build order, and 9 pt speaker-note metadata. Render and compare the full local candidate where fonts permit. **Estimate: 2–4 active hours.**
 5. Upload one full Batch 2 deck to the shared Drive root as `WIP - needs fixes`; read back order and native objects, export a fresh Google PDF, inspect every page against exact references, repair the same WIP in place, and record acceptance evidence. **Estimate: 4–8 active hours, excluding Drive pacing and external wait time.**

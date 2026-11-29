@@ -28,7 +28,7 @@ Durable source, build-sequence, and object-crosswalk files:
 
 The rebuilt 92-slide local static candidate has two dividers, 38 Test Anatomy
 source slides, and 52 Input Space source slides. It includes the source
-repairs for Input Space slides 2, 3, and 8, mapped to outputs 43, 44, and 49.
+repairs for Input Space slides 2, 3, and 8, mapped to outputs 42, 43, and 48.
 Meaningful builds still need classification and expansion, and the complete
 generated-slide map with every build-state and divider row is still open.
 Current object matching resolves 84 of 85 Test Anatomy build chunks and 229 of
@@ -46,7 +46,7 @@ root. Current Batch 2 Google presentations are small isolated tests in
 
 ## Verified page 8 repair
 
-Input Space source slide 8 is candidate output 49 and Fall PDF page 8. The
+Input Space source slide 8 is candidate output 48 and Fall PDF page 8. The
 original PPTX import substituted a rectangular poster image for the source's
 clipped portrait and split “on Monday” from the next phrase in overlapping
 editable text boxes.
@@ -93,7 +93,7 @@ Arial; the pilot remains small and does not replace the full-batch verification.
 
 ## Verified page 2 agenda repair
 
-Input Space source slide 2 is candidate output 43 and exact Fall PDF page 2.
+Input Space source slide 2 is candidate output 42 and exact Fall PDF page 2.
 The source PPTX retained all wording and mixed-style runs but had two
 whitespace-only bullet paragraphs, empty DrawingML bullet characters, and
 three agenda items at the wrong list level and indent. The tracked
@@ -122,7 +122,7 @@ into the full WIP after native readback.
 
 ## Verified page 3 graph and agenda repair
 
-Input Space source slide 3 is candidate output 44 and exact Fall PDF page 3.
+Input Space source slide 3 is candidate output 43 and exact Fall PDF page 3.
 Its imported custom arrow objects were malformed: all 23 paths became long
 straight connectors that left the graph. The tracked
 [`repair_batch02_inputspace_page3_graph.py`](../repair_batch02_inputspace_page3_graph.py)
@@ -162,7 +162,7 @@ overwrite the chained page 2/page 8 repairs.
 | Area | Current evidence | Required next work |
 | --- | --- | --- |
 | Input Space slide 3 | Curves and arrowheads now match the exact Fall PDF through the arrow-only transparent overlay; labels fit and the two agenda headings are bold in the Google pilot. | Carry native geometry and bold repairs into the full WIP, then confirm its PDF at output 44. |
-| Input Space tables | Graphic-frame tables on source slides 11, 13, 17, and 34 import blank while individual text shapes remain; candidate outputs are 52, 54, 58, and 75. | Build or repair editable native tables and verify row/column order and text against the exact PDF pages. |
+| Input Space tables | Graphic-frame tables on source slides 11, 13, 17, and 34 import blank while individual text shapes remain; candidate outputs are 51, 53, 57, and 74. | Build or repair editable native tables and verify row/column order and text against the exact PDF pages. |
 | Build states | 9 Input Space object targets remain unmatched; build-bearing slides are not yet classified as static or expanded. | Resolve targets, classify meaningful reveals, expand cumulative states in chunk playback order, and map every output state. |
 | Full batch structure | The rebuilt 92-slide static candidate is not the finished output map and contains no expanded builds. | Classify all meaningful builds, add generated-state rows and divider rows, preserve whole decks/topics, and validate local slide order, map coverage, notes, and package relationships. |
 | Google acceptance | No full Batch 2 deck exists in the project root. | After the complete local candidate passes checks, upload one `WIP - needs fixes` deck directly to the project root. Read back native objects/order, export one fresh PDF, inspect every page, repair the same deck in place, and accept only after all gates pass. |

@@ -4162,7 +4162,7 @@ scope, as specified in the
 
 **Recorded:** 2026-11-29. Batch 2 remains active and not accepted. The source
 is `04-408st-input-space-partitioning.key`, page 8 of its exact Fall PDF, at
-candidate output 49. The first PPTX conversion retained a large rectangular
+candidate output 48. The first PPTX conversion retained a large rectangular
 poster image where the PDF uses a clipped portrait, and split the sentence
 across two left-aligned text boxes so “on Monday” overlapped the following
 phrase.
@@ -4218,7 +4218,7 @@ batch passes acceptance.
 
 **Recorded:** 2026-11-29 16:07 Indianapolis time. Batch 2 remains active and
 not accepted. The source is `04-408st-input-space-partitioning.key`, source
-slide 2, exact Fall PDF page 2, candidate output 43. Its imported PPTX had two
+slide 2, exact Fall PDF page 2, candidate output 42. Its imported PPTX had two
 whitespace-only bullet paragraphs, empty DrawingML bullet-character values,
 and agenda text placed at an unnecessarily deep list level. The source wording
 and mixed bold/regular text runs were present and remained editable.
@@ -4259,14 +4259,16 @@ project root.
 
 STATUS `Updated:` timestamps must use the current local time in
 `America/Indiana/Indianapolis` and explicitly label `EST` or `EDT` as
-applicable. The root README, PLAN, and Google Drive guide carry this rule; the
+applicable. Every character in STATUS must be Arial 8 pt; bold or italic is
+allowed without changing that font size. Include the final paragraph mark in
+this formatting. The root README, PLAN, and Google Drive guide carry this rule; the
 live Google Doc was last refreshed at `2026-11-29 16:07 EST` and follows it.
 
 ## Round 61 — Batch 2 Input Space page 3 graph repair and static candidate rebuild
 
 **Recorded:** 2026-11-29 17:09 Indianapolis time. Batch 2 remains active and
 not accepted. The source is `04-408st-input-space-partitioning.key`, source
-slide 3, exact Fall PDF page 3, candidate output 44. The initial Google import
+slide 3, exact Fall PDF page 3, candidate output 43. The initial Google import
 rendered its 23 curved transitions as malformed straight connectors that ran
 off-slide. Its state nodes, labels, and text were still present as separate
 editable objects.
@@ -4316,7 +4318,7 @@ from the original source would overwrite the prior two repairs. The full Batch
 
 Next, classify builds, resolve nine unmatched Input Space object targets,
 repair the table frames on source slides 11, 13, 17, and 34 (candidate outputs
-52, 54, 58, and 75), build the complete output map, and expand all meaningful
+51, 53, 57, and 74), build the complete output map, and expand all meaningful
 states. Then upload the full Batch 2 WIP, read back native order and objects,
 export a fresh Google PDF, inspect every page against the exact Fall sources,
 repair that same deck in place, and record the gate. No Batch 2 acceptance or

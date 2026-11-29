@@ -66,8 +66,8 @@ advancing independent work and resume delayed operations.
 Batch 2 is active and not accepted. Its rebuilt 92-slide static candidate has
 two dividers, 38 unskipped Fall Test Anatomy slides, and 52 unskipped Fall
 Input Space slides. The page 2 agenda, page 3 graph, and page 8 portrait/text
-source repairs are integrated locally; the candidate outputs are 43, 44, and
-49. The 92-row candidate map is provisional because meaningful builds still
+source repairs are integrated locally; the candidate outputs are 42, 43, and
+48. The 92-row candidate map is provisional because meaningful builds still
 need classification, expansion, and generated-state rows. The older Test
 Anatomy PDF has no exact page for one newer Keynote slide. Object crosswalks
 resolve 84/85 Test Anatomy chunks and 229/238 Input Space chunks; nine Input
@@ -95,7 +95,7 @@ region.
 
 The tracked candidate builder reports 92 ordered static slides and 9 pt
 speaker notes on every slide. Blank table frames remain on Input Space source
-slides 11, 13, 17, and 34, corresponding to outputs 52, 54, 58, and 75. Build
+slides 11, 13, 17, and 34, corresponding to outputs 51, 53, 57, and 74. Build
 classification, table repairs, the completed generated-slide map, and all
 full-batch Google acceptance checks remain open. No full Batch 2 WIP is in the
 project root. See the detailed

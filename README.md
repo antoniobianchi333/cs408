@@ -66,7 +66,7 @@ Batch 2 is active and not accepted. The rebuilt 92-slide static candidate
 contains two dividers, all 38 unskipped Test Anatomy slides, and all 52
 unskipped Input Space slides. The page 2 agenda, page 3 graph, and page 8
 portrait/text source repairs are integrated locally. These map to candidate
-outputs 43, 44, and 49. Meaningful build states still need classification and
+outputs 42, 43, and 48. Meaningful build states still need classification and
 expansion, so the final generated-slide map and full native WIP are not ready.
 The older Test Anatomy PDF has no page for one newer Keynote slide. Current
 object crosswalks resolve 84/85 Test Anatomy and 229/238 Input Space build
@@ -105,8 +105,8 @@ fallback on this slide.
 
 The local candidate builder confirms package integrity, 92 ordered slides,
 and 9 pt notes on every slide. Four imported table frames remain blank on
-source slides 11, 13, 17, and 34; these map to candidate outputs 52, 54, 58,
-and 75. Build classification/expansion and the complete output map remain
+source slides 11, 13, 17, and 34; these map to candidate outputs 51, 53, 57,
+and 74. Build classification/expansion and the complete output map remain
 open. There is no full Batch 2 WIP in the Drive root yet. See the
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md) and
 [live plan](out/PLAN.md).
@@ -161,7 +161,8 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Live Google Drive `STATUS` document](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
   — native Google Doc, verified directly in the CS 408 project folder root
   above `Pilots`; refresh it hourly using the ordered fields in
-  [the live plan](out/PLAN.md#required-live-status-document).
+  [the live plan](out/PLAN.md#required-live-status-document). Every character
+  in STATUS must be Arial 8 pt; headings may be bold or italic but stay at 8 pt.
 - [Combined slide collection and source map](out/combined/README.md)
 - [Final 16-batch boundaries and deck/topic sequence](out/combined/BATCH_BOUNDARIES.md)
 - [Final batch workspace and acceptance records](out/combined/final-batches/README.md)

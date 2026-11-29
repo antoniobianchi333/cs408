@@ -611,6 +611,9 @@ Update the same document about hourly during sustained work and after major
 milestones, with approvals needed, usage percentages from `codex_usage.py`,
 current/near-term work, and the full current manual-conversion list and plan
 in the order specified by [`PLAN.md`](../PLAN.md#required-live-status-document).
+Set every character, including section headings and the final paragraph mark,
+to Arial 8 pt. Bold or italic emphasis is allowed as long as it stays Arial
+8 pt.
 Write the STATUS `Updated:` timestamp in current Indianapolis local time
 (`America/Indiana/Indianapolis`) and label the timezone explicitly.
 Before any future permission request, first try to update this Doc with the
@@ -1203,10 +1206,10 @@ first try to update STATUS with the exact blocked operation and scope.
 
 Batch 1 is accepted; Batch 2 is active and not accepted. A rebuilt 92-slide
 static candidate includes the local repairs for Input Space source slides 2,
-3, and 8, at outputs 43, 44, and 49. Its source/build map still needs
+3, and 8, at outputs 42, 43, and 48. Its source/build map still needs
 classification and expansion. No full Batch 2 WIP deck is in the project
 root. Four table frames remain open on source slides 11, 13, 17, and 34
-(outputs 52, 54, 58, and 75).
+(outputs 51, 53, 57, and 74).
 
 Round 61 repaired the page 3 graph in the small native pilot
 [CS408 Batch 2 Input Space slide 3 graph repair v3](https://docs.google.com/presentation/d/14Y-9j4H1kWMH9viZ7MtkX6hjZm0WL-TonhmVLG9ME5Y/edit).
