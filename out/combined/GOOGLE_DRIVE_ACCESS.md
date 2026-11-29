@@ -611,6 +611,8 @@ Update the same document about hourly during sustained work and after major
 milestones, with approvals needed, usage percentages from `codex_usage.py`,
 current/near-term work, and the full current manual-conversion list and plan
 in the order specified by [`PLAN.md`](../PLAN.md#required-live-status-document).
+Write the STATUS `Updated:` timestamp in current Indianapolis local time
+(`America/Indiana/Indianapolis`) and label the timezone explicitly.
 Before any future permission request, first try to update this Doc with the
 exact blocked operation and scope; use the actual platform approval flow only
 if the action remains blocked.
@@ -1120,11 +1122,12 @@ the shared project root under the same ID and has 272 slides at revision
 was not changed during acceptance. Continue the full project through all 16
 batches; no temporary approval, tool failure, or missing reference ends the
 work. Record the dependency in STATUS, continue independent work, and resume
-the dependent operation.
+the dependent operation. No reason is a good reason to stop before all 16
+batches pass acceptance.
 
 Google Drive “Allow all tools” and session-wide project
 `libreoffice --headless` authorization are active. The usage helper succeeded
-through the approved command prefix at 2026-11-29 18:58 UTC with `5h 91% left · weekly
+through the approved command prefix at 2026-11-29 19:14 UTC with `5h 88% left · weekly
 61% left`. The command prefix is approved for this session; no permission is
 currently pending. The earlier sandbox `python3 codex_usage.py read` failure
 was recorded in STATUS before escalation. For a different future command,

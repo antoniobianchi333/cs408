@@ -52,8 +52,14 @@ visually inspected all 272 mapped pages across 34 contact sheets. No new
 visual defect was identified. Intermediate build states were checked in
 decoded Keynote order where the source PDF shows only the completed state.
 
-Page-level outcomes are in the [Round 56b full-page review CSV](batch-01-round56b-full-page-review.csv); the same statuses are linked in the
-`round56b_visual_review` column of the [272-row source/build map](batch-01-round39-expanded-map.csv). The user confirmed the only outstanding page disposition, and the [acceptance record](batch-01-acceptance.md) records the passed gate. Batch 2 is active. Continue through Batch 16 in order; a delayed operation does not end the work.
+Page-level outcomes are in the [Round 56b full-page review
+CSV](batch-01-round56b-full-page-review.csv); the same statuses are linked in
+the `round56b_visual_review` column of the [272-row source/build
+map](batch-01-round39-expanded-map.csv). The user confirmed the only remaining
+page disposition, and the [acceptance record](batch-01-acceptance.md) records
+the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
+reason is a good reason to stop before all 16 batches pass acceptance; keep
+advancing independent work and resume delayed operations.
 
 The notes audit still records 689 native speaker-note runs at 9 pt across 272 slides, including blank-note anchors; notes are confirmed by metadata only, never visually.
 

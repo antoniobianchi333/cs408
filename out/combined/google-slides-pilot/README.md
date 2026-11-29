@@ -16,6 +16,10 @@ The batch manifest is
 [`../editable-parts-manifest.json`](../editable-parts-manifest.json). Do not
 put a full batch deck in this pilot folder.
 
+Pilots are methods work, not project completion. No reason is a good reason to
+stop before all 16 final batches pass acceptance; continue the batch sequence
+while any later batch remains.
+
 ## Round 41 grouped-object and editable-text pilot
 
 The 11-slide [Round 41 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)
@@ -137,12 +141,13 @@ Every full batch deck goes directly to the shared folder root, one level above
 unfinished deck `WIP - needs fixes` in its title, improve that same native
 Google Slides deck in place, and rename it as the accepted batch only after
 full readback and page-by-page PDF review. Keep the local PPTX and maps as the
-reproducible source. Complete Batch 1 before beginning Batch 2; continue in
-order.
-As of November 24, 2026, all 17 presentations previously listed at the shared
-root were pilot/test decks and had been moved into `Pilots`. The current Batch
-1 working deck is an intentional full-batch WIP exception to the old
-final-only wording: it remains at the shared root as it is reviewed and fixed.
+reproducible source. The initial pilot work preceded the final batch sequence.
+Batch 1 was accepted on 2026-11-29 and Batch 2 is active; continue in order
+through all 16 batches. See the [live plan](../../PLAN.md).
+At the November 24, 2026 checkpoint, all 17 presentations previously listed
+at the shared root were pilot/test decks and had been moved into `Pilots`.
+The full Batch 1 WIP was later uploaded to the root and accepted in place; full
+batch WIP and accepted deck placement continues to follow the root-only rule.
 The small Round 18–25 slide subsets remain in `Pilots`, including the Round 24
 divider geometry test and Round 25 two-slide Course Grading font/alignment
 import pilot. Their native links and results are in the
@@ -308,7 +313,8 @@ only pages 33–38 were rendered locally from that saved PDF. A later 72-dpi
 helper run completed all 38 pages; the PDF export was repeated only after the
 deck changed. No `curl` or other shell downloader was used.
 
-After all 38 pages receive close review, move to the 16-batch boundary
-outline, then complete Batch 1 end to end before starting Batch 2. All full
-batch decks, including WIP decks, go directly in the shared folder root above
-`Pilots`; the Drive `Pilots` folder remains limited to small test sets.
+**Historical Round 16 transition:** after all 38 pilot pages received close
+review, the project moved to the fixed 16-batch outline and completed Batch 1.
+Batch 1 is now accepted and Batch 2 is active. All full batch decks, including
+WIP decks, go directly in the shared folder root above `Pilots`; the Drive
+`Pilots` folder remains limited to small test sets.

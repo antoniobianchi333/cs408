@@ -8,6 +8,10 @@ state—have been converted to Google Slides and verified against their
 sources and Google exports. Do not stop after documentation, planning,
 pilots, or partial batches.**
 
+**Never stop before all 16 batches are accepted. No reason is a good reason to
+stop early; record a blocked dependency, continue independent work, and resume
+the dependent step as soon as it is available.**
+
 The final delivery target is **16 conceptual batches**, roughly one lecture
 week each. Keep every original source deck and topic whole; adjust batch slide
 counts to preserve those boundaries.
@@ -249,7 +253,9 @@ it about hourly during sustained work and after major milestones. Keep sections
 in this order: approvals needed; current code-usage percentages from
 [`codex_usage.py`](codex_usage.py); current work and near-term plan; complete
 [manual-conversion list](out/MANUALLYCONVERT.md); complete [PLAN](out/PLAN.md). Use the
-connected Drive tools only within the documented project folder. The existing
+connected Drive tools only within the documented project folder. Write the
+STATUS `Updated:` timestamp in current Indianapolis local time
+(`America/Indiana/Indianapolis`) and label the timezone explicitly. The existing
 [STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
 (ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`) is a native Google Doc in
 the project root. Before requesting any permission, first try to update STATUS
@@ -289,7 +295,7 @@ slide repair. See the [Round 48 comment workflow](out/combined/SLIDE_CONVERSION.
 
 Google Drive “Allow all tools” and the session-wide project `libreoffice
 --headless` authorization are active. The usage helper succeeded through the
-approved command prefix at 2026-11-29 18:58 UTC: `5h 91% left · weekly 61% left`.
+approved command prefix at 2026-11-29 19:14 UTC: `5h 88% left · weekly 61% left`.
 No approval is pending. The earlier sandbox attempt exited while the Codex CLI
 loaded its status screen; STATUS was updated before the successful escalation.
 

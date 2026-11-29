@@ -5,9 +5,11 @@
 build-bearing source slides are classified: 37 expand into 198 cumulative
 states and 15 remain static. The 272-row source/build map matches the 272-slide
 final candidate order in the accepted native Google Slides deck. Batch 2 is
-now active; continue through all 16 batches in order.
+now active; continue through all 16 batches in order. No reason is a good
+reason to stop before all 16 batches pass acceptance; keep advancing
+independent work whenever a dependency is delayed.
 
-## Current native WIP and visual review
+## Accepted native deck and visual review
 
 The accepted deck is in the project Drive root, ID
 `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Fresh metadata confirmed the

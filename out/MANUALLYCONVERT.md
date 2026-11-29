@@ -7,6 +7,11 @@ comparison reference while checking the newer source delta. Do not request a
 manual export unless exact-source rendering or another reliable reference is
 needed after the available local methods are tried.
 
+**Keep-going rule:** a missing manual export is a reference task, not a reason
+to stop the project. No reason is a good reason to stop before all 16 batches
+are accepted; continue independent work and return to the source when it is
+needed.
+
 Use this list only as a last resort, after checking exact-revision PDFs already in the repository and trying documented conversion/rendering methods. If a manual export becomes necessary, export the complete `.key` deck to PDF and preserve original slide order. Never request a partial source deck or split a topic for export.
 
 Batch 1 is accepted. Its 272 source/build output rows are present in the native deck and map. The R56b full-page review compared the fresh Google export with the Fall Introduction and Fault/Error PDFs. Those PDFs also supplied source vector layers for Fault/Error build repairs and the source image for page 36. Intermediate animation states were assessed using decoded Keynote build order where the PDFs show only the final state. No source-page or reference gap required a manual export.

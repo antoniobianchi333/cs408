@@ -462,7 +462,8 @@ and verifying the remaining batches in order through Batch 16. A plan, pilot,
 partial batch, or successful import does not complete the project. The 16 batch
 boundaries are fixed in
 [BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md); maps and acceptance records live in
-`final-batches/`.
+`final-batches/`. No reason is a good reason to stop before all 16 batches are
+accepted; continue independent work when a dependency is delayed.
 
 ## Verification
 

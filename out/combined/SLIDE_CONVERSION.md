@@ -55,6 +55,7 @@ Use this short route for every batch; the dated rounds below hold the detailed
 evidence and exceptions. Keep working through all 16 accepted batches in order.
 A failed command, pending approval, or missing reference does not end the
 project: record the exact dependency in STATUS and continue independent work.
+No reason is a good reason to stop before all 16 batches pass acceptance.
 
 1. **Lock the complete source set and order.** Follow the completed source and
    older-topic audits. Use Fall 2026 wherever it covers a topic; add only the
@@ -4149,8 +4150,8 @@ Batch 2 is now active. Keep progressing through all 16 batches in order; a
 failed command or pending permission is a dependency to document and work
 around while independent tasks continue, not a reason to abandon the project.
 
-The latest successful usage read is `5h 91% left · weekly 61% left` at
-2026-11-29 18:58 UTC, using the session-approved command prefix. Google Drive
+The latest successful usage read is `5h 88% left · weekly 61% left` at
+2026-11-29 19:14 UTC, using the session-approved command prefix. Google Drive
 “Allow all tools” and session-wide project LibreOffice authorization are
 active; no approval is pending. For any different future command that needs
 platform escalation, first update the live STATUS Doc with the exact action and

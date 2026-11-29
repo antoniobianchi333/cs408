@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 18:58 UTC
+**Updated:** 2026-11-29 19:14 UTC
 
 ## Current status
 
@@ -21,6 +21,10 @@ If an approval, source, or external operation is delayed, record the exact
 dependency in STATUS and continue independent batch work. Close the project
 only after all 16 batches have passed their acceptance gates.
 
+**No reason is a good reason to stop before all 16 batches are accepted.**
+Treat every temporary failure as a dependency: continue independent work and
+resume the blocked step when it is available.
+
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
 decks. Both Keynotes have been converted to diagnostic PPTX and audited for
 source order and build markers. The 37-page Test Anatomy PDF predates its latest
@@ -35,7 +39,7 @@ deck and topic complete and ordered.
 
 Google Drive “Allow all tools” and session-wide project `libreoffice
 --headless` authorization are active. The usage helper succeeded through the
-approved command prefix at 2026-11-29 18:58 UTC: `5h 91% left · weekly 61% left`.
+approved command prefix at 2026-11-29 19:14 UTC: `5h 88% left · weekly 61% left`.
 No approval is currently pending. The earlier sandbox failure is documented
 in STATUS and the Drive guide; the command prefix is now approved for the
 session. Before any different future command needs escalation, first update
@@ -335,7 +339,9 @@ update must put these items in order: permission approvals needed (or none
 pending), the current 5-hour and weekly usage percentages from
 `codex_usage.py`, current work and near-term plan, the full contents of
 `MANUALLYCONVERT.md`, and the full contents of this plan. The status Doc
-belongs in the project root and is not a pilot artifact. Before any future
+belongs in the project root and is not a pilot artifact. Write its `Updated:`
+timestamp in current Indianapolis local time (`America/Indiana/Indianapolis`)
+and label that timezone explicitly. Before any future
 permission request, first try to update this Doc with the exact blocked action
 and scope. If that write is itself blocked, use the platform approval flow;
 do not send a substitute chat approval request.
@@ -360,9 +366,10 @@ current STATUS as sources. `GOAL.md` is user-owned and must not be changed
 unless the user explicitly asks.
 
 The main project README was moved from `out/README.md` to the repository-root
-[`README.md`](../README.md) on 2026-11-29. The short `out/README.md` pointer
-exists only to preserve the old link in user-owned `GOAL.md`; keep the root
-README as the maintained navigation hub and leave `GOAL.md` unchanged.
+[`README.md`](../README.md) on 2026-11-29. The user has updated `GOAL.md` and
+removed the old `out/README.md` path; keep the root README as the maintained
+navigation hub. `GOAL.md` remains user-owned and must not be edited unless the
+user explicitly asks.
 
 **Working branch:** `spring+2027+bianchi`, based on the newest available
 course branch, `others/fall+2026` at `900304aa` (2026-11-15). Its selected

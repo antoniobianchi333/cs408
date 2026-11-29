@@ -30,3 +30,7 @@
 ## Acceptance decision
 
 The user confirmed the only remaining page-level disposition: output 29 / `p26` is fine as it stands. No edit or correction was needed. Every acceptance check passes, so Batch 1 is accepted as of 2026-11-29. Batch 2 may now proceed; continue in order through all 16 batches and do not end the project at a plan, pilot, partial batch, or successful import.
+
+No reason is a good reason to stop before all 16 batches pass their acceptance
+gates. Keep progressing after this Batch 1 acceptance and through every later
+batch.

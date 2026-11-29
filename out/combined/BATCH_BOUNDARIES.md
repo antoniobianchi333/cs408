@@ -16,7 +16,9 @@ and [source/build map](final-batches/batch-01-round39-expanded-map.csv) preserve
 page outcomes and provenance. The [Batch 1 acceptance record](final-batches/batch-01-acceptance.md)
 records the passed gate. Batch 2 is active; continue through Batch 16 in order.
 Do not abandon the project because an individual source, approval, or operation
-is delayed. See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
+is delayed. No reason is a good reason to stop before all 16 batches pass
+acceptance; keep advancing independent work and resume the delayed dependency.
+See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
 and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
 ## Fixed rules
