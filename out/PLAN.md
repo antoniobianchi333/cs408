@@ -1,43 +1,62 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 16:40 UTC
+**Updated:** 2026-11-29 18:39 UTC
 
-**Status:** Batch 1 remains active and unaccepted. The verified native Google Slides WIP is in the shared project root with 272 slides in final candidate order at revision `LKa7qE7SnaYQHQ`. Its latest Google PDF is 272 pages, 8,082,562 bytes, SHA256 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
+## Current status
 
-Round 56b completed a visual contact-sheet sweep of all 272 pages (34 sheets), using the exact Fall Introduction and Fault/Error PDFs and decoded Keynote order for cumulative build states. No new visual defect was identified. The updated [272-row review record](combined/final-batches/batch-01-round56b-full-page-review.csv) and the `round56b_visual_review` column in the [source/build map](combined/final-batches/batch-01-round39-expanded-map.csv) preserve page-level outcomes. Output 29, native object `p26`, remains a user-owned schedule exception and was not edited.
+**Batch 1 is accepted; Batch 2 is active.** The existing native Google Slides
+deck remains in the CS 408 Drive project root as [CS408 Batch 1 - accepted -
+272 slides (Round 57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit).
+Its native readback has 272 slides at revision `LKa7qE7SnaYQHQ`, and the same
+Google file ID was renamed in place. The 272-page Google PDF, full-page review,
+native order/readback, note audit, and local package validation pass the
+acceptance gate. The user confirmed output 29 / native object `p26` is fine;
+it remains unchanged and is no longer an exception. See the
+[acceptance record](combined/final-batches/batch-01-acceptance.md).
 
-Round 54 checked body alignment on outputs 224–225 against Fault/Error PDF page 69. Round 55 repaired outputs 240–246 using exact-source PDF page 73 SVG-layer filtering, preserving static overlapping lines; the source-derived diagram region is image-backed and its titles remain editable. Round 56 corrected the image region on output 165 from PDF page 36 and adjusted the Modeling Computations title run on outputs 166–192 to fit one line. Round 56b's final export/readback and full sweep are in the [runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
+**Continuation rule:** keep converting, repairing, uploading, and verifying
+the final course set in conceptual order through Batch 16. Do not end the work
+at planning, documentation, pilots, partial batches, or a successful import.
+If an approval, source, or external operation is delayed, record the exact
+dependency in STATUS and continue independent batch work. Close the project
+only after all 16 batches have passed their acceptance gates.
 
-Round 57 reconciled a fresh 272-slide native readback to the local mapped
-candidate with zero changed mappings and zero gaps. A temporary local PPTX
-copy was repaired with the tracked notes helper because its source package had
-only 155 notes relationships; the checked copy now has 272 linked notes pages,
-and 405 explicitly 9 pt note-body runs (284 nonblank, 121 blank). All 155
-populated note bodies match the Round 40 package; the 117 missing relationships
-had blank bodies. ZIP integrity passes and all internal relationships resolve.
-This generated package and readback remain ignored under
-out/.build/. The Round 56b review records 271 pages with no new defect and one
-user-owned exception; those figures describe review status, not a repair
-percentage.
+Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
+decks. The matching local sources and PDFs are present. Test Anatomy's 37-page
+PDF predates a later update in the Keynote, so map and inspect that delta; the
+complete 52-page Input Space Partitioning PDF is available. The next actions
+are source conversion, build classification, map creation, candidate assembly,
+local validation, upload of one `WIP - needs fixes` deck to the project root,
+native readback, Google PDF review, repairs, and acceptance. Each original deck
+and topic stays complete and ordered.
 
-The full-deck visual sweep and local package/order validation are complete, but
-Batch 1 is not accepted: the user owns output 29 / object p26; preserve it until
-the user makes their correction, then re-read, export, and inspect that page
-before acceptance. Do not start Batch 2 before the gate passes. All 52
-build-bearing slides remain classified (37 expand to 198 cumulative states;
-15 remain static). Round 46's native note audit records 689 runs at 9 pt across
-272 slides, including 411 blank-note anchors. Round 48's visible slide-comment
-procedure is confirmed by the user's “my test comment 3” confirmation. The
-project continues through all 16 batches in order after Batch 1 acceptance.
+Google Drive “Allow all tools” and session-wide project `libreoffice
+--headless` authorization are active. The usage helper succeeded through the
+platform escalation at 2026-11-29 18:39 UTC: `5h 93% left · weekly 62% left`.
+No approval is currently pending. The earlier sandbox failure is documented
+in STATUS and the Drive guide; the command prefix is now approved for the
+session. Before any different future command needs escalation, first update
+STATUS with its exact action and scope.
 
-Google Drive access and session-wide LibreOffice authorization are active.
-The latest usage read succeeded at 2026-11-29 16:32 UTC: `5h 97% left ·
-weekly 62% left`. The sandbox run of `python3 codex_usage.py read` exited
-while the Codex CLI loaded its status screen; the same one-command refresh
-succeeded through the platform's elevated-command flow after STATUS recorded
-the exact command and scope. No approval is pending. For a future failure,
-update STATUS with the exact command and scope before using the platform
-approval flow.
+## Historical Batch 1 work log
+
+Round 56b visually inspected all 272 pages in 34 contact sheets against the
+Fall Introduction and Fault/Error PDFs and decoded Keynote build order. The
+review contains 271 pages with no new defect and one user-confirmed fine
+outcome; these are review dispositions, not a repair percentage. Rounds 54–56
+repaired outputs 224–225, 240–246, and 165, and fit the Modeling Computations
+title on outputs 166–192. Round 57 reconciled the 272-slide native readback to
+the map with zero changed mappings and zero gaps. Its checked local package has
+272 linked notes pages, valid ZIP integrity, complete internal relationships,
+and 405 explicitly 9 pt note-body runs; all 155 populated note bodies match
+the comparison package. The native notes audit records 689 runs at 9 pt,
+including 411 blank-note anchors. See the
+[conversion runbook](combined/SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
+
+All 52 Batch 1 build-bearing slides were classified: 37 expand into 198
+cumulative states and 15 remain static. The verified visible comment workflow
+and the prior repair routes remain in the runbook. Older checkpoints below are
+historical and are superseded by the acceptance record above.
 
 Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
 confirmed 272 unique IDs match the expected candidate set. The tracked
@@ -318,6 +337,25 @@ permission request, first try to update this Doc with the exact blocked action
 and scope. If that write is itself blocked, use the platform approval flow;
 do not send a substitute chat approval request.
 
+## Branch, restart, and publishing rules
+
+The intended working branch is `spring+2027+bianchi`, based on
+`others/fall+2026` at commit `900304aa` (2026-11-15). At the start of each
+session, check the actual branch and worktree; do not change remotes or Git
+config. The user handles staging, commits, and pushes. Never commit or push
+unless explicitly instructed. Keep durable project docs, scripts, maps,
+manifests, and compact evidence in Git; keep rebuildable full-size PPTX/PDF/
+render files under ignored `out/.build/` and full native decks in the shared
+Drive project root.
+
+The root `PROMPT.md` and `out/BRANCH_AND_HANDOFF.md` were temporary machine
+handoff files. Their useful instructions were consolidated into
+[`README.md`](README.md), this plan, the Drive guide, and the conversion
+runbook; both were retired on 2026-11-29. Recreate handoff files only when the
+project is moving to another machine, using these maintained docs and the
+current STATUS as sources. `GOAL.md` is user-owned and must not be changed
+unless the user explicitly asks.
+
 **Working branch:** `spring+2027+bianchi`, based on the newest available
 course branch, `others/fall+2026` at `900304aa` (2026-11-15). Its selected
 documentation, scripts, and compact maps are being added; generated slide
@@ -512,13 +550,13 @@ behavior and for full-deck visual review.
 | 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
 | 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review). |
 | 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
-| 11 | **In progress.** Finish Batch 1 acceptance evidence on the existing native Google WIP. | Remaining estimate: acceptance/exception review, then recalibrate · low | WIP has 272 slides at revision `LKa7qE7SnaYQHQ`; latest Google PDF has 272 pages, 8,082,562 bytes, SHA256 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. Round 56b visually reviewed every page in 34 mapped contact sheets; the updated 272-row visual review record and source/build map are linked above. Rounds 54–56 repaired outputs 224–225, 240–246, and 165; outputs 166–192 now fit the title on one line. No new visual defect was identified in the full sweep. Preserve user-owned schedule object `p26` at output 29. Finish the acceptance/exception record and do not start Batch 2 until the acceptance gate passes. All 52 builds are classified (37 expand into 198 cumulative states; 15 remain static). Round 46 native note metadata remains 9 pt on 689 runs across 272 slides. See the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md), [Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment), and [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow). |
-| 12 | Complete Batches 2–16 in order, repeating the full Batch 1 workflow; start each only after the previous batch is accepted. | Initial estimate 1–3 working days per batch (15–45 days total) · low; recalibrate after Batch 1 | All 16 final decks are directly in the shared Drive root (above `Pilots`), with complete maps, native readbacks, reviewed Google PDFs, and current documentation. |
+| 11 | **Complete 2026-11-29.** Accept Batch 1 and update the in-place native deck title and records. | Complete · 0 min remaining | The 272-slide native deck is accepted in the project root. The user confirmed output 29 / `p26` is fine; no correction was needed. See the [acceptance record](combined/final-batches/batch-01-acceptance.md). |
+| 12 | **In progress.** Convert, repair, upload, and accept Batches 2–16 in order; Batch 2 is active. | Recalibrate after Batch 2; source conversion and mapping first · medium | Every batch must have its complete source/build map, local package checks, one full native deck in the project root, native order/object readback, full Google PDF review, documented repairs/exceptions, and acceptance before the next batch begins. Finish all 16; a plan, pilot, partial batch, or successful import is not completion. |
 | 13 | Use the no-curl large-PDF fallback only if a real batch export exceeds the direct response limit. | Conditional: 30–90 min if needed | Try the documented `files.download` LRO or authenticated browser route for that batch. Do not run a standalone size test and do not split a whole deck/topic just to fit the limit. |
 
 ## Current open issues
 
-Batch 1's 272-page Round 56b post-repair visual sweep is complete. Its current unresolved item is the user-owned schedule on output 29 (`p26`), which remains unchanged. The full-page outcome is recorded in [the Round 56b review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv); do not report a repair percentage from this review. Other bullets below are carried-forward source-coverage or earlier diagnostic notes to revisit only when the related batch/layout is active; they are not new Batch 1 visual findings.
+Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv). Do not infer a repaired-slide percentage from its review count. Batch 2 is active. Its Test Anatomy PDF predates the latest Keynote revision, so document the source delta and use the complete PDF as the best available baseline; the full Input Space Partitioning PDF is available. Other source-reference gaps below are deferred until their batches become active, not global blockers.
 
 - Round 16 is accepted as a diagnostic pilot: all 38 pages have close review,
   and the final 5,101,352-byte Google PDF, page map, contact sheets, and
@@ -774,10 +812,10 @@ Batch 1's 272-page Round 56b post-repair visual sweep is complete. Its current u
 
 ## Next action
 
-1. Keep the existing editable `STATUS` Google Doc in the project root current, including the required section order, current usage figures, complete manual-conversion list, and complete plan. Before any future permission request, first try updating STATUS with the exact blocked action and scope.
-2. Keep Batch 1 as the only active batch. Its latest verified native readback is revision `LKa7qE7SnaYQHQ` with 272 ordered slides. The latest Google PDF is `out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf` (272 pages, 8,082,562 bytes, SHA256 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`). Before every native write, re-read Drive metadata, revision, order, and target object IDs and use a fresh revision guard.
-3. Rounds 54–56 closed the remaining focused alignment/build/title review. Round 56b inspected all 272 pages. Maintain the new map column and full-page review record. The [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md) documents all gates and the user-owned output 29 / `p26` exception. Do not edit `p26` or start Batch 2 before Batch 1 passes acceptance.
-4. Keep speaker notes at 9 pt on every slide, including slides without authored notes; verify note font by native text metadata only. Drive calls remain serial and at least 5.5 seconds apart. Use connected export tooling only; never use `curl` or another shell/network downloader for Drive files.
+1. Refresh the existing `STATUS` Doc with the acceptance, current Batch 2 work, latest available usage (16:32 UTC until the helper refresh is approved), complete `MANUALLYCONVERT.md`, and this complete plan. Preserve the required section order. Before requesting platform escalation for `python3 codex_usage.py read`, ensure STATUS records the exact operation, scope, and last successful usage figure.
+2. Convert the complete Fall `slides/03-408st-Test-Anatomy.key` and `slides/04-408st-input-space-partitioning.key` sources. Use `slides/f26-pdfs/03-408st-Test-Anatomy.pdf` and `slides/f26-pdfs/04-408st-input-space-partitioning.pdf` as the available full-deck references; document Test Anatomy's newer Keynote delta. Inspect source objects and builds, repair concrete conversion defects, create complete source/build maps and a two-divider manifest, then assemble the editable candidate.
+3. Run the existing package/order validation scripts, render and inspect the local candidate, then import one full Batch 2 deck to the project Drive root as `WIP - needs fixes`. Keep Drive calls at least 5.5 seconds apart. Read back native slide order and objects, export one fresh Google PDF, inspect every page against the best available exact-revision reference, repair in place, and record the acceptance evidence.
+4. Accept Batch 2 only after every gate passes; then start Batch 3. Continue this sequence through Batch 16. Keep speaker notes at 9 pt on every slide, including slides without authored notes; verify note font by native text metadata only. Never use a shell/network downloader for Drive files.
 
 When a batch needs a visual reference, first use a matching existing PDF or
 inspect the Keynote/source package and its builds. The PDF coverage audit
@@ -817,7 +855,8 @@ has a complete map, native readback, and page-by-page visual review. A pilot,
 partial upload, or documentation update is not completion.
 ```
 
-Goals can continue across turns while active and within budget, but may stop
-for user input, interruption, or a budget limit. None of those conditions
-means the project is complete. Resume the same goal after required input or
-when the thread is available again.
+Keep the goal active until the acceptance records for all 16 batches pass. A
+temporary approval, source, tool, or session delay is not a reason to mark the
+project stalled or abandon it: record the specific dependency in STATUS, keep
+working on independent tasks, and resume the dependent step when available. The
+goal is complete only after all 16 full batches are uploaded and verified.

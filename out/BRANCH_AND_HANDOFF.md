@@ -118,33 +118,21 @@ be able to:
    complete; do not repeat content selection or rebalance whole topics.
    Prefer Fall sources wherever Fall covers a topic and include the six
    complete older-only units recorded in the older-topic audit.
-6. Batch 1 is active and not accepted. Keep the same native WIP in the shared
-   Drive root. Its latest native readback has 272 slides at revision
-   `LKa7qE7SnaYQHQ`; schedule object `p26` is output 29 and remains unchanged.
-   The latest Google PDF has 272 pages, is 8,082,562 bytes, and SHA256
+6. Batch 1 was accepted on 2026-11-29; the same native deck ID remains in the
+   shared Drive root under the title `CS408 Batch 1 - accepted - 272 slides
+   (Round 57)`. Its readback has 272 slides at revision `LKa7qE7SnaYQHQ`.
+   The user confirmed output 29 / schedule object `p26` is fine; it remains
+   unchanged and is not an open exception. The latest Google PDF has 272 pages,
+   is 8,082,562 bytes, and SHA256
    `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
-   Round 56b inspected every mapped page in 34 contact sheets; the full-page
-   review record is
-   [`batch-01-round56b-full-page-review.csv`](combined/final-batches/batch-01-round56b-full-page-review.csv),
-   and the 272-row map has a `round56b_visual_review` column. Rounds 54–56
-   repaired outputs 224–225, 240–246, and 165, and adjusted title fit across
-   outputs 166–192. No new visual defect was identified in the sweep. See the
-   tracked [page-73 vector repair](combined/repair_batch01_fault_error_page73_states.py),
-   [Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
+   Round 56b reviewed every mapped page; Round 57 reconciled all 272 map rows
+   and validated package/notes structure. See the [acceptance
+   record](combined/final-batches/batch-01-acceptance.md), [reusable
+   conversion method](combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
    and [updated map](combined/final-batches/batch-01-round39-expanded-map.csv).
-   Finish the exception and acceptance records; do not begin Batch 2 before
-   every gate passes. All 52 build dispositions are classified (37 expand into
-   198 cumulative states; 15 remain static). Round 46 verified 689 speaker-note
-   runs at 9 pt. Preserve `p26`, never inspect notes visually, and do not report
-   a fixed-slide repair percentage. The user confirmed native Slides
-   `insertComment` created visible “my test comment 3” on slide 1; see Round 48.
-   Round 57 reran the local package check and reconciled a fresh full native
-   readback to all 272 map rows with no changed mappings or gaps. The temporary
-   validation PPTX has linked 9 pt notes on every slide, resolves all internal
-   relationships, and passes ZIP integrity. Its reproducible evidence is in
-   ignored out/.build and is not a durable artifact. The full-page review has
-   271 pages with no new defect and one user-owned exception; keep Batch 1 WIP
-   until the user resolves that exception. Continue all 16 batches in order.
+   Batch 2 is active. Keep uploading, repairing, and verifying every complete
+   batch through Batch 16; a temporary delay or failed command does not end the
+   work. Continue independent tasks and resume the dependent operation.
 7. Resolve missing source references as they affect the active batch; manual
    PDF exports are a last resort, and [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md)
    currently has no requests.

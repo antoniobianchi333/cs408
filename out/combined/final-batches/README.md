@@ -29,14 +29,15 @@ retains them. The divider gets its own generated row in the map.
 Do not split source decks, topics, or meaningful build sequences at batch
 boundaries.
 
-## Batch 1 current state
+## Batch 1 accepted; Batch 2 active
 
-**Current checkpoint — 2026-11-29, after Round 57 validation:** the same native
-WIP remains in the project root at 272 slides and revision
-`LKa7qE7SnaYQHQ`. Its latest Google PDF has 272 pages, is 8,082,562 bytes,
-and has SHA256
+**Current checkpoint — 2026-11-29, Round 58:** Batch 1 is accepted. The same
+native deck remains in the project root at 272 slides and revision
+`LKa7qE7SnaYQHQ`, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`.
+Its latest Google PDF has 272 pages, is 8,082,562 bytes, and has SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. The
-user-owned schedule object `p26` remains at output 29 and unchanged.
+user confirmed that schedule object `p26` at output 29 is fine; it remains
+unchanged and no exception is open.
 The current divider map rows are outputs 1 and 85. Output 63 is an
 Introduction build state; page 63 was the divider position only in the
 pre-expansion WIP.
@@ -52,7 +53,7 @@ visual defect was identified. Intermediate build states were checked in
 decoded Keynote order where the source PDF shows only the completed state.
 
 Page-level outcomes are in the [Round 56b full-page review CSV](batch-01-round56b-full-page-review.csv); the same statuses are linked in the
-`round56b_visual_review` column of the [272-row source/build map](batch-01-round39-expanded-map.csv). The latest focused repairs and the full sweep are recorded in the [Round 54–56 runbook](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment). Batch 1 remains unaccepted until its exception and acceptance record are completed. Preserve the user-owned schedule and do not start Batch 2.
+`round56b_visual_review` column of the [272-row source/build map](batch-01-round39-expanded-map.csv). The user confirmed the only outstanding page disposition, and the [acceptance record](batch-01-acceptance.md) records the passed gate. Batch 2 is active. Continue through Batch 16 in order; a delayed operation does not end the work.
 
 The notes audit still records 689 native speaker-note runs at 9 pt across 272 slides, including blank-note anchors; notes are confirmed by metadata only, never visually.
 
@@ -67,7 +68,7 @@ entry](../SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-recon
 and [Batch 1 acceptance record](batch-01-acceptance.md). The local check does
 not alter the Drive WIP or its visual repairs.
 
-The chronological Round 48–53 records below retain their then-current findings; their open queues are historical and are superseded by the Round 56b checkpoint above.
+The chronological Round 48–57 records below retain their then-current findings. Their open queues and pending statuses are historical and are superseded by Round 58 above.
 
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.
@@ -298,7 +299,7 @@ There is no accepted final batch yet; Batch 1's full-size WIP is in Drive.
 
 ## Acceptance tracking
 
-The current [Batch 1 acceptance record](batch-01-acceptance.md) documents each gate and the remaining user-owned schedule exception.
+The [Batch 1 acceptance record](batch-01-acceptance.md) documents every passed gate and the user's disposition of output 29. Batch 2 is active; add a record for it after its acceptance gate passes.
 
 Add one record per batch here as it is completed. Do not label a batch
 complete based only on a successful import, matching page count, or a text

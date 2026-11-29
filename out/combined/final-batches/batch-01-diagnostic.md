@@ -1,19 +1,21 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-11-29 after Round 57
-**Status:** The source/build order is decoded and all 52 build-bearing source
-slides are classified: 37 expand into 198 cumulative states and 15 remain
-static. The 272-row source/build map matches the 272-slide final candidate
-order in the existing native Google WIP. Batch 1 remains active and
-unaccepted.
+**Updated:** 2026-11-29 after Round 58
+**Status:** Batch 1 is accepted. The source/build order is decoded and all 52
+build-bearing source slides are classified: 37 expand into 198 cumulative
+states and 15 remain static. The 272-row source/build map matches the 272-slide
+final candidate order in the accepted native Google Slides deck. Batch 2 is
+now active; continue through all 16 batches in order.
 
 ## Current native WIP and visual review
 
-The WIP is in the project Drive root, ID
+The accepted deck is in the project Drive root, ID
 `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Fresh metadata confirmed the
 project-root parent and native Slides file type; the latest native readback
-confirmed 272 ordered slides at revision `LKa7qE7SnaYQHQ`. Output 29 is the
-user-owned course schedule, native object `p26`; leave it unchanged.
+confirmed 272 ordered slides at revision `LKa7qE7SnaYQHQ`. Drive now names it
+`CS408 Batch 1 - accepted - 272 slides (Round 57)`. Output 29 is the
+user-owned course schedule, native object `p26`; the user confirmed it is fine
+and it remains unchanged.
 The current map places the editable source-deck dividers at outputs 1 and 85;
 native readback confirms their exact filename/topic text. Output 63 is an
 Introduction build state, not the second divider; page 63 was the position in
@@ -73,15 +75,34 @@ temporary package validates local structure, order, notes, and text/object
 correspondence and must not replace or be uploaded over the live deck.
 
 The Round 56b page-review CSV has 271 rows marked “Reviewed; no new defect
-identified” and one known exception at output 29. This distinguishes pages
-reviewed from slides repaired; no fixed-slide repair percentage is inferred.
+identified” and one user-confirmed fine outcome at output 29. This distinguishes
+review dispositions from slides repaired; no fixed-slide repair percentage is
+inferred.
 
-## Remaining acceptance work
+## Acceptance and transition
 
-Resolve the user-owned exception and finish the acceptance record. Keep output
-29 / `p26` unchanged. Do not start Batch 2 until Batch 1 passes its full
-acceptance gate. Continue the ordered project through all 16 batches; the
-schedule exception is currently the only visual-review exception.
+The user confirmed on 2026-11-29 that output 29 / `p26` is fine as it stands;
+no correction was required. All Batch 1 gates pass, and the full evidence is in
+the [acceptance record](batch-01-acceptance.md). Batch 2 may proceed. Older
+open-work statements below belong to their dated checkpoints and are
+superseded by Round 58. Continue the ordered project through Batch 16 and
+accept each complete batch before starting the next.
+
+## Round 58 — Batch 1 acceptance
+
+**Recorded:** 2026-11-29. Before acceptance, Drive metadata confirmed the same
+native deck ID in the project root and the live presentation readback
+confirmed revision `LKa7qE7SnaYQHQ`, 272 slides, and the established candidate
+order. The user explicitly confirmed the unchanged schedule slide at output 29
+(`p26`) is fine. The deck was renamed in place to `CS408 Batch 1 - accepted -
+272 slides (Round 57)`; a fresh metadata readback confirmed the accepted title
+and original project-root parent. No slide content or order changed during
+acceptance. The prior complete Google PDF, page-by-page review, native readback,
+notes audit, and Round 57 local package/map reconciliation satisfy the
+acceptance gate. See the [acceptance record](batch-01-acceptance.md).
+
+All older open queues and pending acceptance statements in this diagnostic
+are historical checkpoints. Round 58 supersedes them.
 
 ## Round 54–56b repair and full-page review
 

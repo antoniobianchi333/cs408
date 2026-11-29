@@ -32,7 +32,8 @@ records the nine-state Introduction page 26 repair and fresh Google PDF;
 [Round 52](#round-52--fault-error-page-65-build-mask-review) records the
 original page 65 mask defects; [Round 53](#round-53--fault-error-page-65-vector-layer-repair)
 records their vector-layer repair, live WIP readback, fresh Google PDF, and
-focused review. Batch 1 remains unaccepted.
+focused review. Round 58 records Batch 1 acceptance; Batch 2 is active. The
+rounds below are evidence and historical checkpoints, not current blockers.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -47,6 +48,84 @@ style update was rejected for its imported arrow. See the
 Use the [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md) for current
 source/build, repair, and acceptance work. The archived
 [post-Round-16 snapshot](#open-work-after-round-16) is superseded by Round 17.
+
+## Batch 1 reusable conversion and repair method
+
+Use this short route for every batch; the dated rounds below hold the detailed
+evidence and exceptions. Keep working through all 16 accepted batches in order.
+A failed command, pending approval, or missing reference does not end the
+project: record the exact dependency in STATUS and continue independent work.
+
+1. **Lock the complete source set and order.** Follow the completed source and
+   older-topic audits. Use Fall 2026 wherever it covers a topic; add only the
+   six selected complete older-only units. Keep each source deck, topic, and
+   meaningful build sequence whole and ordered. Read available PDFs and verify
+   revision differences before treating an older PDF as exact. Keep
+   source-selection decisions out of batch conversion.
+2. **Inventory source slides and builds before assembly.** Use the decoded
+   Keynote show tree to distinguish skipped slides from active slides; map each
+   active slide to its PDF page/candidate and inspect effect/build markers.
+   Expand only content-bearing cumulative states. Keep static/All-at-Once
+   slides as one output. Map every output to filename, source slide/page, and
+   build state; add a generated divider row per deck. When a source PDF shows
+   only the final animation state, verify intermediate states against decoded
+   Keynote event order and visible cumulative progression.
+3. **Convert to editable PPTX, then assemble and validate locally.** On Linux,
+   the successful `.key` path used LibreOffice with an explicit PPTX filter and
+   isolated profile; default conversion and direct `.key`-to-PDF attempts
+   failed. Treat that route as diagnostic until each source is repaired and
+   checked against its best PDF. Use the tracked source maps, batch builder,
+   build expander, and speaker-notes helper. Run package ZIP/relationship,
+   slide count/order, map coverage, notes, and PDF-page checks before import.
+   Local LibreOffice PDFs can mislead when fonts are absent; for Source Sans
+   Pro and Bebas Neue, Google output is the authoritative visual check.
+4. **Choose the least disruptive repair surface.** Repair the source PPTX and
+   rebuild when source content, media, build states, slide order, or structure
+   must change or survive reimport. Use native edits on the existing Google
+   WIP for import-specific typography, object styling, or visual differences.
+   After upload, do not reimport the full deck for each visual correction;
+   keep one WIP in the project root and repair it in place. Rebuild only when
+   source structure/order/content requires it. Use a revision-guarded Slides
+   write based on fresh native metadata and object readback.
+5. **Repair for editability before using images.** First correct font, text-box
+   geometry, size, alignment, order, and object transforms. Keep titles, labels,
+   code, ordinary shapes, and diagrams editable. If needed, replace only the
+   individual broken object or diagram region with a source-derived image;
+   preserve editable surrounding text and lines. Do not flatten a whole slide
+   when a local region repair works. After `replaceImage`, read the new native
+   intrinsic dimensions before calculating transforms. For transparency masks,
+   use RGBA before writing alpha; an RGB output can turn the patch black.
+6. **Apply the import lessons.** Generated divider labels need explicit
+   DrawingML `a:prstGeom prst="rect"`; without it Google may import text boxes
+   blank even when Arial exists. Style dividers with solid `#FFF2CC`, exact
+   filename at centered 24 pt bold Arial, and centered following topic at
+   28 pt regular Arial. PPTX table import may lose cell font size or vertical
+   anchoring; set `a:tcPr anchor="ctr"`, verify native cell metadata, and use
+   a native Google style repair when import maps Source Sans Pro to Arial. For
+   SVG/page-derived build repairs, remove only later build layers; preserve
+   overlapping static vectors. Restore the page 18 image asset before replacing
+   a clean candidate if assembly omits it.
+7. **Set notes and finish the batch gate.** Every slide, even one with no
+   authored notes, gets a 9 pt speaker-note run. Preserve authored note text;
+   verify note font through native metadata only and never inspect notes
+   visually. Upload one full `WIP - needs fixes` deck directly to the project
+   root. Keep Google calls serial with at least 5.5 seconds between calls.
+   Read back native slide order and relevant objects, export one fresh Google
+   PDF after a repair set, and inspect every page against the best source
+   reference. Record maps, repairs, limits, links, PDF evidence, and acceptance
+   date. Rename only after every gate passes, then begin the next batch.
+
+**Small isolated API tests only:** use `Pilots` for uncertain operations such
+as grouped child mapping, `deleteText`, table-row deletion, `replaceImage`, and
+image creation. Never put a full batch there. For visible comments, the tested
+method is native Slides `insertComment` using the slide page object ID; a Drive
+file-level comment may not appear as a slide-anchored comment.
+
+**Batch 1 accepted:** Round 58 accepted the 272-slide native deck on
+2026-11-29 after the user confirmed output 29 / `p26` was fine. The same deck
+was renamed in place to `CS408 Batch 1 - accepted - 272 slides (Round 57)`;
+see the [acceptance record](final-batches/batch-01-acceptance.md). Batch 2 is
+active. Do not stop at the completed Batch 1 milestone; finish all 16 batches.
 
 ## File-transfer invariant (current)
 
@@ -4039,8 +4118,41 @@ The temporary inputs/results remain under ignored
 out/.build/batch-01/current-package-validation/; they are regenerable and not
 Git handoff files.
 
-The Round 56b review remains 271 pages with no new defect identified and one
-known user-owned exception at output 29. Review count does not mean repair
-count. Batch 1 remains unaccepted until the user resolves that exception and
-the final acceptance record is complete. The overall project still requires
-all 16 batches in order.
+At this Round 57 checkpoint, the Round 56b review had 271 no-new-defect
+outcomes and one pending user-owned disposition at output 29; this is a review
+count, not a repair count. Round 58 below records the user's confirmation and
+the accepted result. The overall project continues through all 16 batches.
+
+## Round 58 — Batch 1 accepted; Batch 2 active
+
+**Recorded:** 2026-11-29. Before acceptance, the same native presentation was
+read at revision `LKa7qE7SnaYQHQ`; it has 272 slides in the mapped candidate
+order. The user confirmed output 29 / native object `p26` is fine as it stands.
+It was not edited. This resolved the only remaining review disposition.
+
+Drive metadata confirmed that the deck ID
+`1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME` is a native Google Slides file
+in the designated project root. The same file was renamed in place to
+`CS408 Batch 1 - accepted - 272 slides (Round 57)`. Post-rename metadata and
+presentation readback confirmed the title, project-root parent, slide count,
+order, and unchanged revision. Since no slide content changed, the already
+reviewed 272-page Google PDF remains current visual evidence.
+
+The Batch 1 acceptance gate passes: all source/build/divider rows are mapped;
+meaningful builds were expanded; the local package and notes checks pass; the
+full native order reconciles; every Google PDF page was reviewed against the
+best source reference; every flagged page is repaired or explicitly
+dispositioned; and the notes remain 9 pt by native metadata. The complete
+[acceptance record](final-batches/batch-01-acceptance.md) and current
+[diagnostic](final-batches/batch-01-diagnostic.md) contain the evidence.
+Batch 2 is now active. Keep progressing through all 16 batches in order; a
+failed command or pending permission is a dependency to document and work
+around while independent tasks continue, not a reason to abandon the project.
+
+The latest successful usage read is `5h 97% left · weekly 62% left` at
+2026-11-29 16:32 UTC. A later sandbox read of `python3 codex_usage.py read`
+exited while the Codex CLI loaded its status screen. The current Google Drive
+and LibreOffice permissions are already active. Before any platform escalation
+for this usage command, update the live STATUS Doc with the exact command,
+scope, and last successful reading, as specified in the
+[status-document procedure](../PLAN.md#required-live-status-document).

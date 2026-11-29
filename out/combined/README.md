@@ -422,11 +422,13 @@ The PDF retains its original page dimensions and vector text where available.
 
 ## Current status and batch order
 
-The source-selection gate and all 16 conceptual boundaries are complete. Batch 1
-is active and not accepted. Its same native WIP remains in the shared Drive
-root with 272 slides in candidate order at revision `LKa7qE7SnaYQHQ`; the
-user-owned schedule `p26` remains output 29 and unchanged. The latest Google
-PDF is 272 pages, 8,082,562 bytes, SHA256
+The source-selection gate and all 16 conceptual boundaries are complete. Batch
+1 is accepted. Its same native Google Slides deck remains in the shared Drive
+root as [CS408 Batch 1 - accepted - 272 slides (Round
+57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit),
+with 272 slides in candidate order at revision `LKa7qE7SnaYQHQ`. The user
+confirmed schedule object `p26` at output 29 is fine; it remains unchanged.
+The latest Google PDF is 272 pages, 8,082,562 bytes, SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
 
 Round 56b visually inspected all 272 mapped output pages across 34 contact
@@ -437,17 +439,17 @@ defect was found. Rounds 54–56 closed the focused output 224–225, 240–246,
 and the current-review column of the
 [272-row source/build map](final-batches/batch-01-round39-expanded-map.csv).
 Intermediate animation states are checked against decoded Keynote order when
-the exact Fall PDF shows only the final state. Complete the exception and
-acceptance record before Batch 2.
+the exact Fall PDF shows only the final state. The user confirmed the schedule
+slide is fine, so no exception remains; see the [Batch 1 acceptance
+record](final-batches/batch-01-acceptance.md).
 
 Round 57 passed local package and source/order reconciliation against a fresh
 full native readback. Its temporary validation copy has 272 linked 9 pt notes
 pages, valid ZIP integrity, and no unresolved internal relationships. All 272
 slides reconcile to the candidate map with zero changed mappings and zero
-gaps. The Round 56b visual review records 271 pages with no new defect and one
-user-owned schedule exception; this is a review count, not a repaired-slide
-count. See the [Round 57 runbook entry](SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation)
-and [Batch 1 acceptance record](final-batches/batch-01-acceptance.md).
+gaps. The Round 56b visual review records 271 no-new-defect outcomes and one
+user-confirmed fine outcome; this is a review count, not a repaired-slide
+count. See the [Round 57 runbook entry](SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
 
 All 52 build dispositions are complete: 37 source slides expand into 198
 cumulative states and 15 remain static. Round 46 verified 689 speaker-note
@@ -455,7 +457,10 @@ runs across 272 slides at 9 pt, including 411 blank-note anchors; see the
 [per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
 The user confirmed native Slides `insertComment` produced visible “my test
 comment 3” on slide 1; see the Round 48 workflow. Keep the schedule object
-`p26` at output 29 unchanged. The 16 batch boundaries are fixed in
+`p26` at output 29 unchanged. Batch 2 is active. Continue uploading, fixing,
+and verifying the remaining batches in order through Batch 16. A plan, pilot,
+partial batch, or successful import does not complete the project. The 16 batch
+boundaries are fixed in
 [BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md); maps and acceptance records live in
 `final-batches/`.
 

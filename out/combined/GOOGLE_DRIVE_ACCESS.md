@@ -13,7 +13,9 @@ Google-import evidence documented here includes Rounds 5–25 and Round 28,
 plus full-batch repair/export work in Rounds 29–35. Rounds 37–39 refreshed the
 local Batch 1 build map and source repairs; they made no full-batch Slides
 write. Round 43 later integrated the mapped build states; Rounds 45–46 record
-the final native order and notes verification in the same WIP. Round 47
+the final native order and notes verification in the same WIP. Round 58
+accepted Batch 1 and started Batch 2; this current state supersedes the older
+pending-status snapshots later in the guide. Round 47
 completed the first full-deck visual scan; Round 49 recorded the pre-repair
 272-page comparison. Round 50 records the previous native fixes; Round 51
 records the Introduction build repair, and Rounds 53–56b record the latest native
@@ -1106,6 +1108,30 @@ Drive WIP and Round 56b Google PDF are unchanged; output 29 / p26 remains the
 user-owned exception.
 
 The live native Google Doc `STATUS` is in the project root; refresh it about
-hourly, read its metadata before editing, and try updating it with the exact
-blocked action/scope before any permission request. Keep the order and full
-content requirements in [`PLAN.md`](../PLAN.md#required-live-status-document).
+hourly and after milestones, read its metadata before editing, and update it
+with the exact blocked action/scope before any permission request. Keep the
+order and full content requirements in [`PLAN.md`](../PLAN.md#required-live-status-document).
+
+## Current project state — 2026-11-29, Round 58
+
+Batch 1 is accepted; Batch 2 is active. The accepted Batch 1 deck remains in
+the shared project root under the same ID and has 272 slides at revision
+`LKa7qE7SnaYQHQ`. The user confirmed output 29 / `p26` is fine and the slide
+was not changed during acceptance. Continue the full project through all 16
+batches; no temporary approval, tool failure, or missing reference ends the
+work. Record the dependency in STATUS, continue independent work, and resume
+the dependent operation.
+
+Google Drive “Allow all tools” and session-wide project
+`libreoffice --headless` authorization are active. The usage helper succeeded
+through platform escalation at 2026-11-29 18:39 UTC with `5h 93% left · weekly
+62% left`. The command prefix is approved for this session; no permission is
+currently pending. The earlier sandbox `python3 codex_usage.py read` failure
+was recorded in STATUS before escalation. For a different future command,
+first update STATUS with the exact action and scope before requesting approval.
+
+Round 58 acceptance is metadata-only: the same presentation ID and project
+parent were verified after renaming it in place. No slide content changed, so
+the already checked 272-page Google PDF remains the visual evidence. See the
+[acceptance record](final-batches/batch-01-acceptance.md) and the
+[reusable conversion and repair method](SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method).

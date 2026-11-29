@@ -37,17 +37,24 @@ The [batch boundary rules](combined/BATCH_BOUNDARIES.md) and
 [conversion runbook](combined/SLIDE_CONVERSION.md#round-24--batch-1-divider-import-and-visual-standard)
 record the implementation and import check.
 
-## Current progress — 2026-11-29, Round 57
+## Current progress — 2026-11-29, Round 58
 
-Batch 1 remains active and unaccepted. Its existing native Google Slides WIP
-has 272 slides at revision LKa7qE7SnaYQHQ; the Round 56b Google PDF and
-full-page review cover all 272 pages. The review records 271 pages with no new
-defect and one user-owned schedule exception at output 29 / object p26.
-Round 57 also passed local package and map-order reconciliation, including a
-272-slide local package with linked 9 pt notes on every slide. Continue the
-project through all 16 batches in order; do not start Batch 2 until Batch 1 is
-accepted. See the [current plan](PLAN.md), [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md),
-and [Round 57 runbook entry](combined/SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
+Batch 1 is accepted; Batch 2 is active. The same native Google Slides deck was
+renamed in the shared project root to [CS408 Batch 1 - accepted - 272 slides
+(Round 57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit).
+Its readback has 272 slides at revision `LKa7qE7SnaYQHQ`. The 272-page
+Round 56b Google PDF, full-page review, Round 57 local package/order
+validation, and native notes audit pass. The user confirmed output 29 / object
+`p26` is fine; it remains unchanged and is no longer an exception. See the
+[Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md).
+
+**Keep working through all 16 batches in order.** Do not end at planning,
+documentation, a pilot, a partial batch, or a successful import. When an
+approval or source is delayed, record the exact dependency in STATUS and keep
+advancing independent work. Close the project only after every batch passes
+the full acceptance gate. See the [current plan](PLAN.md), [conversion
+runbook](combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
+and [final-batch workspace](combined/final-batches/README.md).
 
 # CS 408 Software Testing materials
 
@@ -93,7 +100,6 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 
 - [Overall completion goal and project rules](../GOAL.md) — read this file, but
   do not edit it unless the user explicitly asks.
-- [Copy-ready prompt for a fresh session](../PROMPT.md)
 - [Live plan and time estimates](PLAN.md)
 - [Last-resort manual Keynote-to-PDF request list](MANUALLYCONVERT.md)
 - [Codex usage reader for the live status report](../codex_usage.py)
@@ -101,7 +107,6 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
   — native Google Doc, verified directly in the CS 408 project folder root
   above `Pilots`; refresh it hourly using the ordered fields in
   [the live plan](PLAN.md#required-live-status-document).
-- [Branch, restart-kit, and artifact-tracking policy](BRANCH_AND_HANDOFF.md)
 - [Combined slide collection and source map](combined/README.md)
 - [Final 16-batch boundaries and deck/topic sequence](combined/BATCH_BOUNDARIES.md)
 - [Final batch workspace and acceptance records](combined/final-batches/README.md)
@@ -119,36 +124,28 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Conversion runbook, pilot logs, and reusable repair rules](combined/SLIDE_CONVERSION.md)
 - [Google Drive access, paced upload/export workflow, and visible Slides comment method](combined/GOOGLE_DRIVE_ACCESS.md)
 
-## Branch and restart policy
+## Branch, restart, and publishing policy
 
-The active working branch is `spring+2027+bianchi`. It starts at
-`others/fall+2026` commit `900304aa` (November 15, 2026), the newest of the
-four pre-existing course branches. `spring+2026`, `new-lab2-dev`, and
-`project1-ai-policy` are ancestors of Fall 2026; the latter two changes are
-already merged into Fall. Local tracking branches now exist for all four
-source branches, so plain `git branch` lists them together with the new
-working branch.
+The intended working branch is `spring+2027+bianchi`, based on the Fall 2026
+source branch at commit `900304aa`. Check the actual branch and worktree at the
+start of a new session. Do not change Git remotes or config. **The user handles
+staging, commits, and pushes; never commit or push unless explicitly told.**
 
-The Git config identifies `others` (`git@github.com:bendy/cs408.git`) as the
-source remote and `bianchi` (`git@github.com:antoniobianchi333/cs408.git`) as
-the Bianchi remote. **The user handles commits and pushes. Never commit or
-push unless the user explicitly instructs it.** Do not push to either remote
-without that explicit instruction; when a push is requested, use the Bianchi
-remote if that is still what the Git config specifies.
+Keep this branch as a reproducible project record, not an archive of large
+rendered slide files. Track Markdown, scripts, maps, manifests, compact
+reports, and small evidence. Keep rebuildable full-size PPTX/PDF/render files
+in ignored `out/.build/`; keep full native batch decks in the shared Drive
+project root and only small test decks in `Pilots`. Verify file ID, type,
+parent, and size before relying on a Drive artifact; never assume an untracked
+local file has been uploaded.
 
-Keep the new branch as a **restart kit**, not a second archive of every large
-processed slide file. A future agent with this repository and access to the
-documented Google Drive folder should be able to understand the goal, find the
-authoritative sources, reproduce repairs, inspect maps and QA evidence, and
-continue uploads. Add all current project Markdown, conversion/audit scripts,
-source maps, manifests, compact comparison reports, and small evidence needed
-to resume the work. Keep generated full-size PDFs, PPTX decks, page renders,
-and extracted temporary source copies out of Git when they are large; store
-durable processed/pilot decks and review PDFs in the documented Drive
-`Pilots` folder, and final batch decks in the Drive root. Do not assume a local
-untracked file is already on Drive: verify the Drive file by name, ID, and
-metadata before relying on it. The precise inclusion rules and current branch
-inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
+The temporary root `PROMPT.md` and `out/BRANCH_AND_HANDOFF.md` machine-handoff
+files were consolidated into this README, the live [plan](PLAN.md), the
+[Drive guide](combined/GOOGLE_DRIVE_ACCESS.md), and the
+[conversion runbook](combined/SLIDE_CONVERSION.md), then retired on
+2026-11-29. Recreate a concise machine handoff only when the project actually
+moves to another machine; use these maintained docs as its source. `GOAL.md`
+remains user-owned and must not be edited unless the user says to do so.
 
 ## Working artifacts, scripts, and folders
 
@@ -259,12 +256,10 @@ the project root. Before requesting any permission, first try to update STATUS
 with the exact blocked action and scope; if the write is itself blocked, use
 the platform approval flow.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 57 validation:** the same native
-WIP remains in the project root with 272 slides at revision
-`LKa7qE7SnaYQHQ`. Drive metadata confirmed its native Slides type and project
-root parent. Its display title still says “142 slides (Round 23)”; it is the
-same deck, not a duplicate. The latest Google PDF is 272 pages, 8,082,562
-bytes, SHA256
+**Batch 1 acceptance — 2026-11-29, Round 58:** the same native deck remains in
+the project root with 272 slides at revision `LKa7qE7SnaYQHQ`. Drive metadata
+verified its accepted title and project-root parent. The latest Google PDF is
+272 pages, 8,082,562 bytes, SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
 
 Rounds 54–56 repaired the final focused follow-up: outputs 224–225 body
@@ -280,11 +275,10 @@ record](combined/final-batches/batch-01-round56b-full-page-review.csv) and the
 Intermediate builds are compared in cumulative decoded order when the source
 PDF contains only the final state.
 
-Output 29, native slide object `p26`, is the user-owned course schedule. It
-remains unchanged and is recorded as an exception. Batch 1 is still
-unaccepted; complete its exception and acceptance record before starting Batch
-2. Do not edit `p26`. All 52 build-bearing slides are classified: 37 expand
-into 198 cumulative states and 15 remain static. Round 46's native metadata
+Output 29, native slide object `p26`, is the user-owned course schedule. The
+user confirmed it is fine; it remains unchanged and no exception is open. All
+52 build-bearing slides are classified: 37 expand into 198 cumulative states
+and 15 remain static. Round 46's native metadata
 audit records 689 speaker-note runs at 9 pt across all 272 slides, including
 411 blank-note anchors; do not inspect notes visually.
 
@@ -293,14 +287,17 @@ object ID created visible “my test comment 3” on slide 1. Drive file-level
 comments did not appear as slide comments; this annotation method is not a
 slide repair. See the [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
 
-No permission approval is pending. Google Drive “Allow all tools” and the
-session-wide project `libreoffice --headless` authorization are active. The
-latest successful usage-script reading this session was `5h 97% left · weekly 62% left` at 2026-11-29 16:32 UTC. The sandbox attempt exited while loading the Codex CLI status screen; the usage read succeeded through the platform's elevated-command flow after STATUS recorded the exact command and scope.
+Google Drive “Allow all tools” and the session-wide project `libreoffice
+--headless` authorization are active. The usage helper succeeded through the
+platform escalation at 2026-11-29 18:39 UTC: `5h 93% left · weekly 62% left`.
+No approval is pending. The earlier sandbox attempt exited while the Codex CLI
+loaded its status screen; STATUS was updated before the successful escalation.
 
 For details, see the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
 [Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
 [current plan](PLAN.md), and [Drive access guide](combined/GOOGLE_DRIVE_ACCESS.md).
-All 16 batches remain the required course sequence.
+All 16 batches remain the required course sequence. Keep working through all
+16; no approval delay or failed intermediate operation ends the project.
 
 ## Fall 2026 study guide
 

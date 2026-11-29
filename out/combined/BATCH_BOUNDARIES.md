@@ -1,20 +1,22 @@
 # Final 16-batch boundaries
 
 **Updated:** 2026-11-29
-**Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
-unaccepted. Its same native WIP remains in the shared Drive root with 272
-slides at revision `LKa7qE7SnaYQHQ`; output 29 / schedule object `p26` is
-user-owned and unchanged. The latest Google PDF has 272 pages, is 8,082,562
-bytes, and has SHA256
+**Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
+2026-11-29. Its same native Google Slides deck remains in the shared Drive
+root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
+slides at revision `LKa7qE7SnaYQHQ`. Output 29 / schedule object `p26` is
+unchanged after the user confirmed it is fine. The latest Google PDF has 272
+pages, is 8,082,562 bytes, and has SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. Round
 56b inspected every mapped page in 34 contact sheets. Rounds 54–56 repaired
 outputs 224–225, 240–246, and 165 and adjusted title fit across outputs
 166–192. No new visual defect was identified in the full sweep. The updated
 [272-row review record](final-batches/batch-01-round56b-full-page-review.csv)
 and [source/build map](final-batches/batch-01-round39-expanded-map.csv) preserve
-page outcomes and provenance. Batch 1 remains unaccepted pending its exception
-and acceptance record; keep `p26` unchanged and do not start Batch 2. See the
-[Round 54–56 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
+page outcomes and provenance. The [Batch 1 acceptance record](final-batches/batch-01-acceptance.md)
+records the passed gate. Batch 2 is active; continue through Batch 16 in order.
+Do not abandon the project because an individual source, approval, or operation
+is delayed. See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
 and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
 ## Fixed rules
@@ -59,6 +61,9 @@ and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 - These are 16 contiguous conceptual upload groups, not equal slide-count
   partitions. Batches 13 and 14 keep the Fall concurrency lectures and
   complete older supplemental topics adjacent without splitting a topic.
+- Continue through all 16 batches in order until every batch passes its full
+  acceptance gate. A delayed source, approval, or operation is a follow-up
+  task; keep advancing independent work and resume that dependency when ready.
 
 ## Ordered outline
 
