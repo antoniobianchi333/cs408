@@ -429,6 +429,10 @@ with 272 slides at revision `YbHUrFZtRmlgDw`; the latest readback confirmed
 (272 pages, 7,960,165 bytes, SHA256
 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`) and
 verified outputs 64–72 with the mapped exact Fall Introduction PDF page 26.
+Round 52 reviewed outputs 210–216 against exact Fall Fault/Error PDF page 65:
+outputs 210–211 contain mask-generated gaps and clipped label fragments,
+while output 216 matches the final source diagram. This sequence is still
+open, and the Round 51 PDF remains the latest full Google export.
 Round 45 established final
 order, and Round 46 verified 689 speaker-note runs across 272 slides at 9 pt,
 including 411 blank-note anchors; see the
@@ -498,9 +502,10 @@ and build state; it corrects provenance, not appearance, and does not count as
 a visual repair. Round 49 confirmed the prior fixes on outputs 2, 30, 58, and
 59 and removed 276 blank bullets across 132 slides. Round 50 confirmed the
 repairs on output 35's arrows, output 97's figures, and output 130's image;
-output 131 matches its source. Round 51 closed output 64–72 review. Continue
-following up the build sequences at outputs 210–216 and 240–246 and title fit
-across 166–192. The user-owned schedule at output 29 remains
+output 131 matches its source. Round 51 closed output 64–72 review. Round 52
+identified crop-mask defects on outputs 210–211; repair and re-review all
+states 210–216. Then follow up outputs 240–246 and title fit across 166–192.
+The user-owned schedule at output 29 remains
 untouched. Continue in the same WIP, export a fresh Google PDF after each
 consolidated repair set, and inspect changed pages and neighboring build states
 against the exact-revision sources. See the Round 43 and

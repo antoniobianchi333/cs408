@@ -107,23 +107,24 @@ time and keep the same pacing before larger imports, exports, or readbacks.
 
 ## Verified for this project
 
-**Current-session authorization check (November 28, 2026):** listing the exact
+**Current-session authorization check (November 29, 2026):** listing the exact
 project folder works, and the native Google Doc `STATUS` has been read and
 edited there. The user changed the Google Drive plugin setting to “Allow all
 tools”. This setting does not change the working scope: use Drive for this
 project only within the documented CS 408 folder. The separate session-wide
 authorization for project `libreoffice --headless` commands is active. The
-last sandbox success for the usage helper was at 22:46 UTC (`5h 66% left · weekly
-70% left`); sandboxed attempts around 22:53 and 23:13 UTC failed while the
-Codex CLI loaded its status screen. The 23:13 failure was inadvertently
-triggered by shell backtick expansion in a search string; avoid
-shell-interpreted backticks when searching for the helper. After STATUS
-recorded the failure, the platform-escalated `python3 codex_usage.py read`
-succeeded at 2026-11-28 23:19 UTC (`5h 96% left · weekly 69% left`). No
-permission is currently pending. The code-usage command escalation is distinct
-from Drive and LibreOffice authorization. If the helper fails in a future
-sandbox run, update STATUS with the exact blocked action, scope, and last
-successful reading before using the platform flow.
+latest sandbox attempt at 02:02 UTC failed while the Codex CLI loaded its
+status screen. After STATUS recorded the failure and last successful reading,
+the actual platform-escalated `python3 codex_usage.py read` succeeded at
+02:13 UTC (`5h 78% left · weekly 66% left`). No permission is currently
+pending. The code-usage command escalation is distinct from Drive and
+LibreOffice authorization. If the helper fails in a future sandbox run,
+update STATUS with the exact blocked action, scope, and last successful
+reading before using the platform flow. The helper can succeed through the
+platform escalation path even when its sandbox run exits during CLI startup.
+Round 52 then ran `python3 codex_usage.py read` successfully at 02:44 UTC in
+the sandbox with the approved command prefix (`5h 73% left · weekly 66% left`);
+no new permission was requested.
 
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
@@ -1037,7 +1038,7 @@ explains that comments on Workspace editor files are unanchored. The native
 comment changes the presentation revision but does not alter slide content;
 do not count comment tests as slide repairs or acceptance evidence.
 
-## Batch 1 Drive state after Round 51
+## Batch 1 Drive state after Round 52 review
 
 The same 272-slide native WIP remains in the project root, directly above
 `Pilots`, with ID
@@ -1061,3 +1062,15 @@ Outputs 64–72 were rendered at 120 dpi for review. Further build review
 remains open for outputs 210–216 and 240–246, and title fit across 166–192.
 Batch 1 remains unaccepted. See the
 [Round 51 runbook](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
+
+Round 52 re-read the same WIP metadata and native slides before any repair.
+The file remains directly in the project root, its title still includes
+“142 slides (Round 23),” and its native revision is still
+`YbHUrFZtRmlgDw` with 272 ordered slides. Outputs 210 and 211 each contain an
+editable title and one image crop; their crop masks visibly leave clipped
+label fragments and erase overlapping diagram strokes. No native write or new
+Google PDF export was made in Round 52. The latest full PDF remains the Round
+51 export. Keep all seven outputs 210–216 pending until a crop repair is
+read back and reviewed in a fresh full PDF. Continue in the same WIP; do not
+duplicate or move it to `Pilots`. See the
+[Round 52 runbook](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).

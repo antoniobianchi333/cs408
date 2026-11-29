@@ -132,8 +132,17 @@ be able to:
    16 stray paths removed, and the malformed arrow on outputs 64–71 replaced
    by a source-derived RGBA crop. The final output 72 state matches the source;
    intermediate states were checked for event order and cumulative progression.
-   Further build review remains open for outputs 210–216 and 240–246, and
-   title fit across 166–192. All 52 build dispositions are classified; 37
+   Round 52 reviewed outputs 210–216 against exact Fall Fault/Error PDF page
+   65. Outputs 210–211 have crop-mask gaps through diagram outlines and
+   clipped “Infects”/“Propagates” fragments; each retains an editable title
+   and a single image crop. Local LibreOffice rendering of unrepaired source
+   slide 90 also has severe object overlaps, so keep the exact-source crop and
+   repair its masks from rendered object footprints. The first local
+   shape-aware preview still had gaps and was not uploaded. No live repair or
+   new export was made. Outputs 212–216
+   progress toward the final source-matching output 216. Keep the full family
+   open. Next review remains outputs 240–246 and title fit across 166–192. All
+   52 build dispositions are classified; 37
    source slides expand into 198 cumulative states and 15 stay static. Round
    46 verified all 689 native speaker-note runs across 272 slides at 9 pt.
    Never inspect notes visually, never change schedule object `p26`, and do

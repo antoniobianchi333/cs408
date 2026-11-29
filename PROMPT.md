@@ -42,8 +42,8 @@ Read these files before making changes:
 5. [`out/combined/BATCH_BOUNDARIES.md`](out/combined/BATCH_BOUNDARIES.md) — the
    completed 16-batch outline and whole-topic rules.
 6. [`out/combined/SLIDE_CONVERSION.md`](out/combined/SLIDE_CONVERSION.md) — conversion
-   and repair evidence, especially Rounds 24–48, including the visible
-   native Slides comment method.
+   and repair evidence, especially Rounds 24–52, including the visible native
+   Slides comment method and the Round 51/52 image-mask lessons.
 7. [`out/combined/GOOGLE_DRIVE_ACCESS.md`](out/combined/GOOGLE_DRIVE_ACCESS.md) — Drive
    access, file organization, pacing, export, and no-curl rules.
 8. [`out/combined/final-batches/README.md`](out/combined/final-batches/README.md) and
@@ -121,7 +121,7 @@ Drive ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`, parent folder
   run on an empty body and explicitly styles every run to 9 pt. Confirm by
   native note-text readback only; do not inspect notes visually.
 
-## Current Batch 1 state (handoff snapshot: 2026-11-29, Round 50)
+## Current Batch 1 state (handoff snapshot: 2026-11-29, Round 52 review)
 
 The source-selection audit and 16 conceptual boundaries are complete. Use
 Fall 2026 sources wherever they cover a topic; include only the six complete
@@ -133,18 +133,24 @@ Google Slides WIP remains in the project Drive root:
 
 - Deck ID: 1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME
 - URL: https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit
-- Last confirmed native state: 272 slides at revision `HN0_zciX8nlxsw`, in the
+- Last confirmed native state: 272 slides at revision `YbHUrFZtRmlgDw`, in the
   exact candidate order. A fresh readback on 2026-11-29 confirmed 272 slides;
   object `p26` is output 29, `p32` is output 35, `p67` is output 97, and `p87`
   is output 130. Re-read metadata and revision before every further write.
 - Its title still says 142 slides (Round 23); it is the same WIP, not a
   duplicate. Keep it in place and do not rename before acceptance.
-- Round 50 exported the repaired WIP to
-  `out/.build/batch-01/round50-google-export/presentation.pdf`: 272 pages,
-  7,896,566 bytes, SHA256
-  `c1bc2219ade2e5503921308ccd168f17f3c7a2a4702baa703aa525b16207357f`.
-  Round 49 compared every page against mapped Fall PDFs. Round 50 confirmed
-  repairs on outputs 35, 97, and 130 and confirmed output 131 remains correct.
+- Round 51 exported the repaired WIP to
+  `out/.build/batch-01/round51d-google-export/presentation.pdf`: 272 pages,
+  7,960,165 bytes, SHA256
+  `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
+  Round 49 compared every page against mapped Fall PDFs. Round 50 repaired
+  outputs 35, 97, and 130; Round 51 repaired and reviewed outputs 64–72 against
+  exact Fall Introduction PDF page 26. Twelve editable test-oracle labels were
+  fixed, 16 off-slide paths removed on outputs 64–71, and the malformed
+  feedback-loop arrow on those states was replaced by a source-derived RGBA
+  crop. Output 72's final diagram matches the PDF. The reference PDF contains
+  no intermediate states; these were checked for event order and cumulative
+  progression. Output 131 remains correct.
   Outputs 34–36, 96–98, and 129–132 were checked for continuity. The 142-page
   Round 34 PDF is historical. Earlier repairs on outputs 2, 30, 58, and 59
   and 276 blank-bullet removals across 132 slides remain confirmed.
@@ -154,6 +160,18 @@ Google Slides WIP remains in the project Drive root:
   [comment workflow](out/combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
   The user reconfirmed on 2026-11-29 that “my test comment 3” is visible in
   the Slides UI; this confirmation required no further Drive write.
+
+Round 52 re-read metadata and native slides: the same 272-slide WIP remains in
+the project root at revision `YbHUrFZtRmlgDw`, with the same order and no write
+in this round. The Round 51 Google PDF was rendered at 120 dpi for outputs
+210–216 against exact Fall Fault/Error PDF page 65. Outputs 210–211 have
+mask-generated gaps through diagram outlines and clipped “Infects” and
+“Propagates” fragments. Native readback shows an editable title plus one
+full-width diagram crop, so the defect is inside the crop/mask. Outputs
+212–216 progress toward output 216, which matches the final PDF; the source
+PDF does not contain the intermediate states. No repair or new full export
+occurred, so all seven map review rows remain open. See the Round 52 runbook
+entry and diagnostic before continuing.
 
 Round 43 applied 130 duplicates and 617 phase-one edits in place. Native
 readback found all 272 planned slide IDs exactly once, including the repaired
@@ -174,14 +192,18 @@ order. The user-owned schedule object `p26` is at output 29 and its content
 was not changed. Round 49 confirmed the earlier repairs on outputs 2, 30, 58,
 and 59 and the 276 blank-bullet removals. Round 50 repairs on outputs 35, 97,
 and 130 were verified against exact Fall sources; output 131 matches its
-source. Continue follow-up on build sequences at outputs 64–72, 210–216, and
-240–246 and title fit across 166–192. Batch 1
+source. Round 51 repaired and reviewed outputs 64–72 against Fall Introduction
+PDF page 26; follow-up remains open for outputs 210–216, 240–246, and title
+fit across 166–192. Batch 1
 remains unaccepted; do not report a fixed-slide repair percentage yet.
 
-For STATUS, `python3 codex_usage.py read` succeeded at 2026-11-29 01:01 UTC:
-`5h 84% left · weekly 67% left`. Its approved command prefix is active. No
-permission is currently pending. Before any future permission request, first
-try to update STATUS with the exact blocked action and scope.
+For STATUS, the latest usage read in Round 52 was `5h 73% left · weekly 66%
+left` at 2026-11-29 02:44 UTC, successfully using the approved command prefix
+without escalation. The earlier 02:13 reading (`5h 78% left · weekly 66% left`)
+followed a 02:02 sandbox failure and successful platform approval. The command
+prefix is active; no Drive or LibreOffice approval is pending.
+Before any future permission request, first try to update STATUS with the
+exact blocked action and scope.
 
 For conversion and repair rules, follow the consolidated
 [conversion runbook](out/combined/SLIDE_CONVERSION.md), the
@@ -191,11 +213,12 @@ the current [plan](out/PLAN.md). The live STATUS Doc is linked from
 
 ## Immediate work — finish Batch 1
 
-1. Read the Round 50 diagnostic and repair record. Refresh Drive metadata and
+1. Read the Round 52 diagnostic and repair record. Refresh Drive metadata and
    revision before any write; continue in the same root WIP.
-2. Repairs on outputs 35, 97, and 130 are complete and verified. Continue the
-   build/title follow-up in the diagnostic, and never edit schedule object
-   `p26` (currently output 29).
+2. Repairs on outputs 35, 64–72, 97, and 130 are complete and reviewed.
+   Repair the masks on outputs 210–211, review all states 210–216, then
+   continue the remaining build/title follow-up in the diagnostic; never
+   edit schedule object `p26` (currently output 29).
 3. After each consolidated repair set, read back changed objects, export one
    fresh Google PDF, and inspect repaired pages and neighboring build states
    against the mapped exact Fall sources. Verify all 272 slides and 9 pt note

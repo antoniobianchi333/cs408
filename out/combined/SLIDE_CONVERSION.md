@@ -28,8 +28,9 @@ records the historical first-pass scan; [Round 48](#round-48--visible-native-sli
 records the verified method for visible slide-anchored comments; [Round 49](#round-49--full-wip-google-export-and-visual-scan)
 records the pre-repair full-deck comparison; [Round 50](#round-50--native-wip-repairs-and-post-repair-google-export)
 records the prior native repairs; [Round 51](#round-51--introduction-page-26-build-sequence-and-arrow-repair)
-records the nine-state Introduction page 26 repair and fresh Google PDF.
-Batch 1 remains unaccepted.
+records the nine-state Introduction page 26 repair and fresh Google PDF;
+[Round 52](#round-52--fault-error-page-65-build-mask-review) records the open
+page 65 build-mask defects. Batch 1 remains unaccepted.
 [Round 14](#round-14--older-concurrency-testing-lab-introduction) is the
 latest older-topic import pilot; [Round 13](#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
 is the latest accepted Fall source-selection pilot.
@@ -3701,14 +3702,16 @@ confirmed:
   title `p87_i393` editable.
 - Output 131, Fault/Error PDF page 25, matches its source at high resolution.
 
-Continue detailed review of build-state sequences at outputs 64–72, 210–216,
-and 240–246, and title fit across outputs 166–192. Output 29 remains the
-user-owned schedule and must not be changed. Keep the same full WIP in the
-project root. After the next consolidated repair set, read back affected
-native objects, export one new Google PDF, inspect repaired pages and adjacent
-states against their exact sources, and record any remaining exceptions.
-Batch 1 remains unaccepted; no fixed-slide repair percentage has been
-reported.
+At the Round 49 checkpoint, continue detailed review of build-state sequences
+at outputs 64–72, 210–216, and 240–246, and title fit across outputs 166–192.
+Round 51 later closed the outputs 64–72 sequence. The current open visual
+queue is outputs 210–216, 240–246, and title fit across outputs 166–192.
+Output 29 remains the user-owned schedule and must not be changed. Keep the
+same full WIP in the project root. After the next consolidated repair set,
+read back affected native objects, export one new Google PDF, inspect repaired
+pages and adjacent states against their exact sources, and record any
+remaining exceptions. Batch 1 remains unaccepted; no fixed-slide repair
+percentage has been reported.
 
 ## Round 50 — native WIP repairs and post-repair Google export
 
@@ -3799,3 +3802,47 @@ follow-up is outputs 210–216, 240–246, and title fit across 166–192, follo
 by the full post-repair page sweep, exception log, and acceptance checks. The
 defect count and repaired-slide percentage remain unknown. Batch 1 is
 unaccepted; do not start Batch 2.
+
+## Round 52 — Fault/Error page 65 build-mask review
+
+**Recorded:** 2026-11-29. Fresh Drive metadata confirmed that the existing
+unaccepted WIP is still directly in the project root (ID
+`1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`). Native readback confirmed
+272 slides at revision `YbHUrFZtRmlgDw`, with outputs 210 and 211 still in
+candidate order. No Slides write or new export was made during this review.
+
+Outputs 210–216 are the seven decoded cumulative states for Fault/Error
+source slide 90, exact Fall PDF page 65, “RIPR model.” The fresh Round 51
+Google PDF was rendered at 120 dpi. Outputs 210 and 211 visibly contain
+mask-generated gaps through diagram outlines and clipped fragments of the
+“Infects” and “Propagates” labels. The native readback shows that each slide
+has an editable title and one full-width diagram crop; the defects are inside
+that source-PDF crop, not caused by Google text import. The current mask builder
+uses rectangular Keynote bounds with padding, which can erase overlapping
+static strokes and can leave parts of a text object visible when its decoded
+bounds do not enclose the rendered text. Zero-size and rotated objects need a
+mask derived from their rendered footprint; their stored rectangles can be
+misleading. A fresh local LibreOffice render of the unrepaired source PPTX
+slide 90 also showed severe connector and text overlaps, so the raw imported
+shape stack is not a reliable replacement for the current diagram crop. Keep
+the title editable and repair the crop masks. A local shape-aware preview still
+showed gaps and was not uploaded; it is diagnostic only. Do not close or
+accept these states until repaired and re-exported.
+
+Outputs 212–216 look progressively more complete in the decoded seven-state
+order; output 216 matches the exact Fall page 65 final diagram. The Fall PDF
+contains only that final diagram, not the intermediate builds, so those states
+must be checked against Keynote event order and cumulative progression. Keep
+all seven map reviews pending until the repair set and fresh Google export are
+visually checked. Use a targeted source/crop repair and retain the editable
+native title. Do not mask an entire object bounding rectangle where it crosses
+an already visible outline; inspect the crop at full size and preserve every
+visible underlying stroke. The review images are temporary under ignored
+`out/.build/batch-01/round52-review/`.
+
+The remaining Batch 1 queue is now: repair and re-review outputs 210–216,
+review outputs 240–246, then title fit across outputs 166–192, followed by the
+full-deck post-repair sweep and acceptance record. The existing Round 51 PDF
+remains the last full Google export. No repair percentage or final defect
+count is established. Keep the same root WIP, re-read metadata/revision before
+the next write, and do not begin Batch 2.

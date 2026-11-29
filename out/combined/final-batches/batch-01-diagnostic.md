@@ -38,6 +38,10 @@ verified the repairs on outputs 35, 97, and 130 in the same native WIP; output
 131 remains correct. Round 51 repaired and reviewed outputs 64–72 in that
 same WIP. The latest export and native readback are recorded in
 [Round 51](#round-51-introduction-page-26-build-sequence-and-arrow-repair).
+Round 52 then reviewed outputs 210–216 against exact Fall Fault/Error PDF page
+65. It confirmed crop-mask gaps and clipped label fragments on outputs 210–211;
+the same native WIP remained at revision `YbHUrFZtRmlgDw`, and no write or fresh
+export occurred. These seven map reviews remain open pending repair.
 Earlier fixes on outputs 2, 30, 58, and 59 and 276 blank-bullet removals
 across 132 slides remain confirmed.
 Round 40's native notes readback confirmed 339 runs at 9 pt on
@@ -88,6 +92,42 @@ Finish those checks, then perform the final full-deck review, exception log,
 native readback, and acceptance record. The complete defect count and fixed
 slide percentage remain unknown; Batch 1 is not accepted. Preserve schedule
 object `p26` at output 29 and do not start Batch 2 yet.
+
+## Round 52 Fault/Error page 65 mask defects — open
+
+Fresh Drive metadata/readback on 2026-11-29 confirmed the same project-root
+WIP at revision `YbHUrFZtRmlgDw`, still 272 slides in candidate order. The
+Round 51 PDF was rendered at 120 dpi for outputs 210–216 and compared with
+the exact Fall Fault/Error PDF page 65. No native write or new full export was
+made in Round 52.
+
+Outputs 210 and 211 have visible white gaps through overlapping diagram
+outlines and clipped “Infects”/“Propagates” label fragments. Native readback
+shows an editable title plus one full-width diagram image on each slide, so
+the defect is localized to the source-PDF crop and its rectangular build-state
+masks. The current mask method can remove underlying strokes when future
+object bounds overlap earlier visible diagram objects, and decoded bounds may
+not cover all rendered text. Outputs 212–216 look progressively more complete;
+output 216 matches the final source diagram. The exact PDF contains no
+intermediate states, so their content is assessed against the decoded Keynote
+event order and cumulative progression.
+
+Additional local diagnosis: rendering the unrepaired source PPTX slide 90 with
+LibreOffice also produces severe connector/text overlap, so reusing that
+imported shape stack is not a reliable visual repair route. Keep the repaired
+source-PDF diagram crop and editable title. A local shape-aware mask preview
+still had gaps and was not uploaded or treated as a repair. The mask bounds
+include zero-size and rotated objects whose stored rectangles do not cover
+their rendered extents; derive masks from the visible footprint and preserve
+intersecting static strokes before replacing the two live images.
+
+**Open:** repair the crop/masking for outputs 210–211, then recheck all seven
+states 210–216 and update their map reviews only after a fresh Google export.
+Retain each editable title. Review outputs 240–246 next, then title fit across
+166–192. The Round 51 Google PDF remains the latest full export. Batch 1 is
+unaccepted, and the full defect count/fixed-slide percentage remain unknown.
+Temporary review images are under ignored
+`out/.build/batch-01/round52-review/`.
 
 ## Round 50 native WIP repairs and post-repair Google export (historical)
 

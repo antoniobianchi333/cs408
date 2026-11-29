@@ -31,7 +31,7 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-29, after Round 51:** the same native
+**Current checkpoint — 2026-11-29, after Round 52 review:** the same native
 WIP is in the project root with 272 slides at revision `YbHUrFZtRmlgDw`. A
 fresh readback confirms 272 slides in candidate order. The user-owned schedule
 object `p26` remains at output 29, with content unchanged. Round 51 exported
@@ -48,10 +48,17 @@ the feedback-loop arrow on those states is a source-derived RGBA crop; the
 surrounding diagram objects remain editable. Output 72's final diagram
 matches the source. The source PDF contains only the final state, so
 intermediate builds were assessed in decoded event order and cumulative
-progression. Follow-up on outputs 210–216, 240–246, and 166–192 remains open.
+progression. Round 52 reviewed outputs 210–216 against exact Fall Fault/Error
+PDF page 65 and found crop-mask gaps and clipped label fragments on outputs
+210–211. Those slides have an editable title and one diagram crop; the repair
+is localized to the crop/mask. Outputs 212–216 progress toward output 216,
+which matches the final PDF. No repair or new export occurred, so the
+seven-state sequence remains open. Follow-up on outputs 240–246 and 166–192
+remains open.
 Batch 1 is unaccepted. Round 43 integrated 130 duplicates and 617 phase-one
 edits into the same WIP; the Round 34 PDF is historical. See the
-[Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
+[Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
+and [Round 52 review](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
 
 Round 48 verified the visible comment workflow on slide 1: use native Slides
 `insertComment` with the page object ID, then read the comment thread back.

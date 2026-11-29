@@ -27,6 +27,14 @@ so intermediate build states were evaluated in decoded Keynote event order
 and cumulative sequence. No missing source reference or manual export is
 needed.
 
+Round 52 reviewed Fault/Error source slide 90 against exact Fall PDF page 65.
+The final diagram is present; its seven intermediate states are already mapped
+to decoded Keynote event order. Outputs 210–211 have crop-mask defects, not a
+missing source page. No manual Keynote export is needed for this repair. A
+local LibreOffice render of the unrepaired PPTX slide also has severe object
+overlaps; keep the source-PDF crop and correct its build masks rather than
+reusing that imported shape stack.
+
 ## Keynote files to export
 
 No manual PDF exports are requested at this time.

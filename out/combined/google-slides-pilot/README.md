@@ -90,6 +90,13 @@ results. Keep the same native WIP for repairs, keep test-only requests in
 [Round 51 runbook entry](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
 and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair).
 
+Round 52 reviewed the existing full WIP, not a pilot. Exact Fall Fault/Error
+PDF page 65 is available for outputs 210–216; outputs 210–211 have crop-mask
+gaps and clipped text fragments, while output 216 matches the final page.
+These seven map reviews remain open until a repair is read back and checked in
+a fresh Google export. No additional test deck is needed for this visual repair.
+See the [Round 52 runbook entry](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
+
 ## Round 40 API and note-format pilot
 
 The nine-slide [Round 40 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)

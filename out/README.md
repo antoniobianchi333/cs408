@@ -221,6 +221,9 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   shared Drive root.
 - [Current Round 51 Google export and page-review artifacts](.build/batch-01/round51d-google-export/)
   are ignored and regenerable from the documented Drive export workflow.
+- [Round 52 focused review images](.build/batch-01/round52-review/) are
+  ignored scratch for outputs 210–216 and exact Fall Fault/Error PDF page 65;
+  the Round 51 PDF remains the latest full Google export.
 
 ## Current conversion status
 
@@ -239,7 +242,7 @@ Before requesting any permission in the future, first try to update `STATUS`
 with the exact blocked action and scope. If that write is itself blocked, use
 the platform's real approval flow rather than an ordinary chat request.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 51:** the same native WIP
+**Batch 1 checkpoint — 2026-11-29, after Round 52 review:** the same native WIP
 remains in the CS 408 project root with 272 slides at revision
 `YbHUrFZtRmlgDw`. The fresh readback confirmed 272 slides and final output
 positions: schedule object `p26` is output 29, arrows slide `p32` is output
@@ -248,7 +251,13 @@ output 130, and Introduction build states occupy outputs 64–72. Round 51
 exported the repaired WIP to a 272-page Google PDF (7,960,165 bytes, SHA256
 `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`).
 Round 49 compared every page against mapped Fall sources; Round 51 reviewed
-outputs 64–72 at 120 dpi against exact Fall Introduction PDF page 26.
+outputs 64–72 at 120 dpi against exact Fall Introduction PDF page 26. Round
+52 reviewed outputs 210–216 at 120 dpi against exact Fault/Error PDF page 65.
+Outputs 210–211 have visible crop-mask gaps through diagram outlines and
+clipped “Infects”/“Propagates” fragments; their native slides each contain an
+editable title and one diagram crop. Outputs 212–216 progress toward the final
+output 216, which matches the PDF. No repair or new export was made in Round
+52; all seven map reviews remain open.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
 states and 15 retain one static slide. The 272 slide/build rows are integrated
@@ -276,6 +285,7 @@ outputs 166–192. The contact-sheet scan does not define a fixed-slide defect
 count or repair percentage. Batch 1 remains unaccepted pending the remaining
 review, exception recording, and acceptance evidence. See the
 [Round 51 visual repair review](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
+[Round 52 mask review](combined/SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
 [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
 [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow),
 and [Round 39 source repairs](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
