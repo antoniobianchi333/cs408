@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 03:08 UTC
+**Updated:** 2026-11-29 03:14 UTC
 
 **Status:** Batch 1 remains active and unaccepted. The same native Google
 Slides WIP has 272 slides in exact candidate order at revision
@@ -40,7 +40,7 @@ imported shape stack is not a viable replacement for the current crop. Keep
 the exact-source diagram crop and editable title. Rectangular bounds miss
 zero-size/rotated object extents and erase overlapping static strokes. A local
 shape-aware preview still had gaps and was not uploaded. The latest usage read
-at 03:08 UTC was `5h 72% left · weekly 66% left`.
+at 03:14 UTC was `5h 70% left · weekly 65% left`.
 
 Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
 confirmed 272 unique IDs match the expected candidate set. The tracked
@@ -141,7 +141,7 @@ box, and `updateSlidesPosition`. Round 42 also verified native
 `deleteTableRow`, `replaceImage` with a local image sidecar, and `createImage`
 with a local image sidecar on small pilot slides. Round 41's 11-slide pilot is at
 `1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0` (revision
-`OrbahhG7xWvjMw` at last readback). This is operation evidence; Round 43 has since integrated the structure. Round 45 final ordering and Round 46 native 9 pt speaker-note metadata verification are complete; full-batch visual verification remains open. Google Drive Allow All Tools and the session-wide LibreOffice authorization are active. Earlier sandbox failures and the 2026-11-29 02:13 UTC platform-escalated usage read are historical. In Round 52, `python3 codex_usage.py read` succeeded through the approved command prefix at 02:44 UTC without escalation: 5-hour usage 73% remaining and weekly usage 66% remaining. No permission is pending. If the helper fails in a future run, update STATUS first, then use the platform approval flow if the command requires it. If this helper fails in a future sandbox run, update STATUS first, then use the real platform escalation flow; Drive Allow All and command prefixes do not replace it.
+`OrbahhG7xWvjMw` at last readback). This is operation evidence; Round 43 has since integrated the structure. Round 45 final ordering and Round 46 native 9 pt speaker-note metadata verification are complete; full-batch visual verification remains open. Google Drive Allow All Tools and the session-wide LibreOffice authorization are active. Earlier sandbox failures and the 2026-11-29 02:13 UTC platform-escalated usage read are historical. In Round 52, `python3 codex_usage.py read` most recently succeeded through the approved command prefix at 03:14 UTC without escalation: 5-hour usage 70% remaining and weekly usage 65% remaining. No permission is pending. If the helper fails in a future run, update STATUS first, then use the real platform approval flow if the command requires it; Drive Allow All and command prefixes do not replace that flow.
 
 Rounds 30–34 repaired and checked selected WIP pages in place, including
 pages 42–50, 64, 70, 87–90, 123–125, 132, and 139. The Round 28 eight-slide

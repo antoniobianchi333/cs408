@@ -94,7 +94,11 @@ Round 52 reviewed the existing full WIP, not a pilot. Exact Fall Fault/Error
 PDF page 65 is available for outputs 210–216; outputs 210–211 have crop-mask
 gaps and clipped text fragments, while output 216 matches the final page.
 These seven map reviews remain open until a repair is read back and checked in
-a fresh Google export. No additional test deck is needed for this visual repair.
+a fresh Google export. Local LibreOffice rendering of the unrepaired source
+PPTX slide also has severe connector/text overlaps. Keep the exact-source crop,
+derive masks from rendered object footprints, and retain the editable title.
+The first shape-aware preview still had gaps and was not uploaded. No
+additional test deck is needed for this visual repair.
 See the [Round 52 runbook entry](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
 
 ## Round 40 API and note-format pilot

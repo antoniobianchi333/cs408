@@ -431,8 +431,11 @@ with 272 slides at revision `YbHUrFZtRmlgDw`; the latest readback confirmed
 verified outputs 64–72 with the mapped exact Fall Introduction PDF page 26.
 Round 52 reviewed outputs 210–216 against exact Fall Fault/Error PDF page 65:
 outputs 210–211 contain mask-generated gaps and clipped label fragments,
-while output 216 matches the final source diagram. This sequence is still
-open, and the Round 51 PDF remains the latest full Google export.
+while output 216 matches the final source diagram. LibreOffice rendering of
+the unrepaired PPTX slide also has severe connector/text overlaps; keep the
+exact-source crop and repair its masks. A local shape-aware preview still had
+gaps and was not uploaded. This sequence is still open, and the Round 51 PDF
+remains the latest full Google export.
 Round 45 established final
 order, and Round 46 verified 689 speaker-note runs across 272 slides at 9 pt,
 including 411 blank-note anchors; see the

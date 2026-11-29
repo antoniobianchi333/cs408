@@ -125,6 +125,8 @@ platform escalation path even when its sandbox run exits during CLI startup.
 Round 52 then ran `python3 codex_usage.py read` successfully at 02:44 UTC in
 the sandbox with the approved command prefix (`5h 73% left · weekly 66% left`);
 no new permission was requested.
+The latest read on 2026-11-29 at 03:14 UTC succeeded the same way:
+`5h 70% left · weekly 65% left`.
 
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
@@ -1074,3 +1076,7 @@ Google PDF export was made in Round 52. The latest full PDF remains the Round
 read back and reviewed in a fresh full PDF. Continue in the same WIP; do not
 duplicate or move it to `Pilots`. See the
 [Round 52 runbook](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review).
+Local LibreOffice rendering of the unrepaired source PPTX slide 90 also has
+severe connector/text overlaps. Keep the source-PDF crop and repair the mask
+using rendered object footprints. The first local shape-aware preview still
+had gaps and was not uploaded.

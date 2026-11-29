@@ -173,6 +173,11 @@ PDF does not contain the intermediate states. No repair or new full export
 occurred, so all seven map review rows remain open. See the Round 52 runbook
 entry and diagnostic before continuing.
 
+The un-repaired source PPTX slide 90 also renders with severe connector/text
+overlaps in local LibreOffice. Keep the source-PDF diagram crop and editable
+title; correct masks from visible object footprints. The first shape-aware
+preview still had gaps and was not uploaded.
+
 Round 43 applied 130 duplicates and 617 phase-one edits in place. Native
 readback found all 272 planned slide IDs exactly once, including the repaired
 Introduction page 26 diagram on state 9/9. The user-owned schedule slide,
@@ -197,11 +202,13 @@ PDF page 26; follow-up remains open for outputs 210–216, 240–246, and title
 fit across 166–192. Batch 1
 remains unaccepted; do not report a fixed-slide repair percentage yet.
 
-For STATUS, the latest usage read in Round 52 was `5h 73% left · weekly 66%
-left` at 2026-11-29 02:44 UTC, successfully using the approved command prefix
-without escalation. The earlier 02:13 reading (`5h 78% left · weekly 66% left`)
-followed a 02:02 sandbox failure and successful platform approval. The command
-prefix is active; no Drive or LibreOffice approval is pending.
+For STATUS, the latest usage read was `5h 70% left · weekly 65% left` at
+2026-11-29 03:14 UTC, successfully using the approved command prefix without
+escalation. The 03:08 reading was `5h 72% left · weekly 66% left`, and the
+02:44 reading was `5h 73% left · weekly 66% left`; the earlier
+02:13 reading (`5h 78% left · weekly 66% left`) followed a 02:02 sandbox
+failure and successful platform approval. The command prefix is active; no
+Drive or LibreOffice approval is pending.
 Before any future permission request, first try to update STATUS with the
 exact blocked action and scope.
 

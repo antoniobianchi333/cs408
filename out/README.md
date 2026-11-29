@@ -257,7 +257,9 @@ Outputs 210–211 have visible crop-mask gaps through diagram outlines and
 clipped “Infects”/“Propagates” fragments; their native slides each contain an
 editable title and one diagram crop. Outputs 212–216 progress toward the final
 output 216, which matches the PDF. No repair or new export was made in Round
-52; all seven map reviews remain open.
+52; all seven map reviews remain open. The unrepaired PPTX also renders with
+severe connector/text overlaps in LibreOffice, so retain the exact-source crop;
+the first shape-aware preview still had gaps and was not uploaded.
 
 All 52 build-bearing slides are classified: 37 expand into 198 cumulative
 states and 15 retain one static slide. The 272 slide/build rows are integrated

@@ -53,8 +53,11 @@ PDF page 65 and found crop-mask gaps and clipped label fragments on outputs
 210–211. Those slides have an editable title and one diagram crop; the repair
 is localized to the crop/mask. Outputs 212–216 progress toward output 216,
 which matches the final PDF. No repair or new export occurred, so the
-seven-state sequence remains open. Follow-up on outputs 240–246 and 166–192
-remains open.
+seven-state sequence remains open. Local LibreOffice rendering of the
+unrepaired source PPTX slide also has severe connector/text overlaps, so the
+exact-source diagram crop remains the repair surface. The first shape-aware
+preview still showed gaps and was not uploaded. Follow-up on outputs 240–246
+and 166–192 remains open.
 Batch 1 is unaccepted. Round 43 integrated 130 duplicates and 617 phase-one
 edits into the same WIP; the Round 34 PDF is historical. See the
 [Round 51 review](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
