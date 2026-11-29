@@ -204,7 +204,7 @@ inspect its native Google objects and Google PDF. If the roundtrip exposes a
 new defect, try a small local adjustment first; use the Google-first fallback
 when the local change cannot preserve the intended result. Compare against
 the exact source PDF and keep the smallest reliable repair editable. Pace
-Drive operations by at least five seconds. Never treat a local render alone
+Drive operations by at least 5.5 seconds. Never treat a local render alone
 as acceptance: only the final Google PDF is the visual acceptance render.
 
 ## Turn each round into a reusable rule
@@ -1642,7 +1642,7 @@ The final native deck is in the shared folder. Its 281,012-byte Google PDF
 has four 1,024 × 768 pages. The connector stream did not provide a local
 workspace path, so the documented bounded compatibility transfer was used
 for this small export. Round 10 revision 6 used one import, one compact
-presentation read, and one PDF fetch, with at least five seconds between
+presentation read, and one PDF fetch, with at least 5.5 seconds between
 Drive requests. No rate limit occurred. The 10 MB-plus PDF path remains
 unverified.
 
@@ -1733,7 +1733,7 @@ reference without a local path. One explicit bounded compatibility fetch
 with `include_base64: true` returned the 74,585-byte PDF, which was written
 locally using the helper's chunk receiver and rendered with Poppler. The
 payload was not printed or persisted. This was one export fetch after the
-structural readback, with more than five seconds between Drive calls; no
+structural readback, with at least 5.5 seconds between Drive calls; no
 retry loop or shell networking was used. See the
 [Drive transfer record](GOOGLE_DRIVE_ACCESS.md#download-the-google-rendered-pdf).
 
@@ -3847,7 +3847,7 @@ At the end of Round 52, the next steps were to repair outputs 210–216 and
 export a new PDF. Round 53 completed that focused repair and review; see the
 current record below.
 
-## Round 53 — Fault/Error page 65 vector-layer repair
+## Round 53 — Fault/Error page 65 vector-layer repair (historical; superseded by Round 56b)
 
 **Recorded:** 2026-11-29. The same unaccepted native WIP remained in the
 project root. A revision-guarded Slides write replaced only the diagram image
@@ -3892,9 +3892,97 @@ cumulative progression.
 The helper timeout is a local rendering wait, not an export failure. If it
 occurs again, inspect the already saved PDF with `pdfinfo`, count rendered
 pages, and render needed or remaining page ranges from that file. Do not repeat
-the Drive export unless the deck changes. Current remaining Batch 1 work is
-outputs 240–246, title fit across outputs 166–192, the final post-repair
-full-deck sweep, exception logging, and acceptance evidence. The helper
-generated 137 of 272 PNGs, and the full sweep has not yet been completed. No
-fixed-slide repair percentage or final defect count is established. Keep the
-same WIP and do not begin Batch 2.
+the Drive export unless the deck changes. At the Round 53 checkpoint, remaining Batch 1 work was outputs 240–246, title
+fit across outputs 166–192, the post-repair full-deck sweep, exception
+logging, and acceptance evidence. Rounds 54–56b below supersede that queue. No
+fixed-slide repair percentage or final defect count was established at Round
+53. Keep the same WIP and do not begin Batch 2 until acceptance.
+
+## Round 54 — Fault/Error page 69 body alignment
+
+**Recorded:** 2026-11-29. Outputs 224–225 map to the four-state build on exact
+Fall Fault/Error PDF page 69. The body content was aligned to the source's top
+position at 132 pt, retaining 60 pt spacer paragraphs as editable text rather
+than relying on a large text-box offset. A fresh Google PDF was exported and
+the two changed pages were inspected at high resolution. This focused repair
+was part of the same native WIP; the user-owned schedule at output 29 was not
+touched. The Google export contained 272 pages, was 7,958,981 bytes, and had
+SHA256 `4cbe1b68bf77c4f767c2724ab76d8e258e7c07e272810c15913714ffa4cd7587`.
+The export is historical; Round 56b is the current visual baseline.
+
+## Round 55 — Fault/Error page 73 vector-layer build repair
+
+**Recorded:** 2026-11-29. Outputs 240–246 are the seven cumulative states for
+`02-408st-fault-error-failure.key`, Keynote slide 101, exact Fall Fault/Error
+PDF page 73. The imported source slide's rectangular crop masks removed
+overlapping static strokes. The tracked
+[`repair_batch01_fault_error_page73_states.py`](repair_batch01_fault_error_page73_states.py)
+extracts the exact PDF page as SVG, validates its SHA256
+`8926277856f81e65f5d6793af3b6ee24b39f4f9ffa01528b84c3ceebf0ed4412`, and
+removes only vector layers assigned to later decoded build groups. It renders
+seven source-derived diagram crops for guarded native `replaceImage` edits in
+the existing WIP. The final diagram region is image-backed; slide titles and
+surrounding content remain editable.
+
+The same 272-slide WIP remained in the project root. Its fresh 272-page Google
+PDF was 8,007,856 bytes, SHA256
+`c89b5b47f0f73e796ad3f5c4d1b919c5c5b7eff4613a950b44d75e6d120f6a27`. The
+sequence was reviewed against decoded build order; the last state matches the
+exact source. Lesson: for layered vector builds, remove only known future
+objects by their source layer/chunk IDs; broad rectangular masks can erase
+static geometry. Native readback and the PDF are required after image writes.
+
+## Round 56 — Fault/Error page 36 image-region repair and title fit
+
+**Recorded:** 2026-11-29. Output 165 maps to exact Fall Fault/Error PDF page
+36. The imported thought-cloud collage image was malformed: its source image
+was rotated clockwise, center-cropped to a 1.714 aspect ratio, and clipped to
+the ellipse. The repaired source-derived RGBA image is 1200×700 pixels and was
+replaced in the existing native WIP, leaving the editable cloud, labels, and
+title intact. On native image replacement, the intrinsic image size changes;
+read it back after `replaceImage` before computing or reusing transforms. The
+replacement image in the fresh native slide readback had intrinsic size
+30,000×17,500 EMU and was positioned inside the cloud. Its transform was
+checked in native readback and the 120-dpi export was compared with the exact
+source.
+
+The Google PDF after the image repair had 272 pages, was 8,082,558 bytes, and
+had SHA256
+`cc6bfb65069d58c2d8e293048a4a91cce918b82bd309bd5509120bef31d5f04d`. A later
+visual-only title adjustment made the Modeling Computations title one line
+across outputs 166–192; native readback confirmed the title text/style on
+output 166, and fresh exports/contact sheets confirmed fit through output 192.
+The original source title is “Modeling Computations in CS 408-Fi”, Arial 55
+pt in the Google readback. Keep text editable and correct geometry before
+considering image fallback.
+
+## Round 56b — final full-page Google export and mapped review
+
+**Recorded:** 2026-11-29. Fresh metadata confirmed the same native WIP in the
+project root. The current native readback has 272 slides in candidate order at
+revision `LKa7qE7SnaYQHQ`; the user-owned schedule slide remains output 29
+(object `p26`). The final Google PDF is
+`out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf`,
+272 pages, 8,082,562 bytes, SHA256
+`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. It was
+retrieved through the connected Drive export route, using the bounded
+`include_base64: true` compatibility path and the documented local receiver;
+no shell downloader was used.
+
+All 272 output pages were inspected across 34 mapped contact sheets rendered
+from that exact export, with focused high-resolution review of the R54–56
+repair regions. The source deck PDFs were exact Fall Introduction and
+Fault/Error references. Build-state pages were checked for cumulative order
+against decoded Keynote events where the source PDF contains only the final
+state. No new visual defect was identified; output 29 remains the known
+user-owned schedule exception and was not changed. The tracked map now carries
+a `round56b_visual_review` column, and
+[`batch-01-round56b-full-page-review.csv`](final-batches/batch-01-round56b-full-page-review.csv)
+records every output page, source/build state, review rule, result, and
+exception. The 34 sheets and export are ignored, regenerable artifacts under
+`out/.build/batch-01/round56b-full-review/` and
+`round56b-posttransform-google-export/`.
+
+This sweep closes the visual follow-up queue, not the overall batch gate. Keep
+Batch 1 marked WIP until the user-owned schedule exception and remaining
+acceptance record are resolved. Do not begin Batch 2 before acceptance.

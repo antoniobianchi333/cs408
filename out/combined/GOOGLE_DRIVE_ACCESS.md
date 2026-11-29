@@ -16,8 +16,8 @@ write. Round 43 later integrated the mapped build states; Rounds 45–46 record
 the final native order and notes verification in the same WIP. Round 47
 completed the first full-deck visual scan; Round 49 recorded the pre-repair
 272-page comparison. Round 50 records the previous native fixes; Round 51
-records the Introduction build repair, and Round 53 records the latest native
-Fault/Error repair and fresh export. Rounds 48–50 also
+records the Introduction build repair, and Rounds 53–56b record the latest native
+Fault/Error repairs, export, and full-page review. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
 confirmation. Current WIP and export evidence is recorded at the end of this
 guide.
@@ -128,12 +128,14 @@ the sandbox with the approved command prefix (`5h 73% left · weekly 66% left`);
 no new permission was requested.
 The latest read on 2026-11-29 at 03:14 UTC succeeded the same way:
 `5h 70% left · weekly 65% left`.
-The latest successful usage read was at 04:12 UTC (`5h 98% left · weekly
-64% left`). After a sandbox attempt exited while the Codex CLI loaded its
-status screen, `python3 codex_usage.py read` succeeded through the available
-platform escalation path. No permission is pending. Google Drive and
-session-wide project LibreOffice access remain active. If the usage helper
-needs escalation again, update `STATUS` with its exact command and scope first.
+Historical Round 53 usage reads are recorded above. The latest Round 56b
+reading from `python3 codex_usage.py read` succeeded at 2026-11-29 05:49 UTC:
+`5h 87% left · weekly 63% left`. An earlier startup attempt exited while the
+CLI loaded `/status`; retry succeeded. No permission is pending. Google Drive
+“Allow all tools” and session-wide project LibreOffice authorization are
+active. If the helper is blocked by the sandbox in a future session, first try
+to update `STATUS` with the exact command, scope, and last successful reading,
+then use the platform approval flow.
 
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
@@ -197,7 +199,7 @@ and deck IDs returned by imports; do not inventory unrelated Drive content.
 4. Send requests serially. Use the local package and visual checks between
    requests. Plan on one import, one structural read, and one PDF export
    per revision, plus a folder read when needed to confirm placement. Leave
-   at least five seconds between Drive requests for these small pilots; pause
+   at least 5.5 seconds between Drive requests for these small pilots; pause
    longer after any slow response or rate-limit signal. Rounds 10 and 11 used
    this pacing and had no rate limit. Never retry a timed-out write until
    checking whether its uniquely titled deck already exists.
@@ -479,7 +481,7 @@ times. The user confirmed the edit worked.
 4. Read the same slide again and verify the expected new text and absence of
    the old text. Record the new revision. For a conversion experiment, use a
    disposable copy and restore the test edit before handoff.
-5. Keep API calls serial, with at least five seconds between calls for this
+5. Keep API calls serial, with at least 5.5 seconds between calls for this
    project; wait longer after a slow response. Both text-edit tests used this
    pacing and produced no rate-limit errors.
 
@@ -534,7 +536,7 @@ The reversible position edit and readback passed. The style update did not.
 For future geometry edits, use a disposable copy, read the current object and
 presentation revision, preserve the full original transform, guard writes
 with the fresh revision ID, and read back after both the change and restore.
-Keep API calls serial with at least five seconds between calls; this test
+Keep API calls serial with at least 5.5 seconds between calls; this test
 used at least 5.5 seconds and produced no rate-limit response. The copy is
 restored and remains in the shared test folder as evidence.
 
@@ -1047,46 +1049,49 @@ explains that comments on Workspace editor files are unanchored. The native
 comment changes the presentation revision but does not alter slide content;
 do not count comment tests as slide repairs or acceptance evidence.
 
-## Batch 1 Drive state after Round 53 review
+## Batch 1 Drive state after Round 56b review
 
-The same 272-slide native WIP remains in the project root, directly above
-`Pilots`, with ID
-`1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Metadata still shows the
-unaccepted title `CS408 Batch 1 - WIP - needs fixes - 142 slides (Round 23)`;
-do not create a duplicate or rename it. Before the Round 51 write, a fresh
-native read confirmed the same 272-slide candidate order and the user-owned
-`p26` schedule at output 29. The Round 53 guarded native image repair returned
-revision `7O2Fd3sWfHQUYA`; readback confirmed the order, editable titles, and
-updated diagram images on outputs 210–216.
+Fresh metadata verified the same 272-slide native WIP in the designated
+project root, ID
+`1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. The latest native readback
+confirmed 272 slides in candidate order at revision `LKa7qE7SnaYQHQ`. The
+project-root parent and native Slides type were checked; the displayed title
+still says “142 slides (Round 23)”. Do not duplicate, move, or rename the WIP
+before acceptance. Output 29, schedule object `p26`, remains user-owned and
+unchanged.
 
-Round 50 repaired and visually confirmed arrows on output 35, figures on 97,
-and the image on 130. Round 51 repaired outputs 64–71 and reviewed all states
-64–72 against the exact Fall Introduction PDF page 26. Twelve test-oracle
-labels remain editable; sixteen stray custom paths were removed; the malformed
-feedback-loop arrow on outputs 64–71 is a source-derived RGBA image crop.
-Surrounding diagram elements remain editable, and output 72's final diagram
-matches the source. The fresh Round 51 Google PDF is 272 pages, 7,960,165
-bytes, SHA256
-`38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
-Outputs 64–72 were rendered at 120 dpi for review. Further build review
-remains open for outputs 240–246 and title fit across 166–192, followed by the
-post-repair full-page sweep, exception log, and acceptance checks. Batch 1
-remains unaccepted. See the [Round 51 runbook](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
-[Round 52 diagnosis](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
-and [Round 53 repair](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
+The current Google PDF has 272 pages, is 8,082,562 bytes, and has SHA256
+`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. It is
+saved under ignored
+`out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf`.
+The connector's bounded `include_base64: true` compatibility path was used
+with the documented `slides-stdin-receiver.pl`; no `curl` or shell/network
+downloader was used. If a rendering helper times out after exporting, verify
+the saved PDF with `pdfinfo` and render affected page ranges from that same
+PDF rather than repeating the Drive call.
 
-Round 53's fresh Google PDF contains 272 pages, is 7,959,011 bytes, and has
-SHA256 `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
-The export/render helper used the bounded `include_base64: true` compatibility
-path, wrote the complete PDF locally, and started rendering. Its 30-second
-local render wait ended after 137 PNGs; `pdfinfo` confirmed the complete 272-
-page PDF. Outputs 209–217 were rendered directly from the saved PDF at 120
-dpi and reviewed against exact Fall Fault/Error PDF page 65 and the decoded
-Keynote event order. Outputs 210–216 now progress without crop gaps or clipped
-labels, and output 216 matches the final source. Do not repeat the Drive export
-just to render the rest: continue page-range rendering from this saved PDF
-unless the WIP changes. The raw imported PPTX shape stack remains unusable for
-this diagram because LibreOffice shows severe connector/text overlaps. The
-tracked `repair_batch01_fault_error_page65_states.py` script filters exact
-Fall PDF SVG layers, preserving overlapping static strokes; only the diagram
-region is image-backed and all seven native titles remain editable.
+Round 54 reviewed outputs 224–225 against exact Fall Fault/Error PDF page 69.
+Round 55 repaired outputs 240–246 with the tracked
+[`repair_batch01_fault_error_page73_states.py`](repair_batch01_fault_error_page73_states.py),
+which removes only later SVG vector layers according to the decoded build
+map. This preserves overlapping static paths; the diagram region is
+image-backed, while surrounding content and titles remain editable. Round 56
+repaired the output 165 thought-cloud image crop using the exact PDF page 36,
+then set the Modeling Computations title to one line across outputs 166–192.
+After `replaceImage`, native readback must supply the new intrinsic image
+dimensions before transforms are computed; the same old scale can misplace or
+overflow a different-sized image.
+
+Round 56b inspected all 272 mapped output pages in 34 contact sheets. Exact
+Fall PDFs were used for source-page comparison; build variants were checked
+against decoded Keynote progression when their PDF contains only the final
+state. No new visual defect was identified. The full-page outcomes are in the
+[Round 56b review record](final-batches/batch-01-round56b-full-page-review.csv)
+and the `round56b_visual_review` column of the
+[272-row source/build map](final-batches/batch-01-round39-expanded-map.csv).
+Batch 1 remains unaccepted pending its exception and acceptance record.
+
+The live native Google Doc `STATUS` is in the project root; refresh it about
+hourly, read its metadata before editing, and try updating it with the exact
+blocked action/scope before any permission request. Keep the order and full
+content requirements in [`PLAN.md`](../PLAN.md#required-live-status-document).

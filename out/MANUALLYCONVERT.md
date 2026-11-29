@@ -1,40 +1,12 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-29. No manual PDF exports are requested.
+**Last checked:** 2026-11-29 after Round 56b. No manual PDF exports are requested.
 
-Use this list only as a last resort, after checking existing PDFs and trying
-available conversion or rendering methods. If a manual export is requested,
-export the complete `.key` deck to PDF and preserve its original slide order.
-Round 41's Batch 1 reconciliation found no source-page slides missing from the
-current WIP; its 130 remaining rows are animation/build states, not requests
-for manual exports. This does not resolve reference-PDF coverage gaps in
-future batches; add a deck here only after the documented conversion options
-for that exact source have been exhausted.
+Use this list only as a last resort, after checking exact-revision PDFs already in the repository and trying documented conversion/rendering methods. If a manual export becomes necessary, export the complete `.key` deck to PDF and preserve original slide order. Never request a partial source deck or split a topic for export.
 
-Round 42's operation audit classified the native operations for every
-remaining Batch 1 build state. Round 43 integrated those 130 states in the
-existing WIP and confirmed all mapped source pages are represented. Round 45
-set the native WIP to the final 272-row candidate order. Rounds 47 and 49
-exported all 272 pages from Google and compared them against the mapped Fall
-Introduction and Fault/Error PDFs. Round 49's full comparison revealed visual
-repairs to make, not missing source pages or a need for a manual Keynote
-export. Round 50's repairs used available exact Fall PDFs on every reviewed
-page and revealed no source-reference gap. No manual source-PDF export is
-requested. Round 44's Pilot ordering check likewise revealed no missing
-source PDF or manual-export need. Round 51 reviewed outputs 64–72 against the
-exact Fall Introduction PDF page 26; that PDF shows the final diagram only,
-so intermediate build states were evaluated in decoded Keynote event order
-and cumulative sequence. No missing source reference or manual export is
-needed.
+Batch 1's 272 source/build output rows are present in the native WIP and map. The R56b full-page review compared the fresh Google export with the exact Fall Introduction and Fault/Error PDFs. The Fall PDFs also supplied the source vector layers for build repair on Fault/Error pages 65 and 73 and the source image for page 36. Intermediate animation states were assessed using the decoded Keynote build order where the PDFs show only the final state. No source-page or reference gap requiring a manual export was found.
 
-Round 52 reviewed Fault/Error source slide 90 against exact Fall PDF page 65.
-Round 53 repaired and reviewed its seven mapped states using SVG vector-layer
-filtering from that exact PDF. The source page is available and no manual
-Keynote export is needed. The resulting Google PDF was exported and its 272
-pages confirmed; only outputs 209–217 have been focused-reviewed so far. A
-local LibreOffice render of the unrepaired PPTX slide has severe object
-overlaps. Keep the exact-source diagram crop and editable title; see the
-[Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
+Earlier batch audits still identify selected Fall Keynote decks without a matching full-deck PDF. Resolve those gaps only when the affected batch becomes active, using exact-revision local PDFs or another documented reference first. Add a deck here only after those options fail. See the [PDF coverage audit](combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
 
 ## Keynote files to export
 

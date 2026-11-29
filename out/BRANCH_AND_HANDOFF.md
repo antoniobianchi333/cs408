@@ -119,28 +119,25 @@ be able to:
    Prefer Fall sources wherever Fall covers a topic and include the six
    complete older-only units recorded in the older-topic audit.
 6. Batch 1 is active and not accepted. Keep the same native WIP in the shared
-   Drive root. Its latest verified native readback has 272 slides at revision
-   `7O2Fd3sWfHQUYA`, with schedule object `p26` at output 29. Round 53's fresh
-   Google PDF has 272 pages, is 7,959,011 bytes, and has SHA256
-   `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
-   Outputs 209–217 were rendered at 120 dpi; outputs 210–216 now show the
-   seven vector-layer-filtered states with no mask gaps or clipped labels, and
-   output 216 matches exact Fall Fault/Error PDF page 65. Their diagram images
-   are source-derived; all seven titles remain editable. See the tracked
-   [repair script](combined/repair_batch01_fault_error_page65_states.py),
-   [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair),
-   and [updated output map](combined/final-batches/batch-01-round39-expanded-map.csv).
-   The PDF is intact, but the helper's whole-deck PNG rendering timed out after
-   137 pages; the full post-repair page sweep remains open. Also review outputs
-   240–246 and title fit across 166–192, finish the exception and acceptance
-   records, and do not begin Batch 2 until every gate passes. All 52 build
-   dispositions are classified; 37 source slides expand into 198 cumulative
-   states and 15 stay static. Round 46 verified all 689 speaker-note runs
-   across 272 slides at 9 pt. Preserve schedule object `p26`, never inspect
-   speaker notes visually, and do not report a fixed-slide repair percentage
-   until the full review and exception log are complete. The user confirmed
-   native Slides `insertComment` created a visible slide 1 comment; its method
-   and thread readback are recorded in Round 48.
+   Drive root. Its latest native readback has 272 slides at revision
+   `LKa7qE7SnaYQHQ`; schedule object `p26` is output 29 and remains unchanged.
+   The latest Google PDF has 272 pages, is 8,082,562 bytes, and SHA256
+   `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
+   Round 56b inspected every mapped page in 34 contact sheets; the full-page
+   review record is
+   [`batch-01-round56b-full-page-review.csv`](combined/final-batches/batch-01-round56b-full-page-review.csv),
+   and the 272-row map has a `round56b_visual_review` column. Rounds 54–56
+   repaired outputs 224–225, 240–246, and 165, and adjusted title fit across
+   outputs 166–192. No new visual defect was identified in the sweep. See the
+   tracked [page-73 vector repair](combined/repair_batch01_fault_error_page73_states.py),
+   [Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
+   and [updated map](combined/final-batches/batch-01-round39-expanded-map.csv).
+   Finish the exception and acceptance records; do not begin Batch 2 before
+   every gate passes. All 52 build dispositions are classified (37 expand into
+   198 cumulative states; 15 remain static). Round 46 verified 689 speaker-note
+   runs at 9 pt. Preserve `p26`, never inspect notes visually, and do not report
+   a fixed-slide repair percentage. The user confirmed native Slides
+   `insertComment` created visible “my test comment 3” on slide 1; see Round 48.
 7. Resolve missing source references as they affect the active batch; manual
    PDF exports are a last resort, and [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md)
    currently has no requests.

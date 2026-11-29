@@ -2,38 +2,20 @@
 
 **Updated:** 2026-11-29
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 is active and
-unaccepted. Its single native WIP is in the shared Drive root with 272 slides
-at revision `7O2Fd3sWfHQUYA`; native readback confirms the final order. The
-user-owned schedule object `p26` remains at output 29 and must stay unchanged.
-Round 53 repaired and focused-reviewed outputs 210–216 by filtering exact
-Fall PDF page 65 vector layers in decoded Keynote order, preserving the
-overlapping static diagram strokes. Their native titles remain editable. The
-fresh 272-page Google PDF is 7,959,011 bytes, SHA256
-`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`; outputs
-209–217 were inspected at 120 dpi. The export helper timed out after rendering
-137 pages, but the saved PDF is intact and affected pages were rendered
-directly from it. Full-deck review remains open. Round 51's prior PDF is
-historical. See the [Round 53 review](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
-High-resolution follow-up confirms the repairs at outputs 35 (arrows), 64–71
-(diagram arrows, labels, and stray off-slide paths), 97 (figures inside the
-thought bubble), and 130 (single exact-source image); output 131 still matches
-its source, and output 72's final diagram matches the source. The full-page
-comparison and earlier repairs on outputs 2, 30, 58, and 59 and removal of
-276 empty bullets across 132 slides remain confirmed. Follow-up remains open
-for outputs 240–246 and 166–192, plus the final post-repair full-deck sweep;
-Batch 1 is not accepted. See the [Round 51 review](SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
-[Round 52 review](SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
-and [Round 53 review](SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
-Round 43 added all 130 mapped build states and 617 phase-one edits; all 52
-build-bearing slides are classified. The original 142 slides have verified 9
-pt notes; native note metadata for all 272 slides is now verified: full native
-readback found 689 runs at 9 pt and 411 blank-note anchors, recorded per
-slide in
-[the audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
-Source/map alignment means matching
-each native slide to its source page/build row; this fixes provenance, not
-visible defects, so it is not counted as visual repair. Do not start Batch 2
-until Batch 1 passes acceptance.
+unaccepted. Its same native WIP remains in the shared Drive root with 272
+slides at revision `LKa7qE7SnaYQHQ`; output 29 / schedule object `p26` is
+user-owned and unchanged. The latest Google PDF has 272 pages, is 8,082,562
+bytes, and has SHA256
+`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. Round
+56b inspected every mapped page in 34 contact sheets. Rounds 54–56 repaired
+outputs 224–225, 240–246, and 165 and adjusted title fit across outputs
+166–192. No new visual defect was identified in the full sweep. The updated
+[272-row review record](final-batches/batch-01-round56b-full-page-review.csv)
+and [source/build map](final-batches/batch-01-round39-expanded-map.csv) preserve
+page outcomes and provenance. Batch 1 remains unaccepted pending its exception
+and acceptance record; keep `p26` unchanged and do not start Batch 2. See the
+[Round 54–56 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
+and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
 ## Fixed rules
 

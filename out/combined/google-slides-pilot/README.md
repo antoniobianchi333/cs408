@@ -83,25 +83,23 @@ image crop. Output 72's final diagram matches the PDF. Because the PDF only
 shows the final diagram, the intermediate states were checked for decoded
 event order and cumulative progression. Earlier fixes on outputs 2, 30, 58,
 and 59 and removal of 276 blank bullet paragraphs across 132 slides remain
-confirmed. Further build and title-fit review remains open for outputs
-210–216, 240–246, and 166–192. These are full-batch findings, not pilot
-results. Keep the same native WIP for repairs, keep test-only requests in
-`Pilots`, and export once after each consolidated repair set. See the
-[Round 51 runbook entry](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair)
-and the [current Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair).
+confirmed. At the Round 51 checkpoint, follow-up remained open for outputs 210–216,
+240–246, and 166–192. Rounds 53–56 closed those focused repairs; Round 56b
+then inspected all 272 mapped pages. The same full-batch WIP remains in the
+project root, while tests only belong in `Pilots`. The latest full-page review
+is recorded in the [Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md)
+and the [Round 54–56 runbook entries](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
 
-Round 52 reviewed the existing full WIP, not a pilot. Round 53 repaired and
-focused-reviewed outputs 210–216 in that same WIP. Exact Fall Fault/Error PDF
-page 65 contains 127 top-level SVG layers; filtering later build layers in
-decoded Keynote order preserves overlapping static strokes better than
-rectangular crop masks. The seven diagram regions are image-backed and their
-native titles remain editable. The fresh Google PDF contains 272 pages; direct
-120-dpi renders of outputs 209–217 confirm the repaired sequence and final
-state against the source. The export/render helper timed out after 137 full
-deck pages, but the PDF was saved intact and affected pages were rendered from
-it without another export. This is a full-WIP repair, not a new test deck. See
-the [Round 52 diagnosis](../SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review)
-and [Round 53 repair](../SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair).
+Rounds 52–56 were repairs to the same full WIP, not pilots. Round 53 repaired
+outputs 210–216 from exact page 65 vector layers; Round 55 repaired outputs
+240–246 from page 73, preserving overlapping static strokes. Round 56 repaired
+the thought-cloud image region on output 165 and title fit across 166–192. The
+image repair leaves surrounding native elements editable; text remains
+editable. Round 56b exported and inspected all 272 mapped pages. The current
+PDF is 272 pages and SHA256
+`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. The
+full review record and map are in `final-batches/`; see the [Round 54–56
+runbook](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
 
 ## Round 40 API and note-format pilot
 

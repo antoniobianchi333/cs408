@@ -94,6 +94,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Final 16-batch boundaries and deck/topic sequence](combined/BATCH_BOUNDARIES.md)
 - [Final batch workspace and acceptance records](combined/final-batches/README.md)
 - [Batch 1 current diagnostic and unresolved pages](combined/final-batches/batch-01-diagnostic.md)
+- [Batch 1 acceptance record and remaining exception](combined/final-batches/batch-01-acceptance.md)
 - [Local and Drive pilot artifact organization](combined/google-slides-pilot/README.md)
 - [Batch 1 Keynote order/build decoder](combined/audit_keynote_build_sequences.py),
   with [Introduction sequence audit](combined/final-batches/batch-01-introduction-build-sequences.csv)
@@ -177,7 +178,9 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   [Batch 1 input manifest](combined/final-batches/batch-01-inputs.json), plus
   [Batch 1 Introduction text repair](combined/repair_batch01_introduction.py),
   [Batch 1 Fault/Error repairs](combined/repair_batch01_fault_error.py),
-  [Round 53 vector-layer build repair](combined/repair_batch01_fault_error_page65_states.py), and
+  [Round 53 vector-layer build repair](combined/repair_batch01_fault_error_page65_states.py),
+  [Round 55 page-73 vector-layer build repair](combined/repair_batch01_fault_error_page73_states.py),
+  [Round 56b full-page review record](combined/final-batches/batch-01-round56b-full-page-review.csv), and
   [Round 30 source-picture repair assets](combined/build_batch01_round30_repair_assets.py),
   [page 18 image/build reconstruction](combined/prepare_intro_page18_build.py),
   [current WIP order planner](combined/plan_batch01_wip_reorder.py), and
@@ -224,345 +227,68 @@ inventory are in [BRANCH_AND_HANDOFF.md](BRANCH_AND_HANDOFF.md).
   are ignored and regenerable from the documented Drive export workflow.
 - [Round 52 review images](.build/batch-01/round52-review/) are historical
   ignored scratch for outputs 210–216 and exact Fall Fault/Error PDF page 65.
-- [Round 53 Google export and focused review images](.build/batch-01/round53-page65-google-export/)
-  contain the fresh 272-page PDF and 120-dpi renders for outputs 209–217.
-  The Google PDF is intact; the helper's bulk PNG render timed out after 137
-  pages. The remaining page sweep is still open.
+- [Round 54–56b Google export and review artifacts](.build/batch-01/) are
+  ignored scratch. The latest PDF is in
+  `round56b-posttransform-google-export/`; the 34 full-deck contact sheets are
+  in `round56b-full-review/`. See the durable [Round 56b page-review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv).
 
 ## Current conversion status
 
-**Required live status document:** keep a single editable Google Doc titled
-`STATUS` directly in the CS 408 project Drive folder root, above `Pilots`.
-Refresh it about hourly during sustained work and after major milestones. Its
-sections must stay in this order: approvals needed; current code-usage
-percentages from [`codex_usage.py`](../codex_usage.py); current work and the
-near-term plan; the complete [manual conversion list](MANUALLYCONVERT.md); and
-the complete [plan](PLAN.md). Use the connected Drive tools only in the
-documented CS 408 project folder. The live document is
-[STATUS](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
-(Drive ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`); its metadata
-confirms the native Google Docs MIME type and project-root parent folder.
-Before requesting any permission in the future, first try to update `STATUS`
-with the exact blocked action and scope. If that write is itself blocked, use
-the platform's real approval flow rather than an ordinary chat request.
+**Required live status document:** keep the single editable Google Doc titled
+`STATUS` directly in the CS 408 project Drive root, above `Pilots`. Refresh
+it about hourly during sustained work and after major milestones. Keep sections
+in this order: approvals needed; current code-usage percentages from
+[`codex_usage.py`](../codex_usage.py); current work and near-term plan; complete
+[manual-conversion list](MANUALLYCONVERT.md); complete [PLAN](PLAN.md). Use the
+connected Drive tools only within the documented project folder. The existing
+[STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
+(ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`) is a native Google Doc in
+the project root. Before requesting any permission, first try to update STATUS
+with the exact blocked action and scope; if the write is itself blocked, use
+the platform approval flow.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 53 review:** the same native WIP
-remains in the CS 408 project root with 272 slides at revision
-`7O2Fd3sWfHQUYA`. The current title still says “142 slides (Round 23)”; this is
-the existing WIP, not a duplicate. The readback confirmed candidate order and
-the user-owned schedule object `p26` at output 29. The fresh Google PDF is 272
-pages, 7,959,011 bytes, SHA256
-`82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
+**Batch 1 checkpoint — 2026-11-29, after Round 56b review:** the same native
+WIP remains in the project root with 272 slides at revision
+`LKa7qE7SnaYQHQ`. Drive metadata confirmed its native Slides type and project
+root parent. Its display title still says “142 slides (Round 23)”; it is the
+same deck, not a duplicate. The latest Google PDF is 272 pages, 8,082,562
+bytes, SHA256
+`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
 
-Round 53 replaced only the diagram image region on outputs 210–216. Filtering
-the exact Fall Fault/Error PDF page 65's SVG layers in decoded Keynote order
-preserves overlapping static diagram strokes; all seven native RIPR titles
-remain editable. Native readback confirmed the image replacements. Outputs
-209–217 were inspected at 120 dpi: the seven states now progress without mask
-gaps or clipped labels, and output 216 matches the exact source. The exporter
-saved the complete PDF, but its bulk renderer timed out after 137 PNGs; the
-affected pages were rendered directly from the saved PDF, with no second Drive
-export. See the [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair)
-and [page-65 repair script](combined/repair_batch01_fault_error_page65_states.py).
+Rounds 54–56 repaired the final focused follow-up: outputs 224–225 body
+alignment, outputs 240–246 vector-layer builds from exact Fall Fault/Error PDF
+page 73, output 165's thought-cloud image region from PDF page 36, and title fit
+across outputs 166–192. The diagram repairs keep titles and surrounding
+objects editable; only the diagram/image region is raster-backed where needed.
+Round 56b visually inspected all 272 mapped pages in 34 contact sheets against
+the exact Fall Introduction/Fault/Error PDFs and decoded build order. No new
+visual defect was identified in that sweep. The updated [page-level review
+record](combined/final-batches/batch-01-round56b-full-page-review.csv) and the
+`round56b_visual_review` column in the [272-row source/build map](combined/final-batches/batch-01-round39-expanded-map.csv) record all outcomes.
+Intermediate builds are compared in cumulative decoded order when the source
+PDF contains only the final state.
 
-All 52 build-bearing slides are classified: 37 expand into 198 cumulative
-states and 15 retain one static slide. The 272 slide/build rows are integrated
-in candidate order in the same WIP. Round 45 established that order, and
-Round 46 verified all 272 notes pages and 689 speaker-note runs at 9 pt,
-including 411 blank-note anchors. The per-slide audit is
-[batch-01-round45-native-note-audit.csv](combined/final-batches/batch-01-round45-native-note-audit.csv).
-The user-owned schedule object `p26` remains untouched at output 29. Keep it
-unchanged.
+Output 29, native slide object `p26`, is the user-owned course schedule. It
+remains unchanged and is recorded as an exception. Batch 1 is still
+unaccepted; complete its exception and acceptance record before starting Batch
+2. Do not edit `p26`. All 52 build-bearing slides are classified: 37 expand
+into 198 cumulative states and 15 remain static. Round 46's native metadata
+audit records 689 speaker-note runs at 9 pt across all 272 slides, including
+411 blank-note anchors; do not inspect notes visually.
 
-The earlier repairs on outputs 2, 30, 58, and 59 and removal of 276 blank
-bullet markers across 132 slides were read back and confirmed in Round 49.
-Round 50 repairs on outputs 35 (four editable arrows), 97 (editable figures
-inside the thought bubble), and 130 (exact single-frame image with editable
-heading) match their Fall sources; output 131 also matches. Round 51 closed
-the focused review of outputs 64–72: twelve editable test-oracle labels were
-repaired, 16 off-slide custom paths were removed on outputs 64–71, and the
-malformed feedback-loop arrow on those states was replaced by a source-derived
-RGBA image while surrounding objects remain editable. Output 72's final
-diagram matches the PDF. The source PDF shows only its final state, so the
-eight intermediate states were judged by decoded event order and cumulative
-progression. Further build-sequence review remains open for outputs 210–216
-and 240–246; the Modeling Computations title still needs fit review across
-outputs 166–192. The final full-page sweep, exception recording, and acceptance
-evidence remain open. The contact-sheet scan does not define a fixed-slide
-defect count or repair percentage. Batch 1 remains unaccepted. See the
-[Round 51 visual repair review](combined/SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair),
-[Round 52 mask review](combined/SLIDE_CONVERSION.md#round-52--fault-error-page-65-build-mask-review),
-[Round 53 vector-layer review](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair),
-[Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
-[Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow),
-and [Round 39 source repairs](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
+The user confirmed that native Slides `insertComment` with the target page
+object ID created visible “my test comment 3” on slide 1. Drive file-level
+comments did not appear as slide comments; this annotation method is not a
+slide repair. See the [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
 
-The user confirmed on 2026-11-29 that native Slides `insertComment` created
-“my test comment 3” visibly on slide 1. Use that API with the target page
-object ID for future slide-anchored review comments; Drive file-level comments
-did not appear on the slide. The comment is annotation-only and does not count
-as a repair.
+No permission approval is pending. Google Drive “Allow all tools” and the
+session-wide project `libreoffice --headless` authorization are active. The
+latest successful usage-script reading this session was `5h 87% left · weekly 63% left` at 2026-11-29 05:49 UTC. An earlier startup attempt exited while the Codex CLI loaded `/status`; a retry succeeded.
 
-- **Batch 1 is active; its full native WIP is the live repair surface in Google Drive.** Keep the local PPTX and maps as the reproducible source. Make confirmed visual-only fixes in the same native WIP; rebuild and reconcile locally when content, build states, order, or structure changes, or when a local repair is needed to preserve the intended result through import. The paired page 2 and page 68 tests support local source repairs for those cases; Round 17 and Round 25 show targeted native Google edits for import-specific differences. See the [documented route decision](combined/SLIDE_CONVERSION.md#full-batch-working-deck-workflow). The current Fall Introduction
-  and Fault/Error/Failure Keynote sources convert to 92 and 108 LibreOffice
-  PPTX slides, while their reference PDFs contain 30 and 79 pages. A structural
-  IWA decoder now confirms 62 Introduction nodes and 29 Fault/Error nodes are
-  marked skipped; the remaining 30 and 79 active slides match every reference
-  PDF page and candidate slide in order. This resolves the earlier count
-  mismatch. Build stages on 17 Introduction slides and 35 Fault/Error slides
-  are decoded (74/113 Introduction build archives/chunks and 92/185 for
-  Fault/Error). Three paragraph-build families are confirmed on Introduction
-  PDF pages 4, 6, and 15; Round 26 also mapped the two-object and three-object
-  sequences on pages 2 and 3. The mixed banner/question build on page 17 is
-  converted. Introduction PDF page 12's two-step AI-policy build is now
-  classified: its subtitle appears first, then its editable policy list. The
-  single-chunk All at Once builds on pages 14 and 16 need no extra slide.
-  At the Round 27 checkpoint, 11 of 52 build-bearing slides were classified
-  and 41 remained. Round 27 added the
-  three paragraph states on Introduction page 27, mapped to local output pages
-  62–64. The editable list's missing bullet, geometry, and line spacing were
-  repaired from the Fall PDF. Round 28 imported an 8-slide native pilot for
-  the page 2–3 and page 27 states. Native readback confirmed ordered editable
-  slides; every Google PDF page was compared with exact Fall pages 2, 3, and
-  27. See the [Round 28 runbook](combined/SLIDE_CONVERSION.md#round-28--batch-1-google-verification-pilot-for-build-states)
-  and the tracked
-  [pilot source/build map](combined/final-batches/batch-01-round28-google-pilot-map.csv).
-  Linux LibreOffice substitutes Source Sans Pro with Liberation Sans, changing
-  some local line wraps; native Google review resolved that preview issue for
-  these states.
-  At the historical Round 29 checkpoint, the local candidate was under
-  `out/.build/batch-01/round29/rebuild-v2/`. Its map had 147 consecutive rows;
-  PPTX order, relationships, slide parts, and ZIP integrity pass. Local
-  divider rows are at pages 1 and 68. The PPTX is 39,494,683 bytes, SHA256
-  `5e12bceca939cb6dbda4baf7a7ca616e0955786e7ba9afe2359fcc761ce4e9e0`; its
-  147-page local diagnostic PDF was 28,501,659 bytes, SHA256
-  `06748e758845faf5f28695da2c43d8059e8183dbded3ed2e5e13b3064a1927d4`. Linux
-  font substitutions make it diagnostic only. This local candidate has not
-  replaced or changed the existing Drive WIP.
-  Confirmed repair areas include Introduction tables/text/diagram fit and
-  Fault/Error diagrams, video composition, and colored outcome tables. A
-  111-page local baseline includes editable source-deck dividers; that Round 29
-  expanded candidate had 147 pages after the earlier states and the five new
-  object states on pages 2–3 plus page 27's three states. The original 37
-  expanded states were inspected locally and in separate native Google pilots.
-  The newer page 2–3 and page 27 states passed local review and the Round 28
-  native Google pilot. Existing pilot PDFs confirmed ordered
-  progression, bullet hierarchy, emphasis, and line fit for their reviewed
-  builds. The final
-  states closely match their Fall references; page 12's explicit Arial sizes
-  and native bullets survived Google import without a Google-side patch, while
-  page 18 retains a small Google
-  font-substitution height difference. On page 17, the Google-only coarse border dash was repaired
-  by a native `DOT` outline update across all six states. The page 6 `~24`
-  line stays on one line after
-  import. Introduction source pages 2 and 17 have local text/layout repairs
-  and were checked in local renders. Page 17's title width, question wrapping,
-  bullets, and rotated blue response banner now closely match the reference.
-  Fault/Error pages 65, 68,
-  73, 74, 76, and 77 also have local repairs; three diagram-only image crops
-  are documented last resorts. The 36 pt page 68 label repair has passed a
-  Google pilot, and the provisional candidate was rebuilt with that change;
-  its output page 100 in the pre-Round27 candidate (now page 102) was reviewed.
-  Meaningful builds and their dispositions are complete. Round 49 compared
-  all 272 pages with mapped sources; the Round 53 post-repair full-page sweep
-  is still open. The source-map reconciliation is complete. Round 45 set the same [working deck](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit)
-  to candidate order; its native readback at revision `iFundVtnBZdjXg` matched
-  all 272 IDs. Round 53 readback confirms 272 slides at revision
-  `7O2Fd3sWfHQUYA`.
-  Round 46 verified all 272 native notes pages and 689 note runs at 9 pt; the
-  per-slide result is in [the audit CSV](combined/final-batches/batch-01-round45-native-note-audit.csv).
-  Round 49 compared every page against mapped Fall sources. Round 51's
-  historical post-repair export had 272 pages and SHA256
-  `38141d264aa98137f2591955bcdca7a6c8b4c3612850c763edfec117968200bb`.
-  Round 53's current export has 272 pages, is 7,959,011 bytes, and has SHA256
-  `82e17f3d9b483814bd691242279222263dae879b3def427eb199e0c5447d996c`.
-  Focused review closed outputs 210–216; outputs 240–246 and title fit across
-  166–192 remain open, along with the current PDF's full-page source comparison.
-  Outputs 35, 64–72, 97, 130, and 210–216 have repairs recorded, and output
-  131 matches its source. See the
-  [Round 53 runbook](combined/SLIDE_CONVERSION.md#round-53--fault-error-page-65-vector-layer-repair);
-  repaired-page count and acceptance remain open.
-  Rounds 30–34 repaired selected pages; page 42's latest heading adjustment
-  was checked against exact Fall Introduction PDF page 16. Before duplication,
-  native readback confirmed 9 pt speaker-note text on the original 142 WIP
-  slides, including whitespace runs on empty notes. Round 46 confirms that all
-  native note runs, including the 130 clones, are 9 pt. Full-size review
-  has not established a reliable
-  remaining-defect count, so no repaired-page percentage is reported. See the
-  [Round 35 runbook](combined/SLIDE_CONVERSION.md#round-35--8-pt-speaker-notes-and-single-state-build-classifications),
-  [Round 36 runbook](combined/SLIDE_CONVERSION.md#round-36--continued-build-expansion-and-8-pt-speaker-notes),
-  [Round 37 runbook](combined/SLIDE_CONVERSION.md#round-37--complete-build-dispositions-and-local-repair-set),
-  and [Round 39 runbook](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
-  The batch is not accepted. The user set the Google Drive plugin to “Allow all
-  tools”; no approval is pending, and project operations remain limited to the
-  CS 408 folder. The two source-deck dividers were blank after import because the
-  generated DrawingML text boxes lacked explicit preset geometry. A two-slide
-  pilot confirmed that adding rectangle geometry preserves the editable text;
-  the current WIP now has the source filename and topic labels on both
-  dividers, with a solid `#FFF2CC` background, 24 pt bold filenames, and 28 pt
-  topics. A one-slide page 17 Drive pilot confirmed the
-  editable text and banner/list repairs after import. A native fallback
-  corrected the substituted-font title size and the banner's dotted outline;
-  its one-page Google PDF was visually checked. That pilot is in `Pilots`.
-  Course Grading slides (output pages 24–25) now match their Fall PDF typography
-  and centered cells. A two-slide PPTX-import pilot verified 66 pt Bebas Neue
-  labels, middle-aligned cells, and row sizing; its title font maps to Arial on
-  import, so the full WIP received a direct native Source Sans Pro repair. See
-  the [Round 25 runbook](combined/SLIDE_CONVERSION.md#round-25--batch-1-course-grading-table-typography).
-  The integrated local page 17 repair still needs final-batch Google verification.
-  The separate 11-slide page 4, 7-slide page 6, 2-slide page 12, 9-slide page
-  15, 6-slide page 17, and 2-slide page 18 build-state pilots are in
-  Drive `Pilots`; their export and repair notes are in the [Round 18](combined/SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot)
-  [Round 19](combined/SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
-  [Round 20](combined/SLIDE_CONVERSION.md#round-20--batch-1-course-objectives-paragraph-build-pilot),
-  and [Round 21](combined/SLIDE_CONVERSION.md#round-21--batch-1-introduction-mixed-bannerquestion-build)
-  logs. Round 23 verifies the AI-policy subtitle/list build and its locally
-  repaired editable typography through Google import without a native fix; see
-  the [Round 23 record](combined/SLIDE_CONVERSION.md#round-23--batch-1-introduction-page-12-ai-policy-build).
-  Round 22 recovers the article scan from the Keynote package, reveals it
-  before its editable headline, and records the Google-specific text sizing
-  repair; see the [Round 22 record](combined/SLIDE_CONVERSION.md#round-22--batch-1-introduction-page-18-imageheadline-build).
-  Before this upload, the November 27 Drive root listing showed only
-  `Pilots`. The current WIP deck is now at the root, above `Pilots`, and is
-  linked in the [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#pilot-and-final-batch-folder-organization).
-  Earlier one-slide pilots show that both routes can repair
-  Introduction page 2: the local-repair Google PDF retains the orange Fall
-  2026 styling, while the final two-pass native repair is readable but makes
-  that value black. On Fault/Error page 68, the 36 pt local repair
-  survives import with the photo visible and both labels on one line; the
-  Google-first export has a black field where the photo belongs. This supports
-  local source repairs for those specific content/media defects. For the
-  uploaded full-batch WIP, make confirmed visual-only fixes in the same native
-  Google deck and rebuild locally when content or structure changes.
-  See the [conversion route decision and Round 17 record](combined/SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot).
-  See the
-  [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
-  [provisional maps](combined/final-batches/README.md), and the ordered
-  [build-sequence audits](combined/final-batches/README.md#batch-1-current-state).
-  The [static-state expander](combined/expand_batch_build_states.py),
-  [pilot package pruner](combined/prune_pptx_slides.py), and
-  [page 18 source-asset reconstruction](combined/prepare_intro_page18_build.py),
-  [build-expansion decisions](combined/final-batches/batch-01-build-expansion.json)
-  document how to reproduce and isolate these reveal conversions.
-  The Introduction course schedule object p26 is user-owned. Phase one did not
-  target it; leave its schedule content alone while completing other Batch 1
-  work. The user will edit it.
-- **Latest full baseline.** Round 4 Part 1 (recorded local artifact: `combined/google-slides-pilot/cs408-editable-part-01-round4.pptx`; may be absent from this checkout)
-  contains combined slides 1–260. The Round 4 Google PDF (recorded local artifact: `combined/google-slides-pilot/cs408-editable-part-01-round4.pdf`; may be absent from this checkout)
-  gives the full-batch comparison baseline.
-- **Most recent `.key` build-conversion pilot.** [Round 23](combined/SLIDE_CONVERSION.md#round-23--batch-1-introduction-page-12-ai-policy-build)
-  tests the AI-policy subtitle/list sequence; locally repaired fonts and
-  bullets survived import and remained editable without a Google-side patch.
-  [Round 22](combined/SLIDE_CONVERSION.md#round-22--batch-1-introduction-page-18-imageheadline-build)
-  tests the scanned article image followed by its editable headline, with a
-  targeted Google-native font/position correction after import. [Round 21](combined/SLIDE_CONVERSION.md#round-21--batch-1-introduction-mixed-bannerquestion-build)
-  verified a six-state mixed banner/question reveal; its dotted outline needed
-  a Google-native property correction. [Round 20](combined/SLIDE_CONVERSION.md#round-20--batch-1-course-objectives-paragraph-build-pilot),
-  [Round 19](combined/SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
-  and [Round 18](combined/SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot)
-  cover the nine-state Course Objectives, seven-state Course Grading, and
-  11-state homework reveals. The most recent single-slide repair
-  pilot remains [Round 17](combined/SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot),
-  which tested a one-slide Introduction page 17 repair in native Google Slides.
-  Its editable list/banner survived import; native title sizing and a `DOT`
-  outline update repaired two Google-only differences. The one-page Google PDF
-  was visually checked. The integrated local title-size repair still needs
-  verification in the full Batch 1 import. [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review)
-  remains the completed 38-slide diagnostic immediately before it.
-  Google native readback confirmed 38 ordered editable slides and notes on
-  every page. All 38 pages now have close visual review in the [page map](combined/google-slides-pilot/cs408-fall-test-anatomy-round16-map.csv)
-  and [review folder](combined/google-slides-pilot/cs408-fall-test-anatomy-round16-review/).
-  The Round 16 Google PDF is 5,101,352 bytes. Repairs preserved native text and
-  shapes where possible: slide 1's unsupported gradient was removed and the
-  brown banner restored; slide 2's verified empty bullets were removed and
-  only the overflowing HW1 line was reduced to 33 pt; slides 4–5 use a
-  source-PDF crop only for their distorted state diagrams; slides 7 and 38
-  have verified empty agenda bullets removed; and slide 25's missing blank
-  code row was restored so the separator no longer crosses `def`. Google
-  displays `3.` on that blank row, while the September reference leaves it
-  unnumbered. The local audit passes package, order, PDF-page, requested-text,
-  and unchanged-control checks; slide 6 is byte-identical to the baseline
-  PPTX and pixel-identical to the baseline Google PDF at 120 dpi. The
-  September 1 PDF predates the October 6 Keynote revision: slide 6's
-  quote/build and slide 21's system-test material are valid newer content.
-- **Latest source-selection pilot before Round 15.** [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction)
-  imports the complete 28-slide archived concurrency-testing lab introduction
-  as a native Google deck. Google readback found 28 slides in source order and
-  preserved native text and slide objects; all 28 Google-rendered PDF pages
-  were reviewed against a local diagnostic render of the original PPTX. The
-  source has no speaker-note parts or timed animations. It is a complete older
-  supplemental topic absent from the Fall fuzzing assignment, not a replacement
-  for Fall Lab 1. Content review flagged stale `CS503 Spring 2021` screenshots
-  on slides 4–6 for update or an archival label before final integration. See
-  the [native deck](https://docs.google.com/presentation/d/1tAObwDTGc_EJ6aD4nXIceRTPjc3vF63hOPDdxFdZ0WE/edit),
-  [Google PDF and contact sheets](combined/google-slides-pilot/cs408-concurrency-lab-intro-round14-review/),
-  and [source map](combined/google-slides-pilot/cs408-concurrency-lab-intro-round14-map.csv).
-- [Round 13](combined/SLIDE_CONVERSION.md#round-13--fall-lab-1-fuzzing-source-and-build-mapping)
-  imports the complete Fall Lab 1 tutorial (40 source slides) as 62 editable
-  Google Slides. Three paragraph-timed slides became 25 cumulative static
-  states; a two-slide AFL screenshot zoom is also mapped. Native readback
-  confirmed 62 ordered slides, editable text/shapes/images, and preserved
-  speaker notes. The 62-page Google PDF was visually reviewed. The pilot
-  updates stale Spring title/admin text from Fall sources and keeps the
-  Spring tutorial out of the selected set as superseded. The explicit Fall
-  handout deadline (Oct 30) conflicts with the syllabus table (Nov 3); this
-  remains recorded for reconciliation. Its [native deck](https://docs.google.com/presentation/d/1wHRFaaLfwfrOnY_fKJbG69xQf9x0Yql47D6ZFCoZb7g/edit),
-  PPTX (recorded local artifact: `combined/google-slides-pilot/cs408-fall-project-1-pilot-round13.pptx`; may be absent from this checkout),
-  Google PDF (recorded local artifact: `combined/google-slides-pilot/cs408-fall-project-1-round13-review/presentation.pdf`; may be absent from this checkout),
-  [slide/build map](combined/google-slides-pilot/cs408-fall-project-1-pilot-round13-map.csv),
-  and [builder](combined/google-slides-pilot/build_fall_lab1_pilot_round13.py)
-  are documented in the runbook.
-- [Round 12 revision 2](combined/SLIDE_CONVERSION.md#round-12--editable-test-case-minimization-supplement)
-  remains a technical conversion pilot for four older Test Case Minimization
-  pages; Fall is the complete selected source for that topic, so those pages
-  are not carried into final content.
-- **Animation/build example verified.** Combined slides 205–206 preserve the
-  concurrency comic reveal as two Google slides: first panel, then full comic.
-  The latest Keynote export and Round 4 Google PDF (recorded local artifact: `combined/google-slides-pilot/cs408-editable-part-01-round4.pdf`; may be absent from this checkout)
-  agree. The older static reference PDF repeats the final comic and is not the
-  build-order authority for this case. See the [build audit](combined/SLIDE_CONVERSION.md#animationbuild-audit-combined-slides-205206).
-- **Part 2 visual scale check complete.** [Rev3 native Google deck](https://docs.google.com/presentation/d/1OTrLWNKqwFOokESPsZuoBoqWI6Qjm-7IxiSmsa0f50I/edit)
-  is in `Pilots`; its 232-page Google PDF (recorded local artifact: `combined/google-slides-pilot/cs408-editable-part-02-scale-rev3-google.pdf`; may be absent from this checkout)
-  and [source map](combined/google-slides-pilot/cs408-editable-part-02-scale-rev3-map.csv)
-  are saved locally. Native readback confirmed `p1`–`p232` in order. The
-  [visual regression report](combined/google-slides-pilot/cs408-editable-part-02-scale-rev3-visual-diff.csv)
-  shows only the two intended panel repairs (slides 214 and 216) differ from
-  rev2; text remains editable. This pilot does not complete any of the final
-  16-batch map, conversion, or review work. The successful no-curl transfer method
-  and root cause are in the
-  [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#download-the-google-rendered-pdf).
-- **Next.** Round 17 is complete as a one-slide repair pilot; its integration
-  in Batch 1 remains open. The content-selection gate is closed for all
-  57 candidate rows; do not repeat that analysis. Use Fall sources for
-  covered topics and include the six complete older-only topics recorded in
-  the audit. The ordered 16-batch boundary outline is in
-  [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md). Put one full-slide,
-  solid pale-yellow (`#FFF2CC`) divider before every original source deck in
-  each final batch. Center the exact filename in 24 pt bold Arial and the
-  following topic in 28 pt regular Arial; keep both editable and map the
-  divider separately from source slides and build states. Then map,
-  convert, repair, upload, and verify Batch 1 completely before
-  starting Batch 2. Resolve source-reference gaps when they affect the batch
-  in progress; use existing
-  PDFs first and consult `MANUALLYCONVERT.md` only as a last resort. Aim for a
-  Google PDF below 10 MB when conceptual boundaries naturally allow it; if a
-  complete batch is larger, use the documented no-curl fallback rather than
-  splitting a deck or topic. Put every full-batch WIP and accepted native
-  deck in the shared Drive root above `Pilots`. Native text edits and a reversible
-  native line-position edit/readback have passed; a line-style update was
-  rejected for the imported arrow object. Other object types still need
-  editability checks as they occur in each batch. See the
-  [current Batch 1 open work](combined/final-batches/batch-01-diagnostic.md#next-actions-for-this-batch).
-
-Keep rebuildable local PPTX candidates, PDFs, renders, and temporary files in
-ignored `out/.build/`. Keep durable scripts, manifests, maps, repair rules, and
-compact QA reports in `out/combined/`. See the [pilot folder guide](combined/google-slides-pilot/README.md)
-for historical pilot evidence and current artifact placement. Store small
-native test decks in Drive `Pilots`; put each full-batch WIP and accepted
-native Slides deck directly in the shared Drive root. After each round, update
-its runbook entry, source/build map, open-work list, and this status page.
-Update the collection source maps only when source selection or provenance
-changes.
+For details, see the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
+[Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
+[current plan](PLAN.md), and [Drive access guide](combined/GOOGLE_DRIVE_ACCESS.md).
+All 16 batches remain the required course sequence.
 
 ## Fall 2026 study guide
 
