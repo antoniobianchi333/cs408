@@ -1,6 +1,6 @@
 # Connect Google Drive to Codex for CS 408
 
-[Output index](../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
+[Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
 Keep durable scripts, maps, manifests, and compact reports in Git. Generated
 PPTX/PDF/render outputs belong under ignored `out/.build/`; historical local
@@ -615,7 +615,7 @@ Before any future permission request, first try to update this Doc with the
 exact blocked operation and scope; use the actual platform approval flow only
 if the action remains blocked.
 Verify its file ID, title, MIME type, and parent folder before each edit, and
-keep its Drive URL in [`out/README.md`](../README.md).
+keep its Drive URL in the [root README](../../README.md).
 The current document is
 [STATUS](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit),
 Drive ID `1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`. Readback confirms

@@ -1,6 +1,6 @@
 # CS 408 slide conversion runbook
 
-[Output index](../README.md) · [Combined collection](README.md) ·
+[Output index](../../README.md) · [Combined collection](README.md) ·
 [Google Drive access](GOOGLE_DRIVE_ACCESS.md)
 
 **Artifact placement:** durable scripts, maps, manifests, and compact evidence

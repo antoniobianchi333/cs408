@@ -1,6 +1,6 @@
 # CS 408 combined slide collection
 
-[Output index](../README.md) · [Conversion runbook](SLIDE_CONVERSION.md) ·
+[Output index](../../README.md) · [Conversion runbook](SLIDE_CONVERSION.md) ·
 [Google Drive access](GOOGLE_DRIVE_ACCESS.md) ·
 [Pilot folder guide](google-slides-pilot/README.md)
 
@@ -17,7 +17,7 @@ round logs may record local artifact paths that are not present in a fresh
 checkout. Full-batch native Google Slides decks belong in the shared Drive
 root, and small live tests belong in `Pilots`.
 For the newer reading and exercise sequence, see the
-[Fall 2026 study guide](../README.md#fall-2026-study-guide).
+[Fall 2026 study guide](../../README.md#fall-2026-study-guide).
 
 Current older-topic decisions and their evidence are recorded in the
 [older-topic selection audit](older-topic-selection-audit.csv). The audit

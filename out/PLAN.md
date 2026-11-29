@@ -350,7 +350,7 @@ Drive project root.
 
 The root `PROMPT.md` and `out/BRANCH_AND_HANDOFF.md` were temporary machine
 handoff files. Their useful instructions were consolidated into
-[`README.md`](README.md), this plan, the Drive guide, and the conversion
+[`README.md`](../README.md), this plan, the Drive guide, and the conversion
 runbook; both were retired on 2026-11-29. Recreate handoff files only when the
 project is moving to another machine, using these maintained docs and the
 current STATUS as sources. `GOAL.md` is user-owned and must not be changed
@@ -507,7 +507,7 @@ batch size, API behavior, and review effort become measurable.
   [pilot folder guide](combined/google-slides-pilot/README.md).
 - All project Markdown files, every relevant conversion/repair/audit script,
   source map, manifest, and working folder are linked from the
-  [root README](README.md).
+  [root README](../README.md).
 - The initial source crosswalk is at
   [source-version-crosswalk.csv](combined/source-version-crosswalk.csv). It
   maps the 19 Fall lecture PDFs and the separate Integration Testing Bad PDF
@@ -832,7 +832,7 @@ In the Codex app, enter `/goal` and paste this objective in the current
 project thread:
 
 ```text
-Complete the CS 408 slide project described in out/README.md and out/PLAN.md.
+Complete the CS 408 slide project described in README.md and out/PLAN.md.
 Deliver exactly 16 conceptual Google Slides batches covering the audited
 Fall-first content plus complete older-only topics. Never split an original
 source deck or topic. Convert meaningful animations into ordered static
