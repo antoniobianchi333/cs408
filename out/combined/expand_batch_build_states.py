@@ -393,16 +393,20 @@ def main() -> int:
     non_expansions_by_position: dict[int, dict] = {}
     for decision in non_expansions:
         source_filename = decision.get("source_filename", "")
+        keynote_order = str(decision.get("source_keynote_slide_order", ""))
         reference_pdf_page = str(decision.get("reference_pdf_page", ""))
         matching_positions = [
             index for index, row in enumerate(map_rows, start=1)
             if row.get("source_filename") == source_filename
-            and row.get("source_pdf_page") == reference_pdf_page
+            and (
+                row.get("source_keynote_slide_order") == keynote_order
+                if keynote_order else row.get("source_pdf_page") == reference_pdf_page
+            )
         ]
         if len(matching_positions) != 1:
             raise ValueError(
                 "classified build source must match exactly one map row by "
-                f"filename and PDF page: {source_filename} page {reference_pdf_page}; "
+                f"filename and {'Keynote order ' + keynote_order if keynote_order else 'PDF page ' + reference_pdf_page}: "
                 f"found {len(matching_positions)}"
             )
         position = matching_positions[0]
@@ -418,6 +422,21 @@ def main() -> int:
                 f"{decision.get('converted_pptx_slide')!r}"
             )
         non_expansions_by_position[position] = decision
+
+    if manifest.get("require_classification"):
+        classified = set(expansions_by_position) | set(non_expansions_by_position)
+        missing = [
+            int(row["output_slide"])
+            for row in map_rows
+            if int(row.get("keynote_build_event_count") or 0) > 0
+            and int(row["output_slide"]) not in classified
+        ]
+        extra = [position for position in classified if int(map_rows[position - 1].get("keynote_build_event_count") or 0) == 0]
+        if missing or extra:
+            raise ValueError(
+                "build classification does not cover exactly the mapped build-bearing slides; "
+                f"unclassified={missing}, classified-without-builds={extra}"
+            )
 
     slide_serial = [next_part_number(parts, r"ppt/slides/slide(\d+)\.xml") - 1]
     notes_serial = [next_part_number(parts, r"ppt/notesSlides/notesSlide(\d+)\.xml") - 1]

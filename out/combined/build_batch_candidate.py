@@ -2,8 +2,11 @@
 """Assemble ordered, editable PPTX candidates from mapped source PPTX files.
 
 The manifest must list source decks in batch order. Each map CSV must contain
-`reference_pdf_page` and `converted_pptx_slide` columns produced by
-audit_batch_source_alignment.py. The builder adds a full-slide solid pale-yellow
+`reference_pdf_page` and `converted_pptx_slide`; `reference_pdf_page` may be
+blank when a selected Keynote slide has no matching PDF page. Optional
+`source_pdf_page` states the exact reference page separately, and
+`source_keynote_slide_order` preserves original Keynote order. The builder adds
+a full-slide solid pale-yellow
 (`#FFF2CC`) editable divider before each source deck, with centered 24 pt bold
 Arial filename text and 28 pt regular Arial topic text. Divider text boxes use
 explicit DrawingML rectangle geometry. The builder copies selected slides
@@ -115,10 +118,7 @@ def map_rows(path: Path, slide_count: int) -> list[dict[str, str]]:
         rows = list(csv.DictReader(source))
     if not rows:
         raise ValueError(f"empty page map: {path}")
-    pages = [int(row["reference_pdf_page"]) for row in rows]
     candidates = [int(row["converted_pptx_slide"]) for row in rows]
-    if pages != list(range(1, len(rows) + 1)):
-        raise ValueError(f"{path}: reference pages must be consecutive from 1")
     if len(candidates) != len(set(candidates)):
         raise ValueError(f"{path}: a candidate PPTX slide is mapped more than once")
     if candidates != sorted(candidates):
@@ -143,6 +143,36 @@ def build_hints(path: Path | None) -> dict[int, tuple[str, str]]:
         page: (";".join(sorted(values["effects"])), ";".join(sorted(values["groups"])))
         for page, values in grouped.items()
     }
+
+
+def sequence_build_hints(path: Path | None) -> dict[int, dict[str, str]]:
+    """Return exact build metadata keyed by original Keynote slide order."""
+    if path is None:
+        return {}
+    grouped: dict[int, list[dict[str, str]]] = {}
+    with path.open(newline="", encoding="utf-8") as source:
+        for row in csv.DictReader(source):
+            if row.get("build_id"):
+                grouped.setdefault(int(row["source_slide_order"]), []).append(row)
+    result: dict[int, dict[str, str]] = {}
+    for order, rows in grouped.items():
+        rows.sort(key=lambda row: (
+            int(row.get("slide_build_order") or 0),
+            int(row.get("build_chunk_order") or 0),
+        ))
+        events = list(dict.fromkeys(row["slide_build_order"] for row in rows if row.get("slide_build_order")))
+        effects = list(dict.fromkeys(row["effect"] for row in rows if row.get("effect")))
+        deliveries = list(dict.fromkeys(row["delivery"] for row in rows if row.get("delivery")))
+        chunk_rows = [row for row in rows if row.get("build_chunk_archive_id")]
+        chunk_ids = list(dict.fromkeys(row["build_chunk_archive_id"] for row in chunk_rows))
+        result[order] = {
+            "keynote_effect_markers": ";".join(effects),
+            "keynote_grouping_hints": ";".join(deliveries),
+            "keynote_build_event_count": str(len(events)),
+            "keynote_build_chunk_count": str(len(chunk_rows)),
+            "source_build_chunk_ids": ";".join(chunk_ids),
+        }
+    return result
 
 
 def add_override(content_types: etree._Element, part: str, content_type: str) -> None:
@@ -484,8 +514,11 @@ def main() -> int:
         _, _, slides = presentation_slides(parts)
         rows = map_rows(page_map_path, len(slides))
         hints_path = Path(item["build_marker_audit"]) if item.get("build_marker_audit") else None
+        sequence_path = Path(item["build_sequence_audit"]) if item.get("build_sequence_audit") else None
         loaded.append({**item, "parts": parts, "slides": slides, "rows": rows,
-                       "build_hints": build_hints(hints_path), "pptx_path": pptx_path})
+                       "build_hints": build_hints(hints_path),
+                       "sequence_build_hints": sequence_build_hints(sequence_path),
+                       "pptx_path": pptx_path})
 
     output = dict(loaded[0]["parts"])
     base_master_parts = parts_matching(output, r"ppt/slideMasters/slideMaster\d+\.xml", "base slide master")
@@ -581,10 +614,17 @@ def main() -> int:
             "source_filename": source_filename,
             "topic": topic,
             "source_pdf_page": "",
+            "source_pdf_page_ordinal": "",
             "converted_pptx_slide": "",
+            "source_keynote_slide_order": "",
+            "source_slide_id": "",
+            "source_slide_node_id": "",
             "speaker_notes_in_source": "no",
             "keynote_effect_markers": "",
             "keynote_grouping_hints": "",
+            "keynote_build_event_count": "",
+            "keynote_build_chunk_count": "",
+            "source_build_chunk_ids": "",
             "build_status": "divider; no source page",
             "review_status": "verify exact filename/topic text and plain editable layout",
         })
@@ -641,19 +681,37 @@ def main() -> int:
                 append_slide("", new_node)
                 source_note = source_note_part is not None
 
+            keynote_order = row.get("source_keynote_slide_order", "")
+            sequence_hint = item["sequence_build_hints"].get(int(keynote_order), {}) if keynote_order else {}
+            source_page = row.get("source_pdf_page", row.get("reference_pdf_page", ""))
             effect_markers = row.get("effect_markers", "")
-            markers, grouping = item["build_hints"].get(int(row["reference_pdf_page"]), (effect_markers, ""))
+            markers, grouping = (
+                item["build_hints"].get(int(row["reference_pdf_page"]), (effect_markers, ""))
+                if row.get("reference_pdf_page") else (effect_markers, "")
+            )
+            markers = sequence_hint.get("keynote_effect_markers", markers)
+            grouping = sequence_hint.get("keynote_grouping_hints", grouping)
             map_records.append({
                 "output_slide": str(len(map_records) + 1),
-                "row_type": "source_pdf_page_candidate",
+                "row_type": "source_slide_candidate",
                 "source_filename": source_filename,
                 "topic": topic,
-                "source_pdf_page": row["reference_pdf_page"],
+                "source_pdf_page": source_page,
+                "source_pdf_page_ordinal": row.get("reference_pdf_page", ""),
                 "converted_pptx_slide": str(position),
+                "source_keynote_slide_order": keynote_order,
+                "source_slide_id": row.get("source_slide_id", ""),
+                "source_slide_node_id": row.get("slide_node_id", ""),
                 "speaker_notes_in_source": "yes" if source_note else "no",
                 "keynote_effect_markers": markers,
                 "keynote_grouping_hints": grouping,
-                "build_status": "not expanded; inspect Keynote build audit",
+                "keynote_build_event_count": sequence_hint.get("keynote_build_event_count", ""),
+                "keynote_build_chunk_count": sequence_hint.get("keynote_build_chunk_count", ""),
+                "source_build_chunk_ids": sequence_hint.get("source_build_chunk_ids", ""),
+                "build_status": (
+                    "unclassified source build; inspect Keynote sequence audit"
+                    if sequence_hint else "no decoded source build; verify source sequence audit"
+                ),
                 "review_status": "provisional text alignment only; repair and Google review pending",
             })
 
@@ -692,8 +750,11 @@ def main() -> int:
             target,
             fieldnames=[
                 "output_slide", "row_type", "source_filename", "topic",
-                "source_pdf_page", "converted_pptx_slide", "speaker_notes_in_source",
-                "keynote_effect_markers", "keynote_grouping_hints", "build_status", "review_status",
+                "source_pdf_page", "source_pdf_page_ordinal", "converted_pptx_slide",
+                "source_keynote_slide_order", "source_slide_id", "source_slide_node_id",
+                "speaker_notes_in_source", "keynote_effect_markers", "keynote_grouping_hints",
+                "keynote_build_event_count", "keynote_build_chunk_count", "source_build_chunk_ids",
+                "build_status", "review_status",
             ],
         )
         writer.writeheader()

@@ -1,0 +1,22 @@
+{
+  "batch": 2,
+  "status": "Batch 2 is active. Durable maps preserve source Keynote order, all 52 selected Input Space Partitioning slides, all 38 unskipped Test Anatomy slides, and the one Test Anatomy slide absent from the September reference PDF. Build-state classification and full conversion review are in progress.",
+  "decks": [
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "topic": "Unit/Integration Testing and RIPR",
+      "candidate_pptx": "out/.build/batch-02/source-pptx/03-408st-Test-Anatomy.pptx",
+      "reference_pdf": "slides/f26-pdfs/03-408st-Test-Anatomy.pdf",
+      "page_map": "out/combined/final-batches/batch-02-test-anatomy-page-map.csv",
+      "build_sequence_audit": "out/combined/final-batches/batch-02-test-anatomy-build-sequences.csv"
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "topic": "Black-box Test Design and Input Space Partitioning",
+      "candidate_pptx": "out/.build/batch-02/source-pptx/04-408st-input-space-partitioning.pptx",
+      "reference_pdf": "slides/f26-pdfs/04-408st-input-space-partitioning.pdf",
+      "page_map": "out/combined/final-batches/batch-02-input-space-page-map.csv",
+      "build_sequence_audit": "out/combined/final-batches/batch-02-input-space-build-sequences.csv"
+    }
+  ]
+}
