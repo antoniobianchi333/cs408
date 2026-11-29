@@ -37,6 +37,18 @@ The [batch boundary rules](combined/BATCH_BOUNDARIES.md) and
 [conversion runbook](combined/SLIDE_CONVERSION.md#round-24--batch-1-divider-import-and-visual-standard)
 record the implementation and import check.
 
+## Current progress — 2026-11-29, Round 57
+
+Batch 1 remains active and unaccepted. Its existing native Google Slides WIP
+has 272 slides at revision LKa7qE7SnaYQHQ; the Round 56b Google PDF and
+full-page review cover all 272 pages. The review records 271 pages with no new
+defect and one user-owned schedule exception at output 29 / object p26.
+Round 57 also passed local package and map-order reconciliation, including a
+272-slide local package with linked 9 pt notes on every slide. Continue the
+project through all 16 batches in order; do not start Batch 2 until Batch 1 is
+accepted. See the [current plan](PLAN.md), [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md),
+and [Round 57 runbook entry](combined/SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
+
 # CS 408 Software Testing materials
 
 This directory holds two CS 408 resources:
@@ -247,7 +259,7 @@ the project root. Before requesting any permission, first try to update STATUS
 with the exact blocked action and scope; if the write is itself blocked, use
 the platform approval flow.
 
-**Batch 1 checkpoint — 2026-11-29, after Round 56b review:** the same native
+**Batch 1 checkpoint — 2026-11-29, after Round 57 validation:** the same native
 WIP remains in the project root with 272 slides at revision
 `LKa7qE7SnaYQHQ`. Drive metadata confirmed its native Slides type and project
 root parent. Its display title still says “142 slides (Round 23)”; it is the
@@ -283,7 +295,7 @@ slide repair. See the [Round 48 comment workflow](combined/SLIDE_CONVERSION.md#r
 
 No permission approval is pending. Google Drive “Allow all tools” and the
 session-wide project `libreoffice --headless` authorization are active. The
-latest successful usage-script reading this session was `5h 87% left · weekly 63% left` at 2026-11-29 05:49 UTC. An earlier startup attempt exited while the Codex CLI loaded `/status`; a retry succeeded.
+latest successful usage-script reading this session was `5h 97% left · weekly 62% left` at 2026-11-29 16:32 UTC. The sandbox attempt exited while loading the Codex CLI status screen; the usage read succeeded through the platform's elevated-command flow after STATUS recorded the exact command and scope.
 
 For details, see the [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md),
 [Round 54–56 runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),

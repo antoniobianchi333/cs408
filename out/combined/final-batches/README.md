@@ -31,12 +31,15 @@ boundaries.
 
 ## Batch 1 current state
 
-**Current checkpoint — 2026-11-29, after Round 56b review:** the same native
+**Current checkpoint — 2026-11-29, after Round 57 validation:** the same native
 WIP remains in the project root at 272 slides and revision
 `LKa7qE7SnaYQHQ`. Its latest Google PDF has 272 pages, is 8,082,562 bytes,
 and has SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. The
 user-owned schedule object `p26` remains at output 29 and unchanged.
+The current divider map rows are outputs 1 and 85. Output 63 is an
+Introduction build state; page 63 was the divider position only in the
+pre-expansion WIP.
 
 Rounds 54 and 55 reviewed/repaired Fault/Error outputs 224–225 and 240–246.
 Round 55 uses exact Fall PDF page 73 vector-layer filtering for the seven
@@ -52,6 +55,17 @@ Page-level outcomes are in the [Round 56b full-page review CSV](batch-01-round56
 `round56b_visual_review` column of the [272-row source/build map](batch-01-round39-expanded-map.csv). The latest focused repairs and the full sweep are recorded in the [Round 54–56 runbook](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment). Batch 1 remains unaccepted until its exception and acceptance record are completed. Preserve the user-owned schedule and do not start Batch 2.
 
 The notes audit still records 689 native speaker-note runs at 9 pt across 272 slides, including blank-note anchors; notes are confirmed by metadata only, never visually.
+
+Round 57 passed local package and source/order reconciliation. The temporary
+validation copy has 272 ordered slides, 272 unique linked 9 pt notes pages,
+and 405 explicitly sized note-body runs (284 nonblank, 121 blank). All 155
+populated note bodies match the Round 40 comparison package; the 117 missing
+relationships were blank. It has valid ZIP integrity and no unresolved
+internal relationships. The fresh native readback reconciled to all 272 map
+rows with zero changed mappings and zero gaps. See the [Round 57 runbook
+entry](../SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation)
+and [Batch 1 acceptance record](batch-01-acceptance.md). The local check does
+not alter the Drive WIP or its visual repairs.
 
 The chronological Round 48–53 records below retain their then-current findings; their open queues are historical and are superseded by the Round 56b checkpoint above.
 

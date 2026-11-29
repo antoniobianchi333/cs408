@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-11-29 after Round 56b
+**Updated:** 2026-11-29 after Round 57
 **Status:** The source/build order is decoded and all 52 build-bearing source
 slides are classified: 37 expand into 198 cumulative states and 15 remain
 static. The 272-row source/build map matches the 272-slide final candidate
@@ -14,6 +14,10 @@ The WIP is in the project Drive root, ID
 project-root parent and native Slides file type; the latest native readback
 confirmed 272 ordered slides at revision `LKa7qE7SnaYQHQ`. Output 29 is the
 user-owned course schedule, native object `p26`; leave it unchanged.
+The current map places the editable source-deck dividers at outputs 1 and 85;
+native readback confirms their exact filename/topic text. Output 63 is an
+Introduction build state, not the second divider; page 63 was the position in
+the earlier 142-slide WIP before build-state integration.
 
 The latest Google PDF is
 `out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf`,
@@ -43,11 +47,41 @@ anchors); inspect notes metadata only, never visually. The user confirmed that
 native Slides `insertComment` with the page object ID created visible “my test
 comment 3” on slide 1; Drive-level comments are not slide anchored.
 
+Round 57 reran local package and source/order checks against the current full
+native readback. The Round 53 candidate had only 155 slide-to-notes
+relationships; using the tracked speaker_notes.py helper added the 117
+missing notes pages to an ignored validation copy, preserving existing note
+text and setting all notes to 9 pt. The resulting package has 272 ordered
+slides matching the 272-row source/build map, 272 unique linked note pages,
+405 note-body runs (284 nonblank and 121 blank) all explicitly sized to 9 pt,
+valid ZIP integrity, and no
+unresolved internal relationships. The full native readback at revision
+LKa7qE7SnaYQHQ reconciled against the package with zero changed mappings and
+zero gaps. The temporary native readback, validation package, and identity
+baseline are under ignored out/.build/batch-01/current-package-validation/;
+the reconciler ran without writing the tracked maps.
+
+The 117 note relationships that were missing from the Round 53 package had
+blank bodies in the Round 40 comparison package. All 155 populated note bodies
+match exactly before and after the helper repair, so the new blank pages did
+not replace or lose authored notes.
+
+This local package check uses the Round 53 structural candidate; it does not
+carry the later visual-only native repairs from Rounds 54–56. Those changes
+were verified on the same live Google WIP and in the Round 56b PDF. The
+temporary package validates local structure, order, notes, and text/object
+correspondence and must not replace or be uploaded over the live deck.
+
+The Round 56b page-review CSV has 271 rows marked “Reviewed; no new defect
+identified” and one known exception at output 29. This distinguishes pages
+reviewed from slides repaired; no fixed-slide repair percentage is inferred.
+
 ## Remaining acceptance work
 
-Finish the exception and acceptance record. Keep output 29 / `p26` unchanged as
-a user-owned exception. Do not start Batch 2 until Batch 1 passes its full
-acceptance gate. No fixed-slide repair percentage is reported.
+Resolve the user-owned exception and finish the acceptance record. Keep output
+29 / `p26` unchanged. Do not start Batch 2 until Batch 1 passes its full
+acceptance gate. Continue the ordered project through all 16 batches; the
+schedule exception is currently the only visual-review exception.
 
 ## Round 54–56b repair and full-page review
 

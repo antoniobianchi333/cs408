@@ -138,6 +138,13 @@ be able to:
    runs at 9 pt. Preserve `p26`, never inspect notes visually, and do not report
    a fixed-slide repair percentage. The user confirmed native Slides
    `insertComment` created visible “my test comment 3” on slide 1; see Round 48.
+   Round 57 reran the local package check and reconciled a fresh full native
+   readback to all 272 map rows with no changed mappings or gaps. The temporary
+   validation PPTX has linked 9 pt notes on every slide, resolves all internal
+   relationships, and passes ZIP integrity. Its reproducible evidence is in
+   ignored out/.build and is not a durable artifact. The full-page review has
+   271 pages with no new defect and one user-owned exception; keep Batch 1 WIP
+   until the user resolves that exception. Continue all 16 batches in order.
 7. Resolve missing source references as they affect the active batch; manual
    PDF exports are a last resort, and [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md)
    currently has no requests.

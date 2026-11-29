@@ -137,6 +137,13 @@ active. If the helper is blocked by the sandbox in a future session, first try
 to update `STATUS` with the exact command, scope, and last successful reading,
 then use the platform approval flow.
 
+The Round 57 usage refresh succeeded at 2026-11-29 16:32 UTC
+(`5h 97% left · weekly 62% left`). The sandbox attempt exited while loading
+the Codex CLI status screen. After STATUS recorded the exact command and scope,
+`python3 codex_usage.py read` succeeded through the platform's
+elevated-command flow. No permission is pending; for future failures, update
+STATUS before requesting the real platform approval.
+
 On November 24, 2026, Codex listed **cs_408_ai_editable** and read the
 outline of the native
 [Round 4 deck](https://docs.google.com/presentation/d/1RsGbPcJJZucpjhRbT1-K3cIYqyC25hCHmqqqOSDw1A8/edit).
@@ -1090,6 +1097,13 @@ state. No new visual defect was identified. The full-page outcomes are in the
 and the `round56b_visual_review` column of the
 [272-row source/build map](final-batches/batch-01-round39-expanded-map.csv).
 Batch 1 remains unaccepted pending its exception and acceptance record.
+
+Round 57 made no Drive write. A fresh full native readback retained revision
+LKa7qE7SnaYQHQ and the 272-slide order. The work was local package validation:
+it repaired the candidate's missing speaker-note relationships in ignored
+build space and reconciled all 272 slides with the current map. The native
+Drive WIP and Round 56b Google PDF are unchanged; output 29 / p26 remains the
+user-owned exception.
 
 The live native Google Doc `STATUS` is in the project root; refresh it about
 hourly, read its metadata before editing, and try updating it with the exact

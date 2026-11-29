@@ -1,6 +1,6 @@
 {
   "batch": 1,
-  "status": "52 of 52 build-bearing slides are classified; 37 expand into 198 cumulative states and 15 remain single static slides. The Round 39 local candidate has 272 ordered slides and a durable source/build map. Page-by-page review, structural reconciliation into the existing native WIP, fresh Google export, and final acceptance are pending.",
+  "status": "Batch 1 is active and unaccepted. The 272-row source/build map covers two source-deck dividers (outputs 1 and 85), 72 source-page candidates, and 198 ordered static build states; all 52 build-bearing source slides are classified. The current native WIP has 272 slides at revision LKa7qE7SnaYQHQ. Round 56b reviewed all 272 Google pages: 271 had no new defect, and output 29 / native object p26 is the user-owned exception. Round 57 passed local package, notes, and native-to-map order reconciliation; its Round 53 structural candidate does not contain later native-only visual repairs from Rounds 54–56. Keep the WIP in place and do not start Batch 2 until the user resolves p26, the page is re-read/exported/reviewed, and Batch 1 is accepted. The project goal remains all 16 batches.",
   "decks": [
     {
       "source_filename": "01-408st-introduction.key",

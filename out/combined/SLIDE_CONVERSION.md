@@ -3986,3 +3986,61 @@ exception. The 34 sheets and export are ignored, regenerable artifacts under
 This sweep closes the visual follow-up queue, not the overall batch gate. Keep
 Batch 1 marked WIP until the user-owned schedule exception and remaining
 acceptance record are resolved. Do not begin Batch 2 before acceptance.
+
+## Round 57 — local package, notes, and live-order reconciliation
+
+**Recorded:** 2026-11-29. A fresh full native readback of the existing Batch 1
+WIP returned 272 slides at revision `LKa7qE7SnaYQHQ`; the user-owned schedule
+remains output 29, object `p26`. No Drive write or PDF export was made in this
+round.
+
+The current 272-row map puts the two source-deck dividers at outputs 1 and 85.
+Native readback confirms the filename/topic text at both positions. Output 63
+is an Introduction build state; its former divider status applied to the
+pre-expansion 142-slide WIP.
+
+The Round 53 local candidate in ignored build space had 272 slide parts but
+only 155 slide-to-notes relationships. The tracked
+[speaker_notes.py](speaker_notes.py) helper added the 117 missing notes
+pages to a validation copy, preserving authored note text and explicitly
+setting note runs to 9 pt. This caught and repaired a local-package gap before
+any future PPTX import. The resulting ignored package is
+out/.build/batch-01/current-package-validation/batch-01-expanded-candidate-9pt-notes.pptx,
+SHA256 be22a64fe2daa1197b43fd98823121a808abffd94f93bab5ca4ac8a240d5f96a.
+Package checks passed: 272 unique ordered slide parts match all 272 map rows,
+all internal OPC relationships resolve, ZIP integrity passes, and all 272
+slides have a unique linked notes page. Its 405 note-text runs are explicitly
+9 pt. The Google WIP's independent native note audit remains 689 runs at 9 pt
+across all 272 slides; notes are not visually inspected.
+
+The Round 40 expanded package was used as a notes-content comparison. All 155
+populated local speaker-note bodies match exactly across those packages; the
+117 slides without a notes relationship in the Round 53 candidate had blank
+note bodies in the comparison package. After the helper ran, all 272 slides
+have linked notes pages. The local notes contain 405 body runs (284 nonblank,
+121 blank), all explicitly set to 9 pt. This confirms that the helper filled
+blank pages without dropping authored note text.
+
+The validation PPTX is the Round 53 structural candidate, so it does not
+contain the later visual-only native repairs from Rounds 54–56. This check
+covers local packaging, notes, map order, and text/object correspondence. The
+later visual changes were checked on the same live Google WIP and in the
+Round 56b PDF review above. Do not upload this temporary validation copy as a
+replacement for the live deck.
+
+The current full native readback was recursively reduced to text and element
+IDs, then compared with the PPTX and map using
+[reconcile_batch01_wip_candidate.py](reconcile_batch01_wip_candidate.py).
+A temporary identity correspondence was used only as a tie preference; the
+reconciler ran without the write option. It matched 272 of 272 slides in
+candidate order, reported zero changed mappings and zero gaps, and validated
+complete candidate coverage. Two documented visual overrides were applied.
+The temporary inputs/results remain under ignored
+out/.build/batch-01/current-package-validation/; they are regenerable and not
+Git handoff files.
+
+The Round 56b review remains 271 pages with no new defect identified and one
+known user-owned exception at output 29. Review count does not mean repair
+count. Batch 1 remains unaccepted until the user resolves that exception and
+the final acceptance record is complete. The overall project still requires
+all 16 batches in order.

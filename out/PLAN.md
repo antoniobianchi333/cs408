@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 05:49 UTC
+**Updated:** 2026-11-29 16:40 UTC
 
 **Status:** Batch 1 remains active and unaccepted. The verified native Google Slides WIP is in the shared project root with 272 slides in final candidate order at revision `LKa7qE7SnaYQHQ`. Its latest Google PDF is 272 pages, 8,082,562 bytes, SHA256 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`.
 
@@ -8,9 +8,36 @@ Round 56b completed a visual contact-sheet sweep of all 272 pages (34 sheets), u
 
 Round 54 checked body alignment on outputs 224–225 against Fault/Error PDF page 69. Round 55 repaired outputs 240–246 using exact-source PDF page 73 SVG-layer filtering, preserving static overlapping lines; the source-derived diagram region is image-backed and its titles remain editable. Round 56 corrected the image region on output 165 from PDF page 36 and adjusted the Modeling Computations title run on outputs 166–192 to fit one line. Round 56b's final export/readback and full sweep are in the [runbook](combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
 
-The full-deck visual sweep is complete, but Batch 1 is not accepted: finish the exception and acceptance record, preserve the schedule object, and complete any remaining acceptance checks before starting Batch 2. All 52 build-bearing slides remain classified (37 expand to 198 cumulative states; 15 remain static). Round 46's native note audit records 689 runs at 9 pt across 272 slides, including 411 blank-note anchors. Round 48's visible slide-comment procedure is confirmed by the user's “my test comment 3” confirmation.
+Round 57 reconciled a fresh 272-slide native readback to the local mapped
+candidate with zero changed mappings and zero gaps. A temporary local PPTX
+copy was repaired with the tracked notes helper because its source package had
+only 155 notes relationships; the checked copy now has 272 linked notes pages,
+and 405 explicitly 9 pt note-body runs (284 nonblank, 121 blank). All 155
+populated note bodies match the Round 40 package; the 117 missing relationships
+had blank bodies. ZIP integrity passes and all internal relationships resolve.
+This generated package and readback remain ignored under
+out/.build/. The Round 56b review records 271 pages with no new defect and one
+user-owned exception; those figures describe review status, not a repair
+percentage.
 
-No Google Drive or LibreOffice authorization is pending; both are active. The latest successful usage read was `5h 87% left · weekly 63% left` at 2026-11-29 05:49 UTC. The 16:10 UTC retry exited while the Codex CLI loaded `/status`. Before asking for platform escalation to rerun `python3 codex_usage.py read` outside the sandbox, update the live STATUS Doc with the exact command and scope.
+The full-deck visual sweep and local package/order validation are complete, but
+Batch 1 is not accepted: the user owns output 29 / object p26; preserve it until
+the user makes their correction, then re-read, export, and inspect that page
+before acceptance. Do not start Batch 2 before the gate passes. All 52
+build-bearing slides remain classified (37 expand to 198 cumulative states;
+15 remain static). Round 46's native note audit records 689 runs at 9 pt across
+272 slides, including 411 blank-note anchors. Round 48's visible slide-comment
+procedure is confirmed by the user's “my test comment 3” confirmation. The
+project continues through all 16 batches in order after Batch 1 acceptance.
+
+Google Drive access and session-wide LibreOffice authorization are active.
+The latest usage read succeeded at 2026-11-29 16:32 UTC: `5h 97% left ·
+weekly 62% left`. The sandbox run of `python3 codex_usage.py read` exited
+while the Codex CLI loaded its status screen; the same one-command refresh
+succeeded through the platform's elevated-command flow after STATUS recorded
+the exact command and scope. No approval is pending. For a future failure,
+update STATUS with the exact command and scope before using the platform
+approval flow.
 
 Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
 confirmed 272 unique IDs match the expected candidate set. The tracked
