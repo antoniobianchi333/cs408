@@ -52,6 +52,21 @@ is a historical record; its acceptance status is final in the
 [Batch 1 acceptance record](final-batches/batch-01-acceptance.md). The archived
 [post-Round-16 snapshot](#open-work-after-round-16-superseded-by-round-17) is superseded by Round 17.
 
+## Current project checkpoint — Batch 2, 2026-11-30 17:23 Indianapolis (Round 147)
+
+Batch 1 is accepted. Batch 2 is active and unaccepted. The same root Google
+Slides WIP has 121 slides at revision `mkRLjum1T1SkRw`; its fresh Round 147 PDF
+has 121 pages, 6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. The
+expanded Batch 2 map has 356 rows; 121 are integrated and 235 remain. Output
+positions 94–103 are the ten ordered Input Space source-slide-34 states,
+visually checked against exact Fall pages 34–35. Native 9 pt note metadata on
+these duplicated slides is not confirmed. Output page 84's poster-size repair
+and full-deck review remain open. The [active plan](../PLAN.md),
+[Batch 2 diagnostic](final-batches/batch-02-diagnostic.md), and
+[Round 147 evidence](SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration) are
+the live work references; earlier round logs are dated historical evidence.
+
 ## Batch 1 reusable conversion and repair method
 
 Use this short route for every batch; the dated rounds below hold the detailed
@@ -5530,3 +5545,84 @@ inspected against exact Fall PDF page 27. See the [R132 review map]
 (final-batches/batch-02-round132-slide27-review.csv). Pilot evidence only;
 apply this repair to output 255 in the same root WIP after checking its live
 revision. Continue at output 256 / slide 28.
+
+## Round 146 — native build-state copying and bullet repair
+
+Input Space source slide 33 / exact Fall PDF page 33 expands into nine
+cumulative paragraph states at candidate outputs 276–284. When the current
+Google WIP already contains the complete editable source slide, duplicate that
+native slide for each added state. Give every copied slide and copied page
+element a unique object ID. Duplicate the full final state in reverse state
+order so repeated copies inserted immediately after the source slide land in
+forward reading order. Trim later paragraphs from each copy with
+revision-guarded `deleteText` ranges; keep one final newline and remove bullets
+only from the resulting empty terminal paragraph. Then restore the Source Sans
+Pro title/body font and explicit mixed bold/color ranges. This preserves the
+source pictures, lines, editability, and speaker notes without importing a
+second full-batch deck.
+
+Trimming a bulleted shape can remove the bullet from the last retained
+paragraph because the text deletion crosses its paragraph boundary. Inspect
+the native `paragraphMarker` ranges after each build group. If a retained final
+paragraph has lost its bullet, use `createParagraphBullets` only on that
+paragraph, restore its source indent, and set its bullet glyph style through
+an `updateTextStyle` range that fully covers the paragraph. That also changes
+the text run, so restore the body text on smaller partial ranges that do not
+cover the full paragraph (for this slide, 16.2 pt bullets and 36 pt text).
+Read back both bullet and text styles, then visually inspect a fresh Google
+PDF. A bullet can appear too large even when the paragraph text and indent
+look correct in native metadata.
+
+Round 146 integrated outputs 276–284 at WIP positions 85–93. Native readback
+confirms 112 slides, original order through page 94, Source Sans Pro 67 pt
+title / 36 pt body, retained emphasis and colors, 16.2 pt bullets, and 9 pt
+speaker-note runs. The fresh 112-page PDF is 6,771,462 bytes, SHA256
+`919f9b056e06c9d8cdecf7fcfac1c1891a959c6bc45f9dc9a501a560eab16872`; pages
+85–94 were inspected against exact Fall PDF pages 33–34. The complete review
+is recorded in [R146](final-batches/batch-02-round146-slide33-review.csv).
+Continue at candidate output 285 / source slide 34. Batch 2 remains unaccepted;
+244 of the 356 mapped output rows are not yet in the WIP, and full-page review
+remains open. The source slide 32 poster at WIP page 84 still needs its size
+checked against exact Fall PDF page 32.
+
+
+## Round 147 — Input Space slide 34 build integration
+
+Input Space source slide 34 / exact Fall page 34 contains ten cumulative
+states: seven paragraph reveals and three table-row reveals. The tracked build
+manifest already records their order, chunk IDs, and table object 1403. Before
+expansion, `repair_batch02_inputspace_tables.py` restores all 15 editable table
+cells and exact row/column geometry on the 92-slide static baseline. The
+existing `expand_batch_build_states.py` expands the ten states; the pilot is
+isolated with `prune_pptx_slides.py` at outputs 285–294.
+
+For the isolated pilot, the PPTX import changed text to Arial and retained
+Source Sans Pro sizes only after native repair. Set the family on title, body,
+and each table cell while preserving existing sizes/colors; then reapply the
+source bold ranges and table header/first-column bold, because the family
+update cleared bold flags in this pilot. Set outer body paragraph indents to
+21.25 pt and nested X/Y/Z rows to 37.28 pt. A small horizontal text-box
+widening (scaleX 3.742) and a 7 pt upward move let the final word `param:` fit
+on the source line without shrinking 36 pt body text. The final ten-page Google
+PDF (81,217 bytes, SHA256
+`2b7d85dc310f476f4d4c1a67d7405f8b94e3b2ce42f5f91072d4b6af6772cc1f`) matches
+Fall page 34 across all states.
+
+The live WIP's source slide p74 already had Round 71 native font, indent, and
+geometry repairs, so Round 147 duplicated that slide rather than reimporting
+the full deck. Duplicate states in reverse order immediately after p74. Trim
+later paragraphs, remove the table for states 1–7, and delete table rows from
+the end for states 8–9. Remove bullets only from the blank terminal paragraph
+left by `deleteText`; keep the source slide's final newline. The generator
+[`repair_batch02_round147_slide34_native.py`](repair_batch02_round147_slide34_native.py)
+records these requests.
+
+The same WIP now has 121 slides at revision `mkRLjum1T1SkRw`. Its fresh Google
+PDF has 121 pages, 6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. Pages
+94–103 match the ten states, and page 104 is the next source slide 35; these
+pages were inspected at 120 dpi against exact Fall pages 34–35. The new native
+slides inherit the source speaker-note body through duplication, but this
+connector response does not expose note pages. Native 9 pt verification is
+still open and must not be claimed as complete. See the
+[R147 review map](final-batches/batch-02-round147-slide34-review.csv).

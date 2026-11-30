@@ -20,6 +20,18 @@ Pilots are methods work, not project completion. No reason is a good reason to
 stop before all 16 final batches pass acceptance; continue the batch sequence
 while any later batch remains.
 
+## Current project checkpoint — 2026-11-30 17:27 Indianapolis, Round 147
+
+Batch 1 is accepted; Batch 2 is active and unaccepted. The full Batch 2 deck
+is maintained in the shared project root, not in Drive `Pilots`. Its latest
+verified root WIP has 121 slides at revision `mkRLjum1T1SkRw`; Round 147's
+121-page Google PDF and source comparison are documented in the
+[Batch 2 review record](../final-batches/batch-02-round147-slide34-review.csv)
+and [active diagnostic](../final-batches/batch-02-diagnostic.md). Keep this
+folder for small isolated tests only. Use the [current plan](../../PLAN.md)
+for the work queue. Round-specific pilot entries below are historical evidence;
+their old full-WIP counts and next steps have been superseded by Round 147.
+
 ## Round 41 grouped-object and editable-text pilot
 
 The 11-slide [Round 41 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)

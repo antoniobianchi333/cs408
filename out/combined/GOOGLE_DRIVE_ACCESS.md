@@ -110,6 +110,17 @@ time and keep the same pacing before larger imports, exports, or readbacks.
 
 ## Verified for this project
 
+**Current session — 2026-11-30 17:26 Indianapolis:** Drive metadata readback succeeded for
+the existing STATUS Google Doc and confirmed it is in the CS 408 project root.
+The connected Drive tools are available, the user has enabled “Allow all
+ tools,” and the session-wide project `libreoffice --headless` authorization
+is active. The allowed work scope remains only the documented CS 408 folder;
+keep full batch decks in its root and small tests in `Pilots`. The latest
+`python3 codex_usage.py read` output is `5h 40% left · weekly 31% left`.
+No approval is currently pending. If a future command is blocked, first update
+STATUS with the exact command and scope, then use the platform permission flow.
+
+
 **Current-session authorization check (November 29, 2026):** listing the exact
 project folder works, and the native Google Doc `STATUS` has been read and
 edited there. The user changed the Google Drive plugin setting to “Allow all

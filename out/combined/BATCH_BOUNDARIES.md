@@ -19,9 +19,20 @@ Do not abandon the project because an individual source, approval, or operation
 is delayed. No reason is a good reason to stop before all 16 batches pass
 acceptance; keep advancing independent work and resume the delayed dependency.
 Batch 2 remains active and unaccepted; see the [current diagnostic](final-batches/batch-02-diagnostic.md)
-and [Round 94 runbook evidence](SLIDE_CONVERSION.md#round-94--batch-2-slide-17-source-matched-layout-repair-pilot).
+and the [Round 147 review map](final-batches/batch-02-round147-slide34-review.csv) plus [current conversion notes](SLIDE_CONVERSION.md).
 See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment)
 and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
+
+## Current conversion checkpoint — 2026-11-30 17:23 Indianapolis
+
+Batch 1 is accepted; Batch 2 is active and unaccepted. The same root WIP has
+121 slides at revision `mkRLjum1T1SkRw`; Round 147's 121-page Google PDF and
+its comparison of positions 94–104 against exact Fall pages 34–35 are recorded
+in the [current diagnostic](final-batches/batch-02-diagnostic.md) and
+[review map](final-batches/batch-02-round147-slide34-review.csv). The 356-row
+map has 235 rows left to integrate. The page 84 poster-size issue and new
+native note-size check remain open. Use [PLAN.md](../PLAN.md) for the ordered
+next steps; the 16 boundaries below remain fixed.
 
 ## Fixed rules
 

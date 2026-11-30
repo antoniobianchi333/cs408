@@ -68,14 +68,21 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-30 15:44 Indianapolis time (Round 133 Input Space slide 28 review in progress)
+### Batch 2 current checkpoint — 2026-11-30 17:23 Indianapolis time (Round 147 Input Space slide 34 integrated)
 
-Batch 2 is active and not accepted. The same native 92-slide Google WIP remains
+Batch 2 is active and not accepted. The same native 121-slide Google WIP remains
 in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
-`l-oeZoiXRn3Mfg`. Round 74 is still the latest full Google PDF for that live
-revision: 92 pages, 6,746,826 bytes, SHA256
-`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
+`mkRLjum1T1SkRw`. Round 147 is the latest full Google PDF: 121 pages,
+6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`.
+Input Space slide 34's ten ordered states occupy WIP positions 94–103; position
+104 is source slide 35. Pages 94–104 were reviewed against exact Fall PDF pages
+34–35. The WIP has 121 of 356 mapped rows (about 34%); 235 remain to integrate.
+See the [R147 review map](batch-02-round147-slide34-review.csv) and the
+[Round 147 conversion notes](../SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration).
+The native 9 pt speaker-note check on the new states remains open because the
+Slides connector response does not expose speaker-note pages.
 
 The current Round 126 local expanded candidate has 356 slides: 308 build-state rows,
 46 other source-slide rows, and two divider rows. It contains all 17 classified
@@ -376,7 +383,7 @@ labels, examples, and callout remain editable. Local notes XML retains 9 pt text
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
 WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
 (combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
-[review map](combined/final-batches/batch-02-round115-slide13-review.csv).
+[review map](batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
 PDF page 14. The native Google import wraps the editable `Characteristic` table
@@ -392,7 +399,7 @@ speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
 See the [R116 repair generator]
 (combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
-map](combined/final-batches/batch-02-round116-slide14-review.csv).
+map](batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
 R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then

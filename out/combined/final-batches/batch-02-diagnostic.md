@@ -1,10 +1,59 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-30 15:53 EST (`America/Indiana/Indianapolis`).
+**Updated:** 2026-11-30 17:23 Indianapolis time (`America/Indiana/Indianapolis`), Round 147.
+
+## Round 147 — Input Space slide 34 / outputs 285–294
+
+The same root WIP now has 121 slides at revision `mkRLjum1T1SkRw`. The fresh
+Round 147 Google PDF has 121 pages, 6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. Ten
+cumulative states for source slide 34 occupy WIP positions 94–103; position
+104 is the next original source slide 35. Full-WIP pages 94–104 were rendered
+at 120 dpi and inspected against exact Fall PDF pages 34–35. The final state
+retains the editable title/body, triangle pictures, line, and populated table.
+The R147 pilot export is ten pages (81,217 bytes, SHA256
+`2b7d85dc310f476f4d4c1a67d7405f8b94e3b2ce42f5f91072d4b6af6772cc1f`); the
+full export contact sheet and final state were also checked.
+
+The source mapping specifies seven paragraph reveals followed by three
+cumulative table-row reveals. The source table repair fills table object 1403
+with all 15 editable cell values and measured geometry before expansion. The
+pilot's imported text needed Source Sans Pro 67 pt title / 36 pt body and 28 pt
+table text. A family-only font update cleared some bold flags, so targeted
+source bold ranges were restored separately while retaining color. Correcting
+paragraph indents to 21.25 pt (outer paragraphs) and 37.28 pt (nested X/Y/Z),
+then widening the body by 10 pt and moving it up 7 pt, restored source wraps
+without shrinking text. The root WIP slide p74 already had the earlier Round
+71 font/indent/geometry repairs, so those were inherited by the native copies.
+
+Round 147 duplicates the full editable p74 slide in reverse state order,
+trims later paragraphs, removes the table in states 1–7, deletes the final one
+or two rows in states 8–9, and removes bullets only from the empty terminal
+paragraphs left by trimming. The [request generator](../repair_batch02_round147_slide34_native.py)
+records the native operation batch. The connected Slides response does not
+expose notes pages; the notes body was copied by `duplicateObject`, but native
+9 pt metadata for these ten states is still an open check. Batch 2 remains
+unaccepted; 235 of 356 mapped rows remain to integrate, the slide 32 poster at
+page 84 remains undersized, and full-deck review is pending.
+
+See the [R147 review map](batch-02-round147-slide34-review.csv) and the
+[Round 147 conversion notes](../SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration).
+
+**Historical-entry note:** Every section below Round 147 records the state at
+its own round. Earlier instructions and WIP counts are superseded by the
+current Round 147 checkpoint and ordered queue at the top of this diagnostic.
+
+## Round 146 — Input Space slide 33 / outputs 276–284
+
+The prior Round 146 full PDF had 112 pages at revision `4xJUygeFKCGLpA`; the
+nine ordered source-slide-33 states occupied positions 85–93 and page 94 was
+checked against source page 34. That checkpoint was superseded when Round 147
+replaced the static page 94 with the complete ten-state source slide 34 build.
+The [R146 review map](batch-02-round146-slide33-review.csv) preserves its
+repair and source evidence.
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Continue through all
-16 batches in order; a pilot or a partial batch is not completion. No reason is
-a good reason to stop before every batch passes its full acceptance gate.
+16 batches in order; pilots and partial batches are progress, not completion.
 
 ## Round 131 — Input Space slide 26 / output 254
 
@@ -418,7 +467,7 @@ labels, examples, and callout remain editable. Local notes XML retains 9 pt text
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
 WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
 (combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
-[review map](combined/final-batches/batch-02-round115-slide13-review.csv).
+[review map](batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
 PDF page 14. The native Google import wraps the editable `Characteristic` table
@@ -434,7 +483,7 @@ speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
 See the [R116 repair generator]
 (combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
-map](combined/final-batches/batch-02-round116-slide14-review.csv).
+map](batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
 R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then
@@ -713,7 +762,7 @@ full-batch gate.
 | Input Space tables and photos | The local PPTX repair restores 21 editable table frames with all 312 mapped cells. The existing native WIP previously read back 21 populated tables. Round 69 confirms exact Fall photo crops and source placement on outputs 51, 53, and 54; output 75's 24 pt “Equalateral” cell fits. | Inspect every mapped table state and photo in a fresh post-reconciliation Google export, including source slide 40's two tables and the output 52 `OR` spacing repair. |
 | Input Space cover | Output 109 / source slide 1 is locally repaired in R104. Its separate editable title, 76%-opacity brown panel, picture, and translucent gradient are retained; a small text-free photo crop comes from the exact Fall PDF. The one-slide Google pilot is ID `1ESeBuh4-7Qcwwssw8oHMg-GKrlJWCvKpimlPhVWeLP4`; native readback confirms Bebas Neue 97 pt and the photo-patch picture object. The fresh one-page Google PDF was inspected against Fall PDF page 1 (462,850 bytes; SHA256 `37c3b036b5f2f335bad711bdd66af21a0df0b341de201e9db854dab33c68e6dd`). | Reconcile the repair into the full candidate/WIP and recheck output 109. |
 | Existing native visual repairs | Round 72 repaired old WIP output 74's editable body width and output 84's formula; Round 73 widened headers on outputs 84 and 86 while preserving table width and 28 pt text. Round 74 verifies these against Fall pages 34, 44, and 46. | Keep these repairs in the same live deck and recheck their new mapped positions in the expanded Google PDF. |
-| Full batch structure and acceptance | The last fully logged Drive metadata/readback confirms the root WIP title, project-root parent, and 92 ordered slides. The last fully logged revision is `l-oeZoiXRn3Mfg`; Round 74 remains the latest full Google PDF. Round 97 has a local 356-slide candidate and a 21-slide pilot in `Pilots`; no full WIP write or fresh full export occurred. | Finish full candidate review, re-read exact Drive metadata/revision immediately before a write, reconcile into the same WIP, verify native order/objects and 9 pt notes, export and inspect every Google PDF page, close exceptions, and accept only when all gates pass. |
+| Historical Round 97 full-batch checkpoint | At that checkpoint the WIP had 92 slides at revision `l-oeZoiXRn3Mfg`; Round 74 was then the latest full PDF. | Superseded by Round 147, summarized at the top of this diagnostic. |
 
 Keep speaker-note text at 9 pt on every slide, including empty note bodies, and
 verify only through native note metadata. Keep full-size PPTX/PDF/renders in

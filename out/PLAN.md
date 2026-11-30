@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-30 15:53 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-30 17:23 Indianapolis time, Round 147 checkpoint
 
 ## Current status
 
@@ -26,26 +26,49 @@ Treat every temporary failure as a dependency: continue independent work and
 resume the blocked step when it is available.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. Its 92-slide native Google WIP is in the project root as [CS408 Batch 2
-- WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-last verified at revision `j6nkMOOhGPh8GQ`; Round 134 exported its 92 pages
-(6,747,393 bytes, SHA256 `835fff6c3b636d4fa21d995d04b03224642e92c103e2d8447c9c34fe1e762d8b`).
-Outputs 66–68 were rendered and inspected after Round 131–133 repairs. That existing deck has the exact
-title `CS408 Batch 2 - WIP - needs fixes` and belongs directly in the project
-root. Before the next write, re-read its metadata and revision. Use
-`CS408 Batch <n> - WIP - needs fixes` for each active full-batch deck; rename
-that same deck in place to
-`CS408 Batch <n> - accepted - <descriptor>` only after acceptance. Do not
-create a second full-batch deck. Batch 2 has two dividers, 38 Test Anatomy
-slides, and 52 Input Space slides.
+decks. Its 121-slide native Google WIP remains in the project root as [CS408
+Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+last verified at revision `mkRLjum1T1SkRw`. Round 147 exported 121 pages
+(6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`). Ten
+cumulative states for Input Space source slide 34 occupy positions 94–103, and
+position 104 is the next original source slide. The pilot and WIP export pages
+94–104 match the exact Fall PDF pages 34–35 in build and deck order. The [R147
+review record](combined/final-batches/batch-02-round147-slide34-review.csv)
+documents the table repair, native duplication, and remaining note verification.
 
-The latest fresh Google PDF is Round 74 at revision `l-oeZoiXRn3Mfg`: 92 pages,
-6,746,826 bytes, SHA256
+The expanded Batch 2 source/build map has 356 ordered rows. The live WIP
+contains 121 (about 34%); 235 mapped rows remain to be integrated. Output page
+84's Triangle Example poster is still smaller than exact Fall PDF page 32.
+Continue at candidate output 295 / Input Space source slide 35; complete its
+three states in order, then continue through the remaining mapped groups. The
+new duplicated slides' native 9 pt speaker-note readback and the full-deck
+source comparison remain open. Before any write, reread live Drive metadata and
+revision. Keep one WIP deck in the project root and continue editing that same
+file in place.
+
+### Current ordered work and estimates — Round 147
+
+1. Continue at candidate output 295 / Input Space source slide 35. Review and
+   repair the complete three-state build against exact Fall PDF page 35; budget
+   about 25–45 minutes.
+2. Reconcile each subsequent complete source group into the same root WIP,
+   preserving whole-deck/topic order, build states, and editable objects.
+3. Continue until all 356 mapped rows are represented, then validate local
+   order/content, native order and objects, 9 pt speaker notes, and the full
+   fresh Google PDF. Inspect every page against the best exact source; allow
+   several hours for the complete Batch 2 review.
+4. Repair the poster-size exception on output page 84 and all confirmed visual
+   defects, close the native note-size check and other exceptions, then accept
+   Batch 2 only after every gate passes. Begin Batch 3 afterward.
+
+The dated pilot notes below are historical evidence; their original next steps describe their own checkpoint. Use the Round 147 queue above and at the bottom of this plan for current work.
+
+Historical Round 74 evidence: at revision `l-oeZoiXRn3Mfg`, its then-current WIP had 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, stored
 under ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
-All 92 pages are rendered at 120 dpi. The helper's 30-second render wait ended
-after 43 pages; the remaining pages were rendered from this same PDF in bounded
-local chunks, without another Drive export.
+All 92 pages were rendered at 120 dpi. This export was superseded by Round 147,
+which has 121 pages at revision `mkRLjum1T1SkRw`; see the current checkpoint above.
 
 Round 120 reviews output 225 / Input Space source slide 18 against exact Fall
 PDF page 18. The 356-slide local R119 candidate now has the repaired editable
@@ -164,7 +187,7 @@ pilot PDF has 21 pages, 234,645 bytes, and SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. All
 pilot pages were inspected. The candidate now needs a full 356-slide visual
 review; local LibreOffice rendering is diagnostic because font substitution can
-change layout. The 92-slide root WIP remains unreconciled.
+change layout. At that Round 97 checkpoint, the 92-slide root WIP had not yet been reconciled.
 
 Round 101 repairs Test Anatomy source slide 10 outputs 31–36. A small Google pilot confirms the title is visible above the 15%-opacity background illustration and the definition builds in order; all pilot notes read back at 9 pt. Full-batch reconciliation remains pending.
 
@@ -878,30 +901,20 @@ batch size, API behavior, and review effort become measurable.
 
 ## Planned work and estimates
 
-### Batch 2 next steps, in order
+### Batch 2 next steps, in order — Round 147
 
-1. Finish R133 review of outputs 256–259 / Input Space slide 28. Its local
-   table repair is tracked and the native pilot confirms all four states and
-   the editable final table. Restore the bold ranges cleared by Source Sans Pro
-   updates after the Google Slides write-quota 429 clears, then export and
-   inspect the four pilot pages. Continue source review at output 260 / slide
-   29. Outputs 254–255 / slides 26–27 have Round 131–132 pilot review;
-   outputs 217–224 / slide 17 have Round 94 review, outputs 212–216 / slide 16
-   have Round 118 review, and outputs 225–253 have R120–R130 reviews. Carry
-   each group's repairs into the same full WIP after source review and verify
-   them in its full export. Estimate: 1–2 active hours for the next source
-   group.
-2. Rebuild and validate the complete candidate (including R106 output 162 and the R108 output-166 merge), map, source/build
-   order, and 9 pt note metadata. Re-read exact metadata/revision for the existing root
-   WIP, reconcile into that same deck, then read back native order and relevant
-   objects. Apply the seven native Source Sans Pro label fixes across Input
-   Space slide 3 outputs 111–161 and the R108 native font repair on outputs
-   165–166. Estimate: 3–6 active hours.
-3. Export a fresh Google PDF, inspect every page against the best available
-   source, repair and recheck affected pages in place, reconcile the map and
-   exception log, and accept only after every gate passes. Estimate: 5–9 active
-   hours for export/review and 2–4 active hours for final reconciliation.
-
+1. Review and integrate candidate outputs 295–297 / Input Space source slide 35
+   against exact Fall PDF page 35; preserve its three ordered build states.
+   Estimate: 25–45 active minutes.
+2. Continue through complete source groups in map order, applying tracked local
+   and native repairs to the same root WIP. Re-read live Drive metadata and
+   revision before each write set.
+3. Integrate all 356 mapped rows, validate local package order and source/build
+   map coverage, and verify native order, objects, and 9 pt speaker notes.
+4. Export a fresh Google PDF and inspect every page against the best available
+   exact source. Repair the page 84 poster-size issue and other confirmed
+   defects, then accept Batch 2 only after every gate passes. Start Batch 3
+   only afterward.
 
 These are active-time ranges; Drive pacing and any repair reruns add elapsed
 time. Batch 2 remains unaccepted until every exit condition is evidenced.
@@ -928,258 +941,27 @@ behavior and for full-deck visual review.
 
 ## Current open issues
 
-Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review CSV](combined/final-batches/batch-01-round56b-full-page-review.csv). Do not infer a repaired-slide percentage from its review count. Batch 2 is active. Its Test Anatomy PDF predates the latest Keynote revision, so document the source delta and use the complete PDF as the best available baseline; the full Input Space Partitioning PDF is available. Other source-reference gaps below are deferred until their batches become active, not global blockers. The retained diagnostic bullets are historical pilot findings or future-batch checks; they do not reopen accepted Batch 1 or block work outside the active batch.
+Batch 1 is accepted. Batch 2 is the only active batch and remains unaccepted.
+The live native deck has 121 slides of 356 mapped rows (about 34%); 235 rows
+remain to integrate. The R147 source-slide-34 states are visually checked, but
+the new duplicated slides' native 9 pt note metadata is not yet confirmed.
+Output page 84's Triangle Example poster remains smaller than its exact Fall
+PDF reference (page 32). Full-deck source comparison and acceptance checks are
+still open. These are current Batch 2 tasks, not reasons to skip ahead.
 
-- Round 16 is accepted as a diagnostic pilot: all 38 pages have close review,
-  and the final 5,101,352-byte Google PDF, page map, contact sheets, and
-  slide 25 comparison are saved in the review folder. Known conversion rules
-  and accepted differences are recorded in the map and runbook. The audit
-  passes page order/count and text checks; slide 6 is byte-identical to the
-  Round 15 PPTX and pixel-identical to its Google PDF at 120 dpi.
-- Selected Fall Keynotes lack full-deck PDFs in `slides/f26-pdfs/` for
-  Concurrency 06/07/10, Bug Reports and Triage 13, Static Analysis 22, Final
-  Review 23, and Testing AI/ML 28/29/29b/30. Older PDFs exist for some and
-  require revision/page-map checks; the AI/ML sources have no complete PDF in
-  either local PDF folder. Resolve each reference gap when that source reaches
-  the active batch; do not create a global preconversion gate. Manual PDF
-  export remains the last resort. See the
-  [coverage audit](combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
-- Carry forward Round 11's CFG-label repair only when the same object/layout
-  appears in a selected batch. Other legacy Part 1 visual issues are not a
-  separate pre-batch gate; check relevant layouts during that batch and use
-  the [route decision and repair evidence](combined/SLIDE_CONVERSION.md#repair-route-decision-local-source-repairs-in-place-google-wip-edits).
-- Before integrating the Round 14 older concurrency-lab unit, update or mark
-  the `CS503 Spring 2021` screenshots on slides 4–6 as archival. Its full
-  Spring 2026 handout is already in the study guide; the date and Classroom
-  link match, so avoid duplicating the handout in slide form.
-- Slide 153's unchanged Round 10 control retains visible markers from empty
-  bullet paragraphs. Inspect related list layouts before applying a general
-  cleanup.
-- Other layout work remains on slides 70, 117–125, 128, 176–182, 186,
-  238, 244, and 253. The 205–206 concurrency build is verified and removed
-  from the open queue; see the [runbook audit](combined/SLIDE_CONVERSION.md#animationbuild-audit-combined-slides-205206).
-- Source selection is closed for all 57 candidate rows. The selected older-only
-  units are the archived concurrency-testing lab introduction, Verified
-  Distributed Systems, Semantic/Latent Concurrency Bug Detection, Record and
-  Replay, Deterministic Execution, and Static Testing Tools. Map and convert
-  them as complete topics when their sequential batch is reached. Update the
-  selected Final Review source's May 8/HW3–5 administration from the Fall
-  syllabus during that batch. See the
-  [selection audit](combined/older-topic-selection-audit.csv).
-- The 31-slide older Regression/Integration deck is excluded because the
-  complete Fall Test Anatomy and Regression Testing sources cover its topics.
-  The separate 17-page Integration Testing Bad draft is also excluded: Fall
-  Test Anatomy labels its older integration strategies as old/broken and
-  replaces them with explicit contracts.
-- Round 15 established an explicit Linux `.key`-to-PPTX import route; Round 16's
-  38-slide diagnostic and review are complete. Round 17 tested one Introduction
-  page repair through native Google Slides. No Apple account or separate
-  iCloud route is planned.
-- Native text replacement, the line-position transform, and a native outline
-  dash-style update (`DOT`) are verified on pilots. Other diagram types,
-  freeform path edits, image crops, tables, equations, and speaker-note edits
-  need separate tests on disposable copies.
-- The official Drive docs distinguish direct `files.export` (10 MB response
-  cap) from `files.download` (LRO, supports Workspace export including Slides
-  PDF). The connected fetch tool says `include_base64: false` uses the LRO
-  route and returns a user-scoped `file_uri`; Google returns a download URI,
-  and the connector does not promise that it will also appear as a local
-  `workspace_path`. That explains the missing local path: it is the connector
-  materialization boundary, not PDF size. This path returned a reference for
-  both the 74,585-byte Round 12 PDF and the 9.9 MB Part 2 PDF. One bounded
-  `include_base64: true` compatibility fetch was materialized and rendered for
-  each. A >10 MB LRO through this connector and local materializer remains
-  untested, but a standalone test is not required. Aim for small batch PDFs
-  when complete-topic boundaries allow; if a real batch exceeds the direct
-  limit, use the documented fallback. Never split a whole deck/topic for
-  size, and never use `curl` or another shell/network downloader. See the
-  [Drive transfer guide](combined/GOOGLE_DRIVE_ACCESS.md#download-the-google-rendered-pdf).
-- The November 27 read-only listing of the designated Drive folder succeeded
-  before the Round 23 full-batch upload: the visible root then contained only
-  the `Pilots` subfolder, and the nested listing included the Round 17
-  Introduction page 17 pilot. The Batch 1 WIP deck was uploaded to the shared root before this checkpoint;
-  Round 43 has since integrated all 272 planned slides into the same deck. Calls were serialized with at least 5.5 seconds between them.
-  This supersedes the earlier transient connector failure. See
-  the [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#share-and-connect-the-folder).
-- The nine legacy editable files are only comparison material; do not assume
-  their boundaries match the new 16 conceptual batches.
-- The final source-selection decisions and 16-batch boundary outline are
-  recorded. Batch 1's source/build map, build expansion, visual review, native
-  readback, local package validation, and acceptance are complete. Batch 2 is
-  active; create its durable map and manifest before assembling the candidate.
-- The [Fall source crosswalk](combined/source-version-crosswalk.csv) references
-  20 PDFs under `slides/f26-pdfs/`. They are present on
-  the current checkout because `spring+2027+bianchi` is based on the Fall
-  branch. All 20 PDFs (956 pages) and 57 Keynote decks (824.8 MiB total) are
-  directly available under `slides/`; the small Keynote inventory and PDF
-  metadata/page-count audit are recorded in
-  [fall-keynote-inventory.csv](combined/fall-keynote-inventory.csv) and
-  [fall-source-metadata.csv](combined/fall-source-metadata.csv). All 956 pages
-  matched the expected counts. The source-deck audit records a use/exclude
-  outcome for each of the 57 Spring-centered candidates; page/build mapping
-  and conversion remain open. No source PDF or Keynote is missing from the
-  active tree.
-- An inventory-level audit maps all 57 Spring candidate source-deck entries
-  to current Fall source candidates: 44 have exact basenames, 12 use explicit
-  topic/renumbering mappings, and the Spring Lab 2 tutorial maps to Fall Lab 1
-  plus the current fuzzing lecture sources. Every mapped local path exists.
-  The Fall Lab 1 assignment covers the same black-box, grey-box,
-  grammar-generation, and AFL workflow described in that 43-page Spring PDF.
-  This does not prove slide/build equivalence. The older-topic audit selects
-  six complete older additions: concurrency lab introduction, Verified
-  Distributed Systems, Semantic/Latent Concurrency Bug Detection, Record and
-  Replay, Deterministic Execution, and Static Testing Tools.
-  The 97-slide syntax-based-testing unit is now excluded after content review:
-  Fall Fuzzing covers grammar-based input generation and invalid-input grammar
-  mutation, while Fall Mutation Testing covers program mutants and test-suite
-  effectiveness. Its TSC/PDC/DC grammar-coverage criteria are isolated older
-  additions within these Fall-covered topics, so they do not justify carrying
-  forward the three old decks. Round 14 has tested the separate concurrency-
-  lab introduction as a complete native Slides import.
-  See the [audit table](combined/source-deck-topic-audit.csv) and its
-  [generator](combined/audit_source_deck_topics.py).
-- The first-pass audit now marks the Spring candidate's
-  `03-408st-fault-error-failure` deck as superseded by the complete Fall 2026
-  source. The Spring Lab 2 tutorial is likewise excluded in favor of the
-  complete Fall Lab 1/fuzzing sources. Rows 31–33 now exclude the old
-  syntax-based-testing decks after comparison with Fall Fuzzing and Mutation
-  Testing. The two older bug-reporting decks are now marked comparison-only
-  in favor of the October 25 Fall source; its stale February Project 1 and
-  March midterm announcements need correction before conversion. The Fall
-  Static Analysis deck is selected because it is scheduled in Fall and is
-  byte-identical to its mapped Spring candidate. The three Fall concurrency
-  decks at rows 6, 7, and 29 are also selected whole; they match their Spring
-  blobs and together cover the scheduled Fall concurrency topic. The complete
-  Fall Data-Flow source is selected for the two older mapped decks. All 57
-  source-deck rows now have explicit use/exclude outcomes. The later Fall
-  Final Review source is selected with schedule repairs; the full older
-  Verification and Semantic Checker topics are selected as older supplements;
-  the mixed Regression/Integration deck and stale 2025 Review deck are
-  excluded whole.
-  Older ISP source decks at rows 49–50 are excluded whole in favor of Fall's
-  complete ISP topic. The concurrency-lab introduction is a separate supplemental source outside
-  that 57-deck inventory. See the
-  [older-topic audit](combined/older-topic-selection-audit.csv) and the
-  [source-deck audit](combined/source-deck-topic-audit.csv).
-- A branch-tip blob audit compares the mapped Spring source paths at
-  `spring+2026` with the Fall candidate paths at `fall+2026`: 61 mapped path
-  pairs comprise 36 byte-identical pairs and 25 changed pairs. The Spring Lab 2
-  PDF maps to four separate Fall sources, and the fuzzing topic maps to two
-  Fall decks. This is provenance evidence only; byte changes do not prove
-  semantic changes, and identical blobs do not prove that a topic was taught
-  in Fall. Content review remains the selection authority. See the
-  [comparison](combined/source-branch-diff-audit.csv) and
-  [generator](combined/audit_source_branch_diffs.py).
-- Two preliminary text-overlap reports cover all 956 Fall PDF pages and the
-  reverse view of 1,388 candidate current slides. Candidate ranges may overlap,
-  so the reverse-row count is not a unique-slide count. The forward report
-  compares editable PPTX text and the combined reference PDF; the reverse
-  report ranks current candidates against their Fall topic PDFs to surface
-  possible older-only content. They confirm that 32 of 49 Fall Test Case
-  Minimization pages have strong matches in the existing PDF but no PPTX text
-  matches, so the Fall source still needs an editable conversion. Round 12
-  tested reconstruction of four older pages but does not select them for the
-  final content; Fall is the complete TCM topic source under the updated
-  preference. Symbolic execution has strong PDF matches on 34/47 pages
-  and partial PPTX text overlap, but no PPTX page reaches the report's strong
-  threshold; inspect object types before deciding which pages need rebuilding.
-  The [per-topic overlap summary](combined/fall-topic-overlap-summary.csv)
-  reports the same coverage counts for all 20 sources and ranks topics for
-  follow-up; its thresholds are heuristic, not keep/drop decisions.
-- A visual comparison now covers every page of the 49-page Fall Test Case
-  Minimization PDF and its 52-page older counterpart. Fall is the complete
-  selected topic source. Older PDF pages 38–41 (combined slides 840–843) were
-  reconstructed in Round 12 rev2 as a technical conversion pilot, but are not
-  selected as an isolated supplement. The Spring branch contains only the
-  older PDF, not its Keynote, so there is no original note/build metadata to
-  inspect. The rest of the older administration, algorithm, and GCC case
-  study is superseded or duplicated. The four-page pilot is not yet merged
-  into a final full-course batch.
-  Details are in the
-  [runbook](combined/SLIDE_CONVERSION.md#test-case-minimization-source-review)
-  and [crosswalk](combined/source-version-crosswalk.csv).
-- Fall Introduction pages 18–23 use a rocket launch, a power-grid outage, and
-  a cloud outage as testing-motivation examples. The Spring Keynote source says
-  `Therac-35`, while its paired PDF page 27 scans Nancy Leveson's Therac-25
-  article; Fall's PDF and Keynote contain no Therac example. Since this is an
-  isolated example inside the Fall-covered Introduction topic, omit it. Keep
-  the source mismatch in the crosswalk for provenance only.
-- The first visual pass on the older symbolic material corrected a misleading
-  1545–1660 mapping: pages 1545–1559 are logic/CACC, 1560–1589 and 1617–1620
-  are symbolic execution, 1590–1616 and 1621–1645 are concolic execution, and
-  1646–1660 are a MultiNyx hypervisor case study. Fall covers these topics, so
-  older sections are comparison/provenance only and are not selected as
-  supplements. Preserve each original source deck intact at batch boundaries.
-  See the [crosswalk](combined/source-version-crosswalk.csv) and
-  [runbook](combined/SLIDE_CONVERSION.md#symbolic-execution-and-concolic-source-review).
-- Visual review of all 52 Fall Input Space Partitioning pages and the older
-  candidate ranges corrected the 1829–1916 map. Slides 1831–1838 are JPL
-  LOC-1–LOC-6 coding standards for Mars Science Laboratory flight software;
-  slides 1839–1840 are Clang/cppcheck examples. Both belong to Static Analysis,
-  not Test Anatomy or ISP. The current source includes Fall
-  `22-408st-static-analysis.key` and the syllabus schedules two lectures.
-  There is no matching Fall PDF in `f26-pdfs/`; an older May 4 PDF exists in
-  `slides/pdfs/` and needs revision/page mapping before use. The direct
-  LibreOffice `.key`-to-PDF attempt produced no PDF. Map the complete Fall
-  deck and replace its stale April 24 Project 2/HW5 announcements with Fall
-  values (HW6 due Dec 4 at 6 PM; Project 2 due Dec 6). Do not append older
-  slides 1831–1840 as isolated supplements.
-  ISP starts at 1841 and Fall covers the topic; older slides 1889–1890 and
-  1896–1916 are comparison evidence only, not selected content.
-  Keep source decks 32 and 33 whole at eventual block boundaries. See the
-  [crosswalk](combined/source-version-crosswalk.csv) and
-  [runbook](combined/SLIDE_CONVERSION.md#input-space-partitioning-source-review).
-  Test Anatomy has weak matches against both and needs direct mapping review;
-  its older-source map no longer includes the JPL coding-standard excerpts.
-  A visual/text check of Fall PDF pages 26–31 confirms the later lecture has
-  detailed integration-testing rationale, contract/representation/protocol/
-  error-handling/resource-management fault categories, the Mars Climate
-  Orbiter example, and incremental evidence/citation builds. The only clear
-  older overlap is a general “Testing in the real-world” / “Integration
-  Testing” title and overview at current slides 1979–1980 in
-  `36-408st-regression-integration-testing.key`; slides 855–884 are Regression
-  Testing and are not Test Anatomy. Do not append the isolated older overview;
-  use the complete Fall lesson.
-  The Fall Introduction comparison confirms that course-specific values must
-  come from Fall: its attendance policy, two grading options, midterm dates,
-  and weekly schedule differ from the Spring-centered slides. Fall also adds a
-  Coding Agent question and updates the learning objectives. Current Spring
-  slide 10's Two-Step Submission instructions are absent from Fall and appear
-  obsolete. The older Therac-25 scan and slides 29–34's reliability/failure
-  examples remain provenance/comparison evidence; none are selected within
-  Fall-covered topics.
-  The Fall Fault/Error/Failure PDF contains 79 pages. The visual audit of its
-  pages 31–62 shows a substantial ordered analogy and program-state modeling
-  sequence, including stepwise execution-state builds that must remain
-  separate static slides. The current reference has strong text matches for
-  40/79 Fall pages and the editable PPTX for 39/79. Its 2025 candidate section
-  around slides 1069–1087 mostly repeats definitions, RIPR, debugging, exercise,
-  and recap content now present in Fall 2026; do not append it wholesale.
-  Fall pages 63–78 also include the fourth RIPR condition (revealability), a
-  staged debugging sequence, the expanded fault/error/failure possibility
-  table, and a second exercise. These are part of the selected Fall deck and
-  must remain in order; map each reveal/build separately.
-  The report is heuristic; human page/build comparison remains required.
-- Local LibreOffice exports from the Fall Introduction and Fault/Error/Failure
-  Keynotes yielded 92 and 108 pages, versus 30 and 79 pages in the original
-  Fall PDFs. The Keynote show tree marks exactly 62 and 29 nodes skipped;
-  every unskipped slide maps in order to a current PDF page and the LO
-  candidate. LO also rendered skipped material, including an Introduction
-  submission slide and old Admin/Teaching Staff pages, plus an Admin/review
-  block before Fault/Error/Failure's Game Plan. Do not add skipped records to
-  the current show without evidence that a complete selected topic needs them.
-  Active build chunks still need review for meaningful static states. LO damaged the schedule and grading tables, so its
-  PDF is not acceptance visual evidence. Round 15 later proved an explicit
-  `.key`-to-PPTX export can import into Google Slides, but its visible defects
-  and unmatched page mean the route remains diagnostic, not accepted.
-- The complete Fall `Test Anatomy` source supersedes the older mixed
-  Regression/Integration deck's integration portion. The separate 17-page
-  `Integration Testing Bad` draft is also excluded after comparison: Fall Test
-  Anatomy pages 32–34 label its traditional strategies old/broken and pages
-  35–36 teach explicit component contracts.
-- Part 2 rev3 passed visual scale review: 232-slide order/readback, 232-page
-  Google PDF, and page comparison. The fix and evidence are recorded in the
-  [runbook](combined/SLIDE_CONVERSION.md#part-2-scale-validation-revision-3).
+The Test Anatomy Fall PDF predates its latest Keynote; record and use the
+verified source delta when reviewing that deck. Input Space has a complete
+52-page Fall PDF. For later batches, resolve source-PDF gaps only when their
+batch becomes active, using the exact-revision source or best documented
+reference first. Request a manual Keynote export only as the final fallback;
+see the [PDF coverage audit](combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits)
+and [manual export list](MANUALLYCONVERT.md).
+
+Older conversion pilots and source audits remain useful evidence, but their
+next-step lists describe earlier checkpoints. The authoritative ordered work
+and estimates are at the top of this plan; detailed dated repair evidence is in
+the [conversion runbook](combined/SLIDE_CONVERSION.md) and
+[Batch 2 diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
 ## Round 118 — Input Space slide 16, outputs 212–216
 
@@ -1198,44 +980,32 @@ evidence, not full-WIP integration. See the
 [R118 review map](combined/final-batches/batch-02-round118-slide16-review.csv)
 and [Batch 2 diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
-## Next action
+## Next action — Round 147
 
-1. Continue source review at output 260 / Input Space slide 29. R133 pilot
-   repair, emphasis readback, and four-page source comparison are complete.
-   Round 134 exported the current 92-slide WIP and inspected outputs 66–68;
-   PDF evidence is under ignored `out/.build/batch-02/round134-wip-r131-133-integration/`.
-   Outputs 254–255 have Round 131–132 pilot review; outputs 217–224
-   have Round 94 review, outputs 212–216 have Round 118 review, output 225 has
-   Round 120 review, outputs 226–231 have Round 121 review, and output 232 has
-   Round 122 review; outputs 233–239 have Round 126 review, and outputs
-   240–249 have Round 127 review, output 250 has Round 128 review, and outputs
-   251–252 have Round 129 review, output 253 has Round 130 review, and output
-   254 has Round 131 review, and output 255 has Round 132 review. Carry these
-   reviewed repairs into the same full WIP after source review. The latest
-   assembled candidate is `out/.build/batch-02/round133-slide28/batch-02-r133-slide28-full-repaired.pptx` (356 slides); rebuild it from tracked scripts if source changes. **Estimate:
-   1–2 active hours.**
-2. Review the remaining 356-slide candidate and maps, reconcile repairs and
-   note exceptions, then validate package order and 9 pt notes.
-   **Estimate: 3–6 active hours.**
-3. Re-read exact WIP metadata/revision, reconcile into the same root deck, and
-   read back native order and objects. **Estimate: 3–6 active hours.**
-4. Export and inspect a fresh full Google PDF page by page, repair/recheck
-   affected pages, reconcile evidence and exceptions, and accept only when all
-   gates pass. **Estimate: 5–9 active hours plus 2–4 for final reconciliation.**
-5. Continue to Batch 3 and then Batch 16 in order. Keep Drive calls at least
-   5.5 seconds apart, never use a shell/network downloader, and refresh this
-   plan and STATUS after major changes and about hourly.
+1. Continue at candidate output 295 / Input Space source slide 35. Review and
+   repair its three ordered states against exact Fall PDF page 35; estimated
+   25–45 active minutes.
+2. Continue integrating complete source groups in order into the same native
+   root WIP, resolving each group's documented repairs and preserving all
+   source/build mappings.
+3. Integrate all 356 mapped rows, validate local package order and content,
+   verify native order/objects and 9 pt speaker notes, then export a fresh
+   Google PDF and inspect every page against the best available exact source.
+4. Repair the poster-size exception at WIP page 84 and close the new-note and
+   other review exceptions. Accept Batch 2 only after its full gate passes;
+   then start Batch 3. Refresh this plan and STATUS after major milestones and
+   about hourly during sustained work.
 
 These active-time estimates exclude Drive pacing and external wait time. Batch
-2 remains unaccepted until its full completion gate passes.
+2 remains unaccepted until every completion check passes.
 
 When a batch needs a visual reference, first use a matching existing PDF or
 inspect the Keynote/source package and its builds. The PDF coverage audit
 records sources with no exact full-deck PDF. Request a manual export only as
-the final fallback, through [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md). Keep
+the final fallback through [`MANUALLYCONVERT.md`](MANUALLYCONVERT.md). Keep
 each conceptual batch PDF below 10 MB when natural topic/deck boundaries allow;
-use the documented no-curl LRO or authenticated browser path only if an actual
-complete batch exceeds the direct export limit. Do not run a separate >10 MB
+use the documented no-curl LRO or authenticated-browser path only if an actual
+complete batch exceeds the direct export limit. Never run a separate >10 MB
 transfer test or split a deck/topic to meet the limit.
 
 ## Suggested `/goal` text

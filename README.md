@@ -43,6 +43,22 @@ The [batch boundary rules](out/combined/BATCH_BOUNDARIES.md) and
 [conversion runbook](out/combined/SLIDE_CONVERSION.md#round-24--batch-1-divider-import-and-visual-standard)
 record the implementation and import check.
 
+## Slide-conversion project navigation
+
+- [Current plan, checkpoint, estimates, and open issues](out/PLAN.md)
+- [Manual PDF export requests](out/MANUALLYCONVERT.md)
+- [Final 16 batch boundaries](out/combined/BATCH_BOUNDARIES.md)
+- [Conversion and repair runbook](out/combined/SLIDE_CONVERSION.md)
+- [Google Drive access and export procedure](out/combined/GOOGLE_DRIVE_ACCESS.md)
+- [Combined source collection, audits, maps, and scripts](out/combined/README.md)
+- [Final batch maps and records](out/combined/final-batches/README.md)
+- [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md) · [acceptance record](out/combined/final-batches/batch-01-acceptance.md)
+- [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv)
+- [Batch 2 Round 147 native repair request generator](out/combined/repair_batch02_round147_slide34_native.py)
+- Artifact locations: [`out/combined/`](out/combined/) for durable sources, maps and scripts; [`out/combined/final-batches/`](out/combined/final-batches/) for batch records; ignored [`out/.build/`](out/.build/) for rebuildable PPTX, PDFs, renders, and temporary files.
+
+The detailed combined-collection index links the source-selection audits, inventories, conversion scripts, maps, and per-round review records. Historical round entries preserve their recorded state; use the dated current checkpoint at the top of this README and `out/PLAN.md` for live status.
+
 ## Batch 1 acceptance milestone — 2026-11-29, Round 58
 
 Batch 1 is accepted; Batch 2 is active. The same native Google Slides deck was
@@ -62,19 +78,24 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 15:53 Indianapolis time (Round 133 integrated into the live WIP)
+## Current progress — Batch 2, 2026-11-30 17:23 Indianapolis (Round 147)
 
-Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
-Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
+Batch 1 is accepted. Batch 2 remains active and unaccepted. The same native
+Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
 needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at last verified revision
-`j6nkMOOhGPh8GQ`, with 92 slides. Round 134 is a fresh full-WIP Google PDF:
-92 pages, 6,747,393 bytes, SHA256
-`835fff6c3b636d4fa21d995d04b03224642e92c103e2d8447c9c34fe1e762d8b`. Outputs
-66–68 have been rendered and inspected after the Round 131–133 repairs. The
-angled callout overlap on 66–67 remains part of the source composition; output
-68's restored table is visible. Continue full candidate reconciliation and
-page review.
+ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at revision
+`mkRLjum1T1SkRw`, with 121 slides. Round 147 is a fresh full-WIP Google PDF:
+121 pages, 6,787,638 bytes, SHA256
+`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`.
+Ten ordered states for Input Space source slide 34 occupy positions 94–103;
+page 104 is the next original source slide 35. The pilot and fresh full-deck
+pages 94–104 were inspected against exact Fall PDF pages 34–35. The WIP
+contains 121 of 356 mapped rows (about 34%); 235 remain to integrate. Output
+page 84 still has a Triangle Example poster smaller than exact Fall page 32.
+The full-deck comparison, native note-size check for the new states, and
+remaining repairs are open. See the [R147 review record](out/combined/final-batches/batch-02-round147-slide34-review.csv).
+
+Older Round 120–146 paragraphs below are historical evidence; their WIP counts and next-action notes describe earlier checkpoints and are superseded by Round 147.
 
 The current Round 126 local expanded candidate has 356 ordered slides: 308 generated
 build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
@@ -183,12 +204,11 @@ then its native table, font, and emphasis repairs were integrated into the
 same root WIP. The four-state pilot PDF has 4 pages, 42,103 bytes, SHA256
 `9e761c4fc534eaf216af63155e4a8c09c21d4f0fec10a4c1e737065be3ad3779`; all
 pages were checked against exact Fall PDF page 28. Outputs 66–68 now also have
-the verified native repairs for source slides 26–28. The 356-slide candidate
-is still not reconciled into the 92-slide root WIP. See the [R133 review map]
+the verified native repairs for source slides 26–28. Historical Round 133 checkpoint: the 356-slide candidate
+had not yet been reconciled into the then-92-slide root WIP. See the [R133 review map]
 (out/combined/final-batches/batch-02-round133-slide28-review.csv) and [local
-table repair](out/combined/repair_batch02_inputspace_slide28_table.py). Next,
-export the same WIP at revision `j6nkMOOhGPh8GQ`, inspect outputs 66–68, then
-continue source review at output 260 / Input Space slide 29. See the
+table repair](out/combined/repair_batch02_inputspace_slide28_table.py). Its
+next-export instruction was superseded by the Round 147 checkpoint above. See
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
 [PPTX repair](out/combined/repair_batch02_inputspace_slide18.py), and
 [native Slides repair request builder](out/combined/repair_batch02_inputspace_slide18_native.py).
@@ -199,8 +219,8 @@ anatomy image on 30 candidate placements. A seven-slide Google pilot in
 `g8ZEv-MWfeslXg`) confirms the prompt is absent and the background art is
 behind editable text. Its seven-page Google PDF SHA256 is
 `cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c`.
-The 92-slide root WIP remains unreconciled at the last verified revision;
-full candidate review and repair remain underway.
+At this Round 103 checkpoint, the 92-slide root WIP had not yet been reconciled;
+full candidate review and repair were still underway.
 
 Round 104 repairs expanded output 109 / Input Space source slide 1 locally:
 the editable title panel and source Bebas Neue 97 pt title are layered above
@@ -245,8 +265,8 @@ pages were visually checked in order; the five builds progress through Test Set
 1, OR 1, Test Set 2, OR 2, and Test Set 3. The table, diagram, text, and groups
 remain editable. Local notes XML retains 9 pt text. This remains pilot evidence;
 apply the repair to outputs 198–202 in the full WIP. See the [R114 request
-generator](combined/repair_batch02_inputspace_slide12_build_groups.py) and
-[review map](combined/final-batches/batch-02-round114-slide12-review.csv).
+generator](out/combined/repair_batch02_inputspace_slide12_build_groups.py) and
+[review map](out/combined/final-batches/batch-02-round114-slide12-review.csv).
 
 Round 115 verifies all six cumulative states of Input Space slide 13 at outputs
 203–208 against exact Fall PDF page 13. The states reveal the five table columns
@@ -262,7 +282,7 @@ labels, examples, and callout remain editable. Local notes XML retains 9 pt text
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
 WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
 (combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
-[review map](combined/final-batches/batch-02-round115-slide13-review.csv).
+[review map](out/combined/final-batches/batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
 PDF page 14. The native Google import wraps the editable `Characteristic` table
@@ -278,7 +298,7 @@ speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
 See the [R116 repair generator]
 (combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
-map](combined/final-batches/batch-02-round116-slide14-review.csv).
+map](out/combined/final-batches/batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
 R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then
