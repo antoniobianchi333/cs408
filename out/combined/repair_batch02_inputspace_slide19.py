@@ -32,7 +32,7 @@ STATE_COUNT = 6
 TABLE_SHAPE_ID = "662"
 TEXT_SHAPE_ID = "659"
 TABLE_VALUES = (
-    ("Characteristic", "b1", "b2", "b3"),
+    ("Characteristic", "b₁", "b₂", "b₃"),
     ("a is null", "true", "false", "false"),
     ("length of a", "any", "0", ">0"),
 )
@@ -67,7 +67,7 @@ def fill_cell(cell: etree._Element, text: str, row: int, col: int) -> None:
     etree.SubElement(para, f"{{{A}}}pPr", algn="ctr")
     run = etree.SubElement(para, f"{{{A}}}r")
     rpr = etree.SubElement(run, f"{{{A}}}rPr", lang="en-US", sz="1600")
-    if row == 0 and col == 0 or row > 0 and col == 0:
+    if col == 0:
         rpr.set("b", "1")
     if row == 0 and col > 0:
         etree.SubElement(rpr, f"{{{A}}}solidFill").append(

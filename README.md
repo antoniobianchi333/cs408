@@ -62,7 +62,7 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 07:50 Indianapolis time (Round 120 slide 18 pilot)
+## Current progress — Batch 2, 2026-11-30 14:52 Indianapolis time (Round 129 slide 24 pilot)
 
 Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
 Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
@@ -72,7 +72,7 @@ ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at last verified revision
 that live revision: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The current Round 118 local expanded candidate has 356 ordered slides: 308 generated
+The current Round 126 local expanded candidate has 356 ordered slides: 308 generated
 build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
 have 9 pt speaker-note metadata. Test Anatomy’s 17 build-bearing slides are
 classified (15 expansions into 83 states and two static builds). Input Space’s
@@ -90,10 +90,66 @@ been repaired. The final one-page pilot PDF is 51,653 bytes, SHA256
 readback confirms the cell values, styles, image, and 9 pt note. Pilot evidence
 is in the [R120 review map](out/combined/final-batches/batch-02-round120-slide18-review.csv).
 
-The 356-slide local R119 candidate includes the slide 18 source repair. Both
-slide 16 and slide 18 pilot repairs remain to be reconciled into the same 92-slide
+Round 121 reviews outputs 226–231 / Input Space slide 19 against exact Fall
+PDF page 19. The local repair restores the 3×4 editable table and bullet
+glyphs; the six ordered build states remain separate. The native pilot restores
+Source Sans Pro and Source Code Pro, reads back all 12 table values and 9 pt
+notes, and its six-page Google PDF (83,674 bytes; SHA256
+`79a28c2fd8b68248ad84bf3d8c175568bac6a49ad2902dc23d44413b3df5a736`) matches
+the source progression. See the [R121 review map](out/combined/final-batches/batch-02-round121-slide19-review.csv)
+and [repair script](out/combined/repair_batch02_inputspace_slide19.py).
+
+Round 122 reviews output 232 / Input Space slide 20 against exact Fall PDF
+page 20. The native pilot restores Source Sans Pro / Source Code Pro,
+source-bold emphasis, and single-line tree labels by widening four editable
+text boxes while keeping their centers and 28 pt size. Its one-page Google PDF
+is 68,743 bytes, SHA256
+`057121c3dd96a3f0f6bcfb471624d6960fb3d093fd5b7afb0d81c3d14cec6e7b`; the
+page matches the exact source and the note remains 9 pt. See the [R122 review
+map](out/combined/final-batches/batch-02-round122-slide20-review.csv).
+
+Round 126 reviews outputs 233–239 / Input Space slide 21 against exact Fall
+PDF page 21. The tracked repair restores all 28 editable bullet glyphs at 100%
+scale after the 80% pilot still appeared too small. The native pilot restores
+Source Sans Pro, bold emphasis, and source indents. Native readback confirms
+seven ordered states, 33.12 pt body and Arial bullets, and 9 pt notes. Its
+final seven-page Google PDF is 39,776 bytes, SHA256
+`703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`; all
+pages match the exact source progression. See the [R126 review map]
+(out/combined/final-batches/batch-02-round126-slide21-review.csv) and [repair
+script](out/combined/repair_batch02_inputspace_slide21_bullets.py).
+Round 127 reviews outputs 240–249 / Input Space slide 22 against exact Fall
+PDF page 22. The ten ordered states retain editable text and diagram objects.
+Native Source Sans Pro restoration exposed an import-specific wrap difference;
+34 pt on the affected paragraphs keeps the final bullet above the diagram, and
+the white “one” run was made visible. All ten final Google pages were inspected.
+The PDF is 142,335 bytes, SHA256
+`38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`; native
+readback confirms revision `f73lLy8CHYPOMw` and 9 pt notes. See the [R127
+review map](out/combined/final-batches/batch-02-round127-slide22-review.csv).
+Round 128 reviews output 250 / Input Space slide 23 against exact Fall PDF
+page 23. Source Sans Pro, 34 pt affected paragraphs, 16.2 pt bullets, and
+widened subscript labels keep all text above the diagram; all 17 native page
+objects remain editable, with no image fallback. The one-page Google PDF is
+41,504 bytes, SHA256
+`ce969a7fd52b65b16bc23ec909a5be19f2d1b5ff5e08b685887d51c314aff09b`; native
+readback confirms 9 pt notes and revision `pS1DIjzyyyeChg`. See the [R128
+review map](out/combined/final-batches/batch-02-round128-slide23-review.csv).
+Round 129 reviews outputs 251–252 / Input Space slide 24 against exact Fall
+PDF page 24. Both states remain editable; restoring Source Sans Pro and 34 pt
+on paragraphs 2–3 keeps the final bullet above the diagram. The two-page
+Google PDF is 70,287 bytes, SHA256
+`300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; native
+readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
+zero image elements. See the [R129 review map]
+(out/combined/final-batches/batch-02-round129-slide24-review.csv).
+The tracked [356-row output map](out/combined/final-batches/batch-02-expanded-slide-map.csv)
+links every source/build row to its latest pilot review record, where available.
+
+The 356-slide local R126 candidate includes the slide 21 bullet repair. Reviewed
+pilot repairs for outputs 180–252 remain to be reconciled into the same 92-slide
 root WIP after source review; the latest full Google export is still Round 74.
-Continue source review at output 226 / Input Space slide 19. See the
+Continue source review at output 253 / Input Space slide 25. See the
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
 [PPTX repair](out/combined/repair_batch02_inputspace_slide18.py), and
 [native Slides repair request builder](out/combined/repair_batch02_inputspace_slide18_native.py).

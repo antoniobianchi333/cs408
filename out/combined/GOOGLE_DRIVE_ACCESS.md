@@ -1614,3 +1614,96 @@ native readback reconfirmed revision `yzoS-V6LRu6U3w` with 21 slides. The cached
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`; pages
 20–21 were re-rendered locally and compared with exact Fall PDF page 15. This
 reused existing evidence and made no Drive write or new export.
+
+
+## Round 121 — Input Space slide 19 pilot, metadata, and PDF
+
+The six-slide native pilot `CS408 Batch 2 R121 - Input Space slide 19 states
+226-231 - Pilot`, ID `1bAQ0-Zmo6lmKSwvhSPvuKIM23u2LF1m-R2Y6Zj5kQFo`, is in the
+designated `Pilots` folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`. Metadata
+confirmed the native Slides MIME type and exact parent; the final native
+revision is `1gYM_M7VdfKqqA`. The connected export/render helper used its single
+bounded `include_base64: true` compatibility fetch; no shell downloader was
+used. The fresh six-page Google PDF is 83,674 bytes, SHA256
+`79a28c2fd8b68248ad84bf3d8c175568bac6a49ad2902dc23d44413b3df5a736`, and all
+six pages were inspected against exact Fall PDF page 19. The existing full WIP
+was not edited; its 92-slide Round 74 export remains the latest full-batch
+evidence.
+
+## Round 122 pilot export and native geometry repair
+
+The one-slide native pilot `CS408 Batch 2 R122 - Input Space slide 20 - Pilot`
+is ID `1VrZxgGYl-kedFafXCGl7x_M6ucANcFx9FXqB0OB8JUA` in the designated
+`Pilots` subfolder. Revision-guarded native edits restored two bold text runs
+and widened four editable label boxes without changing their center points or
+font size. Readback verified revision `J1IyCP7Mxgcy5Q`. The official Slides
+export/render helper was used with the bounded `include_base64: true`
+compatibility path, writing one PDF page (68,743 bytes, SHA256
+`057121c3dd96a3f0f6bcfb471624d6960fb3d093fd5b7afb0d81c3d14cec6e7b`) and
+120 dpi render. It was inspected against exact Fall PDF page 20. No shell or
+network downloader was used. The existing 92-slide root WIP was unchanged.
+
+## Round 126 pilot and STATUS/usage permission flow
+
+The seven-slide R126 pilot, `CS408 Batch 2 R126 - Input Space slide 21 builds
+233-239 - Pilot`, is ID `1v5a149AcaEhp3E8CPFyUz7p9Zphx66RjedYYMyfxem0`. Fresh
+metadata confirmed native Slides MIME type and parent `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`
+(`Pilots`). The final native revision is `aLGPA0pQmijGxA`. The official
+export/render helper used the bounded `include_base64: true` compatibility
+fetch and generated seven PDF pages (39,776 bytes, SHA256
+`703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`). All
+pages were inspected against exact Fall PDF page 21. The existing 92-slide
+root WIP was unchanged.
+
+When `python3 codex_usage.py read` failed in the filesystem sandbox, STATUS
+was updated before requesting command escalation. The platform `exec_command`
+flow with `sandbox_permissions: "require_escalated"` then ran the exact
+project command successfully and returned `5h 91% left · weekly 39% left`.
+Drive access and session-wide LibreOffice authorization were active; no Drive
+or LibreOffice approval was pending. Do not substitute a chat-only request for
+the command permission flow. Before any future command escalation, first write
+the exact action and scope into the live STATUS Doc; if that Docs update is
+itself blocked, use the platform permission flow.
+
+The STATUS Doc's required order remains: permissions, current usage from the
+helper, current work/near-term plan, complete `out/MANUALLYCONVERT.md`, then
+complete `out/PLAN.md`. Use Indianapolis local time and set every character to
+Arial 8 pt, including headings and emphasis. For a full refresh, read the
+current document revision and tab ID, replace the body from index 1, apply
+`fontSize=8` plus Arial to the inserted range, then read back the content and
+styles. Do not copy shell warnings or truncated output into the plan section.
+
+## Round 127 pilot export and framed local PDF transfer
+
+The R127 ten-slide pilot's final Google PDF was 142,335 bytes. `functions.exec`
+does not support dynamic `import` for the helper module in this environment.
+Do not switch to a shell/network downloader or manually paste base64 into a
+command. For a small PDF returned inline by the authenticated Drive fetch,
+use the skill's `slides-stdin-receiver.pl` framed protocol: prepare a new
+`.build` output path, start the receiver in a TTY, wait for its ready marker,
+send sequenced `D` frames, then send `C` and require the committed byte count
+and SHA256 before rendering. The verified R127 file was 10 pages and had
+SHA256 `38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`.
+An ad-hoc `base64 -d` TTY stream truncated at 139,264 bytes and produced an
+invalid PDF; discard such local output and use only the framed receiver. This
+route uses the connector response and local renderer, with no network
+downloader.
+
+## Round 129 pilot export and bullet-preserving text repair
+
+The two-slide R129 pilot export used the official Slides export/render helper
+with its bounded `include_base64: true` compatibility fetch. Its Google PDF
+has two pages, is 70,287 bytes, and has SHA256
+`300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; it was
+rendered and inspected against exact Fall PDF page 24. No shell or network
+downloader was used.
+
+For a mixed-format body whose bullet glyph must remain smaller than its
+narrative text, apply the complete paragraph's bullet size first (16.2 pt for
+the 45% source bullet), then restore the narrative text with separate partial
+`updateTextStyle` ranges that do not re-cover the complete paragraph. Set the
+source family on both passes. This preserves the bullet glyph size while
+changing narrative fonts; native readback should confirm the bullet and run
+sizes before exporting again. The R129 pilot kept its pop and text-appearance
+build states in order, used 36 pt for the first body paragraph and 34 pt for
+the later paragraphs, and remained fully editable without image fallback.

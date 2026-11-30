@@ -318,3 +318,43 @@ review, the project moved to the fixed 16-batch outline and completed Batch 1.
 Batch 1 is now accepted and Batch 2 is active. All full batch decks, including
 WIP decks, go directly in the shared folder root above `Pilots`; the Drive
 `Pilots` folder remains limited to small test sets.
+
+## Round 127 — Input Space slide 22
+
+The ten-slide pilot is
+[`CS408 Batch 2 R127 - Input Space slide 22 builds 240-249 - Pilot`](https://docs.google.com/presentation/d/1I9HU-YSeUW8n1qShvNtKAhzunurroxpCMHuLaAr2TvQ/edit)
+in `Pilots`, ID `1I9HU-YSeUW8n1qShvNtKAhzunurroxpCMHuLaAr2TvQ`, final native
+revision `f73lLy8CHYPOMw`. Readback confirms ten states in order and 9 pt
+notes. Native Source Sans Pro plus 34 pt on the affected paragraphs corrects
+Google's extra wrap; the final bullet sits above the editable diagram. The
+previously invisible white `one` run is visible black. The final 10-page PDF
+is 142,335 bytes, SHA256
+`38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`; all
+pages were inspected against exact Fall PDF page 22. Full-WIP integration
+remains pending.
+
+## Round 128 — Input Space slide 23
+
+The one-slide pilot `CS408 Batch 2 R128 - Input Space slide 23 output 250 -
+Pilot` is ID `1EUm4ogumcmqiADmiAEg1dSZoJfkiNLLdGUHlj9krvzM`, final revision
+`pS1DIjzyyyeChg`. Native Source Sans Pro 59 pt title / 36 pt first paragraph
+and 34 pt later paragraphs keep all text above the editable diagram. Set each
+paragraph at 16.2 pt before restoring its narrative runs separately; this
+preserves the 16.2 pt bullets. Four `b1`–`b4` label boxes are 72 pt wide with
+their centers preserved. The final Google PDF is 41,504 bytes, SHA256
+`ce969a7fd52b65b16bc23ec909a5be19f2d1b5ff5e08b685887d51c314aff09b`; all 17
+page elements are editable and notes read back at 9 pt. See the
+[R128 review map](../final-batches/batch-02-round128-slide23-review.csv).
+
+## Round 129 — Input Space slide 24
+
+The two-slide pilot `CS408 Batch 2 R129 - Input Space slide 24 outputs 251-252
+- Pilot` is ID `1V8e-T6_2uu_ivUPj3af7Je7mQ__TCUq9JVN1AscaLSA`, final revision
+`43cN0nvRGPnUAA`. It preserves the pop and question-text states in order. The
+Source Sans Pro title and body, 36 pt first paragraph, and 34 pt paragraphs
+2–3 keep the final bullet above the diagram. The final Google PDF has two
+pages, 70,287 bytes, SHA256
+`300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; readback
+confirms 20/21 editable elements and zero image fallback. Both pages were
+inspected against exact Fall PDF page 24. See the
+[R129 review map](../final-batches/batch-02-round129-slide24-review.csv).

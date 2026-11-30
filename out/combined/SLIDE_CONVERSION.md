@@ -5261,3 +5261,164 @@ This is pilot evidence only; the 92-slide project-root WIP has not been
 modified, and the complete R119 candidate has not been reconciled. Continue at
 output 226 / Input Space slide 19. Reapply the local and native repairs when
 the reviewed 356-slide candidate is integrated into the existing full WIP.
+
+## Round 121 — Input Space slide 19 table and bullet repair
+
+Outputs 226–231 are six cumulative paragraph states for Input Space source
+slide 19. Exact Fall PDF page 19 shows the table as static across those states;
+the PPTX conversion retained its editable 3×4 graphic frame but removed every
+cell string. The tracked
+[`repair_batch02_inputspace_slide19.py`](repair_batch02_inputspace_slide19.py)
+fills the existing cells in the package instead of replacing the table with an
+image. It preserves the original table geometry and borders, centers text
+vertically, applies Source Sans Pro 16 pt, bolds the row labels, and colors the
+editable b₁/b₂/b₃ headers purple.
+
+The same repair replaces empty `a:buChar` values with the editable Unicode
+bullet `•` in Arial on the six copies of text shape 659. Preserve the original
+bullet indent levels and leave the formula paragraph's existing single-space
+`a:buChar` unchanged; that paragraph is not a bulleted list item. This removed
+the tofu boxes in local LibreOffice preview without typing visible bullet
+characters into the narrative text.
+
+The six-slide native Google pilot, ID
+`1bAQ0-Zmo6lmKSwvhSPvuKIM23u2LF1m-R2Y6Zj5kQFo`, confirms Google keeps all 12
+table values as editable cells and renders the six paragraph builds in order.
+Google import retained Source Code Pro on the code and formula runs but mapped
+the Source Sans Pro title and narrative to Arial. Set only those narrative
+ranges to Source Sans Pro; do not apply one family to the entire mixed-style
+shape, or the code will lose Source Code Pro. Native readback confirms 59 pt
+title, 36 pt narrative, 28 pt code, 9 pt notes, and exact table text. The final
+six-page Google PDF is 83,674 bytes, SHA256
+`79a28c2fd8b68248ad84bf3d8c175568bac6a49ad2902dc23d44413b3df5a736`; all six
+pages were reviewed against Fall PDF page 19. The review map is
+[`batch-02-round121-slide19-review.csv`](final-batches/batch-02-round121-slide19-review.csv).
+
+This evidence remains pilot-only. The full 356-slide candidate has not yet
+been reconciled into the existing 92-slide root WIP. Reapply the tracked local
+repair during candidate assembly, preserve output order 226–231, and verify
+the six states again in the same root deck's fresh PDF after full integration.
+
+## Round 122 — Input Space slide 20: font, emphasis, and label fit
+
+Output 232 is the static Input Space source slide 20. The exact Fall PDF page
+20 is the reference. Its editable narrative and diagram were imported into a
+one-slide native pilot. Native readback revealed two distinct import issues:
+the text update had removed bold from the purple `predicate` and underlined
+`One solution` runs, and four 28 pt tree labels wrapped because their imported
+text boxes were too narrow. Repair emphasis with narrowly scoped fixed-range
+`updateTextStyle` requests (`[27,36)` and `[201,213)`, `bold=true`) so adjacent
+colors, underline, and Source Code Pro formula spans remain untouched. Repair
+label fit by widening the four editable text boxes and preserving each box
+center, rather than shrinking the source font or rasterizing the diagram.
+Source Sans Pro 59/36/28 pt and Source Code Pro 36 pt read back as intended.
+
+The final native pilot is
+[`CS408 Batch 2 R122 - Input Space slide 20 - Pilot`](https://docs.google.com/presentation/d/1VrZxgGYl-kedFafXCGl7x_M6ucANcFx9FXqB0OB8JUA/edit),
+revision `J1IyCP7Mxgcy5Q`. Its fresh one-page Google PDF is 68,743 bytes,
+SHA256 `057121c3dd96a3f0f6bcfb471624d6960fb3d093fd5b7afb0d81c3d14cec6e7b`;
+visual comparison against exact Fall PDF page 20 confirms the emphasis,
+narrative wraps, and one-line labels. Speaker-note readback remains 9 pt.
+Details are in the [R122 review map](final-batches/batch-02-round122-slide20-review.csv)
+and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
+
+This remains pilot evidence. The 92-slide root WIP was not edited. Carry the
+native style and geometry changes into output 232 in the same full WIP during
+reconciliation, then verify that output in a fresh full Google PDF. Continue
+source review at output 233 / Input Space slide 21.
+
+## Round 126 — Input Space slide 21 cumulative builds and bullet scale
+
+Outputs 233–239 are the seven cumulative states of Input Space source slide
+21. The converted DrawingML had empty bullet glyphs and 45% bullet scaling.
+Explicit editable Arial `•` glyphs at 45% imported visibly too small; the R125
+80% pilot was still smaller than exact Fall PDF page 21. The R126 local repair
+uses 100% scaling, which matches the source dot size in the final native PDF.
+Keep the bullets as editable text-list formatting; do not type bullet marks
+into narrative text or rasterize the slide.
+
+After PPTX import, restore Source Sans Pro 59 pt on the title and 33.12 pt on
+body text, then restore the source bold runs on each state. A family-only
+Google `updateTextStyle` can flatten bold, so issue bold updates afterward.
+The body shape has seven paragraph text ranges: `[0,85)`, `[86,147)`,
+`[148,172)`, `[173,192)`, `[193,212)`, `[213,314)`, and `[315,384)`. Exclude
+newline indexes from font-family text ranges. Paragraph-indent updates must
+include each paragraph's newline; use the explicit paragraph boundaries so
+the cumulative state 7 text does not accidentally remain in Arial or wrap
+early. Bold ranges are `[3,23)`, `[35,44)`, `[46,55)`, `[57,67)` on every
+state, plus `[295,314)` on states 6 and 7. Native readback confirms 33.12 pt
+Arial bullets, Source Sans Pro title/body, all bold runs, and 9 pt notes.
+
+The seven-page final Google PDF is 39,776 bytes, SHA256
+`703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`; all
+pages were inspected against exact Fall PDF page 21. State 7 now matches the
+source line break after “they are”. Pilot ID `1v5a149AcaEhp3E8CPFyUz7p9Zphx66RjedYYMyfxem0`
+is in `Pilots`; the full WIP remains unchanged. See the
+[R126 output review map](final-batches/batch-02-round126-slide21-review.csv)
+and the tracked [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv).
+Carry these repairs into the same root WIP after source review. Continue at
+output 250 / source slide 23.
+
+## Round 127 — Input Space slide 22 line-wrap repair
+
+Outputs 240–249 are ten cumulative states from exact Fall PDF page 22. The
+native Google pilot keeps the text and partition diagram editable. Source Sans
+Pro restored the original family, but Google's renderer wrapped the second
+paragraph one line earlier than the exact source, moving the final bullet
+into the diagram. Reducing the affected narrative paragraphs from 36 to 34 pt
+restores clean spacing above the diagram. This is a small renderer-specific
+size exception; keep the source title and first paragraph at their original
+sizes. The source white `one` run also became invisible on white in Google;
+set that short run to visible black text. The final 10-page PDF is 142,335
+bytes, SHA256
+`38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`; the
+pilot revision is `f73lLy8CHYPOMw`, with 9 pt notes. All pages were inspected
+against Fall PDF page 22. See the [R127 review map]
+(final-batches/batch-02-round127-slide22-review.csv). Apply the same narrow
+text ranges to outputs 241–249 in the live full WIP, then verify in a fresh
+full-deck export. Continue at output 251 / slide 24.
+
+## Round 128 — Input Space slide 23: bullet and label fit
+
+Output 250 is the static Input Space slide 23, compared with exact Fall PDF
+page 23. Source Sans Pro 59 pt on the title and 36 pt on the first paragraph
+restore the source metrics. Paragraphs 2–3 need 34 pt to keep their two-line
+wrap above the diagram. Google also enlarged their nested bullet glyphs when
+text sizes changed. The pilot fixes this by styling each whole paragraph at
+16.2 pt first (45% of the 36 pt source), then restoring each separate narrative
+run to 34 pt without updating a complete paragraph; native readback confirms
+all three bullet glyphs remain 16.2 pt. Widen the four editable `b1`–`b4`
+boxes to 72 pt while preserving their centers; restore Source Sans Pro 28 pt,
+bold, and subscript on the digits. The diagram remains native shapes and
+connectors; all 17 page elements are editable and no image fallback is used.
+
+Pilot ID `1EUm4ogumcmqiADmiAEg1dSZoJfkiNLLdGUHlj9krvzM` has revision
+`pS1DIjzyyyeChg`; notes read back at 9 pt. The one-page Google PDF is 41,504
+bytes, SHA256
+`ce969a7fd52b65b16bc23ec909a5be19f2d1b5ff5e08b685887d51c314aff09b`. It was
+inspected against exact Fall page 23. See the [R128 review map]
+(final-batches/batch-02-round128-slide23-review.csv). Apply the same repair to
+output 250 in the live full WIP after rechecking its revision, then verify it
+in a fresh full-deck export.
+
+## Round 129 — Input Space slide 24: pop and question-text states
+
+Outputs 251–252 are the two cumulative states for source slide 24 / exact Fall
+PDF page 24. The first state contains the popped callout shape; the second adds
+its question text. The native Google pilot keeps 20/21 page elements editable
+and uses no image fallback. Imported Arial metrics caused the final body bullet
+to approach the diagram; restoring Source Sans Pro and setting paragraphs 2–3
+to 34 pt keeps it clear while the first paragraph remains 36 pt. When a whole
+paragraph's font must change while preserving a smaller bullet, first style
+the complete paragraph at 16.2 pt, then restore narrative text with partial
+ranges that do not cover the newline or whole paragraph. This retains the
+45%-scale bullet glyph.
+
+Pilot ID `1V8e-T6_2uu_ivUPj3af7Je7mQ__TCUq9JVN1AscaLSA` has final revision
+`43cN0nvRGPnUAA`. The final two-page Google PDF is 70,287 bytes, SHA256
+`300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; both
+states were inspected against exact Fall page 24. See the [R129 review map]
+(final-batches/batch-02-round129-slide24-review.csv). The source speaker-note
+part remains 9 pt. Pilot evidence only; integrate the repairs into outputs
+251–252 in the same live root WIP after verifying its revision and check them
+in a fresh full-deck export. Continue at output 253 / slide 25.

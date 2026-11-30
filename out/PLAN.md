@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-30 07:50 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-30 14:52 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -56,6 +56,76 @@ source-matched page and native note readback are recorded in the
 [R120 review map](combined/final-batches/batch-02-round120-slide18-review.csv).
 This is pilot evidence only. Continue the source review at output 226 / slide
 19, then reconcile all reviewed repairs into the same root WIP.
+
+Round 121 reviews outputs 226–231 / Input Space source slide 19 against exact
+Fall PDF page 19. The tracked local repair fills the 3×4 editable table in all
+six states, preserves subscript headers, and restores visible bullet glyphs.
+The native pilot restores Source Sans Pro and Source Code Pro while retaining
+editable mixed runs; native readback confirms six ordered states, all 12 cell
+values, and 9 pt notes. Its six-page Google PDF is 83,674 bytes, SHA256
+`79a28c2fd8b68248ad84bf3d8c175568bac6a49ad2902dc23d44413b3df5a736`. All six
+pages match the source progression and final composition. Pilot evidence is
+recorded in the [R121 review map](combined/final-batches/batch-02-round121-slide19-review.csv).
+Round 122 reviews output 232 / Input Space slide 20 against exact Fall PDF
+page 20. Native Source Sans Pro / Source Code Pro, bold emphasis, and the
+single-line decision-tree labels now match the source; four editable text
+boxes were widened with their centers and 28 pt size preserved. Native
+readback confirms 9 pt notes. The one-page Google PDF is 68,743 bytes, SHA256
+`057121c3dd96a3f0f6bcfb471624d6960fb3d093fd5b7afb0d81c3d14cec6e7b`. See the
+[R122 review map](combined/final-batches/batch-02-round122-slide20-review.csv).
+Continue at output 233 / slide 21; integrate reviewed outputs 180–232 into the
+same root WIP after the remaining source review.
+
+Round 126 reviews all seven cumulative states at outputs 233–239 / Input Space
+slide 21 against exact Fall PDF page 21. The tracked editable-bullet repair
+sets the missing bullet glyphs to Arial and increases the source bullet scale
+from 45% to 100%; the 80% pilot remained visibly too small. The native pilot
+restores Source Sans Pro, bold emphasis, and source paragraph indents on all
+seven states. Its final seven-page Google PDF is 39,776 bytes, SHA256
+`703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`. Native
+readback confirms 9 pt notes, 33.12 pt body, 33.12 pt Arial bullets, and bold
+runs. All seven pages match the source progression and line wraps. See the
+[R126 review map](combined/final-batches/batch-02-round126-slide21-review.csv).
+Carry the local and native repairs into the same full WIP after source review;
+no full-WIP write has occurred.
+The tracked [`batch-02-expanded-slide-map.csv`](combined/final-batches/batch-02-expanded-slide-map.csv)
+now records all 356 source/build rows and links the latest pilot review record
+for each reviewed output while keeping full-WIP verification marked pending.
+
+Round 127 reviews outputs 240–249 / Input Space slide 22 against exact Fall
+PDF page 22. All ten cumulative Google states retain editable text and diagram
+objects. Source Sans Pro was restored; native 34 pt styling on the affected
+paragraphs corrects Google's earlier wrap and keeps the final bullet above the
+diagram. The source's white “one” emphasis became invisible after import, so it
+is visible black text in the repair. The final ten-page PDF is 142,335 bytes,
+SHA256 `38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`;
+native readback confirms revision `f73lLy8CHYPOMw` and 9 pt notes. See the
+[R127 review map](combined/final-batches/batch-02-round127-slide22-review.csv).
+Pilot evidence only; integrate outputs 240–249 into the same full WIP after
+source review. Continue at output 250 / Input Space slide 23.
+
+Round 128 reviews output 250 / Input Space slide 23 against exact Fall PDF
+page 23. The pilot restores Source Sans Pro, keeps all three bullets at 16.2 pt,
+and widens the four editable subscript-label boxes to 72 pt while preserving
+their centers. All 17 native page elements remain editable; no image fallback
+is used. Its one-page Google PDF is 41,504 bytes, SHA256
+`ce969a7fd52b65b16bc23ec909a5be19f2d1b5ff5e08b685887d51c314aff09b`; native
+readback confirms 9 pt notes and revision `pS1DIjzyyyeChg`. See the [R128
+review map](combined/final-batches/batch-02-round128-slide23-review.csv).
+Pilot evidence only; integrate the repairs into the same root WIP after source
+review. Continue at output 251 / Input Space slide 24.
+
+Round 129 reviews outputs 251–252 / Input Space slide 24 against exact Fall
+PDF page 24. The ordered pop/appear states remain editable. Source Sans Pro
+restores title/body metrics; the first paragraph remains 36 pt and paragraphs
+2–3 are 34 pt to keep the final bullet above the diagram. The two-page Google
+PDF is 70,287 bytes, SHA256
+`300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; native
+readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
+no image elements. See the [R129 review map]
+(combined/final-batches/batch-02-round129-slide24-review.csv). Pilot evidence
+only; reconcile both repairs into the same root WIP after rechecking its live
+revision. Continue at output 253 / Input Space slide 25.
 
 Round 69 had already confirmed the exact Fall photo crops and source placement
 on outputs 51, 53, and 54. Native readback confirms 21 editable tables with all
@@ -210,7 +280,7 @@ classified: 15 expand to 83 cumulative states and two single-event builds
 remain static. Input Space has 38 selected, unskipped build-bearing slides:
 29 meaningful sequences expand to 225 cumulative states, and nine remain
 complete static slides. Source order 35 is explicitly skipped and excluded.
-The latest Round 119 local candidate has 356 ordered slides: 308 generated build-state
+The latest Round 121 local candidate has 356 ordered slides: 308 generated build-state
 rows, 46 other source-slide rows, and two dividers. All 356 slides carry 9 pt
 speaker-note metadata. Crosswalks resolve all 85 Test Anatomy chunks and all
 238 selected Input Space targets. The Input Space movie-start target maps to
@@ -220,7 +290,7 @@ that comparison-reference gap.
 
 The ordered source page maps, build-sequence maps, source-node audit,
 crosswalks, table map, and page 17 portrait repair script are durable. The
-The 356-row expanded map and current Round 118 PPTX are generated under ignored `.build`;
+The 356-row expanded map and current Round 121 PPTX are generated under ignored `.build`;
 the tracked manifest records the state decisions. The nine-slide Google pilot
 repaired Input Space slide 17's obscuring poster with the exact clipped Fall
 portrait while keeping the table and text editable. Native readback confirms
@@ -1109,10 +1179,14 @@ and [Batch 2 diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
 ## Next action
 
-1. Continue source review at output 226 / Input Space slide 19. Outputs 217–224
-   have Round 94 review, outputs 212–216 have Round 118 review, and output 225
-   has Round 120 pilot review. Carry all reviewed repairs into the full WIP
-   after source review. **Estimate: 1–2 active hours.**
+1. Continue source review at output 253 / Input Space slide 25. Outputs 217–224
+   have Round 94 review, outputs 212–216 have Round 118 review, output 225 has
+   Round 120 review, outputs 226–231 have Round 121 review, and output 232 has
+   Round 122 review; outputs 233–239 have Round 126 review, and outputs
+   240–249 have Round 127 review, output 250 has Round 128 review, and outputs
+   251–252 have Round 129 review. Carry these
+   reviewed repairs into the same full WIP after source review. **Estimate:
+   1–2 active hours.**
 2. Review the remaining 356-slide candidate and maps, reconcile repairs and
    note exceptions, then validate package order and 9 pt notes.
    **Estimate: 3–6 active hours.**
