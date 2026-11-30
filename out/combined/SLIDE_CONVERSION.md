@@ -4854,19 +4854,410 @@ PDF after that final style update is
 `out/.build/batch-02/pilots/slide17-google-review-r94-source-size-final/presentation.pdf`:
 nine pages, 139,266 bytes, SHA256
 `0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`. Its final
-page was visually compared with exact Fall PDF page 17. The complete latest
-pilot render exists; rebuild and inspect the nine-page contact sheet to verify
-the progression of all eight states.
+page was visually compared with exact Fall PDF page 17. The nine-page contact
+sheet was also inspected across all eight ordered states: the table grows by
+column and the Key Idea appears in the final state, matching its mapped reveal.
+The pale-blue callout remains visible before the text reveal because it is a
+separate static background shape. The final state matches the source's
+three-line Key Idea wrap. The full 356-slide candidate and WIP review remain
+open.
 
 ### Current Batch 2 state and next work
 
 The existing native full WIP remains the 92-slide root deck at the last fully
 logged revision `l-oeZoiXRn3Mfg`; Round 74 remains its latest full Google PDF.
-The Round 94 candidate and pilot have not been reconciled into the WIP, and no
-full-WIP write occurred. Next, inspect the latest nine-slide contact sheet;
-repair and source-check Input Space slides 11 and 15; review all 356 candidate
-slides and their maps; re-read exact WIP metadata and revision immediately
+The Round 97 candidate and pilots have not been reconciled into the WIP, and no
+full-WIP write occurred. The slide-17 progression and slide-11/15 pilot states
+are reviewed. Next, review all 356 candidate slides and their maps; re-read exact WIP metadata and revision immediately
 before a write; reconcile into that same presentation; read back native order,
 objects, and 9 pt notes; export and inspect a fresh full Google PDF page by
 page; then record exceptions and acceptance evidence. Do not begin Batch 3
 until every Batch 2 check passes.
+
+## Round 97 — Batch 2 Input Space slides 11 and 15 source-geometry pilot
+
+Round 97 repaired the Input Space slide 11 and 15 example layouts in the local
+expanded candidate while preserving the source table grid. The tracked
+`repair_batch02_inputspace_partition_layout.py` widens the existing editable
+example text boxes only; it verifies the table column geometry is unchanged.
+The source has 19 tables across the 18 slide-11 builds and the two slide-15
+crossed-line states, with 216 populated cells. Import substitutes Arial for
+the table text, so the pilot restored Source Sans Pro 28 pt in native Google
+Slides with a revision-guarded style update after import.
+
+The local Round 97 candidate and map contain 356 ordered outputs and 9 pt notes.
+The Google pilot is `1VwIo3TRKqwXGJ46qrP2UruT5W50DdAyiRSAZXUUofq8` in `Pilots`,
+with 21 slides at revision `yzoS-V6LRu6U3w`: the editable divider, 18 slide-11
+states, and two slide-15 states. Native readback verified 19 editable tables,
+all 216 populated cells at Source Sans Pro 28 pt, and 9 pt note text on all 21
+slides. Its Google PDF is 21 pages, 234,645 bytes, SHA256
+`8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`; all
+pages were inspected against the mapped source, with full-resolution checks of
+pages 19 and 21. The table header fits on one line, the example labels stay
+horizontal, and the two red line builds appear in order.
+
+Round 96's widened-table-grid pilot was superseded: the correct repair keeps
+the original grid and widens the text boxes inside the existing cells. The
+Round 97 pilot and local candidate are not full-batch acceptance evidence. The
+92-slide project-root WIP and Round 74 PDF are unchanged. Continue reviewing
+all 356 local candidate pages against exact Fall PDFs, then reconcile into the
+same WIP, verify the full native deck and 9 pt notes, and inspect a fresh
+Google-exported PDF before acceptance.
+
+## Round 98 — Test Anatomy source slide 4 prompt-overlap repair
+
+The 356-page Round 97 diagnostic render exposed an overlapping question prompt
+on Test Anatomy source slide 4. An isolated 11-slide Google pilot (source-deck
+divider plus the ten build states) confirmed the defect survives native PPTX
+import: “When to stop testing? How much testing is necessary?” sat over the
+“What is a program?” title on all ten states. The exact Fall PDF page 4 has no
+such question, and the question is not among the ten mapped build targets.
+
+The tracked `repair_batch02_test_anatomy_slide4_prompt.py` removes only PPTX
+shape 247 from candidate outputs 9–18. It verifies the exact stale text and the
+presence of the editable source title before patching each slide. It preserves
+the editable code, legend, diagram objects, and all cumulative build objects.
+The repaired 11-slide pilot is in `Pilots`, ID
+`1OIcgXuq0IKx99wPr2gCh8XfllhitnEtzd2Fx2-RxhiM`, at revision `CqLAyVoOdrkyoQ`.
+Native readback confirms the stale question is absent and the source title stays
+on all ten states; all notes read back at 9 pt. Its Google PDF has 11 pages,
+157,649 bytes, SHA256
+`320a0d63af4e14008cb45c49226e7b9287782aa42a1f8ecc3f80577a4d26a482`. The full
+contact sheet confirms the clean title and ordered diagram buildup to the green
+expected-final-state region.
+
+The repair is pilot-verified, not full-batch-verified. Reapply it after every
+candidate rebuild and verify outputs 9–18 again in the reconciled 356-slide
+Google WIP. The full candidate and its source-map review remain open.
+
+
+## Round 101 — Test Anatomy source slide 10 background and stacking repair
+
+Round 99 showed that the slide-10 illustration imported at full contrast and an unmapped prompt overlapped the title. R100's 15% faded image still covered the title because the source picture was stacked above it. The tracked `repair_batch02_test_anatomy_slide10_background.py` now removes only the unmapped prompt shape 408, fades the illustration to 15% against white, and moves the editable picture behind the text in DrawingML order for outputs 31–36. The source code and dictionary definition remain editable.
+
+R101 pilot `1DTivP0dB1-JzC8G4fRPsMMBUMrO9-T4MnfKGp7CHE2s` is verified in `Pilots`, with seven slides at revision `BngvMDvS6v8zfA`: divider plus six ordered build states. Native readback confirms the title and editable text objects; all note runs on every slide are 9 pt. Its seven-page Google PDF is 194,869 bytes, SHA256 `f993803d78422a0ecaa0b54d0a2fe07bfaa0acc05911674a9c9d1c5952a1d5bf`. The full contact sheet and full-resolution pages 2 and 7 were inspected against exact Fall PDF page 9. The title, faded illustration, code, and dictionary definition now match the source composition. This is pilot evidence only; full WIP reconciliation remains open.
+
+
+## Round 102 — Test Anatomy source slide 11 background and stacking repair
+
+The next image-heavy page, source slide 11 / Fall PDF page 10, had the same import defects as slide 10: an unmapped question prompt and a full-contrast anatomy image stacked above the title. The tracked `repair_batch02_test_anatomy_slide11_background.py` removes only prompt shape 414, fades image shape 415 to 15% against white, and puts the image behind editable text on outputs 37–41.
+
+R102 Google pilot `1L3zTwfAVVDvMsQxkUxBJCsFqnOpFaHHJSzWubbOVsQQ` contains the divider and five ordered build states, revision `YxUAPdm7s9Bg6A`. Native readback confirms the prompt is absent and every speaker-note run is 9 pt. Its six-page PDF is 132,669 bytes, SHA256 `f9611b7598d14f286fd66f36ef9ee22213985beed070ed37b3293c90a1413392`. The full contact sheet was inspected; it shows the title above the faded image and the five bullet builds in order, matching exact Fall PDF page 10. The repair is pilot-verified; full WIP reconciliation remains open.
+
+
+## Round 103 — Test Anatomy global overlay repair
+
+A systematic review found the same copied question prompt on many Test Anatomy slides even though text extraction from all 37 pages of the exact Fall PDF contains no instance of it. The 356-slide candidate contained 59 such objects. The tracked `repair_batch02_test_anatomy_global_overlay.py` removes the exact prompt across the deck, restores the canonical anatomy image to 15% opacity against white, and places its 30 editable picture instances behind foreground text. It retains all other text, pictures, builds, and slide order.
+
+R103 candidate output map: `final-batches/batch-02-round103-overlay-review.csv`. The 356-slide R103 package passes ZIP CRC and slide-count checks, contains no remaining prompt, and produces a 356-page local diagnostic PDF (35,669,145 bytes, SHA256 `0a5c59c6ab5ccc45b81c5e2aa4866371c47076ff15a18ceffc648f4f832b9b4b`).
+
+A seven-slide pilot in `Pilots`, ID `1NciKO_7lPvQobv8Dv5of7IL2XBKVmxzX6Hvfi0U7fmw`, at revision `g8ZEv-MWfeslXg`, sampled the divider and six affected candidate pages. Native readback confirms seven ordered slides, no stale prompt, editable foreground text, and six picture objects. All seven Google PDF pages were inspected; PDF 521,902 bytes, SHA256 `cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c`. The background is now pale and behind text. Fall PDF page 31 itself places the digital-infrastructure image over part of its bullet text; that source-side overlap remains in the pilot. R103 is pilot evidence only and is not yet in the 92-slide project-root WIP. Full 356-page visual review and same-WIP reconciliation remain open.
+
+
+## Round 104 — Input Space cover title and gradient repair
+
+Exact-source contact-sheet review found output 109 / Input Space source slide 1
+with its title behind the photo and opaque gradient, a missing brown title
+panel, and a three-line title wrap caused by Bebas Neue substitution. The
+tracked `repair_batch02_inputspace_cover.py` restores the editable title box
+fill (`#805540`, 76% opacity), moves that shape above the photo and gradient
+but below the lower panel, preserves the source Bebas Neue 97 pt title, and
+sets the editable gradient stops to 50% alpha. It adds a small exact-PDF crop
+for the text-free photo region missing at the left between the title and lower
+callout panels. The crop is an editable picture object; title and callout
+objects remain editable.
+
+The R104 356-slide package passes ZIP CRC and slide-count checks. Its local
+diagnostic PDF is 35,669,884 bytes, SHA256
+`7a1c0eac0f187898c7910176b2e042bb65f54de67247489daf66072d1e430a2b`. Output
+109 was visually compared with the exact Fall PDF: the title panel and two-line
+photo coverage is restored in the text-free crop. LibreOffice substitutes for
+Bebas Neue, so the local title-font preview is not decisive. The one-slide
+Google pilot is in `Pilots`, ID
+`1ESeBuh4-7Qcwwssw8oHMg-GKrlJWCvKpimlPhVWeLP4`; native readback confirms the
+editable 97 pt Bebas Neue title and the added photo picture. Its fresh Google
+PDF is one page, 462,850 bytes, SHA256
+`37c3b036b5f2f335bad711bdd66af21a0df0b341de201e9db854dab33c68e6dd`, and was
+visually inspected against exact Fall PDF page 1. The
+local output map is `final-batches/batch-02-round104-cover-review.csv`. The
+repair is not integrated into the full root WIP.
+
+
+## Round 105 — Input Space slide 3 final-state pilot and font repair
+
+Expanded outputs 111–161 are 51 ordered cumulative states of Input Space
+source slide 3 / Fall PDF page 3. The local contact sheet confirms the agenda
+text reveals before the diagram and the final state contains the full graph.
+The 23 malformed source arrows remain handled by the prior arrow-only image
+overlay; nodes, legend, and agenda text remain editable.
+
+A one-slide final-state pilot, ID
+`19jO_l-W33pi1MeOmxzllkNZNXfTHF6Qc__5WtALJgos`, at revision
+`cflJSEUQkG66fg`, initially showed three wrapped labels: Intermediate States,
+Unreachable States, and Expected Final States. Native readback showed Google
+had mapped the source's Source Sans Pro 14 pt labels to Arial. A revision-
+guarded `updateTextStyle` restored Source Sans Pro on the seven editable text
+shapes (`p1_i168`, `p1_i240`, `p1_i241`, `p1_i242`, `p1_i245`, `p1_i248`, and
+`p1_i250`). Readback confirms 14 pt Source Sans Pro, and the fresh one-page
+Google PDF has 91,461 bytes, SHA256
+`dd27ec93c31d5274b7b1f805b05ab562f367b717373772641d63e1b5ac941747`. All
+seven labels are single-line and the final graph was visually compared with
+the exact Fall page 3.
+
+After the expanded candidate is reconciled into the existing native WIP, apply
+the same seven font-family updates on each of the 51 states (outputs 111–161),
+then read back representative text objects and inspect every state in the full
+Google PDF. This Google import-specific repair keeps text editable and does
+not change source geometry or font size. The review map is
+`final-batches/batch-02-round105-slide03-review.csv`.
+
+## Round 106 — Input Space slide 4 blank-bullet cleanup pilot
+
+Candidate output 162 is Input Space source slide 4 / exact Fall PDF page 4. Four whitespace-only paragraphs produced visible empty bullets. The tracked local repair `repair_batch02_inputspace_slide04_empty_bullets.py` removes only those paragraphs, preserving the six meaningful editable paragraphs and their styles. It asserts the expected text, 356-slide order, 1,702 package parts, and ZIP integrity.
+
+The fixed one-slide native pilot is `1OY36zDEZyXSsCzUuyzudZ0Qzi48oBYUdY7kVDOUOMkY`, revision `mUCWbBi1dqDDOg`. Native readback confirms six body paragraphs and no blank ones. The bounded connected export/render helper produced a one-page Google PDF (38,206 bytes, SHA256 `d2d32cbbab9fe5b221e2bdd48339df45f29f18327e29811c1d9fb42821337a67`), visually inspected against exact Fall PDF page 4. Text and bullets remain editable. This pilot is in `Pilots`; no full-WIP write occurred. The durable map is `final-batches/batch-02-round106-slide04-review.csv`. Carry the repair into the rebuilt candidate and verify output 162 in the full Google export.
+
+
+## Round 108 — Input Space slide 7 cumulative-text repair pilot
+
+The exact Fall PDF page 7 places the initial sentence, its continuation, and
+three following paragraphs inside one speech bubble. Initial candidate output
+166 retained two editable text boxes at overlapping positions; the two-slide
+Round 107 Google import visibly overprinted the continuation. The tracked
+`repair_batch02_inputspace_slide07_build_text.py` merges the continuation's
+first paragraph into the existing editable sentence shape and appends the
+remaining styled paragraphs. Candidate output 165 stays as the first build;
+output 166 becomes the complete animation-free state in one text object.
+
+The fixed two-slide Google pilot is ID
+`1sqYUa-YzZ-9JffAPds556x3KFXPy55UdsNn4YcZvrSk`, revision `5PyEzdWK6PDDmA`.
+Native readback confirms editable 36 pt Source Sans Pro narrative and 29 pt
+Source Code Pro code. Google had substituted Arial for Source Sans Pro, so a
+native text-family update on the narrative ranges of both states restores the
+source line breaks. The fresh Google PDF has two pages, is 240,106 bytes, and
+has SHA256 `7979116182910a5a00d8a7f43f50340823f6e05be9755ba3e88d748dc3bd3683`.
+Both pages visually match the exact Fall PDF page 7. Pilot metadata confirms
+this file is in `Pilots`; the full 92-slide WIP was not modified. The review
+map is `final-batches/batch-02-round108-slide07-review.csv`.
+
+## Round 109 — Input Space slide 8 three-state build repair pilot
+
+Candidate outputs 167–169 are the three cumulative states of Input Space
+source slide 8 / exact Fall PDF page 8. The initial imports used a full
+poster rectangle instead of the source-clipped portrait on each state. The
+final state also placed two editable text boxes on top of each other. The
+tracked `repair_batch02_inputspace_slide08_builds.py` uses the Fall PDF's
+exact clipped image, replaces only picture 433 on each state, and merges the
+continuation into the existing text box on the final state. All narrative
+text and code remain editable.
+
+The R109 candidate retained 356 ordered slides and passed ZIP CRC, relationship,
+and slide-count checks. The three-slide test was pruned from outputs 167–169
+and imported as native Google Slides pilot ID
+`1TqAuCK7NSe0BF6egGV_St6n_yG83u27xGP89iMX312A` in the exact `Pilots` folder.
+The initial Google import substituted Arial for Source Sans Pro and output 168
+overflowed the bubble. A revision-guarded native `updateTextStyle` on ranges
+0–32 and 0–83 restored Source Sans Pro 36 pt on output 168 and final-state
+narrative on output 169; Source Code Pro remains editable for the method and
+signature. Native readback at revision `u-SafoZta-8adg` confirms the editable
+text and image objects, 36 pt Source Sans Pro narrative, 27/30 pt Source Code
+Pro code, and 9 pt notes on all three states.
+
+The fresh Google PDF has three pages, is 459,132 bytes, and has SHA256
+`80edddc3d4fbe313f62ca13e123b268e9f87c1aed8b4778272248be5b8e9c5cd`. All
+three pages were visually inspected against exact Fall PDF page 8; portrait
+scale/placement, staged text, the highlighted “Monday,” and code line-up match
+the reference. The pilot metadata confirms `Pilots` as the parent. This repair
+is not integrated into the 92-slide root WIP or the full candidate. Carry the
+local source repair and native font updates into the 356-slide candidate and
+existing WIP, then verify the three output states in the full-deck export.
+See `final-batches/batch-02-round109-slide08-builds-review.csv`.
+
+## Round 112 — Input Space slide 9 nine-state arrow repair
+
+Input Space source slide 9 is represented by nine ordered cumulative states at
+candidate outputs 170–178. The prior Google import reversed the visible arrow
+directions. The tracked
+`repair_batch02_inputspace_slide09_build_arrows.py` restores editable custom
+paths 438 and 443 at their source bounds on the states where they appear and
+reverses each path so the arrowhead points from its callout to the Step 2 words
+“Choose” and “block.” The Google importer maps DrawingML `tailEnd` to the path
+endpoint; set the callout-side point first and the word-side point last. Keep
+the paths editable rather than replacing the arrows with a screenshot.
+
+The R112 candidate preserves all 356 slides, 1,705 PPTX parts, relationships,
+order, and ZIP CRC. The nine-slide native Google pilot is
+`1_dMJAMLIlLdruTcywlEJRLdN7FsMsmVnT6tJgjVZX6c`; metadata confirms it is in
+`Pilots`, and native readback at revision `g43vHpzaBTi7Lg` confirms nine
+ordered slides, editable line objects on outputs 174–178, and 9 pt notes on
+every slide. The fresh Google PDF has nine pages, 65,218 bytes, and SHA256
+`3ac2ea2b8b60632d0cfba72de8e95a8fb28bb2f5779e7ef0c4c26e27d2f5b79f`. Each
+page was inspected against exact Fall PDF page 9. The repair is pilot-verified
+only; carry it into the full candidate/WIP and repeat full-deck review. See
+`final-batches/batch-02-round112-slide09-review.csv`.
+
+## Round 113 — Input Space slide 10 Key Idea wrap repair
+
+Candidate output 179 is the one static state of Input Space source slide 10 / exact Fall PDF page 10. The rotated Key Idea banner intentionally overlaps the paragraph and arrows in the source; preserve the original geometry and keep its text, callout shapes, and arrow lines editable.
+
+The initial native import substituted Arial for Source Sans Pro. The Key Idea shape (`p1_i455` in the pilot) read back at Arial 36 pt with `TEXT_AUTOFIT` / `fontScale=0.75`, and its lines differed from the source. A revision-guarded native font-family update changed it to Source Sans Pro and normalized Google autofit to `NONE`, yielding 27 pt; that still did not match the source wrap. Setting every run in this text shape to Source Sans Pro 32 pt restored the exact three-line Fall wrap. The family update cleared the four bold runs, so the repair reapplies bold to “Key Idea,” “partition,” “hypothesis,” and “interface,” preserving the source underline and blue/green colors. Explicitly leave the paragraph-mark newline unbolded.
+
+The tracked `repair_batch02_inputspace_slide10_keyidea.py` emits these native `updateTextStyle` requests. It requires the live Key Idea object ID because IDs vary by presentation; read back the WIP first and use its current revision as `requiredRevisionId`. The one-slide pilot is native Slides ID `1B6cghAl8N6D6yDqCrwws13PouqwLSNDPpzBn9e2QP8E` in `Pilots`. Final native readback at revision `tblO3qf17SUS-A` confirms the 32 pt Source Sans Pro runs, original bold/underline/color runs, editable elements, and 9 pt notes. The fresh one-page Google PDF is 61,506 bytes, SHA256 `310615aa57ada53ea1ff492a3abc384c381ca137acc83de799de6c2d1ae7a1c2`; its full page matches exact Fall PDF page 10. This is pilot evidence only. Apply it to output 179 of the full WIP and recheck in the full PDF. See `final-batches/batch-02-round113-slide10-review.csv`.
+
+## Round 114 — Input Space slide 12 five-state table and group repair
+
+The five build states at outputs 198–202 reveal Test Set 1, OR separator 1, Test Set 2, OR separator 2, and Test Set 3 in that order. The exact Fall PDF page 12 shows all examples in a single horizontal row beneath the editable table and hand-drawn partition sketch. The candidate's initial Google import wrapped the 28 pt bold `Characteristic` header and rendered the grouped examples too large for their imported child text-box geometry.
+
+The local Round 112 candidate was pruned to five ordered slides from the 356-slide package. ZIP CRC and five notes parts were checked; source note XML remains 9 pt. The five-slide pilot is native Google Slides ID `1ZHxeM2gfeD9OsIKIjsloIuADVia0NEqnZcT3rkxfHdQ`, located in `Pilots`. A revision-guarded native repair widened table column 0 from 196.23 pt to 226.23 pt, taking 10 pt from each of the three numeric columns. It preserves overall table width and the 28 pt cell text. It sets the editable grouped Test Set text to 22 pt, widens both OR label boxes, and widens the Test Set 3 representative-value box. Every repair uses native objects; no region was rasterized. The [tracked request generator](repair_batch02_inputspace_slide12_build_groups.py) takes the five live slide object IDs and emits the native updates.
+
+Native readback confirms five ordered slides, the table and group objects, revision `7CBm925syqBvQQ`, and changed column widths. The final Google PDF is 124,787 bytes, SHA256 `2b44d13e918d988bfd02bbbf09adf3821ed8ded782d77ec166d51bf2f7748e98`. All five pages were inspected against exact Fall PDF page 12; reveal order is correct, the table header stays on one line, all OR labels are horizontal, and `[3;5;15]` stays on one line. This is a small pilot only. The existing 92-slide root WIP was not modified; integrate the repair when reconciling the complete candidate, then verify every page in a fresh full Google export. The review row is [batch-02-round114-slide12-review.csv](final-batches/batch-02-round114-slide12-review.csv).
+
+
+## Round 115 — Input Space slide 13 six-state table and example repair
+
+The six states at outputs 203–208 reveal the five table columns in source order,
+then the final `∈b4` callout. The exact Fall PDF page 13 is the comparison
+reference. The local candidate was pruned to six ordered slides; ZIP integrity
+and six notes parts were checked, with source note XML retaining 9 pt. The
+six-slide pilot is native Google Slides ID
+`1sNT3OoSAwlw7wlUl_17FwWGsBKQ3JzxMRefa4KsUms0` in `Pilots`.
+
+Google import wrapped the table headings and split the final `null` example. A
+revision-guarded native repair widened table column 0 by 30 pt, taking 7.5 pt
+from each of the four remaining columns, reduced editable example text from 30
+pt to 22 pt, and widened the final `null` text box. The tracked [repair
+generator](repair_batch02_inputspace_slide13_build_table_examples.py) uses
+object IDs read from the live pilot and the required current revision.
+
+Native readback confirms six ordered slides, progressive table columns followed
+by the callout, editable table/text objects, and 9 pt notes. The latest pilot
+revision is `ZqaE411jT0sTUA`. Its fresh six-page Google PDF is 153,561 bytes,
+SHA256
+`c95bca9924876e26a184dec10d09aebbe40540e2b1cc1ae74f2d2461cc295a4a`. All six
+pages were visually checked against exact Fall PDF page 13; `null` remains on a
+single line. This is pilot evidence only. The existing 92-slide root WIP is
+unchanged; integrate outputs 203–208 when reconciling the full 356-slide
+candidate and review the complete deck. See the [R115 review map]
+(final-batches/batch-02-round115-slide13-review.csv).
+
+
+## Round 116 — Input Space slide 14 table and examples repair
+
+Output 209 is the one static state of Input Space source slide 14 / exact Fall
+PDF page 14. The one-slide pilot was pruned from the 356-slide R112 candidate;
+ZIP integrity passed and its speaker-note XML is 9 pt. The native Google pilot
+is ID `1-l4dJY16r_N6mHK8BwDD5ftYNly30AT0Bvjlcr5UZQ8` in `Pilots`.
+
+The first import wrapped the editable table heading and example text. A
+revision-guarded native repair widened table column 0 by 30 pt, taking 7.5 pt
+from each remaining column; reduced the six example/value shapes and six
+membership labels from 30 pt to 22 pt; and widened the `null` text box. The
+tracked [repair generator](repair_batch02_inputspace_slide14_table_examples.py)
+uses the live slide element IDs and emits native Slides API requests.
+
+Native readback at revision `esFztg0Tx9PFMw` confirms one ordered slide, 21
+editable page elements, a three-row/five-column table, the editable picture and
+partition diagram, and 9 pt speaker notes. The fresh Google PDF is one page,
+120,896 bytes, SHA256
+`4cd6dd5ae3b96fc318d85f0f4302aa43a348095e1ae07227956a8f5dd53e750a`. The full
+page was visually checked against exact Fall PDF page 14. This is pilot evidence
+only; the 92-slide root WIP remains unchanged. Integrate the repair into the
+full candidate/WIP and verify the full deck. See the [R116 review map]
+(final-batches/batch-02-round116-slide14-review.csv).
+
+
+## Round 117 — Input Space slide 15 recheck of prior pilot evidence
+
+Outputs 210–211 are the two cumulative static states from source slide 15. The
+source Keynote has two separate editable red line shapes: the first state adds
+the first diagonal over the table, and the second completes the X. Since the
+exact Fall PDF page 15 shows only the completed mark, compare both states to
+decoded Keynote order as well as the final source appearance.
+
+The existing 21-slide R97 native pilot is ID
+`1VwIo3TRKqwXGJ46qrP2UruT5W50DdAyiRSAZXUUofq8` in `Pilots`. Fresh metadata
+confirms that parent and native Slides MIME type; native readback confirms 21
+slides at revision `yzoS-V6LRu6U3w`. Its already exported 21-page Google PDF is
+234,645 bytes, SHA256
+`8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. Pages
+20–21 were rendered from that recorded PDF and compared with the exact Fall
+page; the first diagonal appears before the second completes the X. No new pilot
+was uploaded. The previous Google PDF and object evidence remain pilot-only;
+integrate outputs 210–211 into the root WIP and inspect them in the fresh full
+export. See the [R117 review map]
+(final-batches/batch-02-round117-slide15-review.csv).
+
+
+## Round 118 — Input Space slide 16 five-state panel and callout repair
+
+Outputs 212–216 are five cumulative states of Input Space source slide 16.
+The decoded Keynote sequence reveals four paragraphs, then a Key Idea callout.
+The original editable callout has a separate pale-blue background shape 636
+and text shape 637. The build manifest initially hid only the text, leaving an
+empty panel over the first four states. The durable manifest now hides both
+objects in states 1–4 and leaves both visible in state 5.
+
+The updated 356-slide candidate was generated from the static candidate and
+tracked manifest, then pruned to outputs 212–216 for a five-slide native
+Google pilot in `Pilots`, ID
+`1e2VlZeTSbTSEnBRSA_-8D1VPBQBysj27CXiAgFADtd0`. Package integrity, five-slide
+order, and five 9 pt note parts were verified. A revision-guarded native edit
+removed the panel from pilot slides 1–4. Google import had substituted Arial
+for the source Source Sans Pro on the final Key Idea text, so the editable
+shape was set to Source Sans Pro 36 pt, preserving the source's bold, blue,
+and green runs. The source PDF page 16 and the final Google export have the
+same three callout line endings. Native readback confirms the panel and text
+appear together only on the final state and that the text remains editable.
+
+The final five-page Google PDF is 283,754 bytes, SHA256
+`73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. Every
+page was visually compared with exact Fall PDF page 16. This is pilot evidence;
+the root WIP remains 92 slides and was not modified. After reconciling the full
+candidate into that same native WIP, repeat the final callout font repair using
+the live object ID and inspect outputs 212–216 in the fresh full-deck PDF.
+Continue source review at output 225 / slide 18 after reusing the complete
+Round 94 review of slide 17 at outputs 217–224. See the [R118 review map]
+(final-batches/batch-02-round118-slide16-review.csv).
+
+## Round 119 / 120 — Input Space slide 18 portrait, table, and native layout
+
+Output 225 is the static Input Space source slide 18. Exact Fall PDF page 18
+showed the intended portrait at the lower-left, a fully populated 4×5 table,
+and a slanted blue banner. The converted PPTX instead had 20 blank cells and
+an unrelated mirrored recruitment flyer. The tracked local
+[`repair_batch02_inputspace_slide18.py`](repair_batch02_inputspace_slide18.py)
+populates the cells with the exact source strings, including the duplicated
+`b2` header, restores source row/column dimensions, and replaces only the
+portrait region with a crop from the exact PDF. The full R119 candidate has 356
+ordered slides and all 356 speaker-note parts have explicit 9 pt runs.
+
+The one-slide Google pilot is
+[`CS408 Batch 2 R120 - Input Space slide 18 - Pilot`](https://docs.google.com/presentation/d/1RIJlRLfK4Jd_vFNV-IRcAoULDr7OEx96mqrqe3HIm0E/edit),
+ID `1RIJlRLfK4Jd_vFNV-IRcAoULDr7OEx96mqrqe3HIm0E`, in the project `Pilots`
+folder. Its full current revision is `mRgGuznJ29rAxg`. Native Google import
+substituted Arial for the source fonts, so the pilot uses direct native text
+style repair: Source Sans Pro for title/body/table/banner, Source Code Pro for
+the code, centered/middle-aligned table cells, bold first-row/first-column
+labels, and 24 pt for the long `descending` value so it remains on one line.
+The banner was rotated by 8.4 degrees after reading its actual shape base size
+and transform. For imported text boxes with a 3,000,000 EMU base `size`, rotate
+the existing scale factors (multiply them by cosine/sine) rather than using
+cosine/sine as the entire scale, which shrinks the text box and causes wrapping.
+
+The portrait initially remained invisible even though `createImage` returned
+success and readback reported the correct crop and position. Deleting that
+image and recreating it as the last request in the native update made it render
+above imported overlays. The final native readback shows it as an editable
+picture and confirms all 20 exact table values, editable banner/code shapes,
+and the 9 pt `How could we repair it?` speaker note. The final one-page Google
+PDF is 51,653 bytes, SHA256
+`33517f5e5dde253c7bc5a881fe7af752f8105433b0d987374e427b90f97268d`; it was
+visually compared with exact Fall page 18. The review row is in
+[`batch-02-round120-slide18-review.csv`](final-batches/batch-02-round120-slide18-review.csv),
+and [`repair_batch02_inputspace_slide18_native.py`](repair_batch02_inputspace_slide18_native.py)
+generates the native request set, including the local image sidecar.
+
+This is pilot evidence only; the 92-slide project-root WIP has not been
+modified, and the complete R119 candidate has not been reconciled. Continue at
+output 226 / Input Space slide 19. Reapply the local and native repairs when
+the reviewed 356-slide candidate is integrated into the existing full WIP.

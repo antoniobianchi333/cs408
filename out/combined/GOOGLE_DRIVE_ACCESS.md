@@ -1452,7 +1452,7 @@ do not create a duplicate. Drive calls remain serial with at least 5.5 seconds
 between them. Keep PDF export on the documented connected helper route and do
 not use `curl` or another shell/network downloader for Drive or signed URLs.
 
-## Round 79 current Drive and pilot state — 2026-11-30 00:52 Indianapolis time
+## Round 79 current Drive and pilot state — 2026-11-30 01:07 Indianapolis time
 
 The Batch 2 full WIP remains the existing native presentation
 [`CS408 Batch 2 - WIP - needs fixes`](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit)
@@ -1472,8 +1472,11 @@ source-matched 36 pt Key Idea, a 920 pt body box, an editable 4×5 table,
 preserved bold and underline runs, and 9 pt notes. The fresh Google PDF has
 nine pages, 139,266 bytes, SHA256
 `0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`; page 9
-was visually checked against exact Fall PDF page 17. The complete latest pilot
-state progression remains to be reviewed at contact-sheet scale.
+was visually checked against exact Fall PDF page 17. The latest nine-page
+pilot contact sheet has been reviewed across all eight ordered states. The
+table grows by column; the Key Idea appears on the final state, matching its
+mapped reveal. The pale-blue panel remains visible in earlier states as a
+separate static shape.
 
 The Round 94 local candidate has 356 ordered slides and 9 pt note metadata.
 It remains an ignored local build artifact and has not replaced or been
@@ -1483,3 +1486,131 @@ permission is pending. Keep operations serial with at least 5.5 seconds
 between calls, use only the project folder and its `Pilots` subfolder, and
 export Google PDFs through the connected helper. Never use a shell/network
 downloader for Drive or signed references.
+
+
+## Round 80 current Drive and pilot state — 2026-11-30 02:08 Indianapolis time
+
+The Batch 2 project-root WIP remains the existing native deck with 92 slides;
+Round 74 is still the latest full-batch Google PDF. Round 97's 21-slide pilot
+is in `Pilots`, ID `1VwIo3TRKqwXGJ46qrP2UruT5W50DdAyiRSAZXUUofq8`, at revision
+`yzoS-V6LRu6U3w`. It contains the editable source divider and the 18 slide-11
+states followed by two slide-15 states. Native readback confirms all 19 tables,
+all 216 populated cells at Source Sans Pro 28 pt, and notes at 9 pt on all 21
+slides. Its fresh PDF is 21 pages, 234,645 bytes, SHA256
+`8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`; all
+pages were inspected. No full-WIP edit or fresh full export occurred. Before a
+future full-deck write, re-read exact metadata and revision and continue using
+the same root WIP. Keep Drive calls serial, at least 5.5 seconds apart, and use
+the connected export helper rather than a shell downloader.
+
+## Round 81 current Drive and pilot state — 2026-11-30 02:21 Indianapolis time
+
+Round 98's Test Anatomy source-slide-4 repair pilot is verified as a native
+Google presentation in the `Pilots` folder, ID
+`1OIcgXuq0IKx99wPr2gCh8XfllhitnEtzd2Fx2-RxhiM`. Exact metadata confirms its
+pilot parent. It contains the divider plus ten ordered slide states at revision
+`CqLAyVoOdrkyoQ`; native readback confirms the stale question prompt is absent,
+the source title remains, and all 11 speaker-note runs are 9 pt. The fresh
+Google PDF has 11 pages, 157,649 bytes, SHA256
+`320a0d63af4e14008cb45c49226e7b9287782aa42a1f8ecc3f80577a4d26a482`. The full
+Batch 2 WIP remains unreconciled at 92 slides; Round 74 remains its latest full
+Google PDF. Re-read WIP metadata/revision before any write.
+
+
+## Round 82 current Drive and pilot state — 2026-11-30 02:33 Indianapolis time
+
+The R101 Test Anatomy source-slide-10 pilot is the native Google Slides file
+`1DTivP0dB1-JzC8G4fRPsMMBUMrO9-T4MnfKGp7CHE2s` in `Pilots`. It has seven slides
+at revision `BngvMDvS6v8zfA`. Its Google PDF is seven pages, 194,869 bytes,
+SHA256 `f993803d78422a0ecaa0b54d0a2fe07bfaa0acc05911674a9c9d1c5952a1d5bf`.
+The full Batch 2 WIP remains the existing 92-slide root deck; Round 74 remains
+its latest full Google PDF. No full-WIP write occurred.
+
+
+## Round 83 current Drive and pilot state — 2026-11-30 02:37 Indianapolis time
+
+The R102 Test Anatomy source-slide-11 pilot, ID
+`1L3zTwfAVVDvMsQxkUxBJCsFqnOpFaHHJSzWubbOVsQQ`, is a six-slide native Google
+presentation in `Pilots` at revision `YxUAPdm7s9Bg6A`. Its PDF has six pages,
+132,669 bytes, SHA256
+`f9611b7598d14f286fd66f36ef9ee22213985beed070ed37b3293c90a1413392`. The
+full Batch 2 WIP remains 92 slides; no full-WIP write occurred.
+
+
+## Round 103 — Test Anatomy overlay pilot
+
+The 7-slide representative pilot is `Batch 2 Round 103 Test Anatomy background pilot`, ID `1NciKO_7lPvQobv8Dv5of7IL2XBKVmxzX6Hvfi0U7fmw`, in the designated `Pilots` folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`. Metadata confirms native Google Slides and that exact parent. Native readback at revision `g8ZEv-MWfeslXg` confirms seven ordered slides and editable text/picture objects. The connected Slides export/render helper used the bounded `include_base64: true` compatibility path. The inspected PDF has seven pages, is 521,902 bytes, and has SHA256 `cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c`. All seven pages were inspected; no shell/network downloader was used. This is a small diagnostic pilot and does not replace the full-batch WIP.
+
+
+## Round 104b — Input Space cover Google pilot (2026-11-30 03:49 Indianapolis)
+
+The one-slide pilot, ID `1ESeBuh4-7Qcwwssw8oHMg-GKrlJWCvKpimlPhVWeLP4`, is in
+`Pilots`. Native readback confirmed the editable 97 pt Bebas Neue title and
+the separate picture patch. The connected Slides export/render helper used
+the bounded `include_base64: true` compatibility path and produced one Google
+PDF page (462,850 bytes, SHA256
+`37c3b036b5f2f335bad711bdd66af21a0df0b341de201e9db854dab33c68e6dd`). The
+render was visually inspected against exact Fall PDF page 1. The source title,
+panel, lower callout, and photo coverage are present. This pilot does not
+replace the 92-slide full WIP; no full-WIP write occurred.
+
+
+## Round 105 — Input Space slide 3 final-state pilot (2026-11-30 04:10 Indianapolis)
+
+The one-slide native pilot is ID
+`19jO_l-W33pi1MeOmxzllkNZNXfTHF6Qc__5WtALJgos`, stored in `Pilots`
+(`1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`); Drive metadata confirms that exact
+parent and native Slides MIME type. Native readback at revision `cflJSEUQkG66fg` confirmed one
+slide and seven editable label text runs. The bounded Slides export/render
+helper produced a one-page Google PDF (91,461 bytes, SHA256
+`dd27ec93c31d5274b7b1f805b05ab562f367b717373772641d63e1b5ac941747`). After a
+revision-guarded Source Sans Pro 14 pt update, the PDF was visually inspected
+against exact Fall PDF page 3 and all legend labels fit on one line. No
+full-WIP write occurred.
+
+The same-session metadata check reconfirmed the active root WIP as
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, parent
+`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`. Native readback confirms 92 slides at
+revision `l-oeZoiXRn3Mfg`; Round 74 remains its latest full Google PDF.
+
+## Round 106 — Input Space slide 4 repaired-bullet pilot (2026-11-30 04:18 Indianapolis)
+
+The fixed one-slide native pilot is `1OY36zDEZyXSsCzUuyzudZ0Qzi48oBYUdY7kVDOUOMkY`, revision `mUCWbBi1dqDDOg`. Native text readback has exactly six meaningful agenda paragraphs and no whitespace-only bullet paragraphs. The bounded Slides export/render helper produced one Google PDF page, 38,206 bytes, SHA256 `d2d32cbbab9fe5b221e2bdd48339df45f29f18327e29811c1d9fb42821337a67`, inspected against exact Fall PDF page 4. The pilot remains separate in `Pilots`; full-WIP integration is pending. No shell or network downloader was used.
+
+
+## Round 108 — Input Space slide 7 merged-text pilot (2026-11-30 04:41 Indianapolis)
+
+The two-slide native pilot is ID
+`1sqYUa-YzZ-9JffAPds556x3KFXPy55UdsNn4YcZvrSk`. Metadata confirms native
+Google Slides and parent folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj` (`Pilots`).
+Native readback at revision `5PyEzdWK6PDDmA` confirms two slides, the merged
+editable text box, Source Sans Pro 36 pt narrative, Source Code Pro 29 pt code,
+and preserved notes. The bounded export/render helper produced a two-page
+Google PDF (240,106 bytes; SHA256
+`7979116182910a5a00d8a7f43f50340823f6e05be9755ba3e88d748dc3bd3683`); both
+pages were inspected against exact Fall PDF page 7. No full-WIP write occurred.
+
+## Round 116 — Input Space slide 14 pilot access and export
+
+The one-slide native pilot `CS408 Batch 2 R116 - Input Space slide 14 - Pilot`
+(ID `1-l4dJY16r_N6mHK8BwDD5ftYNly30AT0Bvjlcr5UZQ8`) is in the designated
+`Pilots` folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`; exact metadata confirms its
+native Slides MIME type and that parent. Native readback confirms one slide at
+revision `esFztg0Tx9PFMw`, 21 editable page elements, and 9 pt speaker notes. The
+connected Slides export/render helper used its bounded `include_base64: true`
+compatibility path and returned one PDF page (120,896 bytes, SHA256
+`4cd6dd5ae3b96fc318d85f0f4302aa43a348095e1ae07227956a8f5dd53e750a`). The
+page was inspected against exact Fall PDF page 14. No shell or network
+PDF-downloader was used; the existing 92-slide root WIP was not changed.
+
+
+## Round 117 — reuse of the R97 slide-15 pilot
+
+Fresh metadata reconfirmed that the existing R97 native Google Slides pilot
+`1VwIo3TRKqwXGJ46qrP2UruT5W50DdAyiRSAZXUUofq8` is inside `Pilots`, and current
+native readback reconfirmed revision `yzoS-V6LRu6U3w` with 21 slides. The cached
+21-page Google PDF matches its logged SHA256
+`8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`; pages
+20–21 were re-rendered locally and compared with exact Fall PDF page 15. This
+reused existing evidence and made no Drive write or new export.

@@ -63,7 +63,7 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-30 00:52 Indianapolis time (Round 94 slide 17 pilot)
+### Batch 2 current checkpoint — 2026-11-30 07:50 Indianapolis time (Round 120 Input Space slide 18 pilot review)
 
 Batch 2 is active and not accepted. The same native 92-slide Google WIP remains
 in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
@@ -72,7 +72,7 @@ ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
 revision: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The Round 94 local expanded candidate has 356 slides: 308 build-state rows,
+The current Round 119 local expanded candidate has 356 slides: 308 build-state rows,
 46 other source-slide rows, and two divider rows. It contains all 17 classified
 Test Anatomy build slides (15 sequences / 83 states and two static builds) and
 all 38 selected, unskipped Input Space build slides (29 sequences / 225 states
@@ -80,6 +80,19 @@ and nine static builds). Source order 35 is a skipped show-tree node and is
 excluded. All 85 Test Anatomy and 238 selected Input Space build-object targets
 resolve in the crosswalks. The expanded map has 356 ordered rows and every
 slide has 9 pt speaker-note metadata.
+
+Round 120 reviews output 225 / Input Space source slide 18 against exact Fall
+PDF page 18. The tracked local repair fills the 4×5 table with 20 editable
+values, corrects row/column geometry, and replaces the flipped poster with a
+source-PDF portrait crop. Native Google edits restore Source Sans Pro and
+Source Code Pro, bold table labels, the single-line `descending` cell, the
+slanted banner, and a visible portrait. The one-page pilot PDF (51,653 bytes,
+SHA256 `33517f5e5dde253c7bc5a881fe7af752f8105433b0d987374e427b90f97268d`)
+matches the exact source; native readback confirms all 20 values and the 9 pt
+note. This remains pilot evidence. See the [R120 review map]
+(batch-02-round120-slide18-review.csv), [local repair]
+(../repair_batch02_inputspace_slide18.py), and [native request builder]
+(../repair_batch02_inputspace_slide18_native.py).
 
 Input Space slide 8 maps to three ordered states at outputs 167–169; portrait
 picture 433 precedes text shapes 431 and 432. Slide 22 remains ten states at
@@ -100,14 +113,174 @@ Idea was increased from 27 pt to 36 pt to match the exact Fall source's
 three-line wrap. A fresh nine-page Google PDF after that change has 139,266
 bytes and SHA256
 `0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`; its last
-page was visually compared with exact Fall PDF page 17. The current repair
-script is [`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
+page was visually compared with exact Fall PDF page 17. The full nine-page
+pilot contact sheet was reviewed across all eight states; the table builds by
+column and the Key Idea text appears only in the final state, as mapped. The
+current repair script is
+[`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
+
+Round 98 removes the unmapped stale prompt from Test Anatomy source slide 4 outputs 9–18. The repair is tracked and verified in an 11-slide Google pilot; the 11-page PDF SHA256 is `320a0d63af4e14008cb45c49226e7b9287782aa42a1f8ecc3f80577a4d26a482`.
+
+Round 101 also repairs Test Anatomy source slide 10 outputs 31–36. Its seven-slide Google pilot confirms the 15% pale image is behind the title and editable definition text; full-deck validation remains open.
+
+Round 102 also repairs Test Anatomy source slide 11 outputs 37–41; the six-slide Google pilot confirms the title, faded image, and ordered bullets against Fall PDF page 10.
+
+Round 103 removes 59 copied, unprinted prompt objects from the candidate and fades/reorders the repeated anatomy illustration on 30 placements. The exact 37-page Fall PDF contains no prompt. The 356-slide local package passes validation; the seven-slide [Google pilot](https://docs.google.com/presentation/d/1NciKO_7lPvQobv8Dv5of7IL2XBKVmxzX6Hvfi0U7fmw/edit) has revision `g8ZEv-MWfeslXg`, and its seven-page Google PDF has SHA256 `cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c`. All pages were inspected. Full candidate review and full-WIP integration remain open. The exact-source overlap on Fall page 31 is preserved and recorded in the diagnostic.
+
+Round 104 restores the editable title panel and source Bebas Neue 97 pt title
+on output 109 / Input Space source slide 1, and adds a text-free exact-source
+photo patch between the panels. Its 356-page local PDF is 35,669,884 bytes,
+SHA256 `7a1c0eac0f187898c7910176b2e042bb65f54de67247489daf66072d1e430a2b`.
+The one-slide Google pilot is ID
+`1ESeBuh4-7Qcwwssw8oHMg-GKrlJWCvKpimlPhVWeLP4`; readback confirms editable
+Bebas Neue title and picture. Its fresh one-page Google PDF is 462,850 bytes,
+SHA256 `37c3b036b5f2f335bad711bdd66af21a0df0b341de201e9db854dab33c68e6dd`, and
+was inspected against exact Fall page 1. The full candidate remains
+unreconciled with the 92-slide root WIP. See the [Round 104 review row](batch-02-round104-cover-review.csv).
+
+Round 105 reviewed all 51 cumulative states of Input Space source slide 3 at
+expanded outputs 111–161. The final-state native Google pilot exposed Source
+Sans Pro-to-Arial substitution that wrapped three legend labels. Applying
+Source Sans Pro 14 pt to the seven editable label shapes fixed the wraps; the
+one-page Google PDF is 91,461 bytes, SHA256
+`dd27ec93c31d5274b7b1f805b05ab562f367b717373772641d63e1b5ac941747`, and was
+visually checked against exact Fall PDF page 3. Apply the same updates to all
+51 states after full-WIP reconciliation. See the
+[Round 105 review row](batch-02-round105-slide03-review.csv).
+
+Round 106 removes four whitespace-only paragraphs from candidate output 162 /
+Input Space source slide 4. The fixed one-slide Google pilot reads back six
+meaningful editable paragraphs and no empty bullets; its one-page PDF (38,206
+bytes, SHA256
+`d2d32cbbab9fe5b221e2bdd48339df45f29f18327e29811c1d9fb42821337a67`) matches
+exact Fall page 4. Apply the local repair during candidate rebuild and verify
+it again in the full WIP. See the [repair
+script](../repair_batch02_inputspace_slide04_empty_bullets.py) and [R106 review
+row](batch-02-round106-slide04-review.csv).
+
+Round 108 reviews the two builds of Input Space source slide 7 at outputs
+165–166. The local repair merges the continuation into the existing editable
+text box; native Source Sans Pro 36 pt preserves the source wrap after Google
+import. Native readback confirms 29 pt Source Code Pro remains on the code.
+Both Google PDF pages match exact Fall page 7 (240,106 bytes, SHA256
+`7979116182910a5a00d8a7f43f50340823f6e05be9755ba3e88d748dc3bd3683`). This
+pilot repair is not yet integrated into the full WIP. See the [repair
+script](../repair_batch02_inputspace_slide07_build_text.py) and [R108 review
+row](batch-02-round108-slide07-review.csv).
+
+Round 109 reviews the three builds of Input Space source slide 8 at outputs
+167–169. The local repair replaces the full poster rectangle with the clipped
+Fall portrait in all states and merges the final continuation into one
+editable text box. Native Source Sans Pro 36 pt restores the source fit after
+Google import; Source Code Pro code remains editable. Native readback confirms
+9 pt notes, and the three-page Google PDF matches exact Fall page 8 (459,132
+bytes; SHA256
+`80edddc3d4fbe313f62ca13e123b268e9f87c1aed8b4778272248be5b8e9c5cd`). This is
+pilot evidence only. See the [repair script](../repair_batch02_inputspace_slide08_builds.py)
+and [R109 map](batch-02-round109-slide08-builds-review.csv).
+
+Round 112 reviews all nine Input Space slide 9 states at outputs 170–178. Its
+tracked repair reverses editable custom paths 438/443 so the arrowheads point
+from the callouts to “Choose” and “block,” matching exact Fall PDF page 9. The
+native Google pilot has nine ordered slides at revision `g43vHpzaBTi7Lg`, with
+editable arrows and 9 pt notes throughout. All nine pages were inspected; the
+fresh PDF SHA256 is
+`3ac2ea2b8b60632d0cfba72de8e95a8fb28bb2f5779e7ef0c4c26e27d2f5b79f`. The
+repair is not integrated into the full WIP. See the [R112 repair](../repair_batch02_inputspace_slide09_build_arrows.py)
+and [review map](batch-02-round112-slide09-review.csv). Continue from output
+179 / Input Space slide 10.
+
+Round 113 verifies output 179 / Input Space slide 10 against exact Fall PDF
+page 10. Its rotated Key Idea banner intentionally overlaps the original
+paragraph and arrows; the objects remain editable. Native Source Sans Pro 32 pt
+restores the source's three-line wrap and mixed emphasis; the one-page Google
+PDF SHA256 is
+`310615aa57ada53ea1ff492a3abc384c381ca137acc83de799de6c2d1ae7a1c2` (61,506
+bytes), and
+native notes read back at 9 pt. This is pilot-only evidence. See the [R113
+repair generator](../repair_batch02_inputspace_slide10_keyidea.py) and [review
+map](batch-02-round113-slide10-review.csv). Apply it to the full WIP with the
+live object ID and verify output 179 in the full Google PDF.
+
+
+Round 114 verifies all five cumulative states of Input Space slide 12 at outputs
+198–202 against exact Fall PDF page 12. The native Google import wraps the
+28 pt editable table header and renders the grouped examples too large for their
+boxes. A revision-guarded native repair widens table column 0 by 30 pt while
+taking 10 pt from each numeric column, sets grouped Test Set text to 22 pt,
+widens both OR label boxes, and widens the Test Set 3 value box. The five-page
+Google PDF is 124,787 bytes, SHA256
+`2b44d13e918d988bfd02bbbf09adf3821ed8ded782d77ec166d51bf2f7748e98`. All five
+pages were visually checked in order; the five builds progress through Test Set
+1, OR 1, Test Set 2, OR 2, and Test Set 3. The table, diagram, text, and groups
+remain editable. Local notes XML retains 9 pt text. This remains pilot evidence;
+apply the repair to outputs 198–202 in the full WIP. See the [R114 request
+generator](../repair_batch02_inputspace_slide12_build_groups.py) and
+[review map](batch-02-round114-slide12-review.csv).
+
+Round 115 verifies all six cumulative states of Input Space slide 13 at outputs
+203–208 against exact Fall PDF page 13. The states reveal the five table columns
+in order, followed by the final ∈b4 callout. The native Google import wrapped
+several editable table headers and rendered the example text too large; a
+revision-guarded repair widens the first table column by 30 pt while taking
+7.5 pt from each remaining column, reduces the editable example text from 30 pt
+to 22 pt, and widens the final `null` text box. The six-page Google PDF is
+153,561 bytes, SHA256
+`c95bca9924876e26a184dec10d09aebbe40540e2b1cc1ae74f2d2461cc295a4a`. All six
+pages were visually checked in order against the exact Fall source; the table,
+labels, examples, and callout remain editable. Local notes XML retains 9 pt text.
+This is pilot evidence only; apply the repair to outputs 203–208 in the full
+WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
+(combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
+[review map](combined/final-batches/batch-02-round115-slide13-review.csv).
+
+Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
+PDF page 14. The native Google import wraps the editable `Characteristic` table
+heading and breaks the example labels across lines. A revision-guarded native
+repair widens table column 0 by 30 pt while taking 7.5 pt from each of the four
+remaining columns, reduces the six example/value text shapes and six membership
+labels from 30 pt to 22 pt, and widens the `null` box. The one-page Google PDF
+is 120,896 bytes, SHA256
+`4cd6dd5ae3b96fc318d85f0f4302aa43a348095e1ae07227956a8f5dd53e750a`. The
+complete page was visually compared with exact Fall PDF page 14. Native
+readback confirms 21 editable elements, a 3-row by 5-column table, and 9 pt
+speaker notes. This is pilot evidence only; integrate the repair into the same
+root WIP after full-candidate reconciliation, then inspect the complete deck.
+See the [R116 repair generator]
+(combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
+map](combined/final-batches/batch-02-round116-slide14-review.csv).
+
+Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
+R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then
+the completed X, in decoded Keynote order; both pages were compared with exact
+Fall PDF page 15. The current pilot revision is `yzoS-V6LRu6U3w`; its 21-page
+Google PDF is 234,645 bytes, SHA256
+`8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
+reuses existing pilot evidence and does not create a new deck. The line objects
+and crossed table remain editable. Full-WIP integration and full-export review
+remain open. See the [R117 review map]
+(combined/final-batches/batch-02-round117-slide15-review.csv).
+
+Round 118 verifies all five Input Space slide 16 states at outputs 212–216
+against exact Fall PDF page 16. The build map hides the editable Key Idea panel
+and text until state 5. A five-page Google pilot matches the source's callout
+wrap using Source Sans Pro 36 pt and preserves its mixed emphasis. The PDF is
+283,754 bytes, SHA256
+`73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. Pilot
+review is complete; full-WIP integration remains open. Continue at output 226 /
+slide 19 after using the existing full review of slide 17.
+
+
+
+Continue at output 226 / Input Space slide 19. Outputs 180–225 have pilot reviews, but still need full-WIP integration and full-export confirmation.
 
 The existing native WIP remains the 92-slide project-root deck at the last
 fully logged revision `l-oeZoiXRn3Mfg`, with Round 74 as its latest full Google
-PDF. Round 94 made no full-WIP write or fresh full-deck export, and the
-356-slide candidate has not been reconciled. Review the latest pilot state
-progression, repair slide 11 and 15 geometry, inspect all 356 candidate slides,
+PDF. Rounds 97–98 made no full-WIP write or fresh full-deck export, and the
+356-slide candidate has not been reconciled. Round 97's 21-slide Google pilot
+confirms 19 editable tables and all 216 populated cells in Source Sans Pro 28 pt
+on the original table grid, with the crossed-line builds and source divider in
+order. Inspect all 356 candidate slides,
 re-read the WIP metadata and revision immediately before a write, reconcile
 into the same deck, read back native order/objects, and complete full Google
 PDF review before acceptance and Batch 3.

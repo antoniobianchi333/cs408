@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract only the exact Fall photo regions for Input Space slides 11, 13, 14.
+"""Extract only the exact Fall photo regions for Input Space slides 11, 13–15.
 
 The imported picture frames in the Batch 2 WIP show the uncropped flyer image
 and are shifted right relative to the exact Fall PDF.  These PNGs preserve
@@ -27,6 +27,7 @@ PHOTO_BOUNDS = {
     11: (0, 833, 326, 1280),
     13: (0, 833, 326, 1280),
     14: (0, 833, 326, 1280),
+    15: (0, 833, 326, 1280),
 }
 
 

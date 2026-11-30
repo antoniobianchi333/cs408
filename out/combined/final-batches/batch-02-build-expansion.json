@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "status": "All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). All 38 selected, unskipped Input Space build-bearing slides are classified: 29 meaningful sequences expand into 225 cumulative states and 9 are retained as complete static slides. One additional Input Space build-bearing show-tree node (source order 35) is explicitly skipped and excluded. The current local candidate will contain 356 slides after rebuilding. All 7 previously unmatched selected Input Space build targets are visually resolved; the movie-start target is represented by its poster composite because no playable movie file is present.",
+  "status": "All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). All 38 selected, unskipped Input Space build-bearing slides are classified: 29 meaningful sequences expand into 225 cumulative states and 9 are retained as complete static slides. One additional Input Space build-bearing show-tree node (source order 35) is explicitly skipped and excluded. The current local candidate will contain 356 slides after rebuilding. All 7 previously unmatched selected Input Space build targets are visually resolved; the movie-start target is represented by its poster composite because no playable movie file is present. Round 103 removes 59 unprinted Test Anatomy prompt objects and restores the pale anatomy background on 30 placements; pilot verified, full WIP reconciliation pending.",
   "policy": "Follow decoded Keynote chunk playback order. Expand meaningful cumulative instructional states. Keep each source slide's generated states adjacent and preserve the exact source slide and build chunk mapping.",
   "require_classification": false,
   "expansions": [
@@ -81,7 +81,7 @@
       "converted_pptx_slide": 4,
       "decision": "Ten separate All at Once build events reveal the state-diagram legend labels and marks in Keynote chunk playback order. Each event changes the visible instructional state diagram, so preserve ten cumulative animation-free states.",
       "build_status": "Ten cumulative object-visibility states; each state adds the next Keynote build chunk.",
-      "review_status": "All ten Keynote chunks resolve to editable objects in the converted source. The exact Fall PDF page 4 confirms the completed legend, code example, and state-transition diagram. Generated map rows 9–18 and native-object presence checks confirm the ten ordered cumulative states; full visual review remains open.",
+      "review_status": "The original PPTX carried an unrelated stale question shape over the source title. The tracked repair removes only that shape from all ten states. The 11-slide Google pilot with divider confirms the source title is unobscured, the ten ordered diagram states progress to the final target region, and native notes remain 9 pt. Full-batch reconciliation and review remain pending.",
       "states": [
         {
           "label": "1/10",
@@ -357,7 +357,7 @@
       "converted_pptx_slide": 10,
       "decision": "One By Paragraph Keynote build reveals 6 ordered text paragraphs in one editable source text shape (411). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "6 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 6 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "R101 removes the unmapped prompt, fades the hand illustration to its source treatment, and places the editable image behind the title/code/definition. Seven-slide Google pilot matches Fall PDF p.9 across six ordered states; notes read back at 9 pt. Full-batch reconciliation and review remain pending.",
       "states": [
         {
           "label": "1/6",
@@ -436,7 +436,7 @@
       "converted_pptx_slide": 11,
       "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (417). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "R102 removes the unmapped prompt, fades the anatomy image to 15%, and places it behind text for outputs 37–41. Six-slide Google pilot matches exact Fall PDF p.10 across five ordered states; native note metadata is 9 pt. Full-batch review pending.",
       "states": [
         {
           "label": "1/5",
@@ -2560,7 +2560,7 @@
       "converted_pptx_slide": 16,
       "decision": "The first four chunks reveal four ordered paragraphs in editable shape 629; the final chunk adds the separate Key Idea callout in editable shape 637. Preserve all five cumulative states in build-chunk playback order.",
       "build_status": "Five cumulative static states: four paragraph reveals followed by the Key Idea callout.",
-      "review_status": "Crosswalk maps all chunks to editable shapes 629 and 637, and source PDF page 16 provides the comparison reference. Generated slide/map validation and visual comparison remain open.",
+  "review_status": "Round 118 validates outputs 212–216 as five cumulative states against exact Fall PDF page 16. Hide Key Idea background shape 636 with text shape 637 in states 1–4; the final state keeps both editable objects. The native pilot restores Source Sans Pro 36 pt on the final callout and preserves the source bold/color runs. Pilot visual/readback evidence is in batch-02-round118-slide16-review.csv; full-WIP integration and full-deck review remain open.",
       "states": [
         {
           "label": "1/5",
@@ -2571,9 +2571,10 @@
             "visible_paragraphs": {
               "629": 1
             },
-            "hidden_shape_ids": [
-              "637"
-            ]
+        "hidden_shape_ids": [
+          "636",
+          "637"
+        ]
           }
         },
         {
@@ -2585,9 +2586,10 @@
             "visible_paragraphs": {
               "629": 2
             },
-            "hidden_shape_ids": [
-              "637"
-            ]
+        "hidden_shape_ids": [
+          "636",
+          "637"
+        ]
           }
         },
         {
@@ -2599,9 +2601,10 @@
             "visible_paragraphs": {
               "629": 3
             },
-            "hidden_shape_ids": [
-              "637"
-            ]
+        "hidden_shape_ids": [
+          "636",
+          "637"
+        ]
           }
         },
         {
@@ -2613,9 +2616,10 @@
             "visible_paragraphs": {
               "629": 4
             },
-            "hidden_shape_ids": [
-              "637"
-            ]
+        "hidden_shape_ids": [
+          "636",
+          "637"
+        ]
           }
         },
         {
@@ -2793,7 +2797,7 @@
       "converted_pptx_slide": 13,
       "decision": "The first five chunks build the five columns of the editable table in order. The last two chunks address one identical final editable text shape and are represented together in one final state after the table is complete. Hide that callout until the final state.",
       "build_status": "Six cumulative animation-free states: five table columns followed by the callout.",
-      "review_status": "The exact Fall PDF page 13 contains a five-column partition table and the final ∈b4 callout. The editable table has five columns; crosswalk maps all five column chunks to graphic frame 537 and the final chunks to editable text shape 559.",
+      "review_status": "Round 115 imports and visually reviews all six cumulative states (outputs 203–208) against exact Fall PDF page 13. Native repair widens the editable table first column, reduces editable example text to 22 pt, and widens the final null text box so it remains on one line. The five column reveals and final callout remain in source order. Pilot evidence is in batch-02-round115-slide13-review.csv; full-WIP integration and full-deck review remain open.",
       "states": [
         {
           "label": "1/6",
@@ -4907,7 +4911,7 @@
       "converted_pptx_slide": 12,
       "decision": "The five source chunks reveal Test Set 1 group, first OR separator, Test Set 2 group, second OR separator, and Test Set 3 group. The text crosswalk ambiguously reused group ID 503 for multiple targets; candidate group positions, contents, and source PDF page 12 resolve the distinct editable IDs 503, 527, 511, 530, and 519. Preserve all five cumulative states.",
       "build_status": "Five ordered cumulative states across three editable Test Set groups and two OR separators.",
-      "review_status": "Source PDF page 12 and assembled candidate group geometry/content confirm the five ordered targets. The crosswalk now records manually reconciled IDs for Test Set 2 and Test Set 3; native Google review remains open.",
+      "review_status": "Round 114 imports and visually reviews all five cumulative states (outputs 198–202) against exact Fall PDF page 12. Native repair widens the first editable table column, sizes the three editable Test Set groups, and corrects the OR labels and Test Set 3 value box. The five reveals remain in source order. Pilot evidence is in batch-02-round114-slide12-review.csv; full-WIP integration and full-deck review remain open.",
       "states": [
         {
           "label": "1/5",
@@ -5531,7 +5535,7 @@
       "converted_pptx_slide": 15,
       "decision": "Preserve the two ordered LineDrawForLine events as two cumulative static states. Each source line is one separate editable red line shape crossing the table.",
       "build_status": "Two cumulative static states: first red diagonal line, then the second line completes the X.",
-      "review_status": "Exact Fall PDF page 15 and converted PPTX identify editable red line shapes 624 and 625 over the crossed-out table. The first event maps to 624 and the second to 625; generated state render and native Google comparison remain pending.",
+      "review_status": "Round 117 rechecks outputs 210–211 in the current native R97 pilot (pages 20–21) against exact Fall PDF page 15. The first red diagonal appears in state 1 and the second completes the X in state 2, consistent with decoded Keynote order. Pilot evidence is in batch-02-round117-slide15-review.csv; full-WIP integration and full-deck verification remain open.",
       "states": [
         {
           "label": "1/2",
@@ -5562,7 +5566,7 @@
       "converted_pptx_slide": 17,
       "decision": "Preserve all eight meaningful builds in exact Keynote build_chunk_order: portrait drop-build, editable function signature, five progressive columns in the editable table, then the Key Idea text reveal. Keep the callout background and code bubble editable.",
       "build_status": "Eight cumulative states: portrait, signature, table columns 1–5, then Key Idea text.",
-      "review_status": "Exact Fall PDF page 17 and converted candidate identify portrait picture 643, signature text shape 645, table frame 641, and Key Idea text shape 647. The drop-build target is manually mapped to the portrait; generated state render and native Google comparison remain pending.",
+      "review_status": "Exact Fall PDF page 17 and converted candidate identify portrait picture 643, signature text shape 645, table frame 641, and Key Idea text shape 647. The drop-build target is manually mapped to the portrait. The nine-page slide-17 Google pilot contact sheet confirms the eight-state table progression and final Key Idea reveal; its final state was compared with exact Fall PDF page 17. Full 356-slide candidate and WIP review remain pending.",
       "states": [
         {
           "label": "1/8",
@@ -5872,5 +5876,18 @@
       ],
       "review_status": "The source Keynote package contains pasted-movie PNG poster assets but no playable movie file, and the converted PPTX contains no video relationship. The visual poster is represented by black frame shape 1391 plus separate editable picture 1392; compare this retained object-level poster against Fall PDF page 32 during full review."
     }
-  ]
+  ],
+  "round103_global_overlay_repair": {
+    "script": "../repair_batch02_test_anatomy_global_overlay.py",
+    "candidate": "R103, 356 slides",
+    "removed_stale_prompt_objects": 59,
+    "faded_background_placements": 30,
+    "opacity": 0.15,
+    "local_package_validation": "ZIP CRC clean; 356 ordered slides; zero stale prompt objects",
+    "review_map": "batch-02-round103-overlay-review.csv",
+    "google_pilot_id": "1NciKO_7lPvQobv8Dv5of7IL2XBKVmxzX6Hvfi0U7fmw",
+    "pilot_revision": "g8ZEv-MWfeslXg",
+    "pilot_pdf_sha256": "cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c",
+    "full_wip_integrated": false
+  }
 }

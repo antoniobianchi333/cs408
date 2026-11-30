@@ -73,11 +73,13 @@ def main() -> None:
         parts = {item.filename: source.read(item.filename) for item in source.infolist()}
     slide = etree.fromstring(parts["ppt/slides/slide49.xml"])
     # Bboxes are the exact Keynote drawable bounds from the object crosswalk.
-    # Tail arrowheads point to the source terms; line ends land at callouts.
+    # Google maps DrawingML tailEnd to the path endpoint. Keep each callout at
+    # the path start so the arrowhead points to the Fall PDF targets: “Choose”
+    # and “block” in Step 2.
     repair_shape(slide, "438", (325.7193, 416.4567, 300.4159, 222.3480),
-                 (0, 0), (100000, 100000))
+                 (100000, 100000), (0, 0))
     repair_shape(slide, "443", (349.3282, 419.3286, 516.8269, 191.3851),
-                 (100000, 0), (0, 100000))
+                 (0, 100000), (100000, 0))
     parts["ppt/slides/slide49.xml"] = etree.tostring(
         slide, xml_declaration=True, encoding="UTF-8", standalone=True
     )
