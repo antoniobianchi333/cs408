@@ -1,6 +1,6 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-30 14:52 Indianapolis time, Batch 2 Round 129 Input Space slide 24 pilot review. No manual PDF export is requested; exact Fall page 24 and the documented conversion workflow cover the current review.
+**Last checked:** 2026-11-30 15:11 Indianapolis time, Batch 2 Round 130 Input Space slide 25 pilot review. No manual PDF export is requested; exact Fall page 25 and the documented conversion workflow cover the current review.
 No manual PDF exports are currently requested. The Test Anatomy Fall PDF has the same
 37-page span as the Keynote but predates a later Keynote update; use it as a
 documented comparison reference while checking the newer source delta. Do not

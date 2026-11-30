@@ -1,10 +1,92 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-30 14:52 EST (`America/Indiana/Indianapolis`).
+**Updated:** 2026-11-30 15:53 EST (`America/Indiana/Indianapolis`).
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Continue through all
 16 batches in order; a pilot or a partial batch is not completion. No reason is
 a good reason to stop before every batch passes its full acceptance gate.
+
+## Round 131 — Input Space slide 26 / output 254
+
+The one-slide pilot is
+[`CS408 Batch 2 R131 - Input Space slide 26 output 254 - Pilot`](https://docs.google.com/presentation/d/1rhXmb93FFXdpBviTB9smbeaG835Jzap4s90yptD8_to/edit),
+ID `1rhXmb93FFXdpBviTB9smbeaG835Jzap4s90yptD8_to`, in `Pilots`, final
+revision `HfUgJBFxEz2gJw`. Drive metadata confirms the expected pilot parent.
+The native readback has one slide, 17 editable page elements, and no image
+elements. The exact Fall PDF page 26 shows the angled blue callout covering
+part of two body lines; retain that source composition. The imported body box
+was proportionally too narrow for the Google page dimensions, so widening its
+native scaleX to 4.023 (about 13.2 in while preserving x/y/height) restores
+source-like wrapping and places the final bullet above the diagram. The white
+outlined word “one” imported invisibly; dark-gray editable text is the
+readable approximation because Slides does not retain the source outline
+effect. The local note part is 9 pt; the Slides get-presentation response
+does not expose notes, so do not claim a native note readback.
+
+The fresh one-page Google PDF is 55,587 bytes, SHA256
+`b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`; it was
+visually inspected against exact Fall PDF page 26. See the [R131 review map]
+(batch-02-round131-slide26-review.csv). This is pilot evidence only. Apply
+the native geometry and color repairs to output 254 in the same root WIP after
+checking its live revision, then verify the slide in a fresh full-deck export.
+
+## Round 132 — Input Space slide 27 / output 255
+
+The one-slide pilot is
+[`CS408 Batch 2 R132 - Input Space slide 27 output 255 - Pilot`](https://docs.google.com/presentation/d/1PTOwuGp39PYZTa4YesmC2r4GCJ3uaRMVC6tZ3gr2bJo/edit),
+ID `1PTOwuGp39PYZTa4YesmC2r4GCJ3uaRMVC6tZ3gr2bJo`, in `Pilots`, final
+revision `mWrVeq4gyHlILA`. Metadata confirms the correct pilot parent. Native
+readback confirms one slide, 17 editable page elements, zero image elements,
+and the repaired body transform. Widening the body to scaleX 4.023 (about
+13.2 in) restores source-like wraps and places the final bullet above the
+diagram. Keep the source's overlap between the angled callout and the first
+two bullet lines. Dark-gray editable text replaces the invisible imported
+white outline on “one”; Google Slides does not retain that outline effect.
+The local PPTX notes part is 9 pt, but `get_presentation` does not expose
+notes, so native note readback is unavailable for this pilot.
+
+The fresh one-page Google PDF is 55,445 bytes, SHA256
+`6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
+visually inspected against exact Fall PDF page 27. See the [R132 review map]
+(batch-02-round132-slide27-review.csv). Pilot evidence only. Apply the native
+body-width and color changes to output 255 in the same root WIP after reading
+its live revision; continue at output 256 / Input Space slide 28.
+
+## Round 133 — Input Space slide 28 / outputs 256–259
+
+The exact Fall PDF page 28 shows four cumulative states: the first bullet,
+then the second bullet, then the third bullet, and finally the completed
+editable table. The native pilot readback confirms four slides in order, with
+the 3×4 table absent in states 1–3 and present/populated in state 4. There are
+no image elements.
+
+The current expanded candidate had an empty editable table frame on output
+259. The tracked
+[`repair_batch02_inputspace_slide28_table.py`](../repair_batch02_inputspace_slide28_table.py)
+reuses the table map's 12 cell texts/styles and measured geometry; it patches
+only table object 1375 on output 259, preserving the 356-slide package order
+and passing ZIP CRC and table-text readback. The repaired local candidate was
+imported into the four-slide pilot
+[`CS408 Batch 2 R133 - Input Space slide 28 outputs 256-259 - Repaired pilot`](https://docs.google.com/presentation/d/1xm-R3FbkQavDjlUsclQARM6nTXcEoDJS2H1EDtklhfM/edit),
+ID `1xm-R3FbkQavDjlUsclQARM6nTXcEoDJS2H1EDtklhfM`, in `Pilots`. Native
+readback at revision `J8RRYzkGi3f7-A` confirms the build order, 17 native
+elements over four slides, the populated 3×4 table on state 4, and zero image
+elements. The local notes part has four 9 pt runs on the final state.
+
+Native font updates restored Source Sans Pro on the title, body, and table.
+Readback caught that these updates cleared bold from “creativity”, “domain”,
+“Interface-based partitioning”, “types”, and the table header/first column.
+A single consolidated bold-range repair is prepared. Google Slides returned
+`WriteRequestsPerMinutePerProject` 429 twice for it. The second readback showed
+revision `J8RRYzkGi3f7-A` unchanged, confirming neither attempted write applied.
+Wait for quota recovery, retry once with that fresh revision, verify bold
+ranges, then export and inspect the four-page Google PDF against the exact
+Fall PDF and decoded build order. No final PDF review is claimed yet.
+
+See the [R133 review map](batch-02-round133-slide28-review.csv). The full
+root WIP remains the earlier 92-slide deck; integrate the local table repair
+and native font/emphasis repairs after completing the slide source review and
+rechecking that WIP's current metadata/revision.
 
 ## Source group and maps
 
@@ -31,6 +113,10 @@ Durable source, build-sequence, and object-crosswalk files:
 - [`batch-02-round112-slide09-review.csv`](batch-02-round112-slide09-review.csv)
 - [`batch-02-round113-slide10-review.csv`](batch-02-round113-slide10-review.csv)
 - [`batch-02-round120-slide18-review.csv`](batch-02-round120-slide18-review.csv)
+- [`batch-02-round131-slide26-review.csv`](batch-02-round131-slide26-review.csv)
+- [`batch-02-round132-slide27-review.csv`](batch-02-round132-slide27-review.csv)
+- [`batch-02-round133-slide28-review.csv`](batch-02-round133-slide28-review.csv)
+- [`repair_batch02_inputspace_slide28_table.py`](../repair_batch02_inputspace_slide28_table.py)
 - [`repair_batch02_inputspace_slide18.py`](../repair_batch02_inputspace_slide18.py)
 - [`repair_batch02_inputspace_slide18_native.py`](../repair_batch02_inputspace_slide18_native.py)
 - [`repair_batch02_inputspace_slide08_builds.py`](../repair_batch02_inputspace_slide08_builds.py)
@@ -775,5 +861,23 @@ images. The fresh two-page Google PDF is 70,287 bytes, SHA256
 pages were inspected against the exact source. See the [R129 review map]
 (batch-02-round129-slide24-review.csv). This remains pilot-only. Apply the
 repairs to outputs 251–252 in the same root WIP after rechecking its live
-revision, then export and inspect the full deck. Continue at output 253 / slide
-25.
+revision, then export and inspect the full deck.
+
+## Round 130 — Input Space slide 25, output 253
+
+The static slide was compared with exact Fall PDF page 25. The native repair
+restores Source Sans Pro for title/body, 36 pt for paragraph 1 and 34 pt for
+paragraphs 2–3, source bold/color runs, and 16.2 pt bullet glyphs. Widen the
+four editable `b1`–`b4` boxes to 72 pt around their original centers and
+restore subscript digits. Rotate the question text box -13 degrees to match
+the blue callout. The dark-gray editable “Black Box / SUT” text approximates
+the source outline treatment, which Google Slides cannot preserve on editable
+text. All 19 page elements remain editable; the Google PDF contains no image
+fallback. The one-page PDF is 38,138 bytes, SHA256
+`482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`.
+
+Pilot ID `1ZbwZW3Nm-Ic5XD-JL-YucRwmKMBQoeGMI4R6OoxkXuc`, final revision
+`dAzwimti2_3Z7Q`; local note part is 9 pt. See the [R130 review map]
+(batch-02-round130-slide25-review.csv). This remains pilot-only. Integrate its
+repair into output 253 in the same root WIP after rechecking the live revision,
+then inspect a fresh full-deck PDF. Continue at output 254 / slide 26.

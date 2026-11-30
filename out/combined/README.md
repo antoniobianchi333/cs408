@@ -43,7 +43,44 @@ is 70,287 bytes, SHA256
 `300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; its
 native revision is `43cN0nvRGPnUAA`. See the [R129 review map]
 (final-batches/batch-02-round129-slide24-review.csv). Full-WIP integration and
-acceptance remain open; continue at output 253 / Input Space slide 25.
+acceptance remain open.
+Round 130 reviews output 253 / Input Space slide 25 against exact Fall PDF
+page 25. The native pilot restores source font metrics, mixed emphasis, and
+16.2 pt bullets, widens and subscripts the four editable labels, and rotates
+the question text with its editable callout. All 19 page elements remain
+editable, with no image fallback. Its one-page Google PDF is 38,138 bytes,
+SHA256 `482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`;
+native revision `dAzwimti2_3Z7Q`. The source outline lettering is approximated
+with editable dark-gray text. See the [R130 review map]
+(final-batches/batch-02-round130-slide25-review.csv).
+
+Round 131 reviews output 254 / Input Space slide 26 against exact Fall PDF
+page 26. The editable body box was widened to restore source-like wrapping and
+keep the final bullet above the diagram; native readback confirms 17 editable
+objects and zero images. The white outlined “one” is dark gray for legibility.
+Its one-page PDF is 55,587 bytes, SHA256
+`b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`. See the
+[R131 review map](final-batches/batch-02-round131-slide26-review.csv).
+Round 132 reviews output 255 / Input Space slide 27 against exact Fall PDF
+page 27. Widening the native body text box restores source-like wrapping and
+keeps the last bullet above the diagram; dark-gray editable “one” replaces an
+invisible white outline. Native readback confirms 17 editable objects and zero
+images. The one-page Google PDF is 55,445 bytes, SHA256
+`6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`. See the
+[R132 review map](final-batches/batch-02-round132-slide27-review.csv). Continue
+at output 256 / Input Space slide 28.
+
+Round 133 reviews outputs 256–259 / Input Space slide 28, the four ordered
+paragraph/table states. A tracked local repair populates the editable 3×4
+table on the final state and validates the 356-slide package. The four-slide
+native pilot confirms reveal order, table values, and no image fallback.
+Source Sans Pro was restored, then readback caught lost bold on mixed runs and
+the table header/first column. Google Slides returned project write-quota 429
+twice; the pilot revision remains `J8RRYzkGi3f7-A` and the emphasis repair is
+pending. No final Google PDF review is claimed yet. See the [R133 review map]
+(final-batches/batch-02-round133-slide28-review.csv) and [local table repair]
+(repair_batch02_inputspace_slide28_table.py). Finish this review before
+continuing at output 260 / Input Space slide 29.
 
 Round 108 repairs outputs 165–166 / Input Space slide 7. Merging the text into
 one editable box fixes the cumulative-state overprint; Source Sans Pro 36 pt

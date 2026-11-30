@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-30 14:52 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-30 15:53 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -28,7 +28,9 @@ resume the blocked step when it is available.
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
 decks. Its 92-slide native Google WIP is in the project root as [CS408 Batch 2
 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-last verified at revision `l-oeZoiXRn3Mfg`. That existing deck has the exact
+last verified at revision `j6nkMOOhGPh8GQ`; Round 134 exported its 92 pages
+(6,747,393 bytes, SHA256 `835fff6c3b636d4fa21d995d04b03224642e92c103e2d8447c9c34fe1e762d8b`).
+Outputs 66–68 were rendered and inspected after Round 131–133 repairs. That existing deck has the exact
 title `CS408 Batch 2 - WIP - needs fixes` and belongs directly in the project
 root. Before the next write, re-read its metadata and revision. Use
 `CS408 Batch <n> - WIP - needs fixes` for each active full-batch deck; rename
@@ -125,7 +127,21 @@ readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
 no image elements. See the [R129 review map]
 (combined/final-batches/batch-02-round129-slide24-review.csv). Pilot evidence
 only; reconcile both repairs into the same root WIP after rechecking its live
-revision. Continue at output 253 / Input Space slide 25.
+revision. Output 253 is reviewed in Round 130 below.
+
+Round 130 reviews output 253 / Input Space slide 25 against exact Fall PDF
+page 25. The native pilot repairs body wrapping, restores mixed bold/color
+runs, keeps bullets at 16.2 pt, fits and subscripts the four editable `b1`–`b4`
+labels, and rotates the editable question text to match its callout. Its 19
+page elements remain editable, with no image fallback. The one-page Google PDF
+is 38,138 bytes, SHA256
+`482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`; native
+readback confirms revision `dAzwimti2_3Z7Q`. Google cannot preserve the
+source's outlined “Black Box / SUT” text as editable lettering, so dark-gray
+editable text is the documented approximation. See the [R130 review map]
+(combined/final-batches/batch-02-round130-slide25-review.csv). Integrate the
+repair into the same root WIP after rechecking its revision. Continue at output
+254 / Input Space slide 26.
 
 Round 69 had already confirmed the exact Fall photo crops and source placement
 on outputs 51, 53, and 54. Native readback confirms 21 editable tables with all
@@ -864,12 +880,17 @@ batch size, API behavior, and review effort become measurable.
 
 ### Batch 2 next steps, in order
 
-1. Continue source-by-source review of all 356 candidate slides at output 226 /
-   Input Space slide 19. Outputs 217–224 / slide 17 have Round 94 pilot review,
-   outputs 212–216 / slide 16 have Round 118 review, and output 225 / slide 18
-   has Round 120 pilot review. Carry these groups' repairs into the same full
-   WIP after source review and confirm them again in its full export. Estimate:
-   1–2 active hours for the next source group.
+1. Finish R133 review of outputs 256–259 / Input Space slide 28. Its local
+   table repair is tracked and the native pilot confirms all four states and
+   the editable final table. Restore the bold ranges cleared by Source Sans Pro
+   updates after the Google Slides write-quota 429 clears, then export and
+   inspect the four pilot pages. Continue source review at output 260 / slide
+   29. Outputs 254–255 / slides 26–27 have Round 131–132 pilot review;
+   outputs 217–224 / slide 17 have Round 94 review, outputs 212–216 / slide 16
+   have Round 118 review, and outputs 225–253 have R120–R130 reviews. Carry
+   each group's repairs into the same full WIP after source review and verify
+   them in its full export. Estimate: 1–2 active hours for the next source
+   group.
 2. Rebuild and validate the complete candidate (including R106 output 162 and the R108 output-166 merge), map, source/build
    order, and 9 pt note metadata. Re-read exact metadata/revision for the existing root
    WIP, reconcile into that same deck, then read back native order and relevant
@@ -1179,13 +1200,19 @@ and [Batch 2 diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
 ## Next action
 
-1. Continue source review at output 253 / Input Space slide 25. Outputs 217–224
+1. Continue source review at output 260 / Input Space slide 29. R133 pilot
+   repair, emphasis readback, and four-page source comparison are complete.
+   Round 134 exported the current 92-slide WIP and inspected outputs 66–68;
+   PDF evidence is under ignored `out/.build/batch-02/round134-wip-r131-133-integration/`.
+   Outputs 254–255 have Round 131–132 pilot review; outputs 217–224
    have Round 94 review, outputs 212–216 have Round 118 review, output 225 has
    Round 120 review, outputs 226–231 have Round 121 review, and output 232 has
    Round 122 review; outputs 233–239 have Round 126 review, and outputs
    240–249 have Round 127 review, output 250 has Round 128 review, and outputs
-   251–252 have Round 129 review. Carry these
-   reviewed repairs into the same full WIP after source review. **Estimate:
+   251–252 have Round 129 review, output 253 has Round 130 review, and output
+   254 has Round 131 review, and output 255 has Round 132 review. Carry these
+   reviewed repairs into the same full WIP after source review. The latest
+   assembled candidate is `out/.build/batch-02/round133-slide28/batch-02-r133-slide28-full-repaired.pptx` (356 slides); rebuild it from tracked scripts if source changes. **Estimate:
    1–2 active hours.**
 2. Review the remaining 356-slide candidate and maps, reconcile repairs and
    note exceptions, then validate package order and 9 pt notes.

@@ -5421,4 +5421,112 @@ states were inspected against exact Fall page 24. See the [R129 review map]
 (final-batches/batch-02-round129-slide24-review.csv). The source speaker-note
 part remains 9 pt. Pilot evidence only; integrate the repairs into outputs
 251–252 in the same live root WIP after verifying its revision and check them
-in a fresh full-deck export. Continue at output 253 / slide 25.
+in a fresh full-deck export.
+
+## Round 130 — Input Space slide 25: label fit and rotated callout
+
+Output 253 is the static state of source slide 25 / exact Fall PDF page 25.
+After importing to Google, restore Source Sans Pro title/body metrics. Keep
+paragraph 1 at 36 pt and paragraphs 2–3 at 34 pt. For 16.2 pt bullets, set
+each full paragraph to 16.2 pt, then restore each individual text run in a
+separate partial update. Restore bold and foreground-color ranges after font
+updates; one paragraph-wide narrative update flattened that emphasis and
+enlarged the bullets. Widen `b1`–`b4` labels to 72 pt about their original
+centers and restore the 28 pt bold Source Sans Pro subscript digits.
+
+The imported question text box was horizontal although its editable callout
+shape slopes upward to the right. A -13 degree `updatePageElementTransform`
+with `scaleX`, `scaleY`, `shearX`, and `shearY` rotated the text box to match
+the source while preserving its bounds. Google Slides does not preserve the
+source outline effect on editable “Black Box / SUT” text; dark-gray editable
+text is the documented approximation. Keep this object editable rather than
+using an image fallback. Native readback confirms 19 editable page elements,
+zero images, 16.2 pt bullets, 72 pt labels, and final revision
+`dAzwimti2_3Z7Q`. The one-page Google PDF is 38,138 bytes, SHA256
+`482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`,
+visually inspected against exact Fall page 25. See the [R130 review map]
+(final-batches/batch-02-round130-slide25-review.csv). Pilot evidence only;
+integrate the repair into the same root WIP after checking its live revision.
+Continue at output 254 / slide 26.
+
+## Round 131 — Input Space slide 26: editable body fit
+
+Output 254 is the static state of Input Space source slide 26 / exact Fall PDF
+page 26. In the local Google export, the source's angled callout covers part
+of two body lines; preserve that source composition. The third bullet
+overlapped the diagram because the imported editable body box was too narrow
+relative to the Google page dimensions. Widen only its horizontal scale to
+4.023 (about 13.2 in), keeping its original left/top position and height. The
+final bullet then sits above the diagram with source-like wrapping. Google
+renders the standard bullet markers correctly even when a local LibreOffice
+preview substitutes them with missing-glyph boxes; use the Google PDF for
+this check.
+
+The imported white outlined `one` is invisible on the white background.
+Google Slides does not retain this text-outline effect, so use dark-gray
+editable text and document the small appearance difference. Keep the rest of
+the text and the full diagram as native objects. Pilot readback confirms 17
+editable page elements, zero images, and the corrected body transform. The
+local PPTX note part is 9 pt; `get_presentation` did not expose note content,
+so record local note metadata without claiming native note readback.
+
+The one-slide native pilot is
+[`CS408 Batch 2 R131 - Input Space slide 26 output 254 - Pilot`](https://docs.google.com/presentation/d/1rhXmb93FFXdpBviTB9smbeaG835Jzap4s90yptD8_to/edit),
+final revision `HfUgJBFxEz2gJw`. The fresh Google PDF is 55,587 bytes, SHA256
+`b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`; it was
+visually inspected against the exact source. See the [R131 review map]
+(final-batches/batch-02-round131-slide26-review.csv). Pilot evidence only;
+reapply the native geometry and color repairs to output 254 in the same root
+WIP after reading its live revision, then inspect the full-deck export.
+
+## Round 133 — Input Space slide 28: ordered table build
+
+Outputs 256–259 are the four cumulative states of source slide 28 / exact Fall
+PDF page 28. The build reveals three body paragraphs in order and adds the
+table only in state 4. The first local expansion lacked table cell text. The
+tracked [`repair_batch02_inputspace_slide28_table.py`](repair_batch02_inputspace_slide28_table.py)
+reuses the source-mapped cell content and geometry to populate table 1375 on
+expanded output 259. It checks the table values, 356-slide order, and ZIP CRC.
+Keep the table absent from the first three slides and do not flatten it to an
+image.
+
+Importing the repaired local PPTX produced a four-slide native pilot with the
+complete 3×4 table on slide 4. Restore Source Sans Pro on title, body, and table
+text, but immediately read back mixed emphasis: even a `fontFamily`-only update
+cleared bold from selected text runs and the table's header/first column. Use
+explicit source ranges for bold and table-cell bold, then read back the runs
+before rendering. Retain the source underline on “Interface-based
+partitioning”. The note part on the final local candidate is 9 pt.
+
+The initial table/font pilot is ID
+`1xm-R3FbkQavDjlUsclQARM6nTXcEoDJS2H1EDtklhfM`; native readback at revision
+`J8RRYzkGi3f7-A` confirms four slides, the text reveal order, the populated
+editable 3×4 table on the last state, and zero image elements. The bold-range
+repair is pending because Google Slides returned
+`WriteRequestsPerMinutePerProject` 429 twice. A read confirmed the same
+revision, so neither write was applied. The final Google PDF and source visual
+review remain pending. See the [R133 review map]
+(final-batches/batch-02-round133-slide28-review.csv). Resume with one
+consolidated, revision-guarded emphasis write after quota recovery, then export
+and inspect all four pilot pages against the source build order.
+
+## Round 132 — Input Space slide 27: repeatable body-width repair
+
+Output 255 is the static state of Input Space source slide 27 / exact Fall PDF
+page 27. It shares slide 26's imported body geometry and line-wrap issue. Use
+the source-matched horizontal scaleX of 4.023 (about 13.2 in), leaving the
+left/top position and height unchanged. This keeps the final bullet above the
+diagram while retaining the 36/39 pt source text runs and editable content.
+The angled callout overlays the first two bullet lines in both the source and
+Google export. The white outlined `one` again imports invisibly, so set that
+editable run to dark gray. The local note part is 9 pt; native Slides readback
+does not expose note content. Do not claim native notes were verified.
+
+Pilot ID `1PTOwuGp39PYZTa4YesmC2r4GCJ3uaRMVC6tZ3gr2bJo` at revision
+`mWrVeq4gyHlILA` has one slide, 17 editable elements, and no image elements.
+Its one-page Google PDF is 55,445 bytes, SHA256
+`6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
+inspected against exact Fall PDF page 27. See the [R132 review map]
+(final-batches/batch-02-round132-slide27-review.csv). Pilot evidence only;
+apply this repair to output 255 in the same root WIP after checking its live
+revision. Continue at output 256 / slide 28.

@@ -62,15 +62,19 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 14:52 Indianapolis time (Round 129 slide 24 pilot)
+## Current progress — Batch 2, 2026-11-30 15:53 Indianapolis time (Round 133 integrated into the live WIP)
 
 Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
 Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
 needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at last verified revision
-`l-oeZoiXRn3Mfg`, with 92 slides. Round 74 remains the latest Google PDF for
-that live revision: 92 pages, 6,746,826 bytes, SHA256
-`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
+`j6nkMOOhGPh8GQ`, with 92 slides. Round 134 is a fresh full-WIP Google PDF:
+92 pages, 6,747,393 bytes, SHA256
+`835fff6c3b636d4fa21d995d04b03224642e92c103e2d8447c9c34fe1e762d8b`. Outputs
+66–68 have been rendered and inspected after the Round 131–133 repairs. The
+angled callout overlap on 66–67 remains part of the source composition; output
+68's restored table is visible. Continue full candidate reconciliation and
+page review.
 
 The current Round 126 local expanded candidate has 356 ordered slides: 308 generated
 build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
@@ -143,13 +147,48 @@ Google PDF is 70,287 bytes, SHA256
 readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
 zero image elements. See the [R129 review map]
 (out/combined/final-batches/batch-02-round129-slide24-review.csv).
+Round 130 reviews output 253 / Input Space slide 25 against exact Fall PDF
+page 25. The native repair restores source font metrics, bullets and emphasis,
+widens the `b1`–`b4` labels, and rotates the question text with its editable
+callout. All 19 page elements remain editable; no image fallback is used. The
+one-page Google PDF is 38,138 bytes, SHA256
+`482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`; native
+readback confirms revision `dAzwimti2_3Z7Q` and 16.2 pt bullet glyphs. The
+“Black Box / SUT” outline is approximated by editable dark-gray text because
+Google Slides does not preserve that source text-outline effect. See the
+[R130 review map](out/combined/final-batches/batch-02-round130-slide25-review.csv).
 The tracked [356-row output map](out/combined/final-batches/batch-02-expanded-slide-map.csv)
 links every source/build row to its latest pilot review record, where available.
 
 The 356-slide local R126 candidate includes the slide 21 bullet repair. Reviewed
-pilot repairs for outputs 180–252 remain to be reconciled into the same 92-slide
+pilot repairs for outputs 180–255 remain to be reconciled into the same 92-slide
 root WIP after source review; the latest full Google export is still Round 74.
-Continue source review at output 253 / Input Space slide 25. See the
+Round 131 reviews output 254 / Input Space slide 26. The native pilot widens
+the editable body box to restore source-like wraps and uses dark-gray editable
+text for the otherwise invisible white outlined word “one”. All 17 page
+elements remain editable with zero images; the one-page Google PDF is 55,587
+bytes, SHA256
+`b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`, and was
+inspected against exact Fall PDF page 26. See the [R131 review map]
+(out/combined/final-batches/batch-02-round131-slide26-review.csv).
+Round 132 reviews output 255 / Input Space slide 27. Widening the native body
+box restores source-like wrapping and keeps the last bullet above the diagram;
+the dark-gray “one” remains editable. The 17-element slide has no image
+fallback. Its one-page Google PDF is 55,445 bytes, SHA256
+`6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
+inspected against exact Fall PDF page 27. See the [R132 review map]
+(out/combined/final-batches/batch-02-round132-slide27-review.csv).
+Round 133 completed pilot review for outputs 256–259 / Input Space slide 28,
+then its native table, font, and emphasis repairs were integrated into the
+same root WIP. The four-state pilot PDF has 4 pages, 42,103 bytes, SHA256
+`9e761c4fc534eaf216af63155e4a8c09c21d4f0fec10a4c1e737065be3ad3779`; all
+pages were checked against exact Fall PDF page 28. Outputs 66–68 now also have
+the verified native repairs for source slides 26–28. The 356-slide candidate
+is still not reconciled into the 92-slide root WIP. See the [R133 review map]
+(out/combined/final-batches/batch-02-round133-slide28-review.csv) and [local
+table repair](out/combined/repair_batch02_inputspace_slide28_table.py). Next,
+export the same WIP at revision `j6nkMOOhGPh8GQ`, inspect outputs 66–68, then
+continue source review at output 260 / Input Space slide 29. See the
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
 [PPTX repair](out/combined/repair_batch02_inputspace_slide18.py), and
 [native Slides repair request builder](out/combined/repair_batch02_inputspace_slide18_native.py).

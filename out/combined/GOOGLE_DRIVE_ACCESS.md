@@ -1707,3 +1707,40 @@ changing narrative fonts; native readback should confirm the bullet and run
 sizes before exporting again. The R129 pilot kept its pop and text-appearance
 build states in order, used 36 pt for the first body paragraph and 34 pt for
 the later paragraphs, and remained fully editable without image fallback.
+
+## Round 130 native shape repair and STATUS readback pacing
+
+On output 253, Google kept the callout shape's slanted geometry but imported
+its editable text box horizontally. Applying a -13 degree transform with
+`scaleX`, `scaleY`, `shearX`, and `shearY` aligned the text with the shape while
+keeping it native. The source's text-outline treatment on “Black Box / SUT” is
+not represented by Google Slides text styling; a dark-gray editable fill is
+the documented visual approximation.
+
+When restoring mixed text after an import, native readback must confirm the
+bold/color runs and bullet sizes. R130's first paragraph-wide font updates
+flattened mixed bold and enlarged the bullets. Reapplying 16.2 pt to each
+complete paragraph, then updating the individual narrative runs separately,
+preserved the smaller bullets; bold and foreground colors were restored as
+separate targeted ranges before export.
+
+The 2026-11-30 STATUS body update returned a successful Docs revision, but the
+following large-document readback received a Docs API rate-limit response with
+no `Retry-After` value. Do not replay a successful write. Wait before another
+read, then fetch the current revision and verify text/style; continue local
+work during the backoff. Keep the project STATUS requirements unchanged: local
+Indianapolis time, the required section order, and Arial 8 pt on every
+character.
+
+## Round 133 Google Slides write-quota handling
+
+During the four-state Input Space slide 28 pilot, two consolidated
+`batchUpdate` writes returned HTTP 429 with quota reason
+`WriteRequestsPerMinutePerProject` (600 writes/minute). Pacing calls at least
+5.5 seconds apart does not guarantee the project write quota is available;
+prior imported decks and earlier batch writes also contribute. Do not repeat a
+429 in a tight loop. Read the current presentation revision after the error and
+confirm whether it changed. Here it remained `J8RRYzkGi3f7-A`, so neither
+emphasis request applied. Continue local validation/documentation and resume
+with one small consolidated write after quota recovery, guarded by the fresh
+revision. Keep each independent Drive/Slides call serial and paced.

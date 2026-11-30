@@ -358,3 +358,60 @@ pages, 70,287 bytes, SHA256
 confirms 20/21 editable elements and zero image fallback. Both pages were
 inspected against exact Fall PDF page 24. See the
 [R129 review map](../final-batches/batch-02-round129-slide24-review.csv).
+
+## Round 130 — Input Space slide 25
+
+The one-slide pilot `CS408 Batch 2 R130 - Input Space slide 25 output 253 -
+Pilot` is ID `1ZbwZW3Nm-Ic5XD-JL-YucRwmKMBQoeGMI4R6OoxkXuc`, final revision
+`dAzwimti2_3Z7Q`. Source Sans Pro plus 34 pt on later body paragraphs keeps
+the last bullet above the diagram. To preserve 16.2 pt bullets, style each
+complete paragraph at 16.2 pt, then restore its individual text runs. Restore
+bold and color ranges after font updates. Widen the four editable `b1`–`b4`
+boxes to 72 pt, restore subscript digits, and rotate the centered question text
+-13 degrees with its slanted callout. The source outline effect on “Black Box /
+SUT” is approximated with dark-gray editable text. All 19 elements remain
+editable; no image fallback is used. Its one-page Google PDF is 38,138 bytes,
+SHA256 `482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`;
+the page was inspected against exact Fall PDF page 25. See the [R130 review
+map](../final-batches/batch-02-round130-slide25-review.csv).
+
+## Round 131 — Input Space slide 26
+
+The one-slide pilot `CS408 Batch 2 R131 - Input Space slide 26 output 254 -
+Pilot` is ID `1rhXmb93FFXdpBviTB9smbeaG835Jzap4s90yptD8_to`, final revision
+`HfUgJBFxEz2gJw`. Widening the editable body box restores source-like wraps
+and keeps the final bullet above the diagram. The outlined white “one” uses
+dark-gray editable text because Slides does not retain the source outline
+effect. All 17 page elements remain editable; there are no images. The fresh
+one-page Google PDF is 55,587 bytes, SHA256
+`b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`, and was
+inspected against exact Fall PDF page 26. See the [R131 review map]
+(../final-batches/batch-02-round131-slide26-review.csv).
+
+## Round 132 — Input Space slide 27
+
+The one-slide pilot `CS408 Batch 2 R132 - Input Space slide 27 output 255 -
+Pilot` is ID `1PTOwuGp39PYZTa4YesmC2r4GCJ3uaRMVC6tZ3gr2bJo`, final revision
+`mWrVeq4gyHlILA`. Widening the editable body box restores source-like wraps
+and keeps the final bullet above the diagram. The angled callout overlay
+matches the source; dark-gray editable text keeps “one” visible where the
+white outline could not survive import. All 17 page elements are editable, no
+images. The fresh one-page PDF is 55,445 bytes, SHA256
+`6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
+inspected against exact Fall PDF page 27. See the [R132 review map]
+(../final-batches/batch-02-round132-slide27-review.csv).
+
+## Round 133 — Input Space slide 28 (in progress)
+
+The repaired four-slide pilot is `CS408 Batch 2 R133 - Input Space slide 28
+outputs 256-259 - Repaired pilot`, ID
+`1xm-R3FbkQavDjlUsclQARM6nTXcEoDJS2H1EDtklhfM`. The final build state has the
+populated editable 3×4 table, restored from the source table map by the tracked
+[local repair](../repair_batch02_inputspace_slide28_table.py). Native readback
+confirms the three preceding text reveals, the final table values, and zero
+image elements. Source Sans Pro was restored on title/body/table runs, but the
+update also cleared source bold on body ranges and table headers/first-column
+labels. The repair is pending after two project write-quota 429s; revision
+`J8RRYzkGi3f7-A` remains current. No final PDF visual review has been recorded
+yet. See the [R133 review map]
+(../final-batches/batch-02-round133-slide28-review.csv).
