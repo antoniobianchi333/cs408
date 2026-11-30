@@ -1,0 +1,5105 @@
+{
+  "batch": 2,
+  "status": "Working classification. All 17 Test Anatomy build slides are classified (15 expansions, 3 static non-expansions). Input Space has 23 meaningful sequences expanded into 181 cumulative states and 8 single-chunk static sequences classified. Thirty-one of 39 Input Space build-bearing slides are classified; 8 remain. The local candidate has 318 slides. Eleven Input Space chunk targets remain unresolved; the three zero-height line-draw targets on source slide 22 were removed from prior false-positive text-shape matches.",
+  "policy": "Follow decoded Keynote chunk playback order. Expand meaningful cumulative instructional states. Keep each source slide's generated states adjacent and preserve the exact source slide and build chunk mapping.",
+  "require_classification": false,
+  "expansions": [
+    {
+      "output_slide": 3,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 2,
+      "reference_pdf_page": 2,
+      "converted_pptx_slide": 2,
+      "decision": "One By Paragraph Keynote event targets the five ordered paragraphs in editable PPTX shape 240. The heading and four visible announcements form a meaningful teaching sequence. Preserve five cumulative static states in build-chunk playback order; no zero-content pre-reveal duplicate is added.",
+      "build_status": "Five cumulative paragraph states; each state reveals the next Keynote build chunk.",
+      "review_status": "The local source PPTX and crosswalk confirm all five ordered chunks map to the same editable text shape. The generated candidate readback confirms cumulative paragraph counts 1\u20135 in the same order; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "1230337"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "240": 1
+            }
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "1230363"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "240": 2
+            }
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "1230365"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "240": 3
+            }
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "1230355"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "240": 4
+            }
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "1230350"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "240": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 5,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 4,
+      "reference_pdf_page": 4,
+      "converted_pptx_slide": 4,
+      "decision": "Ten separate All at Once build events reveal the state-diagram legend labels and marks in Keynote chunk playback order. Each event changes the visible instructional state diagram, so preserve ten cumulative animation-free states.",
+      "build_status": "Ten cumulative object-visibility states; each state adds the next Keynote build chunk.",
+      "review_status": "All ten Keynote chunks resolve to editable objects in the converted source. The exact Fall PDF page 4 confirms the completed legend, code example, and state-transition diagram. Generated map rows 9\u201318 and native-object presence checks confirm the ten ordered cumulative states; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/10",
+          "build_chunk_ids": [
+            "2109978"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "310",
+              "308",
+              "311",
+              "309",
+              "312",
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "2/10",
+          "build_chunk_ids": [
+            "2109979"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "308",
+              "311",
+              "309",
+              "312",
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "3/10",
+          "build_chunk_ids": [
+            "2109980"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "311",
+              "309",
+              "312",
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "4/10",
+          "build_chunk_ids": [
+            "2109981"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "309",
+              "312",
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "5/10",
+          "build_chunk_ids": [
+            "2109982"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "312",
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "6/10",
+          "build_chunk_ids": [
+            "2109983"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "313",
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "7/10",
+          "build_chunk_ids": [
+            "2109984"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "314",
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "8/10",
+          "build_chunk_ids": [
+            "2109985"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "315",
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "9/10",
+          "build_chunk_ids": [
+            "2109986"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "316"
+            ]
+          }
+        },
+        {
+          "label": "10/10",
+          "build_chunk_ids": [
+            "2109987"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 6,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 5,
+      "reference_pdf_page": 5,
+      "converted_pptx_slide": 5,
+      "decision": "Two separate All at Once builds reveal the failing-state and error-state groups in sequence. Preserve both instructional states, with the first group's labeled examples visible before the second group is added.",
+      "build_status": "Two cumulative group-visibility states in Keynote chunk playback order.",
+      "review_status": "Both chunks map to editable source groups in the converted PPTX. Verify that the grouped content appears in order in the generated local candidate; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/2",
+          "build_chunk_ids": [
+            "2109988"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "388"
+            ]
+          }
+        },
+        {
+          "label": "2/2",
+          "build_chunk_ids": [
+            "2109989"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 8,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 7,
+      "reference_pdf_page": 6,
+      "converted_pptx_slide": 7,
+      "decision": "One By Paragraph Keynote build reveals 7 ordered text paragraphs in one editable source text shape (397). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "7 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 7 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "1791474"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "1791455"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "1791512"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "1791485"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "1791449"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "1791475"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "1791436"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "397": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 11,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 10,
+      "reference_pdf_page": 9,
+      "converted_pptx_slide": 10,
+      "decision": "One By Paragraph Keynote build reveals 6 ordered text paragraphs in one editable source text shape (411). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "6 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 6 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "1802099"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "2124321"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "2124322"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "2124323"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "2125669"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "2126299"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "411": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 12,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 11,
+      "reference_pdf_page": 10,
+      "converted_pptx_slide": 11,
+      "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (417). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "2120430"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "417": 1
+            }
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "2120464"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "417": 2
+            }
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "2120458"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "417": 3
+            }
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "2120427"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "417": 4
+            }
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "2120413"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "417": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 18,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 17,
+      "reference_pdf_page": 16,
+      "converted_pptx_slide": 17,
+      "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (460). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "1859566"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "460": 1
+            }
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "1859586"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "460": 2
+            }
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "1859568"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "460": 3
+            }
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "1859567"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "460": 4
+            }
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "1859570"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "460": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 19,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 18,
+      "reference_pdf_page": 17,
+      "converted_pptx_slide": 18,
+      "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (467). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "1882776"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "467": 1
+            }
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "1883453"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "467": 2
+            }
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "1896286"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "467": 3
+            }
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "1900643"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "467": 4
+            }
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "1900644"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "467": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 28,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 27,
+      "reference_pdf_page": 26,
+      "converted_pptx_slide": 27,
+      "decision": "One By Paragraph Keynote build reveals 3 ordered text paragraphs in one editable source text shape (525). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "3 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 3 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "1996020"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "525": 1
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "2001924"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "525": 2
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "2001925"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "525": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 37,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 36,
+      "reference_pdf_page": 35,
+      "converted_pptx_slide": 36,
+      "decision": "One By Paragraph Keynote build reveals 3 ordered text paragraphs in one editable source text shape (582). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "3 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 3 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "2040407"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "582": 1
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "2040611"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "582": 2
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "2044221"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "582": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 38,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 37,
+      "reference_pdf_page": 36,
+      "converted_pptx_slide": 37,
+      "decision": "One By Paragraph Keynote build reveals 3 ordered text paragraphs in one editable source text shape (589). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "3 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 3 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "2062859"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "589": 1
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "2065536"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "589": 2
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "2068795"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "589": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 39,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 38,
+      "reference_pdf_page": 37,
+      "converted_pptx_slide": 38,
+      "decision": "One By Paragraph Keynote build reveals 6 ordered text paragraphs in one editable source text shape (593). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
+      "build_status": "6 cumulative paragraph states, ordered by Keynote build-chunk playback.",
+      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 6 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "1650336"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "1650270"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "1650283"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "1650290"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "1650321"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "2080049"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "593": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 26,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 25,
+      "reference_pdf_page": 24,
+      "converted_pptx_slide": 25,
+      "decision": "The source contains 7 ordered By Paragraph chunks followed by one All at Once editable code group. Expand the paragraph sequence cumulatively in chunk playback order, then reveal the complete code group as the final state.",
+      "build_status": "8 cumulative animation-free states mapped to all 8 Keynote chunks.",
+      "review_status": "Crosswalk maps every paragraph chunk to one editable text shape and the final code chunk to a separate editable object. Local generated state/map validation remains required; visual and Google native review remain open.",
+      "states": [
+        {
+          "label": "1/8",
+          "build_chunk_ids": [
+            "1907145"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 1
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "2/8",
+          "build_chunk_ids": [
+            "1948553"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 2
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "3/8",
+          "build_chunk_ids": [
+            "1951733"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 3
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "4/8",
+          "build_chunk_ids": [
+            "1953664"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 4
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "5/8",
+          "build_chunk_ids": [
+            "1955475"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 5
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "6/8",
+          "build_chunk_ids": [
+            "1958362"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 6
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "7/8",
+          "build_chunk_ids": [
+            "1960353"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 7
+            },
+            "hidden_shape_ids": [
+              "509"
+            ]
+          }
+        },
+        {
+          "label": "8/8",
+          "build_chunk_ids": [
+            "2137919"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "508": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 31,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 30,
+      "reference_pdf_page": 29,
+      "converted_pptx_slide": 30,
+      "decision": "The source contains 7 ordered By Paragraph chunks followed by one All at Once editable code group. Expand the paragraph sequence cumulatively in chunk playback order, then reveal the complete code group as the final state.",
+      "build_status": "8 cumulative animation-free states mapped to all 8 Keynote chunks.",
+      "review_status": "Crosswalk maps every paragraph chunk to one editable text shape and the final code chunk to a separate editable object. Local generated state/map validation remains required; visual and Google native review remain open.",
+      "states": [
+        {
+          "label": "1/8",
+          "build_chunk_ids": [
+            "2024688"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 1
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "2/8",
+          "build_chunk_ids": [
+            "2024648"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 2
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "3/8",
+          "build_chunk_ids": [
+            "2024702"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 3
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "4/8",
+          "build_chunk_ids": [
+            "2024703"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 4
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "5/8",
+          "build_chunk_ids": [
+            "2024673"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 5
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "6/8",
+          "build_chunk_ids": [
+            "2024639"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 6
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "7/8",
+          "build_chunk_ids": [
+            "2024685"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 7
+            },
+            "hidden_shape_ids": [
+              "540"
+            ]
+          }
+        },
+        {
+          "label": "8/8",
+          "build_chunk_ids": [
+            "2030248"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "538": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 23,
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 22,
+      "reference_pdf_page": 21,
+      "converted_pptx_slide": 22,
+      "decision": "The first All at Once wipe is the green double arrow (converted editable freeform shape 493), visually located between the two benefit lists. The following six chunks build the three paragraphs in each editable text box: shape 494 on the right and shape 495 on the left. Preserve all seven chunks in playback order as cumulative static states.",
+      "build_status": "Seven ordered cumulative states: arrow, three right-side paragraphs, then three left-side paragraphs.",
+      "review_status": "The source PDF page 21 shows the two lists and central double arrow. The converted candidate contains matching shape 493 at the arrow position and text shapes 494 and 495 at the two list positions. Keynote chunk playback order was reconciled with these editable objects; generated candidate and visual comparison remain to validate.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "2134022"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "494",
+              "495"
+            ]
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "2134023"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 1
+            },
+            "hidden_shape_ids": [
+              "495"
+            ]
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "2134024"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 2
+            },
+            "hidden_shape_ids": [
+              "495"
+            ]
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "2134025"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 3
+            },
+            "hidden_shape_ids": [
+              "495"
+            ]
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "2134026"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 3,
+              "495": 1
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "2134027"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 3,
+              "495": 2
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "2134028"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "494": 3,
+              "495": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 59,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 19,
+      "reference_pdf_page": 19,
+      "converted_pptx_slide": 19,
+      "decision": "One By Paragraph event reveals 6 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "6 cumulative static states from 6 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 659; the source object has 6 editable paragraphs for 6 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "2240365"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "2240366"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "2240367"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "2240368"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "2240369"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "2240370"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "659": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 61,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 21,
+      "reference_pdf_page": 21,
+      "converted_pptx_slide": 21,
+      "decision": "One By Paragraph event reveals 7 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "7 cumulative static states from 7 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 689; the source object has 7 editable paragraphs for 7 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "1656121"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "1656122"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "1656123"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "1656124"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "1656125"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "1656126"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "1656127"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "689": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 70,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 30,
+      "reference_pdf_page": 30,
+      "converted_pptx_slide": 30,
+      "decision": "One By Paragraph event reveals 7 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "7 cumulative static states from 7 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1381; the source object has 7 editable paragraphs for 7 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "1458617"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "1458585"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "1458630"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "1458560"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "1458562"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "1458612"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "1458610"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1381": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 71,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 31,
+      "reference_pdf_page": 31,
+      "converted_pptx_slide": 31,
+      "decision": "One By Paragraph event reveals 7 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "7 cumulative static states from 7 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1384; the source object has 7 editable paragraphs for 7 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "1353796"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "1353765"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "1353768"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "1353777"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "1353767"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "1353766"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "1971155"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1384": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 73,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 33,
+      "reference_pdf_page": 33,
+      "converted_pptx_slide": 33,
+      "decision": "One By Paragraph event reveals 9 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "9 cumulative static states from 9 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1394; the source object has 9 editable paragraphs for 9 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/9",
+          "build_chunk_ids": [
+            "1978432"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 1
+            }
+          }
+        },
+        {
+          "label": "2/9",
+          "build_chunk_ids": [
+            "1978433"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 2
+            }
+          }
+        },
+        {
+          "label": "3/9",
+          "build_chunk_ids": [
+            "1978434"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 3
+            }
+          }
+        },
+        {
+          "label": "4/9",
+          "build_chunk_ids": [
+            "1978435"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 4
+            }
+          }
+        },
+        {
+          "label": "5/9",
+          "build_chunk_ids": [
+            "1978436"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 5
+            }
+          }
+        },
+        {
+          "label": "6/9",
+          "build_chunk_ids": [
+            "1978437"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 6
+            }
+          }
+        },
+        {
+          "label": "7/9",
+          "build_chunk_ids": [
+            "1978438"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 7
+            }
+          }
+        },
+        {
+          "label": "8/9",
+          "build_chunk_ids": [
+            "1978439"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 8
+            }
+          }
+        },
+        {
+          "label": "9/9",
+          "build_chunk_ids": [
+            "1978440"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1394": 9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 83,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 48,
+      "reference_pdf_page": 43,
+      "converted_pptx_slide": 48,
+      "decision": "One By Paragraph event reveals 3 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "3 cumulative static states from 3 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1547; the source object has 3 editable paragraphs for 3 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "1676551"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1547": 1
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "1678792"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1547": 2
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "1678793"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1547": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 85,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 50,
+      "reference_pdf_page": 45,
+      "converted_pptx_slide": 50,
+      "decision": "One By Paragraph event reveals 6 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "6 cumulative static states from 6 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1555; the source object has 7 editable paragraphs for 6 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "1680633"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "1680634"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "2071158"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "2096288"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "2156321"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "2157615"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1555": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 87,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 52,
+      "reference_pdf_page": 47,
+      "converted_pptx_slide": 52,
+      "decision": "One By Paragraph event reveals 7 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "7 cumulative static states from 7 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1564; the source object has 7 editable paragraphs for 7 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "2159200"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "2161924"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "2165455"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "2165456"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "2169076"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "2169077"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "2169078"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1564": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 88,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 53,
+      "reference_pdf_page": 48,
+      "converted_pptx_slide": 53,
+      "decision": "One By Paragraph event reveals 7 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "7 cumulative static states from 7 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1568; the source object has 7 editable paragraphs for 7 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/7",
+          "build_chunk_ids": [
+            "1681616"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 1
+            }
+          }
+        },
+        {
+          "label": "2/7",
+          "build_chunk_ids": [
+            "1681617"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 2
+            }
+          }
+        },
+        {
+          "label": "3/7",
+          "build_chunk_ids": [
+            "1681618"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 3
+            }
+          }
+        },
+        {
+          "label": "4/7",
+          "build_chunk_ids": [
+            "1681619"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 4
+            }
+          }
+        },
+        {
+          "label": "5/7",
+          "build_chunk_ids": [
+            "1681620"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 5
+            }
+          }
+        },
+        {
+          "label": "6/7",
+          "build_chunk_ids": [
+            "1681621"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 6
+            }
+          }
+        },
+        {
+          "label": "7/7",
+          "build_chunk_ids": [
+            "1681622"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1568": 7
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 89,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 54,
+      "reference_pdf_page": 49,
+      "converted_pptx_slide": 54,
+      "decision": "One By Paragraph event reveals 5 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "5 cumulative static states from 5 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1571; the source object has 6 editable paragraphs for 5 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "2174336"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1571": 1
+            }
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "2174340"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1571": 2
+            }
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "2175485"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1571": 3
+            }
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "2175486"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1571": 4
+            }
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "2178825"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1571": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 91,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 56,
+      "reference_pdf_page": 51,
+      "converted_pptx_slide": 56,
+      "decision": "One By Paragraph event reveals 3 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "3 cumulative static states from 3 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1589; the source object has 5 editable paragraphs for 3 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "2203030"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1589": 1
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "2203031"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1589": 2
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "2203032"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1589": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 92,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 57,
+      "reference_pdf_page": 52,
+      "converted_pptx_slide": 57,
+      "decision": "One By Paragraph event reveals 6 ordered chunks in a single editable text shape. Preserve each cumulative state in Keynote build-chunk playback order.",
+      "build_status": "6 cumulative static states from 6 ordered paragraph chunks.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1700; the source object has 9 editable paragraphs for 6 build chunks. Generated state/map and visual review remain required.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "2203038"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "2203039"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "2203040"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "2203041"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "2203042"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "2203043"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1700": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 47,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 7,
+      "reference_pdf_page": 6,
+      "converted_pptx_slide": 7,
+      "decision": "The source has 2 ordered All at Once builds targeting distinct editable objects. Reveal each object cumulatively in chunk playback order, hiding later objects until their build.",
+      "build_status": "2 ordered cumulative static object states.",
+      "review_status": "Every source chunk resolves to a distinct converted object in the crosswalk. Candidate generation and source visual review remain open.",
+      "states": [
+        {
+          "label": "1/2",
+          "build_chunk_ids": [
+            "1728858"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "424"
+            ]
+          }
+        },
+        {
+          "label": "2/2",
+          "build_chunk_ids": [
+            "1728929"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 64,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 24,
+      "reference_pdf_page": 23,
+      "converted_pptx_slide": 24,
+      "decision": "The source has 2 ordered All at Once builds targeting distinct editable objects. Reveal each object cumulatively in chunk playback order, hiding later objects until their build.",
+      "build_status": "2 ordered cumulative static object states.",
+      "review_status": "Every source chunk resolves to a distinct converted object in the crosswalk. Candidate generation and source visual review remain open.",
+      "states": [
+        {
+          "label": "1/2",
+          "build_chunk_ids": [
+            "1950246"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1038"
+            ]
+          }
+        },
+        {
+          "label": "2/2",
+          "build_chunk_ids": [
+            "1952462"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 90,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 55,
+      "reference_pdf_page": 50,
+      "converted_pptx_slide": 55,
+      "decision": "The source has 8 ordered All at Once builds targeting distinct editable objects. Reveal each object cumulatively in chunk playback order, hiding later objects until their build.",
+      "build_status": "8 ordered cumulative static object states.",
+      "review_status": "Every source chunk resolves to a distinct converted object in the crosswalk. Candidate generation and source visual review remain open.",
+      "states": [
+        {
+          "label": "1/8",
+          "build_chunk_ids": [
+            "1682877"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1577",
+              "1579",
+              "1576",
+              "1581",
+              "1583",
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "2/8",
+          "build_chunk_ids": [
+            "1682878"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1579",
+              "1576",
+              "1581",
+              "1583",
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "3/8",
+          "build_chunk_ids": [
+            "1682879"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1576",
+              "1581",
+              "1583",
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "4/8",
+          "build_chunk_ids": [
+            "1682880"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1581",
+              "1583",
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "5/8",
+          "build_chunk_ids": [
+            "1682881"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1583",
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "6/8",
+          "build_chunk_ids": [
+            "1682882"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1584",
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "7/8",
+          "build_chunk_ids": [
+            "1682883"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "1586"
+            ]
+          }
+        },
+        {
+          "label": "8/8",
+          "build_chunk_ids": [
+            "1682884"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 56,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 16,
+      "reference_pdf_page": 16,
+      "converted_pptx_slide": 16,
+      "decision": "The first four chunks reveal four ordered paragraphs in editable shape 629; the final chunk adds the separate Key Idea callout in editable shape 637. Preserve all five cumulative states in build-chunk playback order.",
+      "build_status": "Five cumulative static states: four paragraph reveals followed by the Key Idea callout.",
+      "review_status": "Crosswalk maps all chunks to editable shapes 629 and 637, and source PDF page 16 provides the comparison reference. Generated slide/map validation and visual comparison remain open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "1730293"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "629": 1
+            },
+            "hidden_shape_ids": [
+              "637"
+            ]
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "1730014"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "629": 2
+            },
+            "hidden_shape_ids": [
+              "637"
+            ]
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "1730068"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "629": 3
+            },
+            "hidden_shape_ids": [
+              "637"
+            ]
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "1730058"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "629": 4
+            },
+            "hidden_shape_ids": [
+              "637"
+            ]
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "1817941"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "629": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 74,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 34,
+      "reference_pdf_page": 34,
+      "converted_pptx_slide": 34,
+      "decision": "The first seven chunks reveal seven ordered paragraphs in editable text shape 1399. The final three chunks reveal the three rows of the editable table in graphic frame 1403, in source build order. Keep the table hidden through the paragraph sequence, then reveal rows cumulatively.",
+      "build_status": "Ten cumulative static states: seven paragraph states followed by three table-row states.",
+      "review_status": "Crosswalk maps the seven paragraph chunks to text shape 1399 and the three By Row chunks to editable table 1403. The exact Fall PDF page 34 shows the completed text and three-row table. Generated map and visual review remain open.",
+      "states": [
+        {
+          "label": "1/10",
+          "build_chunk_ids": [
+            "1983016"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 1
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "2/10",
+          "build_chunk_ids": [
+            "1982961"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 2
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "3/10",
+          "build_chunk_ids": [
+            "1982952"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 3
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "4/10",
+          "build_chunk_ids": [
+            "1982978"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 4
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "5/10",
+          "build_chunk_ids": [
+            "1983027"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 5
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "6/10",
+          "build_chunk_ids": [
+            "1983024"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 6
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "7/10",
+          "build_chunk_ids": [
+            "1983002"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 7
+            },
+            "hidden_shape_ids": [
+              "1403"
+            ]
+          }
+        },
+        {
+          "label": "8/10",
+          "build_chunk_ids": [
+            "2010365"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 7
+            },
+            "visible_table_rows": {
+              "1403": 1
+            }
+          }
+        },
+        {
+          "label": "9/10",
+          "build_chunk_ids": [
+            "2010366"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 7
+            },
+            "visible_table_rows": {
+              "1403": 2
+            }
+          }
+        },
+        {
+          "label": "10/10",
+          "build_chunk_ids": [
+            "2010367"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1399": 7
+            },
+            "visible_table_rows": {
+              "1403": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 53,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 13,
+      "reference_pdf_page": 13,
+      "converted_pptx_slide": 13,
+      "decision": "The first five chunks build the five columns of the editable table in order. The last two chunks address one identical final editable text shape and are represented together in one final state after the table is complete. Hide that callout until the final state.",
+      "build_status": "Six cumulative animation-free states: five table columns followed by the callout.",
+      "review_status": "The exact Fall PDF page 13 contains a five-column partition table and the final \u2208b4 callout. The editable table has five columns; crosswalk maps all five column chunks to graphic frame 537 and the final chunks to editable text shape 559.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "1781359"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 1
+            },
+            "hidden_shape_ids": [
+              "559"
+            ]
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "1781400"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 2
+            },
+            "hidden_shape_ids": [
+              "559"
+            ]
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "1781270"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 3
+            },
+            "hidden_shape_ids": [
+              "559"
+            ]
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "1781311"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 4
+            },
+            "hidden_shape_ids": [
+              "559"
+            ]
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "1783233"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 5
+            },
+            "hidden_shape_ids": [
+              "559"
+            ]
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "1796613",
+            "1796614"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "537": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 43,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 3,
+      "reference_pdf_page": 3,
+      "converted_pptx_slide": 3,
+      "decision": "Preserve the five By Paragraph text chunks first, then reveal the ordered build group and 45 separately ordered editable diagram labels/objects, following source chunk playback order. Later objects remain hidden until their chunk.",
+      "build_status": "51 cumulative animation-free states: five text-paragraph states followed by 46 ordered object builds.",
+      "review_status": "All 51 chunks resolve in the object crosswalk. The five paragraph chunks target editable shape 166; later object IDs are unique, including a grouped state object. Exact Fall PDF page 3 is available. Generated map/package and full visual review remain open.",
+      "states": [
+        {
+          "label": "1/51",
+          "build_chunk_ids": [
+            "1720911"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 1
+            },
+            "hidden_shape_ids": [
+              "178",
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "2/51",
+          "build_chunk_ids": [
+            "1720912"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 2
+            },
+            "hidden_shape_ids": [
+              "178",
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "3/51",
+          "build_chunk_ids": [
+            "1720897"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 3
+            },
+            "hidden_shape_ids": [
+              "178",
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "4/51",
+          "build_chunk_ids": [
+            "1720898"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 4
+            },
+            "hidden_shape_ids": [
+              "178",
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "5/51",
+          "build_chunk_ids": [
+            "1720866"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "178",
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "6/51",
+          "build_chunk_ids": [
+            "1755873"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "286",
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "7/51",
+          "build_chunk_ids": [
+            "1757108"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "168",
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "8/51",
+          "build_chunk_ids": [
+            "1755874"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "169",
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "9/51",
+          "build_chunk_ids": [
+            "1747494"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "261",
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "10/51",
+          "build_chunk_ids": [
+            "1747495"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "177",
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "11/51",
+          "build_chunk_ids": [
+            "1747496"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "259",
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "12/51",
+          "build_chunk_ids": [
+            "1747497"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "266",
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "13/51",
+          "build_chunk_ids": [
+            "1747498"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "175",
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "14/51",
+          "build_chunk_ids": [
+            "1747499"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "268",
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "15/51",
+          "build_chunk_ids": [
+            "1747500"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "258",
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "16/51",
+          "build_chunk_ids": [
+            "1747501"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "283",
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "17/51",
+          "build_chunk_ids": [
+            "1747502"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "273",
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "18/51",
+          "build_chunk_ids": [
+            "1747503"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "285",
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "19/51",
+          "build_chunk_ids": [
+            "1747504"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "264",
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "20/51",
+          "build_chunk_ids": [
+            "1747505"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "174",
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "21/51",
+          "build_chunk_ids": [
+            "1747506"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "260",
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "22/51",
+          "build_chunk_ids": [
+            "1747507"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "277",
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "23/51",
+          "build_chunk_ids": [
+            "1747508"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "263",
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "24/51",
+          "build_chunk_ids": [
+            "1747509"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "256",
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "25/51",
+          "build_chunk_ids": [
+            "1747510"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "281",
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "26/51",
+          "build_chunk_ids": [
+            "1747511"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "272",
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "27/51",
+          "build_chunk_ids": [
+            "1747512"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "278",
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "28/51",
+          "build_chunk_ids": [
+            "1747513"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "176",
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "29/51",
+          "build_chunk_ids": [
+            "1747514"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "255",
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "30/51",
+          "build_chunk_ids": [
+            "1747515"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "280",
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "31/51",
+          "build_chunk_ids": [
+            "1747516"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "265",
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "32/51",
+          "build_chunk_ids": [
+            "1747517"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "274",
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "33/51",
+          "build_chunk_ids": [
+            "1747518"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "275",
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "34/51",
+          "build_chunk_ids": [
+            "1747519"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "257",
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "35/51",
+          "build_chunk_ids": [
+            "1747520"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "282",
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "36/51",
+          "build_chunk_ids": [
+            "1747521"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "262",
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "37/51",
+          "build_chunk_ids": [
+            "1747522"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "267",
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "38/51",
+          "build_chunk_ids": [
+            "1747523"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "276",
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "39/51",
+          "build_chunk_ids": [
+            "1747524"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "279",
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "40/51",
+          "build_chunk_ids": [
+            "1747525"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "171",
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "41/51",
+          "build_chunk_ids": [
+            "1747526"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "170",
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "42/51",
+          "build_chunk_ids": [
+            "1747527"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "172",
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "43/51",
+          "build_chunk_ids": [
+            "1747528"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "284",
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "44/51",
+          "build_chunk_ids": [
+            "1747529"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "270",
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "45/51",
+          "build_chunk_ids": [
+            "1747530"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "252",
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "46/51",
+          "build_chunk_ids": [
+            "1747531"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "173",
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "47/51",
+          "build_chunk_ids": [
+            "1747532"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "269",
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "48/51",
+          "build_chunk_ids": [
+            "1747533"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "271",
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "49/51",
+          "build_chunk_ids": [
+            "1747534"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "253",
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "50/51",
+          "build_chunk_ids": [
+            "1747535"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            },
+            "hidden_shape_ids": [
+              "254"
+            ]
+          }
+        },
+        {
+          "label": "51/51",
+          "build_chunk_ids": [
+            "1747536"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "166": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 82,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 47,
+      "reference_pdf_page": 42,
+      "converted_pptx_slide": 47,
+      "decision": "The source has seven ordered By Paragraph chunks but the converted editable text shape has six non-empty paragraphs. Preserve six cumulative content states; map the final two source chunks together to the completed sixth paragraph state, avoiding an artificial duplicate content slide.",
+      "build_status": "Six cumulative content states map all seven source chunks in order; final two chunks share the completed final paragraph state.",
+      "review_status": "Crosswalk resolves every chunk to editable text shape 1544. Candidate XML contains six non-empty paragraphs; the seventh source chunk has build_chunk_index 8, so it maps with the immediately preceding chunk to the final content state. Exact PDF/source comparison remains open.",
+      "states": [
+        {
+          "label": "1/6",
+          "build_chunk_ids": [
+            "1675608"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 1
+            }
+          }
+        },
+        {
+          "label": "2/6",
+          "build_chunk_ids": [
+            "1675609"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 2
+            }
+          }
+        },
+        {
+          "label": "3/6",
+          "build_chunk_ids": [
+            "1675610"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 3
+            }
+          }
+        },
+        {
+          "label": "4/6",
+          "build_chunk_ids": [
+            "1675611"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 4
+            }
+          }
+        },
+        {
+          "label": "5/6",
+          "build_chunk_ids": [
+            "1675612"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 5
+            }
+          }
+        },
+        {
+          "label": "6/6",
+          "build_chunk_ids": [
+            "1675613",
+            "1946065"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1544": 6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 52,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 12,
+      "reference_pdf_page": 12,
+      "converted_pptx_slide": 12,
+      "decision": "The five source chunks reveal Test Set 1 group, first OR separator, Test Set 2 group, second OR separator, and Test Set 3 group. The text crosswalk ambiguously reused group ID 503 for multiple targets; candidate group positions, contents, and source PDF page 12 resolve the distinct editable IDs 503, 527, 511, 530, and 519. Preserve all five cumulative states.",
+      "build_status": "Five ordered cumulative states across three editable Test Set groups and two OR separators.",
+      "review_status": "Source PDF page 12 and assembled candidate group geometry/content confirm the five ordered targets. The crosswalk now records manually reconciled IDs for Test Set 2 and Test Set 3; native Google review remains open.",
+      "states": [
+        {
+          "label": "1/5",
+          "build_chunk_ids": [
+            "2225260"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "527",
+              "511",
+              "530",
+              "519"
+            ]
+          }
+        },
+        {
+          "label": "2/5",
+          "build_chunk_ids": [
+            "2225261"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "511",
+              "530",
+              "519"
+            ]
+          }
+        },
+        {
+          "label": "3/5",
+          "build_chunk_ids": [
+            "2225262"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "530",
+              "519"
+            ]
+          }
+        },
+        {
+          "label": "4/5",
+          "build_chunk_ids": [
+            "2225263"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "519"
+            ]
+          }
+        },
+        {
+          "label": "5/5",
+          "build_chunk_ids": [
+            "2225264"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 68,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 28,
+      "reference_pdf_page": 28,
+      "converted_pptx_slide": 28,
+      "decision": "The first three chunks reveal paragraphs in editable text shape 1373. The final All at Once chunk reveals the complete editable 3-row, 4-column table mapped to graphic frame 1375. Preserve the table as a final cumulative state.",
+      "build_status": "Four cumulative states: three paragraph reveals followed by the complete editable table.",
+      "review_status": "Crosswalk maps the first three chunks to text shape 1373. Manual geometry and full-page source PDF comparison identify the final target as editable graphic frame 1375 (3 rows x 4 columns).",
+      "states": [
+        {
+          "label": "1/4",
+          "build_chunk_ids": [
+            "1947270"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1373": 1
+            },
+            "hidden_shape_ids": [
+              "1375"
+            ]
+          }
+        },
+        {
+          "label": "2/4",
+          "build_chunk_ids": [
+            "1947239"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1373": 2
+            },
+            "hidden_shape_ids": [
+              "1375"
+            ]
+          }
+        },
+        {
+          "label": "3/4",
+          "build_chunk_ids": [
+            "1947285"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1373": 3
+            },
+            "hidden_shape_ids": [
+              "1375"
+            ]
+          }
+        },
+        {
+          "label": "4/4",
+          "build_chunk_ids": [
+            "1947325"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1373": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "output_slide": 49,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 9,
+      "reference_pdf_page": 9,
+      "converted_pptx_slide": 9,
+      "decision": "The sequence reveals three initial paragraphs, the Partition callout, its blue arrow, the Blocks callout, its purple arrow, then the final two paragraphs. The two imported arrow paths were mapped by exact source bounding boxes/color and locally reset to those source bounds while retaining editable custom geometry.",
+      "build_status": "Nine cumulative static states map all source chunks in playback order; both arrow paths and both callout boxes remain editable.",
+      "review_status": "Exact Fall PDF page 9 and native Google readback identify the incorrect blue arrow origin on output 49. The tracked local repair script restores the two editable custom-path bounds from source Keynote geometry. Google export visual verification remains pending.",
+      "states": [
+        {
+          "label": "1/9",
+          "build_chunk_ids": [
+            "1645923"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 1
+            },
+            "hidden_shape_ids": [
+              "438",
+              "439",
+              "442",
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "2/9",
+          "build_chunk_ids": [
+            "1645924"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 2
+            },
+            "hidden_shape_ids": [
+              "438",
+              "439",
+              "442",
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "3/9",
+          "build_chunk_ids": [
+            "1645925"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 3
+            },
+            "hidden_shape_ids": [
+              "438",
+              "439",
+              "442",
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "4/9",
+          "build_chunk_ids": [
+            "1335387"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 3
+            },
+            "hidden_shape_ids": [
+              "438",
+              "442",
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "5/9",
+          "build_chunk_ids": [
+            "1335395"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 3
+            },
+            "hidden_shape_ids": [
+              "442",
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "6/9",
+          "build_chunk_ids": [
+            "1374071"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 3
+            },
+            "hidden_shape_ids": [
+              "443"
+            ]
+          }
+        },
+        {
+          "label": "7/9",
+          "build_chunk_ids": [
+            "1374921"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 3
+            }
+          }
+        },
+        {
+          "label": "8/9",
+          "build_chunk_ids": [
+            "1645926"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 4
+            }
+          }
+        },
+        {
+          "label": "9/9",
+          "build_chunk_ids": [
+            "1645927"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "435": 5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "non_expansions": [
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 15,
+      "reference_pdf_page": 14,
+      "converted_pptx_slide": 15,
+      "decision": "The source has one All at Once apple:bc-pop event and one build chunk. The converted slide already represents the complete source page; the event introduces no ordered intermediate content state. Preserve the complete editable slide as one static state and do not add a duplicate reveal slide.",
+      "build_status": "One All at Once chunk; one complete static slide; no additional state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1853443"
+      ],
+      "review_status": "Sequence inventory confirms a single All at Once event/chunk with no paragraph sub-build. The whole source slide is retained in the static candidate; full visual review against the exact source PDF and native Google readback remain part of batch acceptance."
+    },
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 26,
+      "reference_pdf_page": 25,
+      "converted_pptx_slide": 26,
+      "decision": "The source has one All at Once apple:bc-pop event and one build chunk. The converted slide already represents the complete source page; the event introduces no ordered intermediate content state. Preserve the complete editable slide as one static state and do not add a duplicate reveal slide.",
+      "build_status": "One All at Once chunk; one complete static slide; no additional state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1982828"
+      ],
+      "review_status": "Sequence inventory confirms a single All at Once event/chunk with no paragraph sub-build. The whole source slide is retained in the static candidate; full visual review against the exact source PDF and native Google readback remain part of batch acceptance."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 5,
+      "reference_pdf_page": 5,
+      "converted_pptx_slide": 5,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1763623"
+      ],
+      "review_status": "Crosswalk maps the one build chunk to converted object 413 (text_shape); visual and native Google review remain open."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 10,
+      "reference_pdf_page": 10,
+      "converted_pptx_slide": 10,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "2217812"
+      ],
+      "review_status": "Crosswalk maps the one build chunk to converted object 455 (text_shape); visual and native Google review remain open."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 18,
+      "reference_pdf_page": 18,
+      "converted_pptx_slide": 18,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1834386"
+      ],
+      "review_status": "Crosswalk maps the one build chunk to converted object 655 (text_shape); visual and native Google review remain open."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 29,
+      "reference_pdf_page": 29,
+      "converted_pptx_slide": 29,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "2250874"
+      ],
+      "review_status": "This is a one-chunk All at Once source build; its target remains unmatched in the object crosswalk. Preserve the full source slide as one static state and resolve the object during visual/native review."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 37,
+      "reference_pdf_page": 36,
+      "converted_pptx_slide": 37,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "2021847"
+      ],
+      "review_status": "This is a one-chunk All at Once source build; its target remains unmatched in the object crosswalk. Preserve the full source slide as one static state and resolve the object during visual/native review."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 43,
+      "reference_pdf_page": 41,
+      "converted_pptx_slide": 43,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1898153"
+      ],
+      "review_status": "Crosswalk maps the one build chunk to converted object 1466 (text_shape); visual and native Google review remain open."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 49,
+      "reference_pdf_page": 44,
+      "converted_pptx_slide": 49,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "2150732"
+      ],
+      "review_status": "This is a one-chunk All at Once source build; its target remains unmatched in the object crosswalk. Preserve the full source slide as one static state and resolve the object during visual/native review."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 51,
+      "reference_pdf_page": 46,
+      "converted_pptx_slide": 51,
+      "decision": "The complete slide has one source build chunk and no ordered intermediate content state. Retain the final editable source slide as one static state; do not add a duplicate reveal slide.",
+      "build_status": "One source chunk; one complete static slide; no additional generated state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "2090505"
+      ],
+      "review_status": "Crosswalk maps the one build chunk to converted object 1559 (text_shape); visual and native Google review remain open."
+    }
+  ]
+}

@@ -62,7 +62,7 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-29 (Round 74)
+## Current progress — Batch 2, 2026-11-29 (Round 74 Google export; local 318-slide build classification checkpoint)
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Its full native
 Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
@@ -91,9 +91,11 @@ preserving each table's overall width and original 28 pt text. Current Google
 rendering confirms `# Parameters` and `# Blocks` stay on one line on both
 pages, matching Fall PDF pages 44 and 46.
 
-The Round 71 92-page scan identified meaningful build overlays throughout
-Test Anatomy outputs 4–39; those must be resolved by classifying and expanding
-source build states in order, not by deleting instructional layers. Outputs
+The source/build inventories identify 17 build-bearing Test Anatomy slides
+(85 chunks) and 39 build-bearing Input Space slides (241 chunks). The Round 71
+92-page scan identified meaningful build overlays throughout Test Anatomy
+outputs 4–39; classify the source sequences and expand meaningful cumulative
+states in Keynote playback order, preserving instructional layers. Outputs
 65–73 and 75–92 still need full comparison, including the 21 table pages.
 Outputs 78–81 also need current rendered review after their native overlay,
 rotated-callout, and text-spill repairs. The deck remains a static 92-slide
@@ -112,10 +114,10 @@ Earlier verified repairs on outputs 2–3, 42–44, and 48 remain integrated.
 Test Anatomy has one newer Keynote slide without a September PDF page; retain
 that comparison-reference gap rather than inventing an exact match. The
 sandboxed `python3 codex_usage.py read` failed at 20:39 while loading the
-Codex CLI status screen. STATUS recorded the failure before the platform
-request; the escalated read succeeded at 20:49 with `5h 69% left · weekly
-54% left`. No approval is currently pending. Google Drive “Allow all tools”
-and the session-wide project LibreOffice authorization are active.
+Codex CLI status screen. The approved command prefix now runs the helper in
+this session; the latest read at 21:25 returned `5h 98% left · weekly 53% left`.
+No approval is currently pending. Google Drive “Allow all tools” and the
+session-wide project LibreOffice authorization are active.
 
 The page 8 portrait and text repair is reproducible in
 [the local repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
@@ -217,6 +219,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Batch 2 Input Space page 2 native-bullet repair](out/combined/repair_batch02_inputspace_page2_bullets.py)
 - [Batch 2 Input Space page 3 graph repair](out/combined/repair_batch02_inputspace_page3_graph.py)
 - [Batch 2 Input Space page 8 portrait and text repair](out/combined/repair_batch02_inputspace_page8_portrait.py)
+- [Batch 2 Input Space page 9 editable-arrow repair](out/combined/repair_batch02_inputspace_page9_arrows.py)
 - [Batch 2 Input Space source-photo crop for partition slides](out/combined/prepare_batch02_inputspace_partition_portraits.py)
 - [Batch 2 source inputs, page maps, build sequences, and object crosswalks](out/combined/final-batches/README.md)
 - [Batch 2 page 8 portrait and editable-text repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)

@@ -63,37 +63,36 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-29 20:50 EST, after Round 72
+### Batch 2 current checkpoint — 2026-11-29 21:13 EST, after Round 74
 
 Batch 2 is active and not accepted. Its full native 92-slide Google WIP is in
 the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
-`MMdHUtNxe-uXjg`. Fresh Drive metadata and Slides readback confirm the exact
+`l-oeZoiXRn3Mfg`. Fresh Drive metadata and Slides readback confirm the exact
 title `CS408 Batch 2 - WIP - needs fixes`, project-root parent, and all 92
 ordered slides. Keep this same full-batch deck in place. It contains two
 dividers, 38 Fall Test Anatomy slides, and 52 Fall Input Space slides.
 
-Round 71's latest Google PDF is at revision `bXmJRE-iSYnQEA` and has 92 pages,
-6,746,929 bytes, SHA256
-`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`. Round
-72 then repaired editable text geometry on outputs 74 and 84 in the live deck;
-native readback confirms output 74's wider body shape and output 84's editable
-source-aligned formula. The Round 71 PDF is stale for those changes. Export one
-fresh Google PDF for revision `MMdHUtNxe-uXjg` and inspect it before closing
-those visual repairs.
+Round 74's latest Google PDF is at revision `l-oeZoiXRn3Mfg`: 92 pages,
+6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`. All
+pages were rendered at 120 dpi; after the helper's 30-second wait stopped at
+page 43, pages 44–92 were rendered in local chunks from the same PDF. Round 74
+confirms output 74 against Fall page 34 and the repaired one-line formula and
+table headers on outputs 84 and 86 against Fall pages 44 and 46.
 
 The remaining work includes full comparison of outputs 65–92 and all 21 table
-pages, classification and expansion of meaningful builds, resolving 10
+pages, classification and expansion of meaningful builds (17 Test Anatomy
+slides / 85 chunks and 39 Input Space slides / 241 chunks), resolving 10
 unmatched build-object targets, completing the generated-state map, native 9
 pt speaker-note readback, and full package/order validation. Round 71's scan
 also shows overlapping instructional layers on Test Anatomy outputs 4–39;
 repair by mapping and expanding the original build states in order rather than
 deleting source content. Batch 2 remains unaccepted; do not start Batch 3 until
-every gate passes. A sandboxed usage read failed at 20:39 while loading the
-Codex CLI status screen. After STATUS recorded the exact command and last
-successful value, the platform-approved read succeeded at 20:49:
-`5h 69% left · weekly 54% left`. The STATUS Doc now contains this reading and
-no approval is pending.
+every gate passes.  A sandboxed usage read failed at 20:39 while loading the
+Codex CLI status screen. The approved command prefix now runs the helper in this
+session; the latest read at 21:25 returned `5h 98% left · weekly 53% left`. The
+STATUS Doc is being refreshed with this value, and no approval is pending.
 
 ### Historical Batch 2 checkpoint — 2026-11-29 19:42 EST (superseded by Round 72)
 
@@ -124,12 +123,15 @@ local candidate. Remaining issues include wrapped body/table overlap at 74,
 source build content at 76, non-source overlays at 79–80, a clipped rotated
 callout at 81, and an `OBJ` formula placeholder at 84. Meaningful builds still
 need classification/expansion and a complete generated-state map. Crosswalks
-resolve 84/85 Test Anatomy and 229/238 Input Space build chunks; one Test
-Anatomy and nine Input Space object targets remain unresolved. The older Test
+resolve 84/85 Test Anatomy and 227/238 Input Space build chunks; one Test
+Anatomy and 11 Input Space object targets remain unresolved. The older Test
 Anatomy PDF has no exact page for one newer Keynote slide; retain that gap.
 
 The page 8 portrait/text source repair is in
 [`repair_batch02_inputspace_page8_portrait.py`](../repair_batch02_inputspace_page8_portrait.py)
+
+The Input Space page 9 editable-arrow repair is in
+[`repair_batch02_inputspace_page9_arrows.py`](../repair_batch02_inputspace_page9_arrows.py). It restores both custom paths from the exact source bounds before the expanded candidate is rebuilt.
 and verified in its small Google pilot. Google needed a native Source Sans Pro
 font/spacing repair after import. The page 2 bullet repair is in
 [`repair_batch02_inputspace_page2_bullets.py`](../repair_batch02_inputspace_page2_bullets.py);

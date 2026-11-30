@@ -1,6 +1,6 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-29 20:50 EST (`America/Indiana/Indianapolis`).
+**Updated:** 2026-11-29 22:14 EST (`America/Indiana/Indianapolis`).
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Continue through all
 16 batches in order; a pilot or a partial batch is not completion. No reason is
@@ -34,32 +34,39 @@ repairs for Input Space slides 2, 3, and 8, mapped to outputs 42, 43, and 48.
 The full native 92-slide WIP is in the project root as
 [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, current revision
-`MMdHUtNxe-uXjg`. Live metadata confirms the exact title
+`l-oeZoiXRn3Mfg`. Live metadata confirms the exact title
 `CS408 Batch 2 - WIP - needs fixes`, the project-root parent, and 92 ordered
 slide IDs. All full-batch WIPs use `CS408 Batch <n> - WIP - needs fixes` and
 are renamed in place only after acceptance; do not create duplicate full-batch
 decks.
 
-Meaningful builds still need classification and expansion, and the complete
-generated-slide map with every build-state and divider row is still open.
-Current object matching resolves 84 of 85 Test Anatomy build chunks and 229 of
-238 Input Space chunks. Ten object targets remain unresolved: nine Input Space
-targets, primarily picture, movie, group, and line elements, and one Test
-Anatomy target. The latest
+The build manifest classifies all 17 Test Anatomy build slides: 15 expand to 83
+cumulative states and three single-event builds are static non-expansions. Twenty-three Input Space sequences are expanded into 181 cumulative states, including
+the 51-chunk diagram sequence on source slide 3, 12 single-object By Paragraph
+sequences, three multi-object builds, and the other mixed text/table sequences. Eight one-chunk Input Space builds are
+classified as complete static states. Thirty-one of 39 Input Space build-bearing
+slides are classified; eight remain. The local candidate has 318 ordered slides; its map preserves all source
+slides, dividers, and generated states. Twenty-seven Input Space build-bearing
+slides remain to classify and expand; nine object targets remain unmatched. The inventories contain 17 build-bearing Test Anatomy slides with 85 chunks and 39
+build-bearing Input Space slides with 241 chunks.
+Current object matching resolves all 85 Test Anatomy build chunks and 229 of
+238 Input Space chunks. Nine Input Space targets remain unresolved, primarily
+picture, movie, group, and line elements. The latest
 [`audit_keynote_build_objects.py`](../audit_keynote_build_objects.py) uses
 Keynote chunk order as playback order; `slide_build_order` is not playback
 order.
 
 The full candidate, its 92-row static map, and render files are in ignored
 `out/.build/batch-02/` and can be regenerated from the source Keynotes and
-tracked scripts. The latest full Google PDF is Round 71 at revision
-`bXmJRE-iSYnQEA`: 92 pages, 6,746,929 bytes, SHA256
-`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`, in
-`out/.build/batch-02/full-wip-google-round71-native-visual/`. It confirms the
-exact Fall portrait crop and source placement on outputs 51, 53, and 54.
-Round 72 then changed outputs 74 and 84 in the same native WIP, so the Round 71
-PDF is stale for those pages. A fresh PDF for revision `MMdHUtNxe-uXjg` is the
-next render task.
+tracked scripts. The latest full Google PDF is Round 74 at revision
+`l-oeZoiXRn3Mfg`: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, in
+`out/.build/batch-02/full-wip-google-round74-table-header-repair/`. It confirms
+the exact Fall portrait crop and source placement on outputs 51, 53, and 54,
+the Round 72 text/formula repairs on outputs 74 and 84, and Round 73 table
+headers on outputs 84 and 86. All 92 pages were rendered at 120 dpi; after the
+helper's 30-second wait stopped at page 43, the remainder was rendered locally
+in bounded chunks from the same PDF.
 
 Output pages 2–3 were repaired in place and visually inspected against exact
 Fall PDF pages 1–2. Page 2's cover banner is restored; page 3's two blank
@@ -184,12 +191,13 @@ overwrite the chained page 2/page 8 repairs.
 
 | Area | Current evidence | Required next work |
 | --- | --- | --- |
+| Input Space slide 9 | Exact Fall PDF page 9 shows two arrows from the “blocks” and “Partition” terms to their matching callouts. The Round 74 Google render at output 49 shows the blue arrow starting at “Choose,” not at “blocks.” Native readback at revision `l-oeZoiXRn3Mfg` identifies line element `p49_i437` and custom-shape elements `p49_i438` and `p49_i443`; the text crosswalk currently conflates line-draw targets with the callout text boxes. | Resolve both arrow paths against source geometry, repair the editable/native line objects, and verify the refreshed Google export against Fall page 9 before acceptance. |
 | Input Space slide 3 | The 23 malformed imported arrows were replaced by the exact Fall arrow-only overlay; seven legend labels fit, both headings are bold, and the repair is integrated and visually confirmed at output 44. | Keep the exact-source path overlay as the limited image fallback; retain editable nodes, labels, and all text. |
 | Input Space tables and photos | All 21 native tables contain all 312 mapped cells; readback found no empty cells. Source/build-map reconciliation confirms the 21 selected PPTX frames match the 21 native tables. Round 69 confirms exact Fall photo crops and source placement at outputs 51, 53, and 54. Output 75's 24 pt “Equalateral” cell fits. | Visually compare all 21 table pages in a fresh current export, including the repaired output 52 `OR` positions. |
-| Outputs 74 and 84 | Round 72 native repairs at revision `MMdHUtNxe-uXjg` widened output 74's editable body and removed the table collision. Output 84 now has editable Times New Roman formula text, a one-line `#Partitions` numerator, and source-aligned formula components instead of an `OBJ` placeholder. Native readback confirms the geometry and text objects. | Export a fresh Google PDF for `MMdHUtNxe-uXjg`; compare outputs 74 and 84 against Fall PDF pages 34 and 44 and refine only if the rendered evidence shows a defect. |
+| Outputs 74, 84, and 86 | Round 72 repaired output 74's editable body width and output 84's editable formula; Round 73 widened long-header columns on outputs 84 and 86 while preserving total table widths and 28 pt text. Round 74 visually confirms output 74 against Fall page 34 and the one-line formula/header labels on outputs 84 and 86 against Fall pages 44 and 46. | Keep these targeted repairs; include all three in the final full-deck review and source/build map. Continue checking the remaining table pages against their exact Fall references. |
 | Outputs 76 and 78–81 | Output 76 has source build content to classify. Round 70 removed non-source presenter-note spill objects on outputs 78–81 and adjusted the rotated callout on 81; Round 72 contains the latest native geometry, but the newest PDF has not been reviewed. | Compare outputs 76 and 78–81 in the fresh export; preserve meaningful reveals and confirm the overlay, text-spill, and callout fixes visually. |
-| Build states and map | Build-bearing slides remain unclassified and the generated-state map is incomplete. 84/85 Test Anatomy chunks and 229/238 Input Space chunks are matched; one Test Anatomy target and nine Input Space targets remain unresolved. | Resolve all 10 targets, classify static and meaningful states in playback order, expand every reveal into mapped animation-free slides, and map each divider and generated state. |
-| Full batch structure and acceptance | The 92-slide native WIP is a static baseline at revision `MMdHUtNxe-uXjg`, titled exactly `CS408 Batch 2 - WIP - needs fixes`. Round 71 is stale for Round 72's output 74/84 writes. Full page-by-page review, generated-state structure, native note readback, and the final map remain open. | Keep this root deck in place. Expand and map all meaningful build states, read back order and objects, export after the current repair set, inspect every page, validate the local package/map, and accept only when every gate passes. |
+| Build states and map | Build-bearing slides remain unclassified and the generated-state map is incomplete. 85/85 Test Anatomy chunks and 227/238 Input Space chunks are matched; 11 Input Space targets remain unresolved. Test Anatomy is fully classified into static states and meaningful expansions. | Resolve the 11 remaining Input Space targets, classify static and meaningful states in playback order, expand every reveal into mapped animation-free slides, and map each divider and generated state. |
+| Full batch structure and acceptance | The 92-slide native WIP is a static baseline at revision `l-oeZoiXRn3Mfg`, titled exactly `CS408 Batch 2 - WIP - needs fixes`. Round 74 is the current Google export. Full page-by-page review, generated-state structure, native note readback, and the final map remain open. | Keep this root deck in place. Expand and map all meaningful build states, read back order and objects, export after structural and visual repairs, inspect every page, validate the local package/map, and accept only when every gate passes. |
 
 Keep speaker-note text at 9 pt on every slide, including empty note bodies, and
 verify only through native note metadata. Keep full-size PPTX/PDF/renders in

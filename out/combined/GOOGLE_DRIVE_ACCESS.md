@@ -1322,7 +1322,7 @@ prefix. Export a fresh full PDF after the next repair set and inspect every
 page before acceptance. At 19:42 Indianapolis time on 2026-11-29, usage was
 `5h 76% left · weekly 55% left`; Drive and LibreOffice permissions were active.
 
-## Current Batch 2 Drive checkpoint — 2026-11-29 20:50 Indianapolis time
+## Historical Batch 2 Drive checkpoint — 2026-11-29 20:50 Indianapolis time (superseded by Round 74)
 
 The live Batch 2 native presentation remains in project-root folder
 `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn` with ID
@@ -1331,13 +1331,9 @@ confirms 92 ordered slides, revision `MMdHUtNxe-uXjg`, and the exact Drive
 title `CS408 Batch 2 - WIP - needs fixes`. Keep this title form for active
 full-batch decks and repair the existing deck in place.
 
-Round 71's latest Google PDF (revision `bXmJRE-iSYnQEA`) contains 92 pages,
-is 6,746,929 bytes, and has SHA256
-`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`. It is
-stored under ignored `out/.build/batch-02/full-wip-google-round71-native-visual/`.
-Round 72 subsequently edited outputs 74 and 84, producing current revision
-`MMdHUtNxe-uXjg`; one fresh export for this revision is now required. For PDFs
-below 10 MB, use the documented Slides render helper with the bounded
+At that checkpoint, Round 71's PDF was stale for Round 72's native edits to
+outputs 74 and 84. The current export and recovery workflow are recorded below.
+For PDFs below 10 MB, use the documented Slides render helper with the bounded
 `include_base64: true` compatibility wrapper when the streamed reference lacks
 a local path. Do not use `curl` or another shell/network downloader, and keep
 Drive operations at least 5.5 seconds apart.
@@ -1350,3 +1346,26 @@ approved read then succeeded at 20:49 Indianapolis time with
 Google Drive “Allow all tools” and the session-wide project LibreOffice
 authorization are active; no approval is currently pending. For any future
 command escalation, update STATUS with the exact action and scope first.
+
+
+## Current Batch 2 Drive checkpoint — 2026-11-29 21:13 Indianapolis time
+
+The same native Batch 2 presentation remains in the project-root folder
+`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, with exact title
+`CS408 Batch 2 - WIP - needs fixes`, 92 ordered slides, and latest verified
+revision `l-oeZoiXRn3Mfg`. Continue repairs in place.
+
+Round 74 is the current Google export: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, under
+ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
+The 120 dpi renderer returned 43 pages before its 30-second wait limit; render
+the remainder locally from that same saved PDF in bounded chunks. Do not
+re-export or download through shell for this renderer timeout. Round 74
+confirms output 74 against Fall page 34 and output 84/86 headers/formula
+against Fall pages 44/46. For every Google operation, use only the documented
+project folder, keep Drive calls serial with at least 5.5 seconds between them,
+and use connected tools for reads, edits, uploads, metadata, and PDF exports.
+Google Drive “Allow all tools” and session-wide project LibreOffice
+authorization are active; no approval is pending. The latest usage helper
+read at 21:25 returned `5h 98% left · weekly 53% left`.

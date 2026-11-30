@@ -4482,7 +4482,7 @@ tracked geometry script and verify with a new Google export. Keep the exact
 live title in the runbook and batch records; a generic `Batch 2 - ...` title
 does not satisfy the naming rule.
 
-## Round 71–72 — Batch 2 native visual repairs and current checkpoint
+## Historical Rounds 71–72 — Batch 2 native visual repairs (superseded by Round 74)
 
 **Recorded:** 2026-11-29 20:50 EST (`America/Indiana/Indianapolis`). Batch 2
 remains active and unaccepted. Live Drive metadata and native Slides readback
@@ -4493,12 +4493,10 @@ Do not create a second full-batch deck. Every active full-batch title must use
 the `CS408 Batch <n> - WIP - needs fixes` form; rename that same file in place
 only after it passes its acceptance gate.
 
-The latest full Google PDF is Round 71 at revision `bXmJRE-iSYnQEA`: 92 pages,
-6,746,929 bytes, SHA256
-`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`, in
-ignored `out/.build/batch-02/full-wip-google-round71-native-visual/`. It
-predates Round 72's native writes, so do not use it to judge the current
-appearance of outputs 74 or 84.
+At this historical checkpoint the latest full Google PDF was Round 71 at
+revision `bXmJRE-iSYnQEA`; it predates Round 72's native writes and is not the
+current visual evidence for outputs 74 or 84. The current export is recorded
+in the Round 74 section below.
 
 Round 71's focused review compared output 74 with Fall PDF page 34 and output
 84 with Fall PDF page 44. The title and first step on output 74 matched; its
@@ -4533,3 +4531,33 @@ succeeded at 20:49 with `5h 69% left · weekly 54% left`; STATUS was then
 refreshed with the new reading. No approval is pending. Google Drive “Allow
 all tools” and the session-wide project `libreoffice --headless` authorization
 remain active.
+
+
+## Round 74 — Batch 2 current Google export and visual repairs
+
+**Recorded:** 2026-11-29 21:13 Indianapolis time. The same native Batch 2 WIP
+remains in the shared root, titled `CS408 Batch 2 - WIP - needs fixes`, with
+92 slides at revision `l-oeZoiXRn3Mfg`:
+[CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
+No duplicate full-batch deck was created.
+
+The fresh Google PDF is 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, saved
+under ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
+It was rendered at 120 dpi. The helper stopped waiting after 43 pages at its
+30-second limit; the remaining pages were rendered in bounded local chunks
+from the same PDF, avoiding another Drive export. A Round 74 contact sheet
+includes all 21 table pages.
+
+Round 74 visually confirms the Round 72 output 74 body-width repair against
+Fall page 34. It also confirms the editable output 84 formula and one-line
+`# Parameters` / `# Blocks` table headers on outputs 84 and 86 against Fall
+pages 44 and 46. The Round 73 request generator preserves table total widths
+and 28 pt text while widening the long-header columns. Those targeted repairs
+are closed, with final full-deck comparison still required. The complete
+source-by-source visual review remains open, including outputs 65–73, 75–83,
+87–92 and detailed comparison of all table pages. The 92-slide WIP remains a
+static baseline; meaningful build classification/expansion, the generated
+slide map, ten unresolved build-object targets, native 9 pt notes readback,
+and local package/order validation are still open. Batch 2 is not accepted. The latest `python3 codex_usage.py read` at 21:25 returned
+`5h 98% left · weekly 53% left`; no approval is pending.

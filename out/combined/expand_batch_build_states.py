@@ -206,6 +206,29 @@ def apply_operations(slide_xml: bytes, operations: dict) -> bytes:
         if extent is not None:
             extent.set("cy", str(sum(int(row.get("h", "0")) for row in retained_rows)))
 
+    for frame_id, keep_count in operations.get("visible_table_columns", {}).items():
+        frame = graphic_frame_node(root, str(frame_id))
+        table = frame.find(".//a:tbl", NS)
+        if table is None:
+            raise ValueError(f"graphic frame {frame_id} has no table")
+        grid = table.find("a:tblGrid", NS)
+        columns = grid.findall("a:gridCol", NS) if grid is not None else []
+        count = int(keep_count)
+        if count < 0 or count > len(columns):
+            raise ValueError(
+                f"table {frame_id}: requested {count} visible columns, found {len(columns)}"
+            )
+        for column in columns[count:]:
+            grid.remove(column)
+        for row in table.findall("a:tr", NS):
+            cells = row.findall("a:tc", NS)
+            for cell in cells[count:]:
+                row.remove(cell)
+        transform = frame.find("p:xfrm", NS)
+        extent = transform.find("a:ext", NS) if transform is not None else None
+        if extent is not None:
+            extent.set("cx", str(sum(int(column.get("w", "0")) for column in columns[:count])))
+
     for shape_id in operations.get("hidden_shape_ids", []):
         node = shape_node(root, str(shape_id))
         parent = node.getparent()

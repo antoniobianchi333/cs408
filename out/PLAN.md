@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 21:07 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-29 22:14 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -58,14 +58,28 @@ confirms `# Parameters` and `# Blocks` fit on one line, matching Fall PDF
 pages 44 and 46. The durable request generator is
 [`repair_batch02_round73_table_headers.py`](combined/repair_batch02_round73_table_headers.py).
 
-The Round 71 contact-sheet scan shows source build overlays across Test Anatomy
-outputs 4–39; resolve them by classifying and expanding meaningful cumulative
-states in source order. Continue visual review of outputs 65–73 and 75–92,
+The exact-source check of Batch 2 output 49 found the blue arrow starts at “Choose” instead of “blocks.” Native readback confirms the live 92-slide WIP is still at revision `l-oeZoiXRn3Mfg`; repair both arrow paths against Fall PDF page 9 after resolving the local source/build map. See the Batch 2 diagnostic for native element IDs and evidence.
+
+The source/build inventories identify 17 build-bearing Test Anatomy slides
+with 85 chunks and 39 build-bearing Input Space slides with 241 chunks. All 17
+Test Anatomy build slides are classified: 15 expand to 83 cumulative states and
+three single-event builds remain static. Input Space has 23 meaningful sequences
+expanded to 181 cumulative states and eight one-chunk sequences classified as
+static. Thirty-one of 39 Input Space build-bearing slides are classified; eight
+remain. The local candidate has 318 ordered slides; the live Google WIP remains
+at its 92-slide static baseline. Nine Input Space object targets are unresolved.
+The tracked page 9 arrow repair and build expansion are integrated into the local
+candidate; verify both in the next native Google export.
+The Round 71 contact-sheet scan shows overlapping instructional build
+layers across Test Anatomy outputs 4–39; follow Keynote chunk playback order
+when expanding them. The partial manifest is
+[`batch-02-build-expansion.json`](combined/final-batches/batch-02-build-expansion.json).
+Continue visual review of outputs 65–73 and 75–92,
 including all 21 table pages, with particular attention to outputs 78–81.
 Meaningful build classification/expansion, the generated-slide map, full
 visual review, and native speaker-note readback remain open. Crosswalks resolve
-84/85 Test Anatomy and 229/238 Input Space build chunks; nine Input Space
-targets and one Test Anatomy target remain unresolved. The newer Test Anatomy
+85/85 Test Anatomy and 227/238 Input Space build chunks; 11 Input Space
+targets remain unresolved. The newer Test Anatomy
 Keynote slide has no page in the September PDF, so keep that comparison gap
 explicit.
 
@@ -73,9 +87,9 @@ The ordered page maps, build-sequence maps, source-node audit, and build-object
 crosswalks are present. The WIP is still a static 92-slide baseline, not the
 final generated-state map. Meaningful cumulative states need classification
 and expansion. Test Anatomy has one newer Keynote slide without a September
-PDF page. Current object matching resolves 84/85 Test Anatomy build chunks and
-229/238 Input Space build chunks; nine Input Space targets remain unmatched,
-mostly picture, movie, group, and line objects.
+PDF page. Current object matching resolves all 85 Test Anatomy build chunks and 227/238
+Input Space build chunks; 11 Input Space targets remain unmatched, mostly
+picture, movie, group, and line objects.
 
 The page 8 Input Space repair is reproducible in
 [`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
@@ -120,11 +134,12 @@ page 3 graph source repairs remain integrated in the local candidate and
 verified in small `Pilots` checks. Google Drive “Allow all tools” and the
 session-wide project `libreoffice --headless` authorization are active. The
 sandboxed `python3 codex_usage.py read` failed while loading the Codex CLI
-status screen at 20:39. After the exact command, scope, failure, and prior
-reading were recorded in STATUS, the platform escalation succeeded at 20:49:
-`5h 69% left · weekly 54% left`. No approval is now pending. Drive's “Allow
-all tools” does not authorize that separate local command; use the platform
-approval flow after first updating STATUS if a future usage read needs it.
+status screen at 20:39. The approved command prefix now lets the helper run in
+this session; its latest read at 21:25 returned `5h 98% left · weekly 53% left`.
+No approval is pending. Drive's “Allow
+all tools” does not authorize that separate local command. The approved helper
+prefix is active for this session. If a future usage read fails despite that,
+update STATUS first, then use the platform approval flow if escalation is needed.
 
 ## Historical Batch 1 work log
 
