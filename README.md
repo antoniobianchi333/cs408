@@ -62,7 +62,7 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-29 22:43 Indianapolis time (Round 91 local build expansion)
+## Current progress — Batch 2, 2026-11-30 00:37 Indianapolis time (Round 94 slide 17 visual repair pilot)
 
 Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
 Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
@@ -72,27 +72,48 @@ ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at last verified revision
 that live revision: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The Round 91 local expanded candidate has 329 ordered slides: 277 generated
-build-state rows, 50 other source-slide rows, and two dividers. All 329 slides
+The Round 94 local expanded candidate has 356 ordered slides: 308 generated
+build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
 have 9 pt speaker-note metadata. Test Anatomy’s 17 build-bearing slides are
-classified (15 expansions into 83 states and two static builds). Input Space
-has 25 expansions into 194 states and eight static builds; 33 of 39 build
-slides are classified, with slides 11, 15, 17, 32, 35, and 36 remaining.
-Crosswalks resolve 85/85 Test Anatomy chunks and 231/238 Input Space chunks;
-seven Input Space targets remain unmatched on slides 11, 17, 29, 32, 36, 37,
-and 49.
+classified (15 expansions into 83 states and two static builds). Input Space’s
+38 selected, unskipped build-bearing slides are classified (29 expansions into
+225 cumulative states and nine static builds). Input Space source order 35 is
+a skipped show-tree node and is excluded. The 85 Test Anatomy and 238 selected
+Input Space build targets all resolve in the crosswalks.
 
-Input Space slide 8 now expands into three ordered states: portrait drop-build,
-first text reveal, then remaining text/code. The mapped editable objects are
-picture 433 and text shapes 431/432; local outputs are 167–169. Slide 22 remains
-ten states at outputs 215–224, with editable partition lines 806–808. The
-page 9 arrow repair is also integrated. Round 91 package order/map and notes
-were verified locally. The 329-slide candidate has not been reconciled into
-the live Google WIP. Remaining work includes classifying six build slides,
-resolving seven targets, reconciling into that same deck, native readback, a
-fresh Google PDF, complete visual review, repairs, and acceptance. The active
-[plan](out/PLAN.md), [STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit),
+The candidate retains the three-state Input Space slide 8 and ten-state slide
+22 sequences, and now includes all other classified sequences. The build map
+records the movie-start target on source slide 32 as its complete static poster
+composite: the Keynote package contains poster PNG assets but no playable movie
+file. The local editable-table repair restores 21 tables and all 312 mapped
+cells. Round 94 package order, map rows, ZIP integrity, and notes were checked
+locally; the 356-page LibreOffice PDF is diagnostic only. A nine-slide
+[Google pilot for Input Space slide 17](https://docs.google.com/presentation/d/1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc/edit)
+contains the divider and all eight ordered states. It replaces the poster with
+the exact clipped portrait, restores editable table and text styling, and
+widens the body to 920 pt. Native readback at revision `1pLsxVTH4MD9DQ`
+confirms the 59 pt title, 36 pt body and Key Idea, 4×5 editable table,
+preserved bold/underline runs, portrait, code, and 9 pt notes. After the
+Key Idea was raised from 27 pt to the source-matched 36 pt, a fresh nine-page
+Google PDF (139,266 bytes, SHA256
+`0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`)
+visually matched the exact Fall PDF page 17's three-line Key Idea wrap.
+
+The existing native Google WIP remains at 92 slides, with Round 74 still its
+latest full-deck Google PDF. No full-batch write or fresh full export occurred
+in Round 94, and the 356-slide candidate has not been reconciled into that WIP.
+Slide 11 and 15 geometry, latest nine-page pilot contact-sheet review, full
+candidate review, and WIP reconciliation remain open. Next: finish the pilot
+state review, repair and inspect slides 11 and 15, review the full candidate,
+re-read the WIP metadata and revision immediately before writing, reconcile
+into that same deck, read back native order and objects, then export and inspect
+a fresh full Google PDF before acceptance. Do not begin Batch 3 until the full
+gate passes.
+The active [plan](out/PLAN.md), [STATUS
+Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit),
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
+[build manifest](out/combined/final-batches/batch-02-build-expansion.json),
+[Input Space table map](out/combined/final-batches/batch-02-input-space-table-map.csv),
 [runbook](out/combined/SLIDE_CONVERSION.md), [batch workspace](out/combined/final-batches/README.md),
 and [Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) contain the current
 procedures and evidence. Continue through all 16 batches in order.
@@ -159,6 +180,10 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Batch 2 Input Space page 3 graph repair](out/combined/repair_batch02_inputspace_page3_graph.py)
 - [Batch 2 Input Space page 8 portrait and text repair](out/combined/repair_batch02_inputspace_page8_portrait.py)
 - [Batch 2 Input Space page 9 editable-arrow repair](out/combined/repair_batch02_inputspace_page9_arrows.py)
+- [Batch 2 Input Space page 17 exact portrait repair](out/combined/repair_batch02_inputspace_page17_portrait.py)
+- [Batch 2 editable-table map](out/combined/final-batches/batch-02-input-space-table-map.csv)
+  and [local PPTX table repair](out/combined/repair_batch02_inputspace_tables.py),
+  which restores the 312 mapped cells across 21 tables
 - [Batch 2 Input Space source-photo crop for partition slides](out/combined/prepare_batch02_inputspace_partition_portraits.py)
 - [Batch 2 source inputs, page maps, build sequences, and object crosswalks](out/combined/final-batches/README.md)
 - [Batch 2 page 8 portrait and editable-text repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)

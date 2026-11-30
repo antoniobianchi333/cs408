@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "status": "Working classification. All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). Input Space has 25 meaningful sequences expanded into 194 cumulative states and 8 single-chunk static sequences classified. Thirty-three of 39 Input Space build-bearing slides are classified; 6 remain. The current local candidate has 329 slides. Seven Input Space chunk targets remain unresolved on slides 11, 17, 29, 32, 36, 37, and 49. Slide 8\u2019s portrait and two text reveals are mapped to editable objects 433, 431, and 432.",
+  "status": "All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). All 38 selected, unskipped Input Space build-bearing slides are classified: 29 meaningful sequences expand into 225 cumulative states and 9 are retained as complete static slides. One additional Input Space build-bearing show-tree node (source order 35) is explicitly skipped and excluded. The current local candidate will contain 356 slides after rebuilding. All 7 previously unmatched selected Input Space build targets are visually resolved; the movie-start target is represented by its poster composite because no playable movie file is present.",
   "policy": "Follow decoded Keynote chunk playback order. Expand meaningful cumulative instructional states. Keep each source slide's generated states adjacent and preserve the exact source slide and build chunk mapping.",
   "require_classification": false,
   "expansions": [
@@ -13,7 +13,7 @@
       "converted_pptx_slide": 2,
       "decision": "One By Paragraph Keynote event targets the five ordered paragraphs in editable PPTX shape 240. The heading and four visible announcements form a meaningful teaching sequence. Preserve five cumulative static states in build-chunk playback order; no zero-content pre-reveal duplicate is added.",
       "build_status": "Five cumulative paragraph states; each state reveals the next Keynote build chunk.",
-      "review_status": "The local source PPTX and crosswalk confirm all five ordered chunks map to the same editable text shape. The generated candidate readback confirms cumulative paragraph counts 1\u20135 in the same order; full visual review remains open.",
+      "review_status": "The local source PPTX and crosswalk confirm all five ordered chunks map to the same editable text shape. The generated candidate readback confirms cumulative paragraph counts 1–5 in the same order; full visual review remains open.",
       "states": [
         {
           "label": "1/5",
@@ -81,7 +81,7 @@
       "converted_pptx_slide": 4,
       "decision": "Ten separate All at Once build events reveal the state-diagram legend labels and marks in Keynote chunk playback order. Each event changes the visible instructional state diagram, so preserve ten cumulative animation-free states.",
       "build_status": "Ten cumulative object-visibility states; each state adds the next Keynote build chunk.",
-      "review_status": "All ten Keynote chunks resolve to editable objects in the converted source. The exact Fall PDF page 4 confirms the completed legend, code example, and state-transition diagram. Generated map rows 9\u201318 and native-object presence checks confirm the ten ordered cumulative states; full visual review remains open.",
+      "review_status": "All ten Keynote chunks resolve to editable objects in the converted source. The exact Fall PDF page 4 confirms the completed legend, code example, and state-transition diagram. Generated map rows 9–18 and native-object presence checks confirm the ten ordered cumulative states; full visual review remains open.",
       "states": [
         {
           "label": "1/10",
@@ -1372,8 +1372,8 @@
       "reference_pdf_page": 22,
       "converted_pptx_slide": 22,
       "decision": "Expand the two body-paragraph reveals, three editable purple partition lines, and four editable block labels in exact Keynote playback order. Preserve all ten chunk events as cumulative static states.",
-      "build_status": "Ten ordered cumulative states: body paragraphs, divider lines, and b1\u2013b4 labels appear in Keynote chunk playback order.",
-      "review_status": "The exact Fall PDF page 22 identifies the three partition lines; editable converted line shapes 806\u2013808 match each source bbox within 0.02 pt, and labels 809\u2013812 plus body shape 695 are crosswalked. Generated candidate and visual comparison remain open; the existing Google WIP is unchanged.",
+      "build_status": "Ten ordered cumulative states: body paragraphs, divider lines, and b1–b4 labels appear in Keynote chunk playback order.",
+      "review_status": "The exact Fall PDF page 22 identifies the three partition lines; editable converted line shapes 806–808 match each source bbox within 0.02 pt, and labels 809–812 plus body shape 695 are crosswalked. Generated candidate and visual comparison remain open; the existing Google WIP is unchanged.",
       "states": [
         {
           "label": "1/10",
@@ -2793,7 +2793,7 @@
       "converted_pptx_slide": 13,
       "decision": "The first five chunks build the five columns of the editable table in order. The last two chunks address one identical final editable text shape and are represented together in one final state after the table is complete. Hide that callout until the final state.",
       "build_status": "Six cumulative animation-free states: five table columns followed by the callout.",
-      "review_status": "The exact Fall PDF page 13 contains a five-column partition table and the final \u2208b4 callout. The editable table has five columns; crosswalk maps all five column chunks to graphic frame 537 and the final chunks to editable text shape 559.",
+      "review_status": "The exact Fall PDF page 13 contains a five-column partition table and the final ∈b4 callout. The editable table has five columns; crosswalk maps all five column chunks to graphic frame 537 and the final chunks to editable text shape 559.",
       "states": [
         {
           "label": "1/6",
@@ -5175,6 +5175,544 @@
           }
         }
       ]
+    },
+    {
+      "output_slide": 51,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 11,
+      "reference_pdf_page": 11,
+      "converted_pptx_slide": 11,
+      "decision": "Preserve all 18 Keynote build chunks in exact build_chunk_order: function callout, four progressive columns of the editable table, editable blue partition sketch, then twelve example values and block labels. The sketch is one converted editable group; values and labels are separate editable text shapes. Use the explicit chunk crosswalk rather than slide_build_order.",
+      "build_status": "18 cumulative static states: function callout; table columns 1–4; partition sketch; then twelve mapped example labels/values.",
+      "review_status": "Exact Fall PDF page 11 and converted candidate visuals identify table frame 460, editable sketch group 461, callout shape 486, and text shapes 473–484. Crosswalk mappings are manually resolved; generated state render and native Google comparison remain pending.",
+      "states": [
+        {
+          "label": "1/18",
+          "build_chunk_ids": [
+            "1808440"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "460",
+              "461",
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "2/18",
+          "build_chunk_ids": [
+            "1656109"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "460": 1
+            },
+            "hidden_drawing_object_ids": [
+              "461",
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "3/18",
+          "build_chunk_ids": [
+            "1656110"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "460": 2
+            },
+            "hidden_drawing_object_ids": [
+              "461",
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "4/18",
+          "build_chunk_ids": [
+            "1656111"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "460": 3
+            },
+            "hidden_drawing_object_ids": [
+              "461",
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "5/18",
+          "build_chunk_ids": [
+            "1656112"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "460": 4
+            },
+            "hidden_drawing_object_ids": [
+              "461",
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "6/18",
+          "build_chunk_ids": [
+            "1656113"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "473",
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "7/18",
+          "build_chunk_ids": [
+            "2221053"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "479",
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "8/18",
+          "build_chunk_ids": [
+            "2221054"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "478",
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "9/18",
+          "build_chunk_ids": [
+            "2221055"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "484",
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "10/18",
+          "build_chunk_ids": [
+            "2221056"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "476",
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "11/18",
+          "build_chunk_ids": [
+            "2221057"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "483",
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "12/18",
+          "build_chunk_ids": [
+            "2221058"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "475",
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "13/18",
+          "build_chunk_ids": [
+            "2221059"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "481",
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "14/18",
+          "build_chunk_ids": [
+            "2221060"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "474",
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "15/18",
+          "build_chunk_ids": [
+            "2221061"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "480",
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "16/18",
+          "build_chunk_ids": [
+            "2221062"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "477",
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "17/18",
+          "build_chunk_ids": [
+            "2221063"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "482"
+            ]
+          }
+        },
+        {
+          "label": "18/18",
+          "build_chunk_ids": [
+            "2221064"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 55,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 15,
+      "reference_pdf_page": 15,
+      "converted_pptx_slide": 15,
+      "decision": "Preserve the two ordered LineDrawForLine events as two cumulative static states. Each source line is one separate editable red line shape crossing the table.",
+      "build_status": "Two cumulative static states: first red diagonal line, then the second line completes the X.",
+      "review_status": "Exact Fall PDF page 15 and converted PPTX identify editable red line shapes 624 and 625 over the crossed-out table. The first event maps to 624 and the second to 625; generated state render and native Google comparison remain pending.",
+      "states": [
+        {
+          "label": "1/2",
+          "build_chunk_ids": [
+            "1796615"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "625"
+            ]
+          }
+        },
+        {
+          "label": "2/2",
+          "build_chunk_ids": [
+            "1796616"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 57,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 17,
+      "reference_pdf_page": 17,
+      "converted_pptx_slide": 17,
+      "decision": "Preserve all eight meaningful builds in exact Keynote build_chunk_order: portrait drop-build, editable function signature, five progressive columns in the editable table, then the Key Idea text reveal. Keep the callout background and code bubble editable.",
+      "build_status": "Eight cumulative states: portrait, signature, table columns 1–5, then Key Idea text.",
+      "review_status": "Exact Fall PDF page 17 and converted candidate identify portrait picture 643, signature text shape 645, table frame 641, and Key Idea text shape 647. The drop-build target is manually mapped to the portrait; generated state render and native Google comparison remain pending.",
+      "states": [
+        {
+          "label": "1/8",
+          "build_chunk_ids": [
+            "2237200"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "645",
+              "641",
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "2/8",
+          "build_chunk_ids": [
+            "1810806"
+          ],
+          "operations": {
+            "hidden_drawing_object_ids": [
+              "641",
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "3/8",
+          "build_chunk_ids": [
+            "2237201"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "641": 1
+            },
+            "hidden_drawing_object_ids": [
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "4/8",
+          "build_chunk_ids": [
+            "2237202"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "641": 2
+            },
+            "hidden_drawing_object_ids": [
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "5/8",
+          "build_chunk_ids": [
+            "2237203"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "641": 3
+            },
+            "hidden_drawing_object_ids": [
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "6/8",
+          "build_chunk_ids": [
+            "2237204"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "641": 4
+            },
+            "hidden_drawing_object_ids": [
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "7/8",
+          "build_chunk_ids": [
+            "2237205"
+          ],
+          "operations": {
+            "visible_table_columns": {
+              "641": 5
+            },
+            "hidden_drawing_object_ids": [
+              "647"
+            ]
+          }
+        },
+        {
+          "label": "8/8",
+          "build_chunk_ids": [
+            "1819234"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 75,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 36,
+      "reference_pdf_page": 35,
+      "converted_pptx_slide": 36,
+      "decision": "Preserve the editable table appearance followed by the two ordered paragraphs in the question/answer text box as three cumulative static states.",
+      "build_status": "Three states: editable partition table, question paragraph, then the answer paragraph.",
+      "review_status": "Exact Fall PDF page 35 and converted candidate identify table frame 1418 and editable two-paragraph text shape 1412. The unlocated first Keynote target is manually mapped to the table from its visible content and order; generated state render and native Google comparison remain pending.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "2018517"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1412": 0
+            }
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "1932255"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1412": 1
+            }
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "1932257"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "1412": 2
+            }
+          }
+        }
+      ]
     }
   ],
   "non_expansions": [
@@ -5317,6 +5855,22 @@
         "2090505"
       ],
       "review_status": "Crosswalk maps the one build chunk to converted object 1559 (text_shape); visual and native Google review remain open."
+    },
+    {
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 32,
+      "reference_pdf_page": 32,
+      "converted_pptx_slide": 32,
+      "decision": "The three build chunks address the movie-start trigger and its static poster/frame objects; they do not produce three distinct instructional static states. Preserve the complete editable slide once with the frame and poster picture.",
+      "build_status": "One complete static slide representing the movie poster; no extra reveal state.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [
+        "1495418",
+        "1499816",
+        "1500315"
+      ],
+      "review_status": "The source Keynote package contains pasted-movie PNG poster assets but no playable movie file, and the converted PPTX contains no video relationship. The visual poster is represented by black frame shape 1391 plus separate editable picture 1392; compare this retained object-level poster against Fall PDF page 32 during full review."
     }
   ]
 }

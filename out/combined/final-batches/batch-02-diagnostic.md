@@ -1,6 +1,6 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-29 22:40 EST (`America/Indiana/Indianapolis`).
+**Updated:** 2026-11-30 00:15 EST (`America/Indiana/Indianapolis`).
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Continue through all
 16 batches in order; a pilot or a partial batch is not completion. No reason is
@@ -28,10 +28,10 @@ Durable source, build-sequence, and object-crosswalk files:
 - [`batch-02-input-space-table-map.csv`](batch-02-input-space-table-map.csv)
 - [`repair_batch02_inputspace_tables.py`](../repair_batch02_inputspace_tables.py)
 
-The rebuilt 92-slide local static candidate has two dividers, 38 Test Anatomy
-source slides, and 52 Input Space source slides. It includes the source
-repairs for Input Space slides 2, 3, and 8, mapped to outputs 42, 43, and 48.
-The full native 92-slide WIP is in the project root as
+The initial 92-slide local static candidate has two dividers, 38 Test Anatomy
+source slides, and 52 Input Space source slides. It includes source repairs
+for Input Space slides 2, 3, and 8, mapped to outputs 42, 43, and 48. The full
+native 92-slide WIP is in the project root as
 [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, current revision
 `l-oeZoiXRn3Mfg`. Live metadata confirms the exact title
@@ -40,30 +40,39 @@ slide IDs. All full-batch WIPs use `CS408 Batch <n> - WIP - needs fixes` and
 are renamed in place only after acceptance; do not create duplicate full-batch
 decks.
 
-The manifest classifies all 17 Test Anatomy build slides: 15 expand to 83
-cumulative states and two single-event builds remain static. Input Space has 25
-meaningful sequences expanded to 194 cumulative states, including the 51-chunk
-diagram sequence on source slide 3. Eight one-chunk Input Space builds remain
-complete static states. Thirty-three of 39 Input Space build-bearing slides are
-classified; six remain (slides 11, 15, 17, 32, 35, and 36). The Round 91 local
-candidate has 329 ordered slides and 277 generated build-state rows; its map
-also has 50 other source-slide rows and two divider rows. Crosswalks resolve
-all 85 Test Anatomy chunks and 231/238 Input Space chunks. Seven targets remain
-unmatched on source slides 11, 17, 29, 32, 36, 37, and 49.
+The Round 92 manifest classifies all 17 Test Anatomy build slides: 15 expand
+to 83 cumulative states and two single-event builds remain static. It also
+classifies all 38 selected, unskipped Input Space build-bearing slides: 29
+meaningful sequences expand into 225 cumulative states and nine remain complete
+static slides. The separate source-order 35 show-tree node is explicitly
+skipped and excluded. The 356-slide Round 93 candidate and map contain 308
+build-state rows, 46 other source-slide rows, and two divider rows. All 356
+slides carry 9 pt note metadata. The 85 Test Anatomy build targets and all 238
+selected Input Space targets resolve in the crosswalks.
 
-Input Space source slide 8 is now classified as three cumulative states in
-Keynote playback order. Its drop-build portrait maps to editable picture 433;
-the next reveals map to editable text shapes 431 and 432. Outputs 167–169 cover
-these states. Source slide 22 remains ten cumulative states at outputs 215–224;
-its three LineDrawForLine targets map to editable purple partition lines
-806–808 within 0.02 pt. All 329 notes in Round 91 carry 9 pt formatting. The
-existing Google WIP is still 92 slides; the expanded candidate has not yet been
-reconciled into it. The tracked page 9 arrow repair is included in the local
-candidate but awaits native Google verification.
+Slide 8 is three cumulative states: editable portrait picture 433, then text
+shapes 431 and 432, at candidate outputs 167–169. Slide 22 remains ten states
+at outputs 215–224; its three LineDrawForLine targets map to editable purple
+partition lines 806–808 within 0.02 pt. Newly classified Input Space states
+include source slide 11 at outputs 180–197, slide 15 at 210–211, slide 17 at
+217–224, and slide 36 at 295–297. Slide 32 has a movie-start event, but the
+Keynote bundle contains poster PNG assets and no playable movie file or PPTX
+video relationship; preserve it as one static poster composite at output 275
+and do not create artificial reveal copies.
 
-The Round 91 PPTX, expanded map, and renders are ignored artifacts under
-`out/.build/batch-02/`; the tracked manifest, crosswalks, repair scripts, and
-this diagnostic make the state decisions reproducible. The latest
+The tracked local PPTX table repair now restores 21 editable table frames with
+all 312 mapped cells. Crosswalk repair also resolves the seven prior unmatched
+selected targets. For slide 11, the group/table/data objects map to group 461,
+table 460, and shapes 473–486; the repeated `b3` labels were distinguished by
+their exact bounds. Slide 15's red line events map to shapes 624 and 625.
+Slide 17 maps its portrait, text, progressive table, and Key Idea objects to
+picture 643, shape 645, table 641, and shape 647. Other resolved static targets
+include slide 29/table 1379, slide 36/table 1418 and text 1412, slide 37/shape
+1426, and slide 49/shape 1571. Exact entries are in the tracked crosswalk.
+
+The Round 93 PPTX, 356-row expanded map, and local renders are ignored artifacts
+under `out/.build/batch-02/`; the tracked manifest, crosswalks, repair scripts,
+and this diagnostic make the decisions reproducible. The latest
 [`audit_keynote_build_objects.py`](../audit_keynote_build_objects.py) uses
 Keynote chunk order as playback order; `slide_build_order` is not playback
 order.
@@ -78,6 +87,11 @@ headers on outputs 84 and 86. All 92 pages were rendered at 120 dpi; after the
 helper's 30-second wait stopped at page 43, the remainder was rendered locally
 in bounded chunks from the same PDF.
 
+Round 93 made no full-WIP write or fresh full-deck export. The existing native
+Google WIP remains the 92-slide presentation at the last fully logged revision
+shown above; current Drive metadata/readback confirms its exact title,
+project-root parent, and 92 ordered slide IDs. Re-read its exact metadata and
+revision before a write. Its Round 74 PDF is the latest full Google evidence.
 Output pages 2–3 were repaired in place and visually inspected against exact
 Fall PDF pages 1–2. Page 2's cover banner is restored; page 3's two blank
 bullet paragraphs are gone, its HW1 line is 33 pt, and the neighboring 37 pt
@@ -197,18 +211,62 @@ artifacts. Re-run the page 2, page 8, and page 3 repair scripts in that order
 before rebuilding; running page 3 directly from the original source would
 overwrite the chained page 2/page 8 repairs.
 
+## Verified page 17 portrait and editable-layout pilot
+
+Input Space source slide 17 is represented by eight ordered build states at
+Round 93 candidate outputs 217–224. The tracked source repair is
+[`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
+It extracts the exact masked portrait object (PDF SVG image `#image5`) from
+Fall PDF page 17, preserves its clip-path composition, and replaces only
+picture shape 643 on candidate slide position 57. The table, text, and code
+remain separate editable objects. The repaired source PPTX is
+`out/.build/batch-02/repaired/input-space-page17-portrait-r93-static.pptx`;
+the expanded candidate is
+`out/.build/batch-02/assembled/batch-02-build-expansion-r93.pptx` with its
+356-row map. These are ignored rebuild outputs.
+
+The nine-slide Google pilot, consisting of the source-deck divider and all
+eight states, is
+[in `Pilots`](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit).
+Drive metadata confirms the pilot parent, and native readback confirms nine
+ordered slides at revision `KZOpjUYR6RKcWg`. On the final slide (`p9`), the
+native objects are title `p9_i638`, body `p9_i639`, table `p9_i641`, portrait
+`p9_i643`, code `p9_i645`, and Key Idea `p9_i647`.
+
+Native repairs restored Source Sans Pro while preserving mixed bold/underline
+formatting: 59 pt title, 36 pt body, 27 pt Key Idea, and the table's original
+cell sizes and emphasis (4 rows × 5 columns, 20 editable cells). The body box
+was widened from 900 pt to 920 pt at its original x/y position. This removes
+the extra wrap on “domain” and moves the “In other words” and final bullet
+lines back to their source vertical positions, clearing the code callout. The
+portrait no longer covers the table. Source fonts and placements were compared
+with exact Fall PDF page 17; current native readback confirms these properties
+and 9 pt notes.
+
+The connected Google PDF inspected after the portrait, table, body-width, and
+text-font repair set is
+`out/.build/batch-02/pilots/slide17-google-review-r93-widened-body/presentation.pdf`:
+9 pages, 139,178 bytes, SHA256
+`f7ebfd49790396209dbb53a3199d48e43082e588be626cfdec3c4261bc210be6`. It showed
+the complete table, readable editable body, source portrait, and no code/body
+collision. A later native title-font update changed the title to Source Sans
+Pro 59 pt and was confirmed by readback, but that exact latest revision has not
+yet been visually exported. Do a fresh pilot export after any remaining style
+change, then reproduce the source repair in the local candidate and verify it
+again in the full WIP. This pilot does not pass the full-batch gate.
+
 ## Open repairs and work
 
 | Area | Current evidence | Required next work |
 | --- | --- | --- |
-| Input Space slide 9 | Exact Fall PDF page 9 shows two arrows from the “blocks” and “Partition” terms to their matching callouts. The Round 74 Google render at output 49 shows the blue arrow starting at “Choose,” not at “blocks.” Tracked source repair `repair_batch02_inputspace_page9_arrows.py` restores editable custom paths 438 and 443 from the exact Fall bounds; the repair is integrated in the Round 91 local candidate. | Reconcile that candidate into the existing WIP, inspect the changed native arrow objects, export a fresh Google PDF, and verify output 49 against Fall page 9. |
-| Input Space slide 8 | Exact Fall PDF page 8 and the isolated repair pilot show the portrait drop-build followed by two text reveals. The tracked page repair identifies editable picture 433; shapes 431 and 432 hold the ordered text content. Round 91 maps all three events to outputs 167–169. | Reconcile into the existing WIP, inspect the three native states, and compare them against the source and the page 8 pilot evidence. |
-| Input Space slide 3 | The 23 malformed imported arrows were replaced by the exact Fall arrow-only overlay; seven legend labels fit, both headings are bold, and the repair is integrated and visually confirmed at output 44. | Keep the exact-source path overlay as the limited image fallback; retain editable nodes, labels, and all text. |
-| Input Space tables and photos | All 21 native tables contain all 312 mapped cells; readback found no empty cells. Source/build-map reconciliation confirms the 21 selected PPTX frames match the 21 native tables. Round 69 confirms exact Fall photo crops and source placement at outputs 51, 53, and 54. Output 75's 24 pt “Equalateral” cell fits. | Visually compare all 21 table pages in a fresh current export, including the repaired output 52 `OR` positions. |
-| Outputs 74, 84, and 86 | Round 72 repaired output 74's editable body width and output 84's editable formula; Round 73 widened long-header columns on outputs 84 and 86 while preserving total table widths and 28 pt text. Round 74 visually confirms output 74 against Fall page 34 and the one-line formula/header labels on outputs 84 and 86 against Fall pages 44 and 46. | Keep these targeted repairs; include all three in the final full-deck review and source/build map. Continue checking the remaining table pages against their exact Fall references. |
-| Outputs 76 and 78–81 | Output 76 has source build content to classify. Round 70 removed non-source presenter-note spill objects on outputs 78–81 and adjusted the rotated callout on 81; Round 72 contains the latest native geometry, but the newest PDF has not been reviewed. | Compare outputs 76 and 78–81 in the fresh export; preserve meaningful reveals and confirm the overlay, text-spill, and callout fixes visually. |
-| Build states and map | Round 91 locally expands 15 Test Anatomy sequences into 83 states and retains two static builds; all 17 are classified. Input Space has 25 expansions / 194 states and eight static builds, with six build slides (11, 15, 17, 32, 35, 36) still unclassified. Crosswalks resolve 85/85 Test Anatomy and 231/238 Input Space chunks. | Classify the six remaining slides, resolve the seven unmatched targets on slides 11, 17, 29, 32, 36, 37, and 49, and keep the generated map synchronized. |
-| Full batch structure and acceptance | The live 92-slide WIP remains at revision `l-oeZoiXRn3Mfg`; Round 74 is its latest Google PDF. The Round 91 local candidate has 329 ordered slides and is locally mapped/validated, but has not been reconciled into the WIP. Native readback and full-page review of the expanded result remain open. | Keep the same root deck. Reconcile the candidate in place, read back native order and objects, export and inspect every page, validate the final map/package, and accept only when every gate passes. |
+| Input Space slide 9 | Exact Fall PDF page 9 shows two arrows from “blocks” and “Partition” to their matching callouts. Round 74's Google output 49 shows the blue arrow starting at “Choose.” The tracked source repair restores editable custom paths 438 and 443 from exact Fall bounds and is in the Round 93 candidate. | After reconciling into the existing WIP, inspect the native arrows and compare the mapped page against Fall page 9 in the fresh Google PDF. |
+| Input Space slide 8 | Exact Fall PDF page 8 and the isolated repair pilot show the portrait drop-build followed by two text reveals. Editable picture 433 and text shapes 431/432 map to Round 93 states 167–169. | Reconcile, read back all three native states, and compare them against the source and page 8 pilot evidence. |
+| Input Space slide 3 | The 23 malformed imported arrows were replaced by the exact Fall arrow-only overlay; seven legend labels fit, both headings are bold, and the repair was visually confirmed in the pilot and earlier WIP output 44. | Keep the exact-source path overlay as the limited image fallback; retain editable nodes, labels, and all text. Recheck its shifted Round 93 location after reconciliation. |
+| Build mappings and crosswalks | All 17 Test Anatomy builds and all 38 selected, unskipped Input Space builds are classified. There are 44 expanded sequences / 308 cumulative states and 11 static single-event builds. All 85 Test Anatomy and 238 selected Input Space targets resolve. Input Space source order 35 is skipped and excluded. | Preserve the Round 93 source order and generated map through repair/rebuild. Keep source slide 32 as one poster-composite state because no playable movie asset exists. |
+| Input Space slide 11, 15, and 17 layouts | Their meaningful builds map to outputs 180–197, 210–211, and 217–224. The page 17 pilot replaces the obscuring poster with the exact clipped portrait and retains the editable table, text, and code. Native font styling and a 920 pt body width resolve the wrap and code collision; its final title-font change still needs a fresh visual export. Slide 11 table wrapping/overlap and slide 15 surrounding geometry remain open. | Export the final page 17 pilot revision and compare all eight states with exact Fall page 17, integrate the portrait repair into the 356-slide source candidate, and repair/review slides 11 and 15. Use the full WIP export for acceptance. |
+| Input Space tables and photos | The local PPTX repair restores 21 editable table frames with all 312 mapped cells. The existing native WIP previously read back 21 populated tables. Round 69 confirms exact Fall photo crops and source placement on outputs 51, 53, and 54; output 75's 24 pt “Equalateral” cell fits. | Inspect every mapped table state and photo in a fresh post-reconciliation Google export, including source slide 40's two tables and the output 52 `OR` spacing repair. |
+| Existing native visual repairs | Round 72 repaired old WIP output 74's editable body width and output 84's formula; Round 73 widened headers on outputs 84 and 86 while preserving table width and 28 pt text. Round 74 verifies these against Fall pages 34, 44, and 46. | Keep these repairs in the same live deck and recheck their new mapped positions in the expanded Google PDF. |
+| Full batch structure and acceptance | Current Drive metadata/readback confirms the root WIP title, project-root parent, and 92 ordered slides. The last fully logged revision is `l-oeZoiXRn3Mfg`; Round 74 is the latest full Google PDF. Round 93 remains a local 356-slide candidate plus a nine-slide pilot in `Pilots`; no full WIP write or fresh full export occurred. | Finish local visual repairs, re-read exact Drive metadata/revision, reconcile into the same WIP, verify native order/objects and 9 pt notes, export and inspect every Google PDF page, close exceptions, and accept only when all gates pass. |
 
 Keep speaker-note text at 9 pt on every slide, including empty note bodies, and
 verify only through native note metadata. Keep full-size PPTX/PDF/renders in

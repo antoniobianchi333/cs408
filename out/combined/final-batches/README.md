@@ -63,7 +63,7 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-29 22:43 Indianapolis time (Round 91 local expansion)
+### Batch 2 current checkpoint — 2026-11-30 00:15 Indianapolis time (Round 93 portrait pilot)
 
 Batch 2 is active and not accepted. The same native 92-slide Google WIP remains
 in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
@@ -72,28 +72,48 @@ ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
 revision: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The local Round 91 expanded candidate has 329 slides: 277 build-state rows,
-50 other source-slide rows, and two divider rows. It includes 15 Test Anatomy
-sequences expanded to 83 states and two static single-event builds. Input Space
-has 25 expanded sequences totaling 194 states and eight static builds; 33/39
-build-bearing slides are classified, with slides 11, 15, 17, 32, 35, and 36
-remaining. Crosswalks resolve 85/85 Test Anatomy chunks and 231/238 Input Space
-chunks; seven unmatched targets are on slides 11, 17, 29, 32, 36, 37, and 49.
+The Round 93 local expanded candidate has 356 slides: 308 build-state rows,
+46 other source-slide rows, and two divider rows. It contains all 17 classified
+Test Anatomy build slides (15 sequences / 83 states and two static builds) and
+all 38 selected, unskipped Input Space build slides (29 sequences / 225 states
+and nine static builds). Source order 35 is a skipped show-tree node and is
+excluded. All 85 Test Anatomy and 238 selected Input Space build-object targets
+resolve in the crosswalks. The expanded map has 356 ordered rows and every
+slide has 9 pt speaker-note metadata.
 
-Source slide 8 is expanded into three ordered states at local outputs 167–169.
-The editable portrait drop-build maps to picture 433, followed by text shapes
-431 and 432. Source slide 22 remains ten ordered states at outputs 215–224;
-its partition lines map to editable shapes 806–808. The Round 91 package map
-and all 329 9 pt speaker notes are verified locally. The expanded candidate is
-not yet reconciled into the live WIP. Finish the six remaining slide
-classifications, resolve seven object targets, reconcile into the same deck,
-complete native readback and fresh full-page review, and record acceptance
+Input Space slide 8 maps to three ordered states at outputs 167–169; portrait
+picture 433 precedes text shapes 431 and 432. Slide 22 remains ten states at
+outputs 215–224, with editable partition lines 806–808. The newly mapped slide
+11, 15, 17, and 36 states occupy outputs 180–197, 210–211, 217–224, and
+295–297. Slide 32's unavailable movie is represented by its source poster
+composite as one static slide. The local table repair restores all 312 cells
+in 21 editable tables. These package/map/note checks and the 356-page local
+LibreOffice PDF are diagnostic only; the local PDF is not Google acceptance
+evidence.
+
+The exact Fall portrait and table-overlap repair for Input Space slide 17 has
+passed a small [nine-slide Google pilot](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit).
+Its editable table and text remain
+native; native readback confirms Source Sans Pro styling, preserved bold runs,
+and a 920 pt body box. The fresh pilot PDF was visually inspected before a
+final title-font metadata update; the latest title style is confirmed by native
+readback and still needs a fresh visual export. The current repair script is
+[`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
+
+The existing native WIP remains the 92-slide project-root deck at the last
+fully logged revision `l-oeZoiXRn3Mfg`, with Round 74 as its latest full Google
+PDF. Current Drive metadata/readback confirms the exact WIP title, project-root
+parent, and 92 ordered slide IDs. Round 93 made no full-WIP write or fresh
+full-deck export, and the 356-slide candidate has not been reconciled. Slide
+11/15 geometry, remaining full-candidate visual review, full WIP reconciliation,
+native order/object readback, and complete Google PDF inspection remain open.
+Finish local visual repair, reconcile into the same deck, and record acceptance
 before Batch 3.
 
 
 The exact Fall references, visual repairs, and reference gap remain documented
 in the [diagnostic](batch-02-diagnostic.md) and
-[conversion runbook](../SLIDE_CONVERSION.md#round-76--batch-2-input-space-slide-8-build-map-and-round-91-candidate).
+[conversion runbook](../SLIDE_CONVERSION.md#round-78--batch-2-input-space-slide-17-portrait-and-editable-layout-pilot).
 
 ### Historical Batch 2 checkpoint — 2026-11-29 19:42 EST (superseded by Round 72)
 

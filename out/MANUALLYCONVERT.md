@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-29, Batch 2 source preparation. No manual PDF exports
-are currently requested. The Test Anatomy Fall PDF has the same 37-page span
-as the Keynote but predates a later Keynote update; use it as a documented
-comparison reference while checking the newer source delta. Do not request a
-manual export unless exact-source rendering or another reliable reference is
-needed after the available local methods are tried.
+**Last checked:** 2026-11-30, Batch 2 Round 93 source/build and pilot review.
+No manual PDF exports are currently requested. The Test Anatomy Fall PDF has the same
+37-page span as the Keynote but predates a later Keynote update; use it as a
+documented comparison reference while checking the newer source delta. Do not
+request a manual export unless exact-source rendering or another reliable
+reference is needed after the available local methods are tried.
 
 **Keep-going rule:** a missing manual export is a reference task, not a reason
 to stop the project. No reason is a good reason to stop before all 16 batches

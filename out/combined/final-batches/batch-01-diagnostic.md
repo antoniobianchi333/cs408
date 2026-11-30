@@ -9,6 +9,11 @@ now active; continue through all 16 batches in order. No reason is a good
 reason to stop before all 16 batches pass acceptance; keep advancing
 independent work whenever a dependency is delayed.
 
+The repair queues and “not accepted” statements in older sections below are
+historical checkpoints from before Round 58. They are superseded by the
+passed [Batch 1 acceptance record](batch-01-acceptance.md); Batch 1 has no open
+acceptance exception. Current project work is Batch 2.
+
 ## Accepted native deck and visual review
 
 The accepted deck is in the project Drive root, ID
@@ -818,7 +823,7 @@ creates compact package-preserving pilot subsets. See the [Round 18](../SLIDE_CO
 and [Round 23](../SLIDE_CONVERSION.md#round-23--batch-1-introduction-page-12-ai-policy-build)
 records for the native Google links and PDF renders.
 
-## Next actions for this batch
+## Historical next actions before acceptance (superseded by Round 58)
 
 1. Keep working in the same Drive-root WIP; before any further write, reread
    exact file metadata, revision, slide order, and target object IDs. Use a fresh
@@ -831,7 +836,7 @@ records for the native Google links and PDF renders.
 4. Keep all speaker-note text at 9 pt and verify by native metadata only;
    never inspect notes visually.
 
-## Open questions and acceptance blockers
+## Historical questions and blockers before acceptance (closed by Round 58)
 
 - The full 272-page R56b visual sweep is complete; no new defect was identified
   beyond the known user-owned schedule exception at output 29 (`p26`). The 272

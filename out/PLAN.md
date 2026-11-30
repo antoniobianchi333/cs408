@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 22:43 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-30 00:15 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -28,9 +28,9 @@ resume the blocked step when it is available.
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
 decks. Its 92-slide native Google WIP is in the project root as [CS408 Batch 2
 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-at verified revision `l-oeZoiXRn3Mfg`. Live Drive metadata and native Slides
-readback confirm its exact title `CS408 Batch 2 - WIP - needs fixes`, its
-project-root parent, and all 92 ordered slide IDs. Use
+last verified at revision `l-oeZoiXRn3Mfg`. That existing deck has the exact
+title `CS408 Batch 2 - WIP - needs fixes` and belongs directly in the project
+root. Before the next write, re-read its metadata and revision. Use
 `CS408 Batch <n> - WIP - needs fixes` for each active full-batch deck; rename
 that same deck in place to
 `CS408 Batch <n> - accepted - <descriptor>` only after acceptance. Do not
@@ -58,30 +58,41 @@ confirms `# Parameters` and `# Blocks` fit on one line, matching Fall PDF
 pages 44 and 46. The durable request generator is
 [`repair_batch02_round73_table_headers.py`](combined/repair_batch02_round73_table_headers.py).
 
-The exact-source check of Batch 2 output 49 found the blue arrow starts at “Choose” instead of “blocks.” The tracked source repair restores both editable arrow paths from Fall PDF page 9 geometry. It is included in the Round 91 local expanded candidate; native Google verification remains pending after reconciliation into the existing WIP.
+The exact-source check of Batch 2 output 49 found the blue arrow starts at
+“Choose” instead of “blocks.” Its tracked source repair restores both editable
+arrow paths from Fall PDF page 9 geometry and is in the Round 93 candidate.
+Native Google verification remains pending after reconciliation.
 
 The source/build inventories identify 17 build-bearing Test Anatomy slides
-with 85 chunks and 39 build-bearing Input Space slides with 241 chunks. All 17
-Test Anatomy build slides are classified: 15 expand to 83 cumulative states and
-two single-event builds remain static. Input Space has 25 meaningful sequences
-expanded to 194 cumulative states and eight one-chunk sequences classified as
-static. Thirty-three of 39 Input Space build-bearing slides are classified; six
-remain (slides 11, 15, 17, 32, 35, and 36). The Round 91 local candidate has
-329 ordered slides; the live Google WIP remains at its 92-slide static baseline
-pending reconciliation. Crosswalks resolve 85/85 Test Anatomy and 231/238
-Input Space chunks; seven targets remain unmatched on slides 11, 17, 29, 32,
-36, 37, and 49. Input Space slide 8's portrait plus two text reveals now map to
-editable objects and occupy local outputs 167–169. Slide 22's ten LineDraw and
-object-reveal states occupy outputs 215–224. The page 9 arrow repair is also
-integrated. The newer Test Anatomy Keynote slide has no page in the September
-PDF; preserve that comparison-reference gap.
+and 39 Input Space build-bearing nodes. All 17 Test Anatomy slides are
+classified: 15 expand to 83 cumulative states and two single-event builds
+remain static. Input Space has 38 selected, unskipped build-bearing slides:
+29 meaningful sequences expand to 225 cumulative states, and nine remain
+complete static slides. Source order 35 is explicitly skipped and excluded.
+The Round 93 local candidate has 356 ordered slides: 308 generated build-state
+rows, 46 other source-slide rows, and two dividers. All 356 slides carry 9 pt
+speaker-note metadata. Crosswalks resolve all 85 Test Anatomy chunks and all
+238 selected Input Space targets. The Input Space movie-start target maps to
+its static poster composite because the Keynote bundle has no playable video.
+The newer Test Anatomy Keynote slide has no page in the September PDF; preserve
+that comparison-reference gap.
 
-The ordered source page maps, build-sequence maps, source-node audit, and
-build-object crosswalks are durable. The Round 91 expanded map is generated
-under ignored `.build`; the tracked manifest records the state decisions. Full
-WIP reconciliation, native order/object readback, current Google PDF review,
-and acceptance remain open. Continue visual review of all 92 current WIP pages
-and all 21 table pages after the expanded candidate is reconciled.
+The ordered source page maps, build-sequence maps, source-node audit,
+crosswalks, table map, and page 17 portrait repair script are durable. The
+356-row Round 93 expanded map, PPTX, and diagnostic PDF are generated under
+ignored `.build`; the tracked manifest records the state decisions. The
+Round 93 Google pilot repaired Input Space slide 17's obscuring poster with
+the exact clipped Fall portrait while keeping the table and text editable.
+Native readback confirms restored Source Sans Pro styling, the editable 4×5
+table, preserved bold emphasis, and a 920 pt body box that removes the extra
+wrapped line and code overlap. The inspected pilot PDF predates a final title
+font metadata update; readback confirms the latest title style, and a fresh
+visual export is still needed. The 21 local editable tables contain all 312
+mapped cells. The local LibreOffice PDF is not Google acceptance evidence.
+The existing 92-slide WIP has not been structurally reconciled, and no
+full-batch WIP write or fresh Google PDF occurred in Round 93. Slide 11/15
+visual repairs, remaining candidate review, native order/object readback, a
+fresh full Google PDF, page-by-page comparison, and acceptance remain open.
 
 The page 8 Input Space repair is reproducible in
 [`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
@@ -109,7 +120,7 @@ pages were visually inspected. The arrow region is the slide's current
 object-level image fallback; the rest of the diagram remains editable.
 
 The static local candidate builder verifies the 92 source-slide order and adds
-9 pt speaker notes; the Round 91 expander creates the 329-slide build-state
+9 pt speaker notes; the build-state expander creates the 356-slide Round 93
 candidate described above. The 21 tables map to Input Space source slides 11–19,
 28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40 each contain two.
 Source/build-map reconciliation confirms a one-to-one match between the 21
@@ -641,19 +652,20 @@ batch size, API behavior, and review effort become measurable.
 
 ### Batch 2 next steps, in order
 
-1. Classify the six unclassified Input Space build slides (11, 15, 17, 32, 35,
-   36) and resolve the seven unmatched targets on slides 11, 17, 29, 32, 36, 37,
-   and 49. Preserve source chunk playback order. Estimate: 3–6 active hours.
-2. Reconcile the verified 329-slide Round 91 local candidate and confirmed
-   native visual repairs into the same Google WIP, retaining editable content.
+1. Integrate the verified slide 17 portrait/table/body repair into the local
+   source candidate, then review and repair all 356 slides against exact Fall
+   references. Prioritize Input Space slides 11 and 15 and any remaining table,
+   code, or object geometry issues. Keep only the smallest necessary image
+   fallback. Estimate: 3–6 active hours.
+2. Rebuild and validate the 356-row candidate/map after repairs, then read the
+   current native WIP metadata and reconcile into that same Drive presentation.
    Estimate: 3–6 active hours.
-3. Read back native order and relevant objects, export one fresh Google PDF,
-   compare all pages against exact Fall references or the documented Test
-   Anatomy reference gap, then repair and recheck affected pages. Estimate:
-   5–9 active hours.
-4. Complete the map and exception log, validate package order and native note
-   metadata, record evidence, and accept only after every gate passes. Estimate:
-   2–4 active hours.
+3. Read back native slide order and relevant objects, export one fresh Google
+   PDF, inspect every page against the best available exact-revision source,
+   and repair/recheck affected pages in place. Estimate: 5–9 active hours.
+4. Complete map reconciliation and exception records, verify native 9 pt
+   notes and local package order, record evidence, and accept Batch 2 only when
+   every gate passes. Estimate: 2–4 active hours.
 
 
 These are active-time ranges; Drive pacing and any repair reruns add elapsed
@@ -936,20 +948,19 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 
 ## Next action
 
-1. Classify the six remaining Input Space build slides (11, 15, 17, 32, 35, 36) and resolve
-   the seven remaining object targets on slides 11, 17, 29, 32, 36, 37, and 49. Preserve source chunk playback order. **Estimate:
-   3–6 active hours.**
-2. Reconcile the verified 329-slide Round 91 local candidate and all proven
-   native visual repairs into the existing 92-slide Google WIP in place. Keep
-   one project-root WIP and preserve editable objects. **Estimate: 3–6 active
+1. Integrate the Round 93 slide 17 repair, then review and repair the 356-slide
+   candidate against exact Fall PDF pages. Address slide 11/15 and remaining
+   geometry issues while retaining editable content. **Estimate: 3–6 active
    hours.**
-3. Read back native slide order and relevant objects, export one fresh Google
-   PDF, and compare every page to the exact Fall source PDFs or the documented
-   Test Anatomy reference gap. Repair affected pages and inspect the full
-   329-slide result. **Estimate: 5–9 active hours.**
-4. Finish the source/build map and exception log, validate local package order,
-   native notes, and the Google PDF evidence, then accept Batch 2 only when all
-   checks pass. **Estimate: 2–4 active hours.**
+2. Rebuild and validate the local map/package, re-read exact Drive metadata and
+   revision, then reconcile into the existing 92-slide WIP in place.
+   **Estimate: 3–6 active hours.**
+3. Read back native order and objects, export one fresh Google PDF, inspect all
+   pages, and repair/recheck affected output pages against the best available
+   sources. **Estimate: 5–9 active hours.**
+4. Reconcile the final map and exception log, verify 9 pt native notes and all
+   local/native evidence, then accept only when the full Batch 2 gate passes.
+   **Estimate: 2–4 active hours.**
 5. Continue to Batch 3 and then Batch 16 in order. Keep Drive calls at least
    5.5 seconds apart, never use a shell/network downloader, and refresh this
    plan and STATUS after major changes and about hourly.

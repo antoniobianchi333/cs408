@@ -780,7 +780,7 @@ candidate is not yet integrated. The export used the documented connected
 helper and bounded compatibility route. No shell or network downloader was
 used.
 
-## Current Batch 1 WIP — Round 34
+## Historical Batch 1 WIP — Round 34 (superseded by Round 58 acceptance)
 
 On 2026-11-28, Drive metadata confirmed that the same full-batch WIP remains
 in the CS 408 project root: ID
@@ -1169,7 +1169,7 @@ keep Drive calls at least 5.5 seconds apart, and update STATUS with an
 Indianapolis-local timestamp and its full ordered contents about hourly and
 after milestones.
 
-## Current project state — 2026-11-29, Round 60
+## Historical project state — 2026-11-29, Round 60 (superseded by Round 61)
 
 Batch 1 is accepted; Batch 2 is active and not accepted. There is no full Batch
 2 deck in the project root. Its 92-slide static baseline still needs build
@@ -1254,7 +1254,7 @@ Drive or LibreOffice approval is pending. Refresh STATUS about hourly and after
 major milestones, including its required Indy timestamp, Arial 8 pt all-text
 format, and prescribed section order.
 
-## Current project state — 2026-11-29, Round 65
+## Historical project state — 2026-11-29, Round 65 (superseded by Round 69)
 
 Batch 1 is accepted; Batch 2 is active and not accepted. The existing native
 Batch 2 WIP remains in the project root under the exact title
@@ -1283,7 +1283,7 @@ space calls at least 5.5 seconds apart, and use the documented Slides helper
 for exports; no Drive or LibreOffice approval is pending. The latest usage
 reader value was `5h 82% left · weekly 56% left` at 18:30 Indianapolis time.
 
-## Current project state — 2026-11-29, Round 69
+## Historical project state — 2026-11-29, Round 69 (superseded by Round 74)
 
 Batch 1 is accepted; Batch 2 is active and not accepted. The same native
 Batch 2 WIP remains directly in the project root with exact title
@@ -1348,7 +1348,7 @@ authorization are active; no approval is currently pending. For any future
 command escalation, update STATUS with the exact action and scope first.
 
 
-## Current Batch 2 Drive checkpoint — 2026-11-29 21:13 Indianapolis time
+## Historical Batch 2 Drive checkpoint — 2026-11-29 21:13 Indianapolis time (Round 74 PDF remains latest; state superseded by Round 75)
 
 The same native Batch 2 presentation remains in the project-root folder
 `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, ID
@@ -1381,7 +1381,7 @@ revision immediately before the write. Then pace each Drive call by at least
 5.5 seconds, read back native order and changed objects, and export a fresh PDF
 through the documented connected helper. Keep small import tests in `Pilots`.
 
-## Round 76 current Drive and local-candidate status — 2026-11-29 22:43 Indianapolis time
+## Historical Round 76 Drive and local-candidate status — 2026-11-29 22:43 Indianapolis time (superseded by Round 77)
 
 The existing native Batch 2 WIP remains in project-root folder
 `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, ID
@@ -1400,3 +1400,54 @@ revision immediately before edits, pace every Drive call by at least 5.5
 seconds, read back native order and changed objects, export a fresh Google PDF
 after each repair set, and keep isolated tests in `Pilots`. Never use `curl` or
 another shell/network downloader for Drive content.
+
+## Historical Round 77 project state — 2026-11-29 23:22 Indianapolis time (superseded by Round 78)
+
+Round 92 completed local Batch 2 build mapping and candidate validation; it did
+not call Drive to write the WIP or export a new Google PDF. The last verified
+WIP metadata in this project record is still the 92-slide deck
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at revision
+`l-oeZoiXRn3Mfg`. Round 74 remains the latest Google PDF for that live deck.
+Because Round 92 made no change to it, read exact metadata and revision again
+before the next write; do not infer freshness from the title.
+
+The Round 92 local candidate was 356 slides with 356 map rows and 9 pt notes;
+the manifest classifies all selected Batch 2 builds and crosswalks resolve all
+85 Test Anatomy plus 238 selected Input Space targets. The local PDF is not a
+Google export and is not acceptance evidence. Finish local visual repairs,
+then repair the same native WIP in place, read back its new order and objects,
+and export a fresh Google PDF through the documented no-curl connected helper.
+Keep every Drive operation serial with at least 5.5 seconds between calls.
+
+## Round 78 current Drive state — 2026-11-30 00:15 Indianapolis time
+
+The current native Batch 2 WIP was rechecked by exact metadata and Slides
+readback in the designated project root. Drive reports the title
+`CS408 Batch 2 - WIP - needs fixes`, parent folder
+`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, and 92 ordered slide IDs. The last fully
+logged native revision remains `l-oeZoiXRn3Mfg`; the WIP must be read again for
+its current revision immediately before a future write. Round 74 remains the
+latest full Google PDF: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`. Round 93
+made no write to the full WIP and did not export a new full-deck PDF.
+
+The nine-slide Round 93 Input Space slide 17 pilot is
+[in `Pilots`](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit),
+ID `1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw`. Metadata confirms native
+Google Slides MIME type and parent folder
+`1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`. Its latest readback has nine ordered
+slides and revision `KZOpjUYR6RKcWg`. The pilot PDF was exported through the
+connected Slides export helper using its bounded `include_base64: true`
+compatibility path; no shell/network downloader was used. The inspected PDF is
+9 pages, 139,178 bytes, SHA256
+`f7ebfd49790396209dbb53a3199d48e43082e588be626cfdec3c4261bc210be6`. A later
+native title-font change was confirmed by readback but has not yet had a fresh
+PDF export. Keep the pilot in `Pilots`; it is not a full-batch deck.
+
+The Round 93 local candidate has 356 ordered slides/map rows and 9 pt notes.
+It remains under ignored `out/.build/` and has not been reconciled into the
+existing WIP. Continue using the existing root presentation for the full batch;
+do not create a duplicate. Drive calls remain serial with at least 5.5 seconds
+between them. Keep PDF export on the documented connected helper route and do
+not use `curl` or another shell/network downloader for Drive or signed URLs.

@@ -14,6 +14,11 @@ import argparse
 import csv
 import json
 from pathlib import Path
+from zipfile import ZIP_DEFLATED, ZipFile
+
+from lxml import etree
+
+from build_batch_candidate import presentation_slides
 
 
 HERE = Path(__file__).resolve().parent
@@ -21,6 +26,9 @@ MAP_PATH = HERE / "final-batches" / "batch-02-input-space-table-map.csv"
 SOURCE_KEY = "04-408st-input-space-partitioning.key"
 SOURCE_PDF = "slides/f26-pdfs/04-408st-input-space-partitioning.pdf"
 FONT = "Source Sans Pro"
+P = "http://schemas.openxmlformats.org/presentationml/2006/main"
+A = "http://schemas.openxmlformats.org/drawingml/2006/main"
+NS = {"p": P, "a": A}
 
 
 def cell(text: str, *, size: float = 28, bold: bool = False,
@@ -392,6 +400,125 @@ def requests_for(item: dict[str, object]) -> list[dict[str, object]]:
     return result
 
 
+def _set_cell_border(tc_pr: etree._Element, edge: str, color: str, width_pt: float) -> None:
+    tag = f"{{{A}}}ln{edge}"
+    line = tc_pr.find(tag)
+    if line is None:
+        line = etree.SubElement(tc_pr, tag)
+    line.set("w", str(round(width_pt * 12700)))
+    for child in list(line):
+        line.remove(child)
+    fill = etree.SubElement(line, f"{{{A}}}solidFill")
+    etree.SubElement(fill, f"{{{A}}}srgbClr", val=color.lstrip("#"))
+    etree.SubElement(line, f"{{{A}}}prstDash", val="solid")
+
+
+def _cell_text_body(cell_node: etree._Element, value: dict[str, object]) -> None:
+    tx_body = cell_node.find("a:txBody", NS)
+    if tx_body is None:
+        tx_body = etree.Element(f"{{{A}}}txBody")
+        cell_node.insert(0, tx_body)
+    for child in list(tx_body):
+        tx_body.remove(child)
+    body_pr = etree.SubElement(tx_body, f"{{{A}}}bodyPr", anchor="ctr")
+    body_pr.set("lIns", "90000")
+    body_pr.set("rIns", "90000")
+    body_pr.set("tIns", "45000")
+    body_pr.set("bIns", "45000")
+    etree.SubElement(tx_body, f"{{{A}}}lstStyle")
+    para = etree.SubElement(tx_body, f"{{{A}}}p")
+    etree.SubElement(para, f"{{{A}}}pPr", algn="ctr")
+    run = etree.SubElement(para, f"{{{A}}}r")
+    size = round(float(value["size"]) * 100)
+    run_pr = etree.SubElement(run, f"{{{A}}}rPr", lang="en-US", sz=str(size))
+    if value["bold"]:
+        run_pr.set("b", "1")
+    fill = etree.SubElement(run_pr, f"{{{A}}}solidFill")
+    etree.SubElement(fill, f"{{{A}}}srgbClr", val=str(value["color"]).lstrip("#"))
+    etree.SubElement(run_pr, f"{{{A}}}latin", typeface=FONT)
+    etree.SubElement(run_pr, f"{{{A}}}ea", typeface=FONT)
+    text_node = etree.SubElement(run, f"{{{A}}}t")
+    text_node.text = str(value["text"])
+    etree.SubElement(para, f"{{{A}}}endParaRPr", lang="en-US", sz=str(size))
+
+
+def repair_pptx(input_path: Path, output_path: Path) -> int:
+    """Restore the exact editable source-mapped tables in a local batch PPTX."""
+    with ZipFile(input_path) as source:
+        parts = {name: source.read(name) for name in source.namelist()}
+    _, _, slide_rows = presentation_slides(parts)
+    if len(slide_rows) < max(int(item["output"]) for item in TABLES):
+        raise ValueError("PPTX is missing one or more mapped static slides")
+    patched_cells = 0
+    for item in TABLES:
+        position = int(item["output"])
+        slide_part = slide_rows[position - 1][2]
+        root = etree.fromstring(parts[slide_part])
+        object_id = str(item["table_id"]).rsplit("_i", 1)[1]
+        frames = root.xpath(
+            ".//p:graphicFrame[p:nvGraphicFramePr/p:cNvPr[@id=$fid]]",
+            namespaces=NS, fid=object_id,
+        )
+        if len(frames) != 1:
+            raise ValueError(f"output slide {position}: table {object_id} found {len(frames)} times")
+        frame = frames[0]
+        table_node = frame.find(".//a:tbl", NS)
+        if table_node is None:
+            raise ValueError(f"output slide {position}: table frame {object_id} has no table")
+        row_nodes = table_node.findall("a:tr", NS)
+        cells = item["cells"]
+        if len(row_nodes) != len(cells):
+            raise ValueError(
+                f"output slide {position}: expected {len(cells)} rows, found {len(row_nodes)}"
+            )
+        widths_pt, heights_pt = dimensions(item)
+        grid = table_node.find("a:tblGrid", NS)
+        columns = grid.findall("a:gridCol", NS) if grid is not None else []
+        if len(columns) != len(widths_pt):
+            raise ValueError(
+                f"output slide {position}: expected {len(widths_pt)} columns, found {len(columns)}"
+            )
+        for column, width in zip(columns, widths_pt):
+            column.set("w", str(round(width * 12700)))
+        for ri, (row_node, row_values, height) in enumerate(zip(row_nodes, cells, heights_pt)):
+            row_node.set("h", str(round(height * 12700)))
+            cell_nodes = row_node.findall("a:tc", NS)
+            if len(cell_nodes) != len(row_values):
+                raise ValueError(
+                    f"output slide {position}, row {ri}: expected {len(row_values)} cells, found {len(cell_nodes)}"
+                )
+            for ci, (cell_node, value) in enumerate(zip(cell_nodes, row_values)):
+                tc_pr = cell_node.find("a:tcPr", NS)
+                if tc_pr is None:
+                    tc_pr = etree.SubElement(cell_node, f"{{{A}}}tcPr")
+                tc_pr.set("anchor", "ctr")
+                border_specs = {
+                    "L": (item["border"] if ci == 0 else "#000000", 6 if ci == 0 else 1),
+                    "R": (item["border"] if ci == len(row_values) - 1 else "#000000", 6 if ci == len(row_values) - 1 else 1),
+                    "T": (item["border"] if ri == 0 else "#000000", 6 if ri == 0 else 1),
+                    "B": (item["border"] if ri == len(cells) - 1 else "#000000", 6 if ri == len(cells) - 1 else 1),
+                }
+                for edge, (color, width) in border_specs.items():
+                    _set_cell_border(tc_pr, edge, color, width)
+                _cell_text_body(cell_node, value)
+                patched_cells += 1
+        xfrm = frame.find("p:xfrm", NS)
+        if xfrm is None:
+            raise ValueError(f"output slide {position}: table frame has no transform")
+        off = xfrm.find("a:off", NS)
+        ext = xfrm.find("a:ext", NS)
+        off.set("x", str(round((float(item["x"]) + float(item["col_edges"][0])) * 12700)))
+        off.set("y", str(round((float(item["y"]) + float(item["row_edges"][0])) * 12700)))
+        ext.set("cx", str(round(sum(widths_pt) * 12700)))
+        ext.set("cy", str(round(sum(heights_pt) * 12700)))
+        parts[slide_part] = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with ZipFile(output_path, "w", ZIP_DEFLATED) as output:
+        for name, content in parts.items():
+            output.writestr(name, content)
+    return patched_cells
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--write-map", action="store_true")
@@ -399,9 +526,15 @@ def main() -> None:
     parser.add_argument("--start-output", type=int, default=0)
     parser.add_argument("--end-output", type=int, default=999)
     parser.add_argument("--map-path", type=Path, default=MAP_PATH)
+    parser.add_argument("--repair-pptx", nargs=2, type=Path,
+                        metavar=("INPUT_PPTX", "OUTPUT_PPTX"),
+                        help="populate mapped editable table cells and exact geometry in a local PPTX")
     args = parser.parse_args()
 
-    if args.write_map:
+    if args.repair_pptx:
+        count = repair_pptx(*args.repair_pptx)
+        print(f"repaired {len(TABLES)} tables / {count} editable cells into {args.repair_pptx[1]}")
+    elif args.write_map:
         print(f"wrote {write_map(args.map_path)} cell rows to {args.map_path}")
     elif args.emit_requests:
         selected = [t for t in TABLES
