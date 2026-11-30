@@ -1,0 +1,61 @@
+: how many slides is batch 2?
+" Ran python3 - <<'PY' &
+   shape {'id': '658', 'name': ''} 'Partitioning: Science'
+    shape {'id': '659', 'name': ''} 'Conceptually, a block is a |predicate|, i.e., a boolean valued functions on the input domain (|T|): '
+    shape {'id': '660', 'name': ''} '.'
+    + 2 lines (^t to expand)
+
+" Output 226 begins a six-state build from Input Space slide 19. The build order is present, but its imported 4×3 table is empty; the exact Fall PDF shows 12 cell values. Im repairing that table in the editable
+  PPTX source and will render the six states again before deciding whether it needs a Google pilot.
+
+" Ran sed -n '1,240p' out/combined/repair_batch02_inputspace_slide18.py && python3 - <<'PY' &
+   row 0 <ns0:tr xmlns:ns0="http://schemas.openxmlformats.org/drawingml/2006/main" h="434520"><ns0:tc><ns0:tcPr anchor="t" marL="90000" marR="90000"><ns0:lnL w="720"><ns0:solidFill><ns0:srgbClr val="000000" />&
+    row 1 <ns0:tr xmlns:ns0="http://schemas.openxmlformats.org/drawingml/2006/main" h="434520"><ns0:tc><ns0:tcPr anchor="t" marL="90000" marR="90000"><ns0:lnL w="720"><ns0:solidFill><ns0:srgbClr val="000000" />&
+    row 2 <ns0:tr xmlns:ns0="http://schemas.openxmlformats.org/drawingml/2006/main" h="435240"><ns0:tc><ns0:tcPr anchor="t" marL="90000" marR="90000"><ns0:lnL w="720"><ns0:solidFill><ns0:srgbClr val="000000" />&
+    + 217 lines (^t to expand)
+
+" Ran pdftotext -f 19 -l 19 -layout slides/f26-pdfs/04-408st-input-space-partitioning.pdf - && python3 - <<'PY' &
+   xfrm [('off', {'x': '7634160', 'y': '3736440'}), ('ext', {'cx': '4449960', 'cy': '1304280'})]
+    grid [{'w': '1811520'}, {'w': '938880'}, {'w': '829440'}, {'w': '870120'}]
+    rows [{'h': '434520'}, {'h': '434520'}, {'h': '435240'}]
+    + 11 lines (^t to expand)
+
+" Ran python3 - <<'PY' &
+   3 <a:pPr xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/r&
+    4 <a:pPr xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/r&
+    5 <a:pPr xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/r&
+    + 33 lines (^t to expand)
+
+" Added out/combined/repair_batch02_inputspace_slide19.py (+150 -0)
+      1 +#!/usr/bin/env python3
+      2 +"""Restore the editable partition table and bullet glyphs on Input Space slide 19.
+      3 +
+    + Show details
+
+" Ran python3 out/combined/repair_batch02_inputspace_slide19.py --input out/.build/batch-02/assembled/batch-02-build-expansion-r119.pptx --output out/.build/batch-02/round121-slide19/batch-02-build-expansion-r1&
+   229 ppt/slides/slide262.xml cells= ['Characteristic', 'b1', 'b2', 'b3', 'a is null', 'true', 'false', 'false', 'length of a', 'any', '0', '>0']
+    230 ppt/slides/slide263.xml cells= ['Characteristic', 'b1', 'b2', 'b3', 'a is null', 'true', 'false', 'false', 'length of a', 'any', '0', '>0']
+    231 ppt/slides/slide264.xml cells= ['Characteristic', 'b1', 'b2', 'b3', 'a is null', 'true', 'false', 'false', 'length of a', 'any', '0', '>0']
+    + 5 lines (^t to expand)
+
+" Running mkdir -p out/.build/batch-02/round121-slide19/repaired-render && libreoffice --headless -env:UserInstallation=file:///tmp/cs408-round121-lo-profile --convert-to pdf --outdir out/.build/batch-02/round1&
+    + Show details
+
+
+  Would you like to run the following command?
+
+  Environment: local
+
+  Reason: Allow the authorized LibreOffice conversion to render repaired Batch 2 build states 226231 for source comparison?
+
+  $ mkdir -p out/.build/batch-02/round121-slide19/repaired-render && libreoffice --headless -env:UserInstallation=file:///tmp/cs408-round121-lo-profile --convert-to pdf --outdir
+  out/.build/batch-02/round121-slide19/repaired-render out/.build/batch-02/round121-slide19/batch-02-build-expansion-r121.pptx && pdfinfo
+  out/.build/batch-02/round121-slide19/repaired-render/batch-02-build-expansion-r121.pdf | rg 'Pages|File size' && pdftoppm -f 226 -l 231 -png -r 90
+  out/.build/batch-02/round121-slide19/repaired-render/batch-02-build-expansion-r121.pdf out/.build/batch-02/round121-slide19/repaired-render/state
+
+
+: 1. Yes, proceed (y)
+  2. Yes, and don't ask again for commands that start with `mkdir -p out/.build/batch-02/round121-slide19/repaired-render` (p)
+  3. No, and tell Codex what to do differently (esc)
+
+  Press enter to confirm or esc to cancel
