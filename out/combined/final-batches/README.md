@@ -61,17 +61,25 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-29, Round 61
+### Batch 2 current checkpoint — 2026-11-29, Round 65
 
-Batch 2 is active and not accepted. Its rebuilt 92-slide static candidate has
-two dividers, 38 unskipped Fall Test Anatomy slides, and 52 unskipped Fall
-Input Space slides. The page 2 agenda, page 3 graph, and page 8 portrait/text
-source repairs are integrated locally; the candidate outputs are 42, 43, and
-48. The 92-row candidate map is provisional because meaningful builds still
-need classification, expansion, and generated-state rows. The older Test
-Anatomy PDF has no exact page for one newer Keynote slide. Object crosswalks
-resolve 84/85 Test Anatomy chunks and 229/238 Input Space chunks; nine Input
-Space targets remain unmatched.
+Batch 2 is active and not accepted. The full 92-slide native Google WIP is in
+the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+at revision `C6Djthxksswvog`. Its title follows the required `CS408 Batch 2 - ...`
+format. It contains two dividers, 38 unskipped Fall Test Anatomy slides, and
+52 unskipped Fall Input Space slides. A fresh 92-page Google PDF is 8,036,076
+bytes, SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`.
+Output pages 2–3 were repaired in place and inspected against exact Fall PDF
+pages 1–2. Page 2's banner matches the source; page 3 has no empty bullet
+paragraphs and the HW1 announcement is 33 pt. This targeted check does not
+constitute the full-batch review.
+
+The 92-row map remains provisional because meaningful builds still need
+classification, expansion, and generated-state rows. The older Test Anatomy
+PDF has no exact page for one newer Keynote slide. Object crosswalks resolve
+84/85 Test Anatomy chunks and 229/238 Input Space chunks; nine Input Space
+targets remain unmatched.
 
 The page 8 portrait/text source repair is in
 [`repair_batch02_inputspace_page8_portrait.py`](../repair_batch02_inputspace_page8_portrait.py)
@@ -94,11 +102,20 @@ pages were inspected. The only image fallback on this slide is the arrow
 region.
 
 The tracked candidate builder reports 92 ordered static slides and 9 pt
-speaker notes on every slide. Blank table frames remain on Input Space source
-slides 11, 13, 17, and 34, corresponding to outputs 51, 53, 57, and 74. Build
-classification, table repairs, the completed generated-slide map, and all
-full-batch Google acceptance checks remain open. No full Batch 2 WIP is in the
-project root. See the detailed
+speaker notes on every slide. Full native table readback found 21 empty table
+objects across 19 output slides: 51–59, 68–69, 74–76, 79–81, 84, and 86.
+They map to Input Space source slides 11–19, 28–29, 34–36, 39–41, 44, and 46;
+source slides 39 and 40 each have two tables. Source/build-map reconciliation
+confirms 21 selected source PPTX graphic-frame tables match the 21 native
+Google tables by source page and row/column dimensions. The earlier report of
+15 source frames was a provisional count and is corrected. The tracked
+[312-cell map](batch-02-input-space-table-map.csv) records source text, font
+styling, alignment, and PDF-measured geometry; the request generator is
+[`repair_batch02_inputspace_tables.py`](../repair_batch02_inputspace_tables.py).
+Local reconciliation verified all mapped cell counts and table dimensions.
+Build classification, editable table repairs, the completed generated-slide
+map, and all full-batch Google acceptance checks remain open. Continue
+repairing this same native WIP in place. See the detailed
 [Batch 2 diagnostic](batch-02-diagnostic.md),
 [Round 59 page 8 repair](../SLIDE_CONVERSION.md#round-59--batch-2-input-space-page-8-portrait-and-text-repair),
 [Round 60 page 2 repair](../SLIDE_CONVERSION.md#round-60--batch-2-input-space-page-2-native-bullet-repair), and

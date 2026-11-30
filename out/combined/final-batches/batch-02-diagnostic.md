@@ -1,6 +1,6 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-29 17:09 EST (`America/Indiana/Indianapolis`).
+**Updated:** 2026-11-29 18:30 EST (`America/Indiana/Indianapolis`).
 
 Batch 1 is accepted. Batch 2 is active and not accepted. Continue through all
 16 batches in order; a pilot or a partial batch is not completion. No reason is
@@ -25,6 +25,8 @@ Durable source, build-sequence, and object-crosswalk files:
 - [`batch-02-source-node-audit.csv`](batch-02-source-node-audit.csv)
 - [`batch-02-test-anatomy-build-object-crosswalk.csv`](batch-02-test-anatomy-build-object-crosswalk.csv)
 - [`batch-02-input-space-build-object-crosswalk.csv`](batch-02-input-space-build-object-crosswalk.csv)
+- [`batch-02-input-space-table-map.csv`](batch-02-input-space-table-map.csv)
+- [`repair_batch02_inputspace_tables.py`](../repair_batch02_inputspace_tables.py)
 
 The rebuilt 92-slide local static candidate has two dividers, 38 Test Anatomy
 source slides, and 52 Input Space source slides. It includes the source
@@ -40,9 +42,20 @@ order.
 
 The full candidate, its 92-row static map, and render files are in ignored
 `out/.build/batch-02/` and can be regenerated from the source Keynotes and
-tracked scripts. No full Batch 2 WIP deck has been uploaded to the project
-root. Current Batch 2 Google presentations are small isolated tests in
-`Pilots`.
+tracked scripts. The full native 92-slide WIP is in the project root as
+[CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+Drive ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
+`C6Djthxksswvog`. Keep this deck and repair it in place; use `Pilots` only for
+small isolated tests.
+
+The latest full Google PDF is 92 pages, 8,036,076 bytes, SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`, at
+`out/.build/batch-02/full-wip-google-round63/presentation.pdf`. Native
+repairs to output pages 2–3 were read back and inspected against exact Fall
+PDF pages 1–2. Page 2's cover banner is restored; page 3's two blank bullet
+paragraphs are gone, the HW1 line is 33 pt, and the neighboring 37 pt
+attendance text is preserved. The complete 92-page visual review remains
+open.
 
 ## Verified page 8 repair
 
@@ -162,10 +175,10 @@ overwrite the chained page 2/page 8 repairs.
 | Area | Current evidence | Required next work |
 | --- | --- | --- |
 | Input Space slide 3 | Curves and arrowheads now match the exact Fall PDF through the arrow-only transparent overlay; labels fit and the two agenda headings are bold in the Google pilot. | Carry native geometry and bold repairs into the full WIP, then confirm its PDF at output 44. |
-| Input Space tables | Graphic-frame tables on source slides 11, 13, 17, and 34 import blank while individual text shapes remain; candidate outputs are 51, 53, 57, and 74. | Build or repair editable native tables and verify row/column order and text against the exact PDF pages. |
+| Input Space tables | Full native readback found 21 empty native table objects across 19 output slides: 51–59, 68–69, 74–76, 79–81, 84, and 86. They map to source slides 11–19, 28–29, 34–36, 39–41, 44, and 46; slides 39 and 40 each contain two tables. The selected source map and converted PPTX confirm 21 corresponding graphic-frame tables with matching row/column dimensions. A 312-cell map records source text, style, and PDF-measured geometry. | Populate editable cells; apply mapped font size, emphasis, alignment, border colors, and source-sized row/column geometry to the existing WIP; read back and visually inspect every affected page. Continue build classification/expansion and full-deck review. |
 | Build states | 9 Input Space object targets remain unmatched; build-bearing slides are not yet classified as static or expanded. | Resolve targets, classify meaningful reveals, expand cumulative states in chunk playback order, and map every output state. |
 | Full batch structure | The rebuilt 92-slide static candidate is not the finished output map and contains no expanded builds. | Classify all meaningful builds, add generated-state rows and divider rows, preserve whole decks/topics, and validate local slide order, map coverage, notes, and package relationships. |
-| Google acceptance | No full Batch 2 deck exists in the project root. | After the complete local candidate passes checks, upload one `WIP - needs fixes` deck directly to the project root. Read back native objects/order, export one fresh PDF, inspect every page, repair the same deck in place, and accept only after all gates pass. |
+| Google acceptance | The 92-slide native WIP exists in the project root and remains static. The latest PDF has 92 pages; pages 2–3 have completed targeted follow-up, while the full page scan and 21-table reconciliation/repair remain open. | Expand/reconcile the final candidate into this same deck in place. Read back native objects/order, export a fresh PDF after structural changes, inspect every page, repair the same WIP, and accept only after all gates pass. |
 
 Keep speaker-note text at 9 pt on every slide, including empty note bodies, and
 verify only through native note metadata. Keep full-size PPTX/PDF/renders in

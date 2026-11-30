@@ -60,17 +60,37 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-29 (Round 61)
+## Current progress — Batch 2, 2026-11-29 (Round 65)
 
-Batch 2 is active and not accepted. The rebuilt 92-slide static candidate
-contains two dividers, all 38 unskipped Test Anatomy slides, and all 52
-unskipped Input Space slides. The page 2 agenda, page 3 graph, and page 8
-portrait/text source repairs are integrated locally. These map to candidate
-outputs 42, 43, and 48. Meaningful build states still need classification and
-expansion, so the final generated-slide map and full native WIP are not ready.
-The older Test Anatomy PDF has no page for one newer Keynote slide. Current
-object crosswalks resolve 84/85 Test Anatomy and 229/238 Input Space build
-chunks; nine Input Space targets remain unmatched.
+Batch 2 is active and not accepted. Its full native 92-slide WIP is in the
+Drive project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
+The verified title uses the requested `CS408 Batch 2 - ...` naming, and the
+same WIP is being repaired in place. Its revision before the table repair is
+`C6Djthxksswvog`; it contains two dividers, 38 complete Test Anatomy slides,
+and 52 complete Input Space slides. A fresh 92-page Google PDF is 8,036,076
+bytes, SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`, in
+ignored `out/.build/batch-02/full-wip-google-round63/`.
+
+Native repairs to output pages 2–3 fixed the Test Anatomy cover banner and
+removed the page 3 empty bullets, restoring the 33 pt HW1 line. Native
+readback confirmed the mixed 33/37 pt runs and empty-bullet removal; both
+pages of the fresh Google export visually match the exact Fall PDF pages.
+This is targeted page review, not full-batch acceptance. Meaningful build
+states still need classification and expansion; the generated-state map,
+Input Space table repairs, and full 92-page inspection remain open. A deeper
+native-table inventory found 21 empty table objects across 19 output slides
+(outputs 51–59, 68–69, 74–76, 79–81, 84, and 86); outputs 79 and 80 each have
+two tables. The selected source/build map, converted PPTX, and native Google
+readback now reconcile one-to-one: 21 selected PPTX graphic-frame tables and
+21 empty Google tables. A first-pass source map contains all 312 cell texts,
+measured column and row geometry, font sizes, emphasis, and border colors. See
+the [table map](out/combined/final-batches/batch-02-input-space-table-map.csv)
+and [repair script](out/combined/repair_batch02_inputspace_tables.py). This
+corrects Round 64's preliminary 15-table source count. The older
+Test Anatomy PDF has no page for one newer Keynote slide. Object crosswalks
+resolve 84/85 Test Anatomy and 229/238 Input Space build chunks; nine Input
+Space targets remain unmatched.
 
 The page 8 portrait and text repair is reproducible in
 [the local repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
@@ -104,10 +124,10 @@ pages were visually inspected. The arrows remain the sole local image
 fallback on this slide.
 
 The local candidate builder confirms package integrity, 92 ordered slides,
-and 9 pt notes on every slide. Four imported table frames remain blank on
-source slides 11, 13, 17, and 34; these map to candidate outputs 51, 53, 57,
-and 74. Build classification/expansion and the complete output map remain
-open. There is no full Batch 2 WIP in the Drive root yet. See the
+and 9 pt notes on every slide. The 21 empty table objects are on Input Space
+source slides 11–19, 28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40
+each contain two tables. Build classification/expansion, editable table
+repair, the completed output map, and full-deck acceptance remain open. See the
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md) and
 [live plan](out/PLAN.md).
 

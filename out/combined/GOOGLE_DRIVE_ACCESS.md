@@ -1202,13 +1202,13 @@ in required order and the timestamp at the current Indianapolis local time
 with the timezone explicitly labeled. Before any future permission request,
 first try to update STATUS with the exact blocked operation and scope.
 
-## Current project state — 2026-11-29, Round 61
+## Historical project snapshot — 2026-11-29, Round 61 (superseded by Round 63)
 
 Batch 1 is accepted; Batch 2 is active and not accepted. A rebuilt 92-slide
 static candidate includes the local repairs for Input Space source slides 2,
 3, and 8, at outputs 42, 43, and 48. Its source/build map still needs
 classification and expansion. No full Batch 2 WIP deck is in the project
-root. Four table frames remain open on source slides 11, 13, 17, and 34
+root at that checkpoint. Four table frames remain open on source slides 11, 13, 17, and 34
 (outputs 51, 53, 57, and 74).
 
 Round 61 repaired the page 3 graph in the small native pilot
@@ -1222,10 +1222,63 @@ compatibility path; no curl or shell/network downloader was used. Native
 readback verified 14 pt Source Sans Pro legend labels and 41 pt bold,
 underlined “Last Time”/“Today” headings; both pages were inspected.
 
-The current STATUS Google Doc remains the same native file in the project
-root. Its latest refresh is 2026-11-29 17:09 EST
+The STATUS Google Doc remains the same native file in the project
+root. Its refresh at this checkpoint was 2026-11-29 17:09 EST
 (`America/Indiana/Indianapolis`), with no Drive or LibreOffice approval
 pending. `python3 codex_usage.py read` succeeded at 17:09 Indianapolis time
-with `5h 92% left · weekly 57% left`. Continue using only the project folder,
-space Drive calls by at least 5.5 seconds, and update STATUS about hourly and
-after major milestones in the required order.
+with `5h 92% left · weekly 57% left`. These values are historical. Continue
+using only the project folder, space Drive calls by at least 5.5 seconds, and
+update STATUS about hourly and after major milestones in the required order.
+
+## Historical project state — 2026-11-29, Round 63 (superseded by Round 64)
+
+Batch 1 is accepted; Batch 2 is active and not accepted. The full native
+92-slide Batch 2 WIP is in the project root as
+[CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
+`C6Djthxksswvog`. The verified title follows `CS408 Batch 2 - ...`; repair
+this same native file in place, and use `Pilots` only for small tests.
+
+After native repairs to output pages 2–3, one fresh export produced a 92-page
+Google PDF, 8,036,076 bytes, SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`. Both
+pages were checked against exact Fall PDF pages 1–2. This targeted review is
+not full acceptance. Meaningful build states and final mapping remain open;
+all pages still need complete post-repair inspection. The latest usage read at
+17:48 Indianapolis time was `5h 87% left · weekly 57% left`.
+
+Use Drive only in project folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, pace
+calls by at least 5.5 seconds, and export through the documented Slides helper
+with bounded `include_base64: true` when the complete PDF is under 10 MB. No
+Drive or LibreOffice approval is pending. Refresh STATUS about hourly and after
+major milestones, including its required Indy timestamp, Arial 8 pt all-text
+format, and prescribed section order.
+
+## Current project state — 2026-11-29, Round 65
+
+Batch 1 is accepted; Batch 2 is active and not accepted. The existing native
+Batch 2 WIP remains in the project root under the exact title
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
+`C6Djthxksswvog`. Its 92-page Google PDF has targeted review on pages 2–3;
+complete post-repair inspection is still open.
+
+A full table readback found 21 empty native tables across 19 output slides:
+51–59, 68–69, 74–76, 79–81, 84, and 86. These map to source slides 11–19,
+28–29, 34–36, 39–41, 44, and 46. Source slides 39 and 40 each contain two
+tables. The selected source/build map and converted PPTX now confirm a
+one-to-one match between 21 selected graphic-frame tables and 21 native
+Google tables by source page and row/column dimensions. The earlier
+four-table and 15-source-table counts were provisional and are corrected.
+The tracked 312-cell
+[table map](final-batches/batch-02-input-space-table-map.csv) records the
+source text and PDF-measured geometry; the request generator is
+[`repair_batch02_inputspace_tables.py`](repair_batch02_inputspace_tables.py).
+Output pages 51 and 52 visibly lose the source table contents, and some
+imported column widths differ from the source. Apply the map to the same WIP,
+read back the changed tables, then export and inspect affected pages.
+
+Keep Drive use inside project folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`,
+space calls at least 5.5 seconds apart, and use the documented Slides helper
+for exports; no Drive or LibreOffice approval is pending. The latest usage
+reader value was `5h 82% left · weekly 56% left` at 18:30 Indianapolis time.

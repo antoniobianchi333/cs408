@@ -4319,7 +4319,130 @@ from the original source would overwrite the prior two repairs. The full Batch
 Next, classify builds, resolve nine unmatched Input Space object targets,
 repair the table frames on source slides 11, 13, 17, and 34 (candidate outputs
 51, 53, 57, and 74), build the complete output map, and expand all meaningful
-states. Then upload the full Batch 2 WIP, read back native order and objects,
-export a fresh Google PDF, inspect every page against the exact Fall sources,
-repair that same deck in place, and record the gate. No Batch 2 acceptance or
-full-batch WIP exists yet.
+states. Then reconcile the completed candidate into the existing native WIP
+in place, read back native order and objects, export a fresh Google PDF,
+inspect every page against the exact Fall sources, repair that same deck, and
+record the gate. The old Round 61 statement that no full WIP existed is
+superseded by Round 62 below; Batch 2 remains unaccepted.
+
+## Round 62 — upload and repair the Batch 2 WIP in place
+
+**Recorded:** 2026-11-29, Indianapolis time. Batch 2 remains active and not
+accepted. A full static 92-slide native Google Slides WIP was uploaded directly
+to the CS 408 project root, above `Pilots`, as
+[CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
+The `CS408 Batch 2 - ...` prefix is required. Drive metadata verifies ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, native Google Slides MIME,
+project-root parent `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, and title
+`CS408 Batch 2 - WIP - needs fixes`. Keep this one WIP and repair it in place;
+small tests remain in `Pilots` only.
+
+The 92 slides comprise the two required dividers, 38 complete Test Anatomy
+slides, and 52 complete Input Space slides. Its first full Google PDF was 92
+pages, 8,036,592 bytes, SHA256
+`3ae2c25ae9512d16a8007c3c7730d43a6b49c9f3b4cf519d1801a1a10edc12cb`.
+This static WIP still needs meaningful build expansion, generated-state map
+rows, repair of the blank Input Space table frames on outputs 51, 53, 57, and
+74, and full-page acceptance review. Round 64 below supersedes that initial
+four-table count with a full native inventory.
+
+The reusable tracked Round 16 Test Anatomy source repair was rebuilt from
+`03-408st-Test-Anatomy.key` after regenerating the missing page 5 state-diagram
+crop from the exact Fall PDF. The source repair is in
+[`repair_round15_keynote_layout.py`](google-slides-pilot/repair_round15_keynote_layout.py).
+It fixes the unsupported slide 1 gradient/banner, the slide 2 agenda and HW1
+line, the repeated question on slides 3–5, state-diagram images on slides 4–5,
+and other measured overlay/title/background defects. A rebuilt local static
+candidate exists under ignored `out/.build/batch-02/`; do not treat its local
+LibreOffice preview as font-sensitive Google acceptance evidence.
+
+## Round 63 — native cover and Game Plan repair with fresh full export
+
+**Recorded:** 2026-11-29 17:48 Indianapolis time. The WIP remains
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, in the project root. Native
+readback after edits reports revision `C6Djthxksswvog`; the Drive title and
+root parent were rechecked after the writes.
+
+Output page 2 (Test Anatomy source slide 1) was repaired in the native deck by
+deleting the unsupported imported green gradient and setting the title banner
+fill to the source brown `#805540` at 76% opacity. Output page 3 (source slide
+2) had its two whitespace-only bullet paragraphs deleted and its HW1
+announcement restored to 33 pt. The neighboring Attendance line remains 37
+pt. The first text-style request extended three characters too far into
+“Attendance”; readback exposed that spillover, a fresh revision-guarded update
+restored the complete line to 37 pt, and native readback then confirmed all
+three runs and the absence of empty bullet paragraphs.
+
+The fresh full Google export was materialized with the installed Slides
+export/render helper and one bounded `include_base64: true` connector fetch;
+no curl or shell/network downloader was used. The PDF has 92 pages, is
+8,036,076 bytes, and has SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`. It and
+the 92 rendered PNGs are in ignored
+`out/.build/batch-02/full-wip-google-round63/`. Output pages 2–3 were visually
+inspected against exact Fall PDF pages 1–2; both match their source styling,
+wording, and layout. This is affected-page review only, not the required full
+92-page inspection or Batch 2 acceptance.
+
+Continue with build classification and expansion, the 21 editable Input Space
+table repairs, complete generated-state mapping, candidate validation,
+then reconcile the finished structure into this existing WIP in place. Export
+again after structural changes and review every page against the best exact
+source. Batch 2 is still unaccepted; proceed to Batch 3 only after all its
+gates pass.
+
+## Round 64 — expanded native inventory and provisional source tally (corrected in Round 65)
+
+**Recorded:** 2026-11-29 18:07 Indianapolis time. A deeper readback of the full
+native Batch 2 presentation found 21 native table objects with empty cells
+across 19 output slides: outputs 51–59, 68–69, 74–76, 79–81, 84, and 86.
+They correspond to Input Space source slides 11–19, 28–29, 34–36, 39–41, 44,
+and 46; source slides 39 and 40 each contain two tables. Native Slides table
+readback confirmed all cells in those 21 objects are empty. Inspecting source
+pages 11 and 12 showed both tables render empty in the WIP even though the
+Fall PDF has populated cells. The previous four-table count was incomplete.
+
+The first tally reported 15 source PPTX graphic-frame tables against 21 native
+Google table objects. That source count was provisional and missed selected
+slide parts whose physical PPTX indices differ from their source-page order.
+Round 65 reconciles all 21 selected source frames one-to-one against the 21
+native objects by source page and row/column dimensions; see the correction
+below. The four-table count mentioned in earlier handoffs was also incomplete.
+The contact sheets and first full Google export remain in ignored
+`out/.build/batch-02/table-references/` and
+`out/.build/batch-02/full-wip-google-round63/`.
+
+## Round 65 — source-to-native table map and geometry reconciliation
+
+**Recorded:** 2026-11-29 18:30 EST (`America/Indiana/Indianapolis`). The
+selected Input Space source/build map resolves 21 selected PPTX graphic-frame
+tables across 19 source pages. The converted PPTX frames and the 21 empty
+native Google table objects match by source page, table count, and row/column
+dimensions. The earlier report of 15 source frames was an incomplete count;
+source slide-part indices 11–19, 28–29, 34, 36–37, 41–43, 49, and 51 contain
+the selected source frames. There are two unselected PPTX table-bearing slide
+parts outside the static source map; they are not additional selected tables.
+
+The tracked
+[`batch-02-input-space-table-map.csv`](final-batches/batch-02-input-space-table-map.csv)
+has 312 rows, one per native table cell, and records source/build identity,
+Google object IDs, exact cell text, Source Sans Pro style, text color/emphasis,
+center alignment, and PDF-measured column/row dimensions. It was generated by
+[`repair_batch02_inputspace_tables.py`](repair_batch02_inputspace_tables.py),
+which emits revision-guarded Slides API request batches for the connected
+tool; it does not access Drive itself. Geometry comes from straight grid
+vectors in the exact Fall PDF. Local checks confirmed all 21 mapped cell
+grids match their selected source PPTX row/column counts and all 312 cells are
+accounted for. Source pages 11–12 visibly lost their table text in the WIP;
+the same empty cells recur on the remaining mapped slides.
+
+The full native WIP remains the same root deck, titled
+`CS408 Batch 2 - WIP - needs fixes`, at ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`. At the start of Round 65 it
+was revision `C6Djthxksswvog`; apply the mapped cell, typography, border,
+alignment, and geometry repairs to this deck in place using a fresh revision
+guard. Then read back the changed tables, make one full Google PDF after the
+repair set, and inspect all 19 affected pages against their exact source PDF
+pages. Meaningful build expansion, generated-state mapping, the full 92-page
+review, and acceptance remain open.

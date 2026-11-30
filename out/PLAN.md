@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 17:09 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-29 18:30 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -26,17 +26,26 @@ Treat every temporary failure as a dependency: continue independent work and
 resume the blocked step when it is available.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. The ordered page maps, build-sequence maps, source-node audit, and
-build-object crosswalks are present. A rebuilt 92-slide static candidate has
-two dividers, 38 unskipped Test Anatomy slides, and 52 unskipped Input Space
-slides. It includes the page 2 agenda, page 3 graph, and page 8 portrait/text
-source repairs; these map to candidate outputs 42, 43, and 48. Meaningful
-cumulative states still need classification and expansion, and this static
-candidate map is not the final generated-slide map. Test Anatomy has one newer
-Keynote slide without a September PDF page. Current object matching resolves
-84/85 Test Anatomy build chunks and 229/238 Input Space build chunks; nine
-Input Space targets remain unmatched, mostly picture, movie, group, and line
-objects.
+decks. The 92-slide native Google WIP is in the project root as [CS408 Batch 2
+- WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+at revision `C6Djthxksswvog`. Its title follows the required `CS408 Batch 2 - ...`
+format. The deck has two dividers, 38 Test Anatomy slides, and 52 Input Space
+slides. Output pages 2–3 have been repaired in place: the Test Anatomy cover
+banner now matches its exact Fall PDF, and the Game Plan's empty bullet
+paragraphs are removed with the HW1 announcement restored to 33 pt. A fresh
+92-page Google PDF is 8,036,076 bytes, SHA256
+`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`, stored
+under ignored `out/.build/batch-02/full-wip-google-round63/`. Pages 2–3 were
+inspected against exact Fall PDF pages 1–2 and visually match. The remaining
+92-page scan is still open; this does not accept Batch 2.
+
+The ordered page maps, build-sequence maps, source-node audit, and build-object
+crosswalks are present. The WIP is still a static 92-slide baseline, not the
+final generated-state map. Meaningful cumulative states need classification
+and expansion. Test Anatomy has one newer Keynote slide without a September
+PDF page. Current object matching resolves 84/85 Test Anatomy build chunks and
+229/238 Input Space build chunks; nine Input Space targets remain unmatched,
+mostly picture, movie, group, and line objects.
 
 The page 8 Input Space repair is reproducible in
 [`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
@@ -64,15 +73,26 @@ pages were visually inspected. The arrow region is the slide's current
 object-level image fallback; the rest of the diagram remains editable.
 
 The local candidate builder verified 92 ordered slides and added 9 pt speaker
-notes to every slide. Four blank imported table frames remain on Input Space
-source slides 11, 13, 17, and 34 (candidate outputs 51, 53, 57, and 74).
-Meaningful builds, the complete output map, and these tables remain open; no
-full Batch 2 WIP is in the Drive root. Google Drive “Allow all tools” and
-session-wide project `libreoffice --headless` authorization are active; no
-permission is pending. At 17:09 Indianapolis time, the approved usage reader
-returned `5h 92% left · weekly 57% left`. Before any different future command
-needs platform escalation, first update STATUS with its exact action and
-scope.
+notes to every slide. A deeper native readback found 21 empty table objects
+across 19 output slides: outputs 51–59, 68–69, 74–76, 79–81, 84, and 86.
+These map to Input Space source slides 11–19, 28–29, 34–36, 39–41, 44, and
+46; source slides 39 and 40 each contain two tables. Source/build-map
+reconciliation confirms 21 selected source PPTX graphic-frame tables match
+the 21 native Google tables one-to-one by source page and dimensions. The
+earlier report of 15 source tables was a provisional count and is corrected.
+The tracked [312-cell table map](combined/final-batches/batch-02-input-space-table-map.csv)
+records exact source text, text styling, source PDF geometry, and editable
+column/row sizes. The request generator is
+[`repair_batch02_inputspace_tables.py`](combined/repair_batch02_inputspace_tables.py).
+Local reconciliation confirms all 21 source table frames and 312 mapped cells.
+Cell, border, geometry, and alignment repair is next; then read back the
+native objects, export and inspect affected pages, and continue full-batch
+visual review. Meaningful builds, the complete generated-state map, and
+acceptance remain open. Google Drive “Allow all tools” and session-wide project
+`libreoffice --headless` authorization are active; no permission is pending.
+At 18:07 Indianapolis time, the approved usage reader returned
+`5h 85% left · weekly 56% left`. Before any different future command needs
+platform escalation, first update STATUS with its exact action and scope.
 
 ## Historical Batch 1 work log
 
@@ -857,10 +877,10 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 ## Next action
 
 1. Classify every build-bearing slide in Test Anatomy and Input Space, resolve the nine unmatched Input Space targets, reconcile the newer Test Anatomy Keynote slide with the older PDF, and decide which builds become ordered cumulative static states. **Estimate: 4–8 active hours.**
-2. Repair the four blank Input Space table frames on source slides 11, 13, 17, and 34 (candidate outputs 51, 53, 57, and 74), keeping cell text and table structure editable where practical. **Estimate: 2–4 active hours.**
-3. Expand meaningful builds, complete the generated-slide/divider map, and assemble the complete ordered candidate with the page 2, 3, and 8 repairs. Preserve the documented page 3 arrow-region image fallback. **Estimate: 4–8 active hours.**
-4. Validate local package relationships, slide order, map coverage, source/build order, and 9 pt speaker-note metadata. Render and compare the full local candidate where fonts permit. **Estimate: 2–4 active hours.**
-5. Upload one full Batch 2 deck to the shared Drive root as `WIP - needs fixes`; read back order and native objects, export a fresh Google PDF, inspect every page against exact references, repair the same WIP in place, and record acceptance evidence. **Estimate: 4–8 active hours, excluding Drive pacing and external wait time.**
+2. Populate the 21 selected native Input Space tables using the 312-cell source map, apply PDF-measured column/row geometry, font styling, alignment, and borders, then read back and visually inspect affected pages against the exact Fall PDF. Keep meaningful build states in source order. **Estimate: 4–8 active hours.**
+3. Expand meaningful builds, complete the generated-slide/divider map, and assemble the complete ordered candidate with all verified source repairs. Preserve the documented page 3 arrow-region image fallback. **Estimate: 4–8 active hours.**
+4. Validate local package relationships, slide order, map coverage, source/build order, and 9 pt speaker-note metadata. Reconcile the complete candidate into the existing native WIP in place. **Estimate: 2–4 active hours.**
+5. Read back the full native order and objects, export a fresh Google PDF for the expanded WIP, inspect every page against exact references, repair the same deck in place, and record acceptance evidence. **Estimate: 4–8 active hours, excluding Drive pacing and external wait time.**
 6. Accept Batch 2 only after every gate passes, then start Batch 3 and continue in order through Batch 16. Keep Drive calls at least 5.5 seconds apart; never use a shell/network downloader. Refresh this plan and STATUS after major changes and about hourly.
 
 When a batch needs a visual reference, first use a matching existing PDF or
