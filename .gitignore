@@ -29,6 +29,9 @@ _minted*
 # Scratch build tree: generated diagnostics, renders, and extracted inputs.
 /out/.build/
 
+# Page images rendered from source PDFs are review-only; keep the PDFs instead.
+/slides/f26-pdfs/*.png
+
 # Reproducible full-course slide exports; retain pilot/review artifacts and PDFs.
 /out/combined/cs408-all-slides-editable.pptx
 /out/combined/cs408-all-slides.pdf
