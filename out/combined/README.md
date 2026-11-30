@@ -467,6 +467,27 @@ accepted; continue independent work when a dependency is delayed.
 
 ## Verification
 
+### Active Batch 2 checkpoint — 2026-11-29 20:50 Indianapolis time
+
+The Batch 2 WIP is the same 92-slide root deck titled exactly
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, verified at revision
+`MMdHUtNxe-uXjg`. Round 72 repaired editable text geometry on outputs 74 and
+84; the latest PDF is still Round 71 and predates those writes. Export and
+inspect a new Google PDF before closing either visual repair. The remaining
+Batch 2 gate includes meaningful build-state expansion and mapping, unresolved
+source-object targets, outputs 65–92 and all 21 table pages against the best
+Fall references, native 9 pt notes, and local package/order validation. See
+the [current plan](../PLAN.md), [active diagnostic](final-batches/batch-02-diagnostic.md),
+and [Round 71–72 runbook entry](SLIDE_CONVERSION.md#round-71-72--batch-2-native-visual-repairs-and-current-checkpoint).
+
+The sandbox usage read failed at 20:39 while the Codex CLI loaded its status
+screen. After STATUS recorded the exact command, scope, failure, and last
+successful value, the platform-approved read succeeded at 20:49 with
+`5h 69% left · weekly 54% left`. The STATUS Doc has been refreshed with this
+value. Google Drive “Allow all tools” and the project-wide LibreOffice
+authorization are active; no approval is pending.
+
 The editable decks now use one notes master per file. The repair preserved all
 2,235 slide XML parts, 805 note pages, and 694 images byte for byte. The
 image-based decks now declare their existing notes master in the presentation

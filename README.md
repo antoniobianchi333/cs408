@@ -21,8 +21,10 @@ conversion, repairs, local checks, Google import, native readback, Google PDF,
 page-by-page review, and documentation—before beginning Batch 2. Apply the
 same gate to each following batch. Every full batch deck, including its WIP
 working copy, belongs directly in the shared Google Drive folder root, one
-level above `Pilots`. Mark unfinished decks `WIP - needs fixes` and rename
-them only after acceptance. Use `Pilots` only for small isolated test decks.
+level above `Pilots`. Use `CS408 Batch <n> - WIP - needs fixes` for an active
+full-batch deck; rename that same file only after acceptance, using
+`CS408 Batch <n> - accepted - <descriptor>`. Use `Pilots` only for small
+isolated test decks.
 
 **Google file-transfer rule:** Never use `curl` or another shell/network
 downloader for Drive files or signed references. Use the connected Drive
@@ -60,37 +62,60 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-29 (Round 65)
+## Current progress — Batch 2, 2026-11-29 (Round 74)
 
-Batch 2 is active and not accepted. Its full native 92-slide WIP is in the
-Drive project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
-The verified title uses the requested `CS408 Batch 2 - ...` naming, and the
-same WIP is being repaired in place. Its revision before the table repair is
-`C6Djthxksswvog`; it contains two dividers, 38 complete Test Anatomy slides,
-and 52 complete Input Space slides. A fresh 92-page Google PDF is 8,036,076
-bytes, SHA256
-`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`, in
-ignored `out/.build/batch-02/full-wip-google-round63/`.
+Batch 1 is accepted. Batch 2 is active and not accepted. Its full native
+Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
+needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
+The exact live title, project-root parent, 92-slide order, and revision
+`l-oeZoiXRn3Mfg` were verified. Keep working in this same deck. Full-batch
+titles must use `CS408 Batch <n> - WIP - needs fixes` while active and be
+renamed in place only after acceptance. Batch 2 has two dividers, 38 Test
+Anatomy slides, and 52 Input Space slides.
 
-Native repairs to output pages 2–3 fixed the Test Anatomy cover banner and
-removed the page 3 empty bullets, restoring the 33 pt HW1 line. Native
-readback confirmed the mixed 33/37 pt runs and empty-bullet removal; both
-pages of the fresh Google export visually match the exact Fall PDF pages.
-This is targeted page review, not full-batch acceptance. Meaningful build
-states still need classification and expansion; the generated-state map,
-Input Space table repairs, and full 92-page inspection remain open. A deeper
-native-table inventory found 21 empty table objects across 19 output slides
-(outputs 51–59, 68–69, 74–76, 79–81, 84, and 86); outputs 79 and 80 each have
-two tables. The selected source/build map, converted PPTX, and native Google
-readback now reconcile one-to-one: 21 selected PPTX graphic-frame tables and
-21 empty Google tables. A first-pass source map contains all 312 cell texts,
-measured column and row geometry, font sizes, emphasis, and border colors. See
-the [table map](out/combined/final-batches/batch-02-input-space-table-map.csv)
-and [repair script](out/combined/repair_batch02_inputspace_tables.py). This
-corrects Round 64's preliminary 15-table source count. The older
-Test Anatomy PDF has no page for one newer Keynote slide. Object crosswalks
-resolve 84/85 Test Anatomy and 229/238 Input Space build chunks; nine Input
-Space targets remain unmatched.
+Round 74's fresh Google PDF is at revision `l-oeZoiXRn3Mfg`: 92 pages,
+6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, in
+ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
+All 92 pages are rendered at 120 dpi. The helper's 30-second Poppler wait
+expired after 43 pages, so the remaining pages were rendered from that same
+PDF in local chunks; no duplicate Drive export was made.
+
+Round 72 widened output 74's editable body box to keep the second step on one
+line and prevent its collision with the table. On output 84 it widened the
+editable `#Partitions` formula numerator, restored source paragraph indents,
+and aligned the product, lower index, and expression to the Fall PDF. Native
+readback confirms these elements remain editable. Output 84 no longer uses an
+`OBJ` placeholder. Round 74 also widened header columns on outputs 84 and 86,
+preserving each table's overall width and original 28 pt text. Current Google
+rendering confirms `# Parameters` and `# Blocks` stay on one line on both
+pages, matching Fall PDF pages 44 and 46.
+
+The Round 71 92-page scan identified meaningful build overlays throughout
+Test Anatomy outputs 4–39; those must be resolved by classifying and expanding
+source build states in order, not by deleting instructional layers. Outputs
+65–73 and 75–92 still need full comparison, including the 21 table pages.
+Outputs 78–81 also need current rendered review after their native overlay,
+rotated-callout, and text-spill repairs. The deck remains a static 92-slide
+baseline: generated-state expansion and mapping, 10 unresolved build-object
+targets, native 9 pt speaker-note readback, full page-by-page review, and
+local package validation remain open.
+
+Output 74 and 84's current geometry repairs are recorded in
+[`Round 72 repair script`](out/combined/repair_batch02_round72_native_visual.py)
+and the [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md).
+The header-column repair is in
+[`Round 73 repair script`](out/combined/repair_batch02_round73_table_headers.py).
+The current 19-page table contact sheet has been reviewed; a full page-by-page
+comparison of every table page remains open.
+Earlier verified repairs on outputs 2–3, 42–44, and 48 remain integrated.
+Test Anatomy has one newer Keynote slide without a September PDF page; retain
+that comparison-reference gap rather than inventing an exact match. The
+sandboxed `python3 codex_usage.py read` failed at 20:39 while loading the
+Codex CLI status screen. STATUS recorded the failure before the platform
+request; the escalated read succeeded at 20:49 with `5h 69% left · weekly
+54% left`. No approval is currently pending. Google Drive “Allow all tools”
+and the session-wide project LibreOffice authorization are active.
 
 The page 8 portrait and text repair is reproducible in
 [the local repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
@@ -192,6 +217,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 - [Batch 2 Input Space page 2 native-bullet repair](out/combined/repair_batch02_inputspace_page2_bullets.py)
 - [Batch 2 Input Space page 3 graph repair](out/combined/repair_batch02_inputspace_page3_graph.py)
 - [Batch 2 Input Space page 8 portrait and text repair](out/combined/repair_batch02_inputspace_page8_portrait.py)
+- [Batch 2 Input Space source-photo crop for partition slides](out/combined/prepare_batch02_inputspace_partition_portraits.py)
 - [Batch 2 source inputs, page maps, build sequences, and object crosswalks](out/combined/final-batches/README.md)
 - [Batch 2 page 8 portrait and editable-text repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
 - [Local and Drive pilot artifact organization](out/combined/google-slides-pilot/README.md)

@@ -4446,3 +4446,90 @@ guard. Then read back the changed tables, make one full Google PDF after the
 repair set, and inspect all 19 affected pages against their exact source PDF
 pages. Meaningful build expansion, generated-state mapping, the full 92-page
 review, and acceptance remain open.
+
+## Historical Batch 2 repair checkpoint — 2026-11-29 19:42 Indianapolis time (superseded by Round 72)
+
+The active native deck title is exactly `CS408 Batch 2 - WIP - needs fixes`.
+Keep that `CS408 Batch <n> - ...` prefix in every active batch title and repair
+this same full deck in the project root. The latest recorded native revision is
+`7ccoMWkQBSbc_g` with 92 slides. It includes the page 52 `OR`-label geometry
+write, which occurred after Round 69's PDF export. Round 69 therefore remains
+the latest verified full PDF but is not current evidence for page 52.
+
+Round 69's Google PDF has 92 pages, 6,806,325 bytes, and SHA256
+`123b1e92accc42f10cd9a424e36cb4aa4fdd36ad5e8a7aa0d71cf13ce3c3ea86`; it was
+exported at revision `D8n9wFBGSiVqZA`. The three photos on outputs 51, 53, and
+54 match the exact Fall PDF crop and source placement. The 21 editable native
+tables contain all 312 mapped cell values and native readback found no empty
+cells. Output 75's reduced 24 pt “Equalateral” label fits. These targeted
+repairs do not constitute full-batch visual acceptance.
+
+The remaining known page queue is output 74 (wrapped body/table collision and
+build sequence), 76 (build-state content), 79–80 (non-source text overlays),
+81 (rotated callout clips in Google), and 84 (`OBJ` where the exact source has
+a formula). The full source/build map is incomplete: one Test Anatomy and
+nine Input Space build-object targets remain unmatched, and every meaningful
+build state must be classified and expanded in source order. The next work is
+to repair/read back these pages, export a new full Google PDF, finish the full
+92-page source comparison, and then integrate the generated-state map into the
+same WIP. The deck remains unaccepted.
+
+For reproducible photo-region repairs, use
+[`prepare_batch02_inputspace_partition_portraits.py`](prepare_batch02_inputspace_partition_portraits.py);
+it extracts only the photo pixels from the exact Fall PDF and keeps the
+surrounding text and tables editable. For output 52's label spacing, use the
+tracked geometry script and verify with a new Google export. Keep the exact
+live title in the runbook and batch records; a generic `Batch 2 - ...` title
+does not satisfy the naming rule.
+
+## Round 71–72 — Batch 2 native visual repairs and current checkpoint
+
+**Recorded:** 2026-11-29 20:50 EST (`America/Indiana/Indianapolis`). Batch 2
+remains active and unaccepted. Live Drive metadata and native Slides readback
+confirm the same 92-slide WIP in the project root, titled exactly
+`CS408 Batch 2 - WIP - needs fixes`, at revision `MMdHUtNxe-uXjg`:
+[`CS408 Batch 2 - WIP - needs fixes`](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
+Do not create a second full-batch deck. Every active full-batch title must use
+the `CS408 Batch <n> - WIP - needs fixes` form; rename that same file in place
+only after it passes its acceptance gate.
+
+The latest full Google PDF is Round 71 at revision `bXmJRE-iSYnQEA`: 92 pages,
+6,746,929 bytes, SHA256
+`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`, in
+ignored `out/.build/batch-02/full-wip-google-round71-native-visual/`. It
+predates Round 72's native writes, so do not use it to judge the current
+appearance of outputs 74 or 84.
+
+Round 71's focused review compared output 74 with Fall PDF page 34 and output
+84 with Fall PDF page 44. The title and first step on output 74 matched; its
+second paragraph still wrapped and collided with the table. The editable
+formula on output 84 mostly matched, but `#Partitions` wrapped its final `s`.
+The reproducible request generator is
+[`repair_batch02_round72_native_visual.py`](repair_batch02_round72_native_visual.py).
+It widens output 74's editable body box while preserving its position and
+vertical scale. On output 84 it restores source-matched paragraph indents,
+widens the editable numerator, and aligns the product, lower index, and
+expression to the source PDF. Native readback at revision `MMdHUtNxe-uXjg`
+confirms the geometry, text, and editability. The prior `OBJ` placeholder has
+been replaced by editable formula text. These are implemented repairs, not
+accepted visual results until a fresh Google PDF is inspected.
+
+The Round 71 contact-sheet scan covered outputs 1–64. Outputs 4–39 contain
+overlaid build layers in the static-final-state WIP; classify and expand
+meaningful cumulative states in source order rather than deleting those
+layers. Outputs 65–92, including all 21 table pages, still require complete
+visual review. Round 70 removed presenter-note spill objects from outputs
+78–81 and addressed the rotated callout on 81; inspect these fixes in the new
+export. Output 76's build content also remains to classify. Ten object targets
+remain unmatched across the source/build crosswalks (one Test Anatomy and nine
+Input Space). The finished generated-state map, native 9 pt note readback,
+local package/order validation, full visual review, and acceptance record are
+still outstanding.
+
+At 20:39 EST, `python3 codex_usage.py read` exited while loading the Codex CLI
+status screen inside the sandbox. The failure and previous successful reading
+were written to STATUS before requesting platform approval. The approved read
+succeeded at 20:49 with `5h 69% left · weekly 54% left`; STATUS was then
+refreshed with the new reading. No approval is pending. Google Drive “Allow
+all tools” and the session-wide project `libreoffice --headless` authorization
+remain active.

@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-29 18:30 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-29 21:07 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -26,18 +26,48 @@ Treat every temporary failure as a dependency: continue independent work and
 resume the blocked step when it is available.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. The 92-slide native Google WIP is in the project root as [CS408 Batch 2
+decks. Its 92-slide native Google WIP is in the project root as [CS408 Batch 2
 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-at revision `C6Djthxksswvog`. Its title follows the required `CS408 Batch 2 - ...`
-format. The deck has two dividers, 38 Test Anatomy slides, and 52 Input Space
-slides. Output pages 2–3 have been repaired in place: the Test Anatomy cover
-banner now matches its exact Fall PDF, and the Game Plan's empty bullet
-paragraphs are removed with the HW1 announcement restored to 33 pt. A fresh
-92-page Google PDF is 8,036,076 bytes, SHA256
-`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`, stored
-under ignored `out/.build/batch-02/full-wip-google-round63/`. Pages 2–3 were
-inspected against exact Fall PDF pages 1–2 and visually match. The remaining
-92-page scan is still open; this does not accept Batch 2.
+at verified revision `l-oeZoiXRn3Mfg`. Live Drive metadata and native Slides
+readback confirm its exact title `CS408 Batch 2 - WIP - needs fixes`, its
+project-root parent, and all 92 ordered slide IDs. Use
+`CS408 Batch <n> - WIP - needs fixes` for each active full-batch deck; rename
+that same deck in place to
+`CS408 Batch <n> - accepted - <descriptor>` only after acceptance. Do not
+create a second full-batch deck. Batch 2 has two dividers, 38 Test Anatomy
+slides, and 52 Input Space slides.
+
+The latest fresh Google PDF is Round 74 at revision `l-oeZoiXRn3Mfg`: 92 pages,
+6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, stored
+under ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
+All 92 pages are rendered at 120 dpi. The helper's 30-second render wait ended
+after 43 pages; the remaining pages were rendered from this same PDF in bounded
+local chunks, without another Drive export.
+
+Round 69 had already confirmed the exact Fall photo crops and source placement
+on outputs 51, 53, and 54. Native readback confirms 21 editable tables with all
+312 mapped cell values, and output 75's 24 pt “Equalateral” cell fits. Round
+71/72 repaired output 74's editable text width to keep the second step on one
+line without colliding with its table; Round 74 visually confirms those items
+against Fall page 34. Output 84's formula is editable text rather than an
+`OBJ` placeholder; its `#Partitions` numerator and formula components are
+source-aligned. Round 73 widened table-header columns on outputs 84 and 86,
+preserving each overall table width and the original 28 pt text. Round 74
+confirms `# Parameters` and `# Blocks` fit on one line, matching Fall PDF
+pages 44 and 46. The durable request generator is
+[`repair_batch02_round73_table_headers.py`](combined/repair_batch02_round73_table_headers.py).
+
+The Round 71 contact-sheet scan shows source build overlays across Test Anatomy
+outputs 4–39; resolve them by classifying and expanding meaningful cumulative
+states in source order. Continue visual review of outputs 65–73 and 75–92,
+including all 21 table pages, with particular attention to outputs 78–81.
+Meaningful build classification/expansion, the generated-slide map, full
+visual review, and native speaker-note readback remain open. Crosswalks resolve
+84/85 Test Anatomy and 229/238 Input Space build chunks; nine Input Space
+targets and one Test Anatomy target remain unresolved. The newer Test Anatomy
+Keynote slide has no page in the September PDF, so keep that comparison gap
+explicit.
 
 The ordered page maps, build-sequence maps, source-node audit, and build-object
 crosswalks are present. The WIP is still a static 92-slide baseline, not the
@@ -72,27 +102,29 @@ Time” and “Today” headings. The two-slide pilot is at revision
 pages were visually inspected. The arrow region is the slide's current
 object-level image fallback; the rest of the diagram remains editable.
 
-The local candidate builder verified 92 ordered slides and added 9 pt speaker
-notes to every slide. A deeper native readback found 21 empty table objects
-across 19 output slides: outputs 51–59, 68–69, 74–76, 79–81, 84, and 86.
-These map to Input Space source slides 11–19, 28–29, 34–36, 39–41, 44, and
-46; source slides 39 and 40 each contain two tables. Source/build-map
-reconciliation confirms 21 selected source PPTX graphic-frame tables match
-the 21 native Google tables one-to-one by source page and dimensions. The
-earlier report of 15 source tables was a provisional count and is corrected.
-The tracked [312-cell table map](combined/final-batches/batch-02-input-space-table-map.csv)
-records exact source text, text styling, source PDF geometry, and editable
-column/row sizes. The request generator is
+The local candidate builder verifies 92 ordered slides and adds 9 pt speaker
+notes to every slide. The 21 tables map to Input Space source slides 11–19,
+28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40 each contain two.
+Source/build-map reconciliation confirms a one-to-one match between the 21
+selected source PPTX frames and 21 native Google tables. The tracked
+[312-cell table map](combined/final-batches/batch-02-input-space-table-map.csv)
+records exact text, styling, PDF-measured geometry, and editable row/column
+sizes. The generator is
 [`repair_batch02_inputspace_tables.py`](combined/repair_batch02_inputspace_tables.py).
-Local reconciliation confirms all 21 source table frames and 312 mapped cells.
-Cell, border, geometry, and alignment repair is next; then read back the
-native objects, export and inspect affected pages, and continue full-batch
-visual review. Meaningful builds, the complete generated-state map, and
-acceptance remain open. Google Drive “Allow all tools” and session-wide project
-`libreoffice --headless` authorization are active; no permission is pending.
-At 18:07 Indianapolis time, the approved usage reader returned
-`5h 85% left · weekly 56% left`. Before any different future command needs
-platform escalation, first update STATUS with its exact action and scope.
+
+Output pages 2–3 have been repaired in place: the Test Anatomy cover banner
+matches the exact Fall PDF and the Game Plan's empty bullet paragraphs are
+removed, with the HW1 announcement restored to 33 pt. Both pages were checked
+against exact Fall PDF pages 1–2. The page 8 portrait/text, page 2 bullet, and
+page 3 graph source repairs remain integrated in the local candidate and
+verified in small `Pilots` checks. Google Drive “Allow all tools” and the
+session-wide project `libreoffice --headless` authorization are active. The
+sandboxed `python3 codex_usage.py read` failed while loading the Codex CLI
+status screen at 20:39. After the exact command, scope, failure, and prior
+reading were recorded in STATUS, the platform escalation succeeded at 20:49:
+`5h 69% left · weekly 54% left`. No approval is now pending. Drive's “Allow
+all tools” does not authorize that separate local command; use the platform
+approval flow after first updating STATUS if a future usage read needs it.
 
 ## Historical Batch 1 work log
 
@@ -598,6 +630,25 @@ batch size, API behavior, and review effort become measurable.
   mapping and conversion remain open.
 
 ## Planned work and estimates
+
+### Batch 2 next steps, in order
+
+1. Finish the already identified native visual repairs while preserving source
+   content and build order: outputs 74, 76, 79–81, and 84. Estimate: 3–6 active
+   hours, then read back changed objects.
+2. Export one fresh full Google PDF from the repaired live WIP and render all
+   pages. Compare the changed pages and then complete the remaining 92-page
+   review against the exact Fall PDFs and documented Test Anatomy reference
+   gap. Estimate: 3–5 active hours.
+3. Classify each source build, resolve the 10 remaining object targets, expand
+   every meaningful state in order, and produce the complete generated-state
+   map. Estimate: 5–10 active hours.
+4. Rebuild/validate the full local package, reconcile expanded slide order into
+   the same Google WIP, read back order and native notes at 9 pt, export again,
+   and review every final page. Estimate: 3–7 active hours.
+
+These are active-time ranges; Drive pacing and any repair reruns add elapsed
+time. Batch 2 remains unaccepted until every exit condition is evidenced.
 
 These estimates exclude waiting time between API calls and assume each pilot
 needs no unexpected repair cycle. Confidence is lower for untested Google

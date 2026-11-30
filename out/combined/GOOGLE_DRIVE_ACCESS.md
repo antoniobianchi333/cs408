@@ -1282,3 +1282,71 @@ Keep Drive use inside project folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`,
 space calls at least 5.5 seconds apart, and use the documented Slides helper
 for exports; no Drive or LibreOffice approval is pending. The latest usage
 reader value was `5h 82% left · weekly 56% left` at 18:30 Indianapolis time.
+
+## Current project state — 2026-11-29, Round 69
+
+Batch 1 is accepted; Batch 2 is active and not accepted. The same native
+Batch 2 WIP remains directly in the project root with exact title
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, and current revision
+`7ccoMWkQBSbc_g`. Use the title pattern `CS408 Batch <n> - WIP - needs fixes`
+for every active full-batch deck. Keep the full deck in the root, repair it in
+place, and rename the same file only after acceptance to
+`CS408 Batch <n> - accepted - <descriptor>`; never upload a duplicate full
+batch. Small tests only belong in `Pilots`.
+
+Round 69's fresh Google PDF came from revision `D8n9wFBGSiVqZA`, has 92 pages,
+is 6,806,325 bytes, and SHA256
+`123b1e92accc42f10cd9a424e36cb4aa4fdd36ad5e8a7aa0d71cf13ce3c3ea86`. The
+documented bounded `include_base64: true` compatibility wrapper was used
+because the `include_base64: false` stream returned a file reference without
+a mounted `workspace_path`. The helper completed all 92 renders at 72 dpi.
+The export is under ignored
+`out/.build/batch-02/full-wip-google-round69-portrait-crop-repair/`; no shell
+or network downloader was used. Output 52's `OR` labels were adjusted after
+this export, so a new PDF is required after the next repair set.
+
+Round 69 confirmed exact Fall photo crops at outputs 51, 53, and 54. The
+tracked [`prepare_batch02_inputspace_partition_portraits.py`](prepare_batch02_inputspace_partition_portraits.py)
+extracts only those photo regions from the exact source PDF. The native WIP
+uses separate Google image objects at the measured source positions; slide
+text and tables stay native and editable. All 21 tables are populated with
+312 mapped cells and have zero empty cells on native readback. Their full
+visual comparison, build expansion, complete page scan, and native notes
+readback remain open.
+
+The subsequent output 52 `OR`-label spacing write is at native revision
+`7ccoMWkQBSbc_g`; Round 69's PDF predates it. The full WIP is titled exactly
+`CS408 Batch 2 - WIP - needs fixes` and must retain the `CS408 Batch <n> -`
+prefix. Export a fresh full PDF after the next repair set and inspect every
+page before acceptance. At 19:42 Indianapolis time on 2026-11-29, usage was
+`5h 76% left · weekly 55% left`; Drive and LibreOffice permissions were active.
+
+## Current Batch 2 Drive checkpoint — 2026-11-29 20:50 Indianapolis time
+
+The live Batch 2 native presentation remains in project-root folder
+`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn` with ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`. A fresh Slides readback
+confirms 92 ordered slides, revision `MMdHUtNxe-uXjg`, and the exact Drive
+title `CS408 Batch 2 - WIP - needs fixes`. Keep this title form for active
+full-batch decks and repair the existing deck in place.
+
+Round 71's latest Google PDF (revision `bXmJRE-iSYnQEA`) contains 92 pages,
+is 6,746,929 bytes, and has SHA256
+`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`. It is
+stored under ignored `out/.build/batch-02/full-wip-google-round71-native-visual/`.
+Round 72 subsequently edited outputs 74 and 84, producing current revision
+`MMdHUtNxe-uXjg`; one fresh export for this revision is now required. For PDFs
+below 10 MB, use the documented Slides render helper with the bounded
+`include_base64: true` compatibility wrapper when the streamed reference lacks
+a local path. Do not use `curl` or another shell/network downloader, and keep
+Drive operations at least 5.5 seconds apart.
+
+The 20:39 sandboxed `python3 codex_usage.py read` attempt exited while loading
+the Codex CLI status screen. The failure and previous successful value were
+recorded in STATUS before the platform command approval was requested. The
+approved read then succeeded at 20:49 Indianapolis time with
+`5h 69% left · weekly 54% left`, and STATUS was refreshed with that value.
+Google Drive “Allow all tools” and the session-wide project LibreOffice
+authorization are active; no approval is currently pending. For any future
+command escalation, update STATUS with the exact action and scope first.

@@ -6,8 +6,10 @@ This folder holds the durable, compact maps and acceptance records for the
 rendered PDFs, and disposable images stay in ignored `out/.build/` while a
 batch is under construction. Every full-size native Google Slides batch deck,
 including a WIP deck that still needs fixes, belongs in the shared Drive root
-above `Pilots`. Use a title such as `WIP - needs fixes` until acceptance;
-reserve `Pilots` for small isolated test decks.
+above `Pilots`. Use `CS408 Batch <n> - WIP - needs fixes` for an active
+full-batch title, then rename that same file in place after acceptance to
+`CS408 Batch <n> - accepted - <descriptor>`. Reserve `Pilots` for small
+isolated test decks.
 
 ## Required batch artifacts
 
@@ -61,25 +63,70 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-29, Round 65
+### Batch 2 current checkpoint — 2026-11-29 20:50 EST, after Round 72
+
+Batch 2 is active and not accepted. Its full native 92-slide Google WIP is in
+the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
+`MMdHUtNxe-uXjg`. Fresh Drive metadata and Slides readback confirm the exact
+title `CS408 Batch 2 - WIP - needs fixes`, project-root parent, and all 92
+ordered slides. Keep this same full-batch deck in place. It contains two
+dividers, 38 Fall Test Anatomy slides, and 52 Fall Input Space slides.
+
+Round 71's latest Google PDF is at revision `bXmJRE-iSYnQEA` and has 92 pages,
+6,746,929 bytes, SHA256
+`617487afab9ede686d8bc8d8ddfe21feaa313daa018c868eddb80a6452f4a8e3`. Round
+72 then repaired editable text geometry on outputs 74 and 84 in the live deck;
+native readback confirms output 74's wider body shape and output 84's editable
+source-aligned formula. The Round 71 PDF is stale for those changes. Export one
+fresh Google PDF for revision `MMdHUtNxe-uXjg` and inspect it before closing
+those visual repairs.
+
+The remaining work includes full comparison of outputs 65–92 and all 21 table
+pages, classification and expansion of meaningful builds, resolving 10
+unmatched build-object targets, completing the generated-state map, native 9
+pt speaker-note readback, and full package/order validation. Round 71's scan
+also shows overlapping instructional layers on Test Anatomy outputs 4–39;
+repair by mapping and expanding the original build states in order rather than
+deleting source content. Batch 2 remains unaccepted; do not start Batch 3 until
+every gate passes. A sandboxed usage read failed at 20:39 while loading the
+Codex CLI status screen. After STATUS recorded the exact command and last
+successful value, the platform-approved read succeeded at 20:49:
+`5h 69% left · weekly 54% left`. The STATUS Doc now contains this reading and
+no approval is pending.
+
+### Historical Batch 2 checkpoint — 2026-11-29 19:42 EST (superseded by Round 72)
 
 Batch 2 is active and not accepted. The full 92-slide native Google WIP is in
 the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-at revision `C6Djthxksswvog`. Its title follows the required `CS408 Batch 2 - ...`
-format. It contains two dividers, 38 unskipped Fall Test Anatomy slides, and
-52 unskipped Fall Input Space slides. A fresh 92-page Google PDF is 8,036,076
-bytes, SHA256
-`58b26a2441b9e95d320c66c2c303022cdf7f8254b42435a9d5fde6ae8aa39cf8`.
-Output pages 2–3 were repaired in place and inspected against exact Fall PDF
-pages 1–2. Page 2's banner matches the source; page 3 has no empty bullet
-paragraphs and the HW1 announcement is 33 pt. This targeted check does not
-constitute the full-batch review.
+at current revision `7ccoMWkQBSbc_g`. Live metadata confirms the exact title
+`CS408 Batch 2 - WIP - needs fixes` and project-root location. The deck has
+two dividers, 38 unskipped Fall Test
+Anatomy slides, and 52 unskipped Fall Input Space slides. Keep this one WIP;
+repair it in place and do not create another full-batch deck.
 
-The 92-row map remains provisional because meaningful builds still need
-classification, expansion, and generated-state rows. The older Test Anatomy
-PDF has no exact page for one newer Keynote slide. Object crosswalks resolve
-84/85 Test Anatomy chunks and 229/238 Input Space chunks; nine Input Space
-targets remain unmatched.
+Round 69 exported 92 Google PDF pages at revision `D8n9wFBGSiVqZA`, 6,806,325
+bytes, SHA256
+`123b1e92accc42f10cd9a424e36cb4aa4fdd36ad5e8a7aa0d71cf13ce3c3ea86`. The
+PDF predates the output 52 `OR` label spacing update and needs a fresh export.
+The photo objects on outputs 51, 53, and 54 now use the exact Fall crop and
+source placement; all three were visually compared. All 21 native tables are
+populated with the 312 mapped cells, and readback reports no empty cells.
+Output 75's 24 pt “Equalateral” cell fits. The latest native write moved the
+two output 52 `OR` labels to measured source positions at revision
+`7ccoMWkQBSbc_g`, after the Round 69 export. The next repair set must be
+followed by a fresh full Google PDF. Visual review of all 21 table pages and
+the full 92-page deck is still open.
+
+Outputs 2–3 remain repaired and checked against exact Fall PDF pages 1–2. The
+page 2, page 3, and page 8 Input Space source repairs are integrated into the
+local candidate. Remaining issues include wrapped body/table overlap at 74,
+source build content at 76, non-source overlays at 79–80, a clipped rotated
+callout at 81, and an `OBJ` formula placeholder at 84. Meaningful builds still
+need classification/expansion and a complete generated-state map. Crosswalks
+resolve 84/85 Test Anatomy and 229/238 Input Space build chunks; one Test
+Anatomy and nine Input Space object targets remain unresolved. The older Test
+Anatomy PDF has no exact page for one newer Keynote slide; retain that gap.
 
 The page 8 portrait/text source repair is in
 [`repair_batch02_inputspace_page8_portrait.py`](../repair_batch02_inputspace_page8_portrait.py)

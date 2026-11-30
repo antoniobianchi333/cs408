@@ -106,8 +106,11 @@ def main() -> None:
         ("p52_i524", 8129160, 8894160, 105, 70),
         ("p52_i525", 6891480, 8366400, 105, 70),
         ("p52_i526", 6459120, 7377480, 180, 70),
-        ("p52_i529", 2537280, 7377480, 80, 70),
-        ("p52_i532", 5371560, 7377480, 80, 70),
+        # Align the two OR labels to the source PDF's 203.79 pt and 426.95 pt
+        # starts; Arial import otherwise abuts the first label and narrows the
+        # second gap compared with the exact Fall page.
+        ("p52_i529", 2588080, 7377480, 80, 70),
+        ("p52_i532", 5422360, 7377480, 80, 70),
     ]
     for object_id, x, y, width, height in grouped:
         requests.append(request(object_id, x, y, width, height))
