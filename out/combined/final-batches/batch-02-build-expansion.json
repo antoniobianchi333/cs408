@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "status": "Working classification. All 17 Test Anatomy build slides are classified (15 expansions, 3 static non-expansions). Input Space has 23 meaningful sequences expanded into 181 cumulative states and 8 single-chunk static sequences classified. Thirty-one of 39 Input Space build-bearing slides are classified; 8 remain. The local candidate has 318 slides. Eleven Input Space chunk targets remain unresolved; the three zero-height line-draw targets on source slide 22 were removed from prior false-positive text-shape matches.",
+  "status": "Working classification. All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). Input Space has 25 meaningful sequences expanded into 194 cumulative states and 8 single-chunk static sequences classified. Thirty-three of 39 Input Space build-bearing slides are classified; 6 remain. The current local candidate has 329 slides. Seven Input Space chunk targets remain unresolved on slides 11, 17, 29, 32, 36, 37, and 49. Slide 8\u2019s portrait and two text reveals are mapped to editable objects 433, 431, and 432.",
   "policy": "Follow decoded Keynote chunk playback order. Expand meaningful cumulative instructional states. Keep each source slide's generated states adjacent and preserve the exact source slide and build chunk mapping.",
   "require_classification": false,
   "expansions": [
@@ -1365,6 +1365,180 @@
       ]
     },
     {
+      "output_slide": 62,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 22,
+      "reference_pdf_page": 22,
+      "converted_pptx_slide": 22,
+      "decision": "Expand the two body-paragraph reveals, three editable purple partition lines, and four editable block labels in exact Keynote playback order. Preserve all ten chunk events as cumulative static states.",
+      "build_status": "Ten ordered cumulative states: body paragraphs, divider lines, and b1\u2013b4 labels appear in Keynote chunk playback order.",
+      "review_status": "The exact Fall PDF page 22 identifies the three partition lines; editable converted line shapes 806\u2013808 match each source bbox within 0.02 pt, and labels 809\u2013812 plus body shape 695 are crosswalked. Generated candidate and visual comparison remain open; the existing Google WIP is unchanged.",
+      "states": [
+        {
+          "label": "1/10",
+          "build_chunk_ids": [
+            "1836069"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 1
+            },
+            "hidden_shape_ids": [
+              "806",
+              "807",
+              "808",
+              "809",
+              "810",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "2/10",
+          "build_chunk_ids": [
+            "1845439"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "806",
+              "807",
+              "808",
+              "809",
+              "810",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "3/10",
+          "build_chunk_ids": [
+            "2243017"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "807",
+              "808",
+              "809",
+              "810",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "4/10",
+          "build_chunk_ids": [
+            "2243018"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "807",
+              "808",
+              "810",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "5/10",
+          "build_chunk_ids": [
+            "2243019"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "808",
+              "810",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "6/10",
+          "build_chunk_ids": [
+            "2243020"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "808",
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "7/10",
+          "build_chunk_ids": [
+            "2243021"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "811",
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "8/10",
+          "build_chunk_ids": [
+            "2243022"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            },
+            "hidden_shape_ids": [
+              "812"
+            ]
+          }
+        },
+        {
+          "label": "9/10",
+          "build_chunk_ids": [
+            "2243023"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 2
+            }
+          }
+        },
+        {
+          "label": "10/10",
+          "build_chunk_ids": [
+            "1836735"
+          ],
+          "operations": {
+            "visible_paragraphs": {
+              "695": 3
+            }
+          }
+        }
+      ]
+    },
+    {
       "output_slide": 70,
       "source_filename": "04-408st-input-space-partitioning.key",
       "source_topic": "Black-box Test Design and Input Space Partitioning",
@@ -2180,6 +2354,49 @@
           "label": "2/2",
           "build_chunk_ids": [
             "1728929"
+          ],
+          "operations": {}
+        }
+      ]
+    },
+    {
+      "output_slide": 48,
+      "source_filename": "04-408st-input-space-partitioning.key",
+      "source_topic": "Black-box Test Design and Input Space Partitioning",
+      "source_keynote_slide_order": 8,
+      "reference_pdf_page": 8,
+      "converted_pptx_slide": 8,
+      "decision": "Preserve the three ordered reveal events: the portrait cutout drop-build, the first editable narrative text box, and the second narrative/code text box. Each reveal changes the instructional composition, so create three cumulative static states.",
+      "build_status": "Three ordered cumulative states: portrait object, first editable sentence, then remaining sentence and code.",
+      "review_status": "Exact Fall PDF page 8 and the page 8 repair/pilot identify editable picture shape 433 as the drop-build portrait, text shapes 431 and 432 as the two following reveals. The local source repair keeps the portrait separate and editable. Candidate state rendering and full Google visual verification remain open.",
+      "states": [
+        {
+          "label": "1/3",
+          "build_chunk_ids": [
+            "1771244"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "431",
+              "432"
+            ]
+          }
+        },
+        {
+          "label": "2/3",
+          "build_chunk_ids": [
+            "1778898"
+          ],
+          "operations": {
+            "hidden_shape_ids": [
+              "432"
+            ]
+          }
+        },
+        {
+          "label": "3/3",
+          "build_chunk_ids": [
+            "1778936"
           ],
           "operations": {}
         }

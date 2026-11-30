@@ -63,36 +63,37 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-29 21:13 EST, after Round 74
+### Batch 2 current checkpoint — 2026-11-29 22:43 Indianapolis time (Round 91 local expansion)
 
-Batch 2 is active and not accepted. Its full native 92-slide Google WIP is in
-the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
-`l-oeZoiXRn3Mfg`. Fresh Drive metadata and Slides readback confirm the exact
-title `CS408 Batch 2 - WIP - needs fixes`, project-root parent, and all 92
-ordered slides. Keep this same full-batch deck in place. It contains two
-dividers, 38 Fall Test Anatomy slides, and 52 Fall Input Space slides.
+Batch 2 is active and not accepted. The same native 92-slide Google WIP remains
+in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
+`l-oeZoiXRn3Mfg`. Round 74 is still the latest full Google PDF for that live
+revision: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-Round 74's latest Google PDF is at revision `l-oeZoiXRn3Mfg`: 92 pages,
-6,746,826 bytes, SHA256
-`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`. All
-pages were rendered at 120 dpi; after the helper's 30-second wait stopped at
-page 43, pages 44–92 were rendered in local chunks from the same PDF. Round 74
-confirms output 74 against Fall page 34 and the repaired one-line formula and
-table headers on outputs 84 and 86 against Fall pages 44 and 46.
+The local Round 91 expanded candidate has 329 slides: 277 build-state rows,
+50 other source-slide rows, and two divider rows. It includes 15 Test Anatomy
+sequences expanded to 83 states and two static single-event builds. Input Space
+has 25 expanded sequences totaling 194 states and eight static builds; 33/39
+build-bearing slides are classified, with slides 11, 15, 17, 32, 35, and 36
+remaining. Crosswalks resolve 85/85 Test Anatomy chunks and 231/238 Input Space
+chunks; seven unmatched targets are on slides 11, 17, 29, 32, 36, 37, and 49.
 
-The remaining work includes full comparison of outputs 65–92 and all 21 table
-pages, classification and expansion of meaningful builds (17 Test Anatomy
-slides / 85 chunks and 39 Input Space slides / 241 chunks), resolving 10
-unmatched build-object targets, completing the generated-state map, native 9
-pt speaker-note readback, and full package/order validation. Round 71's scan
-also shows overlapping instructional layers on Test Anatomy outputs 4–39;
-repair by mapping and expanding the original build states in order rather than
-deleting source content. Batch 2 remains unaccepted; do not start Batch 3 until
-every gate passes.  A sandboxed usage read failed at 20:39 while loading the
-Codex CLI status screen. The approved command prefix now runs the helper in this
-session; the latest read at 21:25 returned `5h 98% left · weekly 53% left`. The
-STATUS Doc is being refreshed with this value, and no approval is pending.
+Source slide 8 is expanded into three ordered states at local outputs 167–169.
+The editable portrait drop-build maps to picture 433, followed by text shapes
+431 and 432. Source slide 22 remains ten ordered states at outputs 215–224;
+its partition lines map to editable shapes 806–808. The Round 91 package map
+and all 329 9 pt speaker notes are verified locally. The expanded candidate is
+not yet reconciled into the live WIP. Finish the six remaining slide
+classifications, resolve seven object targets, reconcile into the same deck,
+complete native readback and fresh full-page review, and record acceptance
+before Batch 3.
+
+
+The exact Fall references, visual repairs, and reference gap remain documented
+in the [diagnostic](batch-02-diagnostic.md) and
+[conversion runbook](../SLIDE_CONVERSION.md#round-76--batch-2-input-space-slide-8-build-map-and-round-91-candidate).
 
 ### Historical Batch 2 checkpoint — 2026-11-29 19:42 EST (superseded by Round 72)
 
@@ -123,8 +124,8 @@ local candidate. Remaining issues include wrapped body/table overlap at 74,
 source build content at 76, non-source overlays at 79–80, a clipped rotated
 callout at 81, and an `OBJ` formula placeholder at 84. Meaningful builds still
 need classification/expansion and a complete generated-state map. Crosswalks
-resolve 84/85 Test Anatomy and 227/238 Input Space build chunks; one Test
-Anatomy and 11 Input Space object targets remain unresolved. The older Test
+resolve 84/85 Test Anatomy and 230/238 Input Space build chunks; one Test
+Anatomy and 8 Input Space object targets remain unresolved. The older Test
 Anatomy PDF has no exact page for one newer Keynote slide; retain that gap.
 
 The page 8 portrait/text source repair is in

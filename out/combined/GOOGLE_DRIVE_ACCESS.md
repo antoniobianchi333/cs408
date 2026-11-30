@@ -1369,3 +1369,34 @@ and use connected tools for reads, edits, uploads, metadata, and PDF exports.
 Google Drive “Allow all tools” and session-wide project LibreOffice
 authorization are active; no approval is pending. The latest usage helper
 read at 21:25 returned `5h 98% left · weekly 53% left`.
+
+## Historical Round 75 local candidate status — 2026-11-29 22:21 Indianapolis time (superseded by Round 76)
+
+No write or export was made to the Batch 2 WIP during Round 75; the STATUS Doc was refreshed separately. The project-root Batch 2 WIP
+remains the same 92-slide native file at revision `l-oeZoiXRn3Mfg`; Round 74 is
+still its latest Google PDF. The 327-slide Round 90 expanded PPTX and map are
+local ignored build artifacts. Do not upload a second full-batch presentation:
+reconcile the candidate into the same existing WIP and verify its metadata and
+revision immediately before the write. Then pace each Drive call by at least
+5.5 seconds, read back native order and changed objects, and export a fresh PDF
+through the documented connected helper. Keep small import tests in `Pilots`.
+
+## Round 76 current Drive and local-candidate status — 2026-11-29 22:43 Indianapolis time
+
+The existing native Batch 2 WIP remains in project-root folder
+`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, titled
+`CS408 Batch 2 - WIP - needs fixes`, with 92 slides at last verified revision
+`l-oeZoiXRn3Mfg`. No WIP write or fresh PDF export occurred in Round 76, so
+Round 74 remains the latest Google PDF for the live revision. The STATUS Doc
+was refreshed separately.
+
+The Round 91 local candidate contains 329 ordered slides and 329 map rows (277
+build states, 50 source slides, and two dividers), with 9 pt speaker-note
+metadata on every slide. It includes the Input Space slide 8 three-state build
+and the source slide 9 arrow repair. It has not been uploaded or reconciled
+into the existing WIP. Continue with that same deck; verify exact metadata and
+revision immediately before edits, pace every Drive call by at least 5.5
+seconds, read back native order and changed objects, export a fresh Google PDF
+after each repair set, and keep isolated tests in `Pilots`. Never use `curl` or
+another shell/network downloader for Drive content.

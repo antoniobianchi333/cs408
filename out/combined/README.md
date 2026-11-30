@@ -467,27 +467,31 @@ accepted; continue independent work when a dependency is delayed.
 
 ## Verification
 
-### Active Batch 2 checkpoint — 2026-11-29 21:13 Indianapolis time
+### Active Batch 2 checkpoint — 2026-11-29 22:43 Indianapolis time
 
-The Batch 2 WIP is the same 92-slide root deck titled exactly
+The existing native Batch 2 WIP is still the 92-slide project-root deck
 `CS408 Batch 2 - WIP - needs fixes`, ID
-`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, verified at revision
-`l-oeZoiXRn3Mfg`. Round 74 is the latest fresh Google PDF: 92 pages, 6,746,826
-bytes, SHA256 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
-It confirms the output 74 body repair and the output 84/86 table headers
-against Fall pages 34, 44, and 46. The remaining Batch 2 gate includes
-meaningful build-state expansion and mapping (17 Test Anatomy slides / 85
-chunks and 39 Input Space slides / 241 chunks), ten unresolved source-object
-targets, outputs 65–92 and all 21 table pages against the best Fall references,
-native 9 pt notes, and local package/order validation. See the
-[current plan](../PLAN.md), [active diagnostic](final-batches/batch-02-diagnostic.md),
-and [Round 74 runbook entry](SLIDE_CONVERSION.md#round-74--batch-2-current-google-export-and-visual-repairs).
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
+`l-oeZoiXRn3Mfg`. Round 74 remains the latest full Google PDF at that revision:
+92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The sandbox usage read failed at 20:39 while the Codex CLI loaded its status
-screen. The approved command prefix now runs the helper in this session; the
-latest read at 21:25 returned `5h 98% left · weekly 53% left`. STATUS is being
-refreshed with this value. Google Drive “Allow all tools” and the project-wide
-LibreOffice authorization are active; no approval is pending.
+The Round 91 local candidate has 329 ordered slides: 277 source-build states,
+50 other source-slide rows, and two dividers. All 17 Test Anatomy build slides
+are classified (15 expansions / 83 states and two static builds). Input Space
+has 25 expansions / 194 states and eight static builds; six of 39 build slides
+remain unclassified. Crosswalks resolve 85/85 Test Anatomy and 231/238 Input
+Space chunks. The seven unmatched targets are on Input Space slides 11, 17, 29,
+32, 36, 37, and 49.
+
+Input Space slide 8 now expands into three ordered states at local outputs
+167–169; its portrait and text reveals map to editable objects 433, 431, and
+432. Slide 22 remains ten states at outputs 215–224, with editable partition
+lines 806–808. All 329 notes are verified at 9 pt. The expanded candidate has
+not been reconciled into the existing Google WIP; native readback and a fresh
+Google PDF review remain open. Continue through all 16 batches in order. See
+the [current plan](../PLAN.md), [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md),
+and [Round 76 runbook entry](SLIDE_CONVERSION.md#round-76--batch-2-input-space-slide-8-build-map-and-round-91-candidate).
 
 The editable decks now use one notes master per file. The repair preserved all
 2,235 slide XML parts, 805 note pages, and 694 images byte for byte. The

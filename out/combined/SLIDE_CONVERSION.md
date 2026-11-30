@@ -4533,7 +4533,7 @@ all tools” and the session-wide project `libreoffice --headless` authorization
 remain active.
 
 
-## Round 74 — Batch 2 current Google export and visual repairs
+## Round 74 — Batch 2 Google export and visual repairs (export still current; progress superseded by Round 75)
 
 **Recorded:** 2026-11-29 21:13 Indianapolis time. The same native Batch 2 WIP
 remains in the shared root, titled `CS408 Batch 2 - WIP - needs fixes`, with
@@ -4561,3 +4561,94 @@ static baseline; meaningful build classification/expansion, the generated
 slide map, ten unresolved build-object targets, native 9 pt notes readback,
 and local package/order validation are still open. Batch 2 is not accepted. The latest `python3 codex_usage.py read` at 21:25 returned
 `5h 98% left · weekly 53% left`; no approval is pending.
+
+## Historical Round 75 — Batch 2 slide 22 build map and Round 90 candidate (superseded by Round 76)
+
+**Recorded:** 2026-11-29 22:21 Indianapolis time. Batch 2 remains active and
+unaccepted. The existing native Google WIP is unchanged at 92 slides, titled
+`CS408 Batch 2 - WIP - needs fixes`, ID
+`1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
+`l-oeZoiXRn3Mfg`. Round 74 remains the latest full Google export for that
+revision: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`. The
+Round 90 expanded candidate is local only and has not yet been reconciled into
+the native WIP.
+
+### Slide 22 line-build mapping
+
+Exact Fall PDF page 22 shows three purple horizontal partition lines across the
+left equivalence-class oval. On converted static source slide 22 (PPTX part
+`slide62.xml`), these are editable line shapes 806, 807, and 808. Their
+converted bounds match the three zero-height Keynote `LineDrawForLine` targets
+at build-chunk orders 3, 5, and 7 within 0.02 pt. The earlier bbox matches to
+tiny custom shapes 781 and 705 and the `b3` label 811 were false positives and
+remain cleared. The other events map to body shape 695 and block labels 809–812.
+This reconciles all ten events on source slide 22 without flattening them.
+
+The tracked [build manifest](final-batches/batch-02-build-expansion.json) now
+records ten cumulative states in `build_chunk_order`: first body paragraph,
+second body paragraph, then divider/label pairs, followed by the final body
+paragraph. The three partitions and four labels appear in their exact source
+order. In the Round 90 local map these states are output slides 213–222.
+
+### Round 90 local validation
+
+The source repair
+[`repair_batch02_inputspace_page9_arrows.py`](repair_batch02_inputspace_page9_arrows.py)
+was applied before the expansion. The existing expander generated
+`out/.build/batch-02/assembled/batch-02-build-expansion-r90.pptx` and its
+ignored map from the tracked manifest. The package contains 327 presentation
+slide nodes and the map contains 327 ordered rows: 274 build-state rows, 51
+other source-slide rows, and two dividers. All 327 notes are present and the
+note run/default size properties found in the package are 9 pt. These checks
+establish local package structure only; native Google import, readback, fresh
+PDF export, and full visual review are still open.
+
+The manifest now classifies all 17 Test Anatomy build-bearing slides (15
+expanded to 83 states and two static single-event builds) and 32 of 39 Input
+Space build-bearing slides (24 expanded to 191 states and eight static builds).
+Seven Input Space slides remain unclassified: 8, 11, 15, 17, 32, 35, and 36.
+Crosswalks resolve 85/85 Test Anatomy chunks and 230/238 Input Space chunks;
+eight unmatched targets remain on Input Space slides 8, 11, 17, 29, 32, 36,
+37, and 49. Batch 2 remains unaccepted; continue by classifying those slides,
+reconciling the expanded candidate into the same WIP, and completing native and
+visual verification before starting Batch 3.
+
+## Round 76 — Batch 2 Input Space slide 8 build map and Round 91 candidate
+
+**Recorded:** 2026-11-29 22:43 Indianapolis time. Batch 2 remains active and
+unaccepted. No write or export was made to the existing native Batch 2 WIP;
+it remains the 92-slide project-root deck at last verified revision
+`l-oeZoiXRn3Mfg`, with Round 74 as its latest Google PDF. The 329-slide Round
+91 candidate is local only and has not been reconciled into the WIP.
+
+### Slide 8 build mapping
+
+Input Space source slide 8 contains three ordered meaningful states. Keynote
+chunk order 1 (`dropbuild`, chunk 1771244) reveals the repaired portrait,
+editable picture 433; order 2 (chunk 1778898) reveals text shape 431; order 3
+(chunk 1778936) reveals text shape 432. The Round 91 cumulative output states
+are 167–169. This mapping uses the repaired source picture and exact Fall PDF
+page 8, with the isolated Google pilot confirming that the portrait remains a
+separate object. It is recorded in the tracked build manifest, object
+crosswalk, and expanded source/build map.
+
+### Round 91 local validation and current work
+
+The page 9 arrow source repair is also integrated in the candidate. Source
+slide 22's ten states now follow outputs 215–224 after the slide 8 insertion;
+its line-draw events map to editable partition lines 806–808 with bounds
+matching within 0.02 pt. The package contains 329 ordered slide nodes and the
+map has 329 rows: 277 build states, 50 other source-slide rows, and two
+dividers. All 329 speaker notes carry 9 pt metadata. These are local package
+and map checks only; native Google reconciliation, readback, a fresh PDF, and
+full visual comparison remain open.
+
+The manifest now classifies 17/17 Test Anatomy build slides (15 expansions
+into 83 states and two static builds) and 33/39 Input Space build slides (25
+expansions into 194 states and eight static builds). Six Input Space slides
+remain unclassified: 11, 15, 17, 32, 35, and 36. Crosswalks resolve 85/85 Test
+Anatomy and 231/238 Input Space chunks; seven targets remain unmatched on
+slides 11, 17, 29, 32, 36, 37, and 49. Continue those classifications and
+target resolutions, then reconcile into the same full WIP and complete its
+native and visual acceptance checks before starting Batch 3.

@@ -62,101 +62,40 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-29 (Round 74 Google export; local 318-slide build classification checkpoint)
+## Current progress — Batch 2, 2026-11-29 22:43 Indianapolis time (Round 91 local build expansion)
 
-Batch 1 is accepted. Batch 2 is active and not accepted. Its full native
-Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
-needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit).
-The exact live title, project-root parent, 92-slide order, and revision
-`l-oeZoiXRn3Mfg` were verified. Keep working in this same deck. Full-batch
-titles must use `CS408 Batch <n> - WIP - needs fixes` while active and be
-renamed in place only after acceptance. Batch 2 has two dividers, 38 Test
-Anatomy slides, and 52 Input Space slides.
+Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
+Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
+needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at last verified revision
+`l-oeZoiXRn3Mfg`, with 92 slides. Round 74 remains the latest Google PDF for
+that live revision: 92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-Round 74's fresh Google PDF is at revision `l-oeZoiXRn3Mfg`: 92 pages,
-6,746,826 bytes, SHA256
-`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, in
-ignored `out/.build/batch-02/full-wip-google-round74-table-header-repair/`.
-All 92 pages are rendered at 120 dpi. The helper's 30-second Poppler wait
-expired after 43 pages, so the remaining pages were rendered from that same
-PDF in local chunks; no duplicate Drive export was made.
+The Round 91 local expanded candidate has 329 ordered slides: 277 generated
+build-state rows, 50 other source-slide rows, and two dividers. All 329 slides
+have 9 pt speaker-note metadata. Test Anatomy’s 17 build-bearing slides are
+classified (15 expansions into 83 states and two static builds). Input Space
+has 25 expansions into 194 states and eight static builds; 33 of 39 build
+slides are classified, with slides 11, 15, 17, 32, 35, and 36 remaining.
+Crosswalks resolve 85/85 Test Anatomy chunks and 231/238 Input Space chunks;
+seven Input Space targets remain unmatched on slides 11, 17, 29, 32, 36, 37,
+and 49.
 
-Round 72 widened output 74's editable body box to keep the second step on one
-line and prevent its collision with the table. On output 84 it widened the
-editable `#Partitions` formula numerator, restored source paragraph indents,
-and aligned the product, lower index, and expression to the Fall PDF. Native
-readback confirms these elements remain editable. Output 84 no longer uses an
-`OBJ` placeholder. Round 74 also widened header columns on outputs 84 and 86,
-preserving each table's overall width and original 28 pt text. Current Google
-rendering confirms `# Parameters` and `# Blocks` stay on one line on both
-pages, matching Fall PDF pages 44 and 46.
-
-The source/build inventories identify 17 build-bearing Test Anatomy slides
-(85 chunks) and 39 build-bearing Input Space slides (241 chunks). The Round 71
-92-page scan identified meaningful build overlays throughout Test Anatomy
-outputs 4–39; classify the source sequences and expand meaningful cumulative
-states in Keynote playback order, preserving instructional layers. Outputs
-65–73 and 75–92 still need full comparison, including the 21 table pages.
-Outputs 78–81 also need current rendered review after their native overlay,
-rotated-callout, and text-spill repairs. The deck remains a static 92-slide
-baseline: generated-state expansion and mapping, 10 unresolved build-object
-targets, native 9 pt speaker-note readback, full page-by-page review, and
-local package validation remain open.
-
-Output 74 and 84's current geometry repairs are recorded in
-[`Round 72 repair script`](out/combined/repair_batch02_round72_native_visual.py)
-and the [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md).
-The header-column repair is in
-[`Round 73 repair script`](out/combined/repair_batch02_round73_table_headers.py).
-The current 19-page table contact sheet has been reviewed; a full page-by-page
-comparison of every table page remains open.
-Earlier verified repairs on outputs 2–3, 42–44, and 48 remain integrated.
-Test Anatomy has one newer Keynote slide without a September PDF page; retain
-that comparison-reference gap rather than inventing an exact match. The
-sandboxed `python3 codex_usage.py read` failed at 20:39 while loading the
-Codex CLI status screen. The approved command prefix now runs the helper in
-this session; the latest read at 21:25 returned `5h 98% left · weekly 53% left`.
-No approval is currently pending. Google Drive “Allow all tools” and the
-session-wide project LibreOffice authorization are active.
-
-The page 8 portrait and text repair is reproducible in
-[the local repair script](out/combined/repair_batch02_inputspace_page8_portrait.py)
-and verified in the fresh small
-[Google pilot](https://docs.google.com/presentation/d/1s_B6Y57KTJDqoAamm9EdJap0gzzqEp3basdQ6x_PdR0/edit)
-in `Pilots`. Native readback confirmed the sentence order, separate editable
-text and portrait, Source Sans Pro narrative text, and Source Code Pro code.
-Its Google PDF has one page, is 313,545 bytes, and has SHA256
-`29531938f3f3ddd8bde6cb9e4f82664bca79e21b89f7ae79915689a4a38840a6`.
-
-Input Space source slide 2 is repaired by the tracked
-[page 2 script](out/combined/repair_batch02_inputspace_page2_bullets.py) and
-verified in its two-slide
-[Google pilot](https://docs.google.com/presentation/d/1MFWAcxmrNPD7-sx_JYPfy4NOcRcl2ZwYhm7uYxCe9M0/edit)
-in `Pilots`. Native readback confirms editable agenda text, three visible
-native bullets at two levels, no blank bullet paragraphs, and 9 pt speaker
-notes. Its two-page Google PDF is 47,534 bytes, SHA256
-`ca5e9cf25869c1554f942f96dae19026c8c55c489411b4a8d14934310cc38f2c`.
-
-Input Space source slide 3 is repaired by the tracked
-[page 3 graph script](out/combined/repair_batch02_inputspace_page3_graph.py).
-It removes 23 malformed arrow shapes and uses a transparent arrow-only image
-overlay derived from exact Fall PDF page 3. The state nodes and all text stay
-editable. The seven 14 pt legend labels fit on one line, and “Last Time” and
-“Today” are bold as in the source. The two-slide native
-[repair pilot](https://docs.google.com/presentation/d/14Y-9j4H1kWMH9viZ7MtkX6hjZm0WL-TonhmVLG9ME5Y/edit)
-is in `Pilots`, at revision `gGykbex72iHF7A`. Its fresh two-page Google PDF
-is 100,642 bytes, SHA256
-`22fdc6f253372ef1e0fffab0bea74878d0348f2cbc19964af74b7644afe6d394`; both
-pages were visually inspected. The arrows remain the sole local image
-fallback on this slide.
-
-The local candidate builder confirms package integrity, 92 ordered slides,
-and 9 pt notes on every slide. The 21 empty table objects are on Input Space
-source slides 11–19, 28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40
-each contain two tables. Build classification/expansion, editable table
-repair, the completed output map, and full-deck acceptance remain open. See the
-[Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md) and
-[live plan](out/PLAN.md).
+Input Space slide 8 now expands into three ordered states: portrait drop-build,
+first text reveal, then remaining text/code. The mapped editable objects are
+picture 433 and text shapes 431/432; local outputs are 167–169. Slide 22 remains
+ten states at outputs 215–224, with editable partition lines 806–808. The
+page 9 arrow repair is also integrated. Round 91 package order/map and notes
+were verified locally. The 329-slide candidate has not been reconciled into
+the live Google WIP. Remaining work includes classifying six build slides,
+resolving seven targets, reconciling into that same deck, native readback, a
+fresh Google PDF, complete visual review, repairs, and acceptance. The active
+[plan](out/PLAN.md), [STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit),
+[Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
+[runbook](out/combined/SLIDE_CONVERSION.md), [batch workspace](out/combined/final-batches/README.md),
+and [Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) contain the current
+procedures and evidence. Continue through all 16 batches in order.
 
 # CS 408 Software Testing materials
 
@@ -364,7 +303,10 @@ remains user-owned and must not be edited unless the user says to do so.
   `round56b-posttransform-google-export/`; the 34 full-deck contact sheets are
   in `round56b-full-review/`. See the durable [Round 56b page-review CSV](out/combined/final-batches/batch-01-round56b-full-page-review.csv).
 
-## Current conversion status
+## Live STATUS and Batch 1 acceptance evidence
+
+The current Batch 2 checkpoint is above and in the [live plan](out/PLAN.md);
+the following acceptance details are retained for completed Batch 1.
 
 **Required live status document:** keep the single editable Google Doc titled
 `STATUS` directly in the CS 408 project Drive root, above `Pilots`. Refresh
@@ -412,11 +354,13 @@ object ID created visible “my test comment 3” on slide 1. Drive file-level
 comments did not appear as slide comments; this annotation method is not a
 slide repair. See the [Round 48 comment workflow](out/combined/SLIDE_CONVERSION.md#round-48--visible-native-slides-comment-workflow).
 
-Google Drive “Allow all tools” and the session-wide project `libreoffice
---headless` authorization are active. The usage helper succeeded through the
-approved command prefix at 2026-11-29 19:14 UTC: `5h 88% left · weekly 61% left`.
-No approval is pending. The earlier sandbox attempt exited while the Codex CLI
-loaded its status screen; STATUS was updated before the successful escalation.
+At the Batch 1 acceptance checkpoint on 2026-11-29 19:14 UTC, Google Drive
+“Allow all tools” and the session-wide project `libreoffice --headless`
+authorization were active, no approval was pending, and the usage helper
+returned `5h 88% left · weekly 61% left`. That usage reading is historical;
+the live STATUS Doc is the source for current permissions and usage. The earlier
+sandbox attempt exited while the Codex CLI loaded its status screen; STATUS
+was updated before the successful escalation.
 
 For details, see the [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md),
 [Round 54–56 runbook](out/combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
