@@ -1,6 +1,6 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-30, Batch 2 Round 93 source/build and pilot review.
+**Last checked:** 2026-11-30, Batch 2 Round 94 source/build and pilot review.
 No manual PDF exports are currently requested. The Test Anatomy Fall PDF has the same
 37-page span as the Keynote but predates a later Keynote update; use it as a
 documented comparison reference while checking the newer source delta. Do not

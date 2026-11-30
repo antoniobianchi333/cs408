@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-11-29
+**Updated:** 2026-11-30
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
 2026-11-29. Its same native Google Slides deck remains in the shared Drive
 root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
@@ -18,7 +18,9 @@ records the passed gate. Batch 2 is active; continue through Batch 16 in order.
 Do not abandon the project because an individual source, approval, or operation
 is delayed. No reason is a good reason to stop before all 16 batches pass
 acceptance; keep advancing independent work and resume the delayed dependency.
-See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment)
+Batch 2 remains active and unaccepted; see the [current diagnostic](final-batches/batch-02-diagnostic.md)
+and [Round 94 runbook evidence](SLIDE_CONVERSION.md#round-94--batch-2-slide-17-source-matched-layout-repair-pilot).
+See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment)
 and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
 ## Fixed rules

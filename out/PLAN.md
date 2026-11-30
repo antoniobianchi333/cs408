@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-30 00:15 EST (`America/Indiana/Indianapolis`)
+**Updated:** 2026-11-30 00:52 EST (`America/Indiana/Indianapolis`)
 
 ## Current status
 
@@ -60,7 +60,7 @@ pages 44 and 46. The durable request generator is
 
 The exact-source check of Batch 2 output 49 found the blue arrow starts at
 “Choose” instead of “blocks.” Its tracked source repair restores both editable
-arrow paths from Fall PDF page 9 geometry and is in the Round 93 candidate.
+arrow paths from Fall PDF page 9 geometry and is in the Round 94 candidate.
 Native Google verification remains pending after reconciliation.
 
 The source/build inventories identify 17 build-bearing Test Anatomy slides
@@ -69,7 +69,7 @@ classified: 15 expand to 83 cumulative states and two single-event builds
 remain static. Input Space has 38 selected, unskipped build-bearing slides:
 29 meaningful sequences expand to 225 cumulative states, and nine remain
 complete static slides. Source order 35 is explicitly skipped and excluded.
-The Round 93 local candidate has 356 ordered slides: 308 generated build-state
+The Round 94 local candidate has 356 ordered slides: 308 generated build-state
 rows, 46 other source-slide rows, and two dividers. All 356 slides carry 9 pt
 speaker-note metadata. Crosswalks resolve all 85 Test Anatomy chunks and all
 238 selected Input Space targets. The Input Space movie-start target maps to
@@ -79,20 +79,19 @@ that comparison-reference gap.
 
 The ordered source page maps, build-sequence maps, source-node audit,
 crosswalks, table map, and page 17 portrait repair script are durable. The
-356-row Round 93 expanded map, PPTX, and diagnostic PDF are generated under
-ignored `.build`; the tracked manifest records the state decisions. The
-Round 93 Google pilot repaired Input Space slide 17's obscuring poster with
-the exact clipped Fall portrait while keeping the table and text editable.
-Native readback confirms restored Source Sans Pro styling, the editable 4×5
-table, preserved bold emphasis, and a 920 pt body box that removes the extra
-wrapped line and code overlap. The inspected pilot PDF predates a final title
-font metadata update; readback confirms the latest title style, and a fresh
-visual export is still needed. The 21 local editable tables contain all 312
-mapped cells. The local LibreOffice PDF is not Google acceptance evidence.
-The existing 92-slide WIP has not been structurally reconciled, and no
-full-batch WIP write or fresh Google PDF occurred in Round 93. Slide 11/15
-visual repairs, remaining candidate review, native order/object readback, a
-fresh full Google PDF, page-by-page comparison, and acceptance remain open.
+356-row Round 94 expanded map and PPTX are generated under ignored `.build`;
+the tracked manifest records the state decisions. The nine-slide Google pilot
+repaired Input Space slide 17's obscuring poster with the exact clipped Fall
+portrait while keeping the table and text editable. Native readback confirms
+Source Sans Pro styling, the editable 4×5 table, preserved bold and underline,
+and a 920 pt body box. The Key Idea is 36 pt to match the source PDF's
+three-line wrap; a fresh Google PDF after that update was visually compared
+with exact Fall page 17. The 21 local editable tables contain all 312 mapped
+cells. The local LibreOffice PDF is not Google acceptance evidence. The
+existing 92-slide WIP has not been structurally reconciled, and no full-batch
+write or fresh Google PDF occurred in Round 94. Slide 11/15 visual repairs,
+latest pilot state review, full candidate review, native order/object readback,
+a fresh full Google PDF, page-by-page comparison, and acceptance remain open.
 
 The page 8 Input Space repair is reproducible in
 [`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
@@ -120,7 +119,7 @@ pages were visually inspected. The arrow region is the slide's current
 object-level image fallback; the rest of the diagram remains editable.
 
 The static local candidate builder verifies the 92 source-slide order and adds
-9 pt speaker notes; the build-state expander creates the 356-slide Round 93
+9 pt speaker notes; the build-state expander creates the 356-slide Round 94
 candidate described above. The 21 tables map to Input Space source slides 11–19,
 28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40 each contain two.
 Source/build-map reconciliation confirms a one-to-one match between the 21
@@ -370,7 +369,7 @@ import-specific defects remain or Google-first evidence is stronger. Page 17
   same native WIP and use a local rebuild when content or structure changes.
   Do not repeat the closed
 57-deck content-selection analysis. See the
-[Round 16 record](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review),
+[Round 16 record](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete),
 [Round 17 record](combined/SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot),
 [Round 18 record](combined/SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot),
 [Round 19 record](combined/SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
@@ -652,20 +651,20 @@ batch size, API behavior, and review effort become measurable.
 
 ### Batch 2 next steps, in order
 
-1. Integrate the verified slide 17 portrait/table/body repair into the local
-   source candidate, then review and repair all 356 slides against exact Fall
-   references. Prioritize Input Space slides 11 and 15 and any remaining table,
-   code, or object geometry issues. Keep only the smallest necessary image
-   fallback. Estimate: 3–6 active hours.
-2. Rebuild and validate the 356-row candidate/map after repairs, then read the
-   current native WIP metadata and reconcile into that same Drive presentation.
+1. Inspect the latest nine-slide slide-17 pilot contact sheet and all eight
+   ordered states. Repair and compare Input Space slides 11 and 15 against the
+   exact Fall PDFs; keep content editable and any image fallback to the
+   smallest needed region. Estimate: 3–6 active hours.
+2. Review all 356 candidate slides against their best exact-revision sources,
+   then rebuild and validate the candidate, map, order, and 9 pt note metadata.
    Estimate: 3–6 active hours.
-3. Read back native slide order and relevant objects, export one fresh Google
-   PDF, inspect every page against the best available exact-revision source,
-   and repair/recheck affected pages in place. Estimate: 5–9 active hours.
-4. Complete map reconciliation and exception records, verify native 9 pt
-   notes and local package order, record evidence, and accept Batch 2 only when
-   every gate passes. Estimate: 2–4 active hours.
+3. Re-read exact metadata and revision for the existing root WIP, reconcile the
+   candidate into that same deck, then read back native order and relevant
+   objects. Estimate: 3–6 active hours.
+4. Export a fresh Google PDF, inspect every page against the best available
+   source, repair and recheck affected pages in place, reconcile the map and
+   exception log, and accept only after every gate passes. Estimate: 5–9 active
+   hours for export/review and 2–4 active hours for final reconciliation.
 
 
 These are active-time ranges; Drive pacing and any repair reruns add elapsed
@@ -685,7 +684,7 @@ behavior and for full-deck visual review.
 | 6 | **Complete 2026-11-25.** Verify Part 2 rev3: 232-slide native readback, Google PDF, and full-page regression comparison against rev2. | 30–90 min · low | 232 slides/pages confirmed. Only the intentional fixes on slides 214 and 216 changed; both rendered panels and editable text were reviewed. Evidence is linked from the [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#part-2-scale-import-and-pdf-transfer). |
 | 7 | **Complete 2026-11-25 (source/conversion pilot).** Import the complete Fall Lab 1 tutorial, expand and map its builds, verify native order/notes, and inspect the Google PDF. | 45–90 min active · medium | Complete: 40 source slides became 62 ordered slides; paragraph states 8/6/11 and the AFL screenshot zoom pair are mapped. All 62 Google PDF pages were inspected. Spring Lab 2 tutorial is comparison-only. The Oct 30 handout vs Nov 3 syllabus deadline conflict remains open. See [Round 13](combined/SLIDE_CONVERSION.md#round-13--fall-lab-1-fuzzing-source-and-build-mapping). |
 | 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
-| 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review). |
+| 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete). |
 | 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
 | 11 | **Complete 2026-11-29.** Accept Batch 1 and update the in-place native deck title and records. | Complete · 0 min remaining | The 272-slide native deck is accepted in the project root. The user confirmed output 29 / `p26` is fine; no correction was needed. See the [acceptance record](combined/final-batches/batch-01-acceptance.md). |
 | 12 | **In progress.** Convert, repair, upload, and accept Batches 2–16 in order; Batch 2 is active. | Batch 2: 14–28 active hours · low confidence; recalibrate after its acceptance | Every batch must have its complete source/build map, local package checks, one full native deck in the project root, native order/object readback, full Google PDF review, documented repairs/exceptions, and acceptance before the next batch begins. Finish all 16; a plan, pilot, partial batch, or successful import is not completion. |
@@ -948,19 +947,15 @@ Batch 1 is accepted; the full-page outcome is recorded in [the Round 56b review 
 
 ## Next action
 
-1. Integrate the Round 93 slide 17 repair, then review and repair the 356-slide
-   candidate against exact Fall PDF pages. Address slide 11/15 and remaining
-   geometry issues while retaining editable content. **Estimate: 3–6 active
-   hours.**
-2. Rebuild and validate the local map/package, re-read exact Drive metadata and
-   revision, then reconcile into the existing 92-slide WIP in place.
-   **Estimate: 3–6 active hours.**
-3. Read back native order and objects, export one fresh Google PDF, inspect all
-   pages, and repair/recheck affected output pages against the best available
-   sources. **Estimate: 5–9 active hours.**
-4. Reconcile the final map and exception log, verify 9 pt native notes and all
-   local/native evidence, then accept only when the full Batch 2 gate passes.
-   **Estimate: 2–4 active hours.**
+1. Inspect all eight latest slide-17 states in the fresh Google pilot PDF;
+   repair and inspect slides 11 and 15. **Estimate: 3–6 active hours.**
+2. Review all 356 local candidate slides and maps, rebuild as needed, and
+   validate package order and 9 pt notes. **Estimate: 3–6 active hours.**
+3. Re-read exact WIP metadata/revision, reconcile into the same root deck, and
+   read back native order and objects. **Estimate: 3–6 active hours.**
+4. Export and inspect a fresh full Google PDF page by page, repair/recheck
+   affected pages, reconcile evidence and exceptions, and accept only when all
+   gates pass. **Estimate: 5–9 active hours plus 2–4 for final reconciliation.**
 5. Continue to Batch 3 and then Batch 16 in order. Keep Drive calls at least
    5.5 seconds apart, never use a shell/network downloader, and refresh this
    plan and STATUS after major changes and about hourly.

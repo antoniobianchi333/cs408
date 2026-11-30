@@ -46,7 +46,7 @@ SVG vector layers from exact Fall PDF page 73 in decoded build order; overlappin
 static lines are retained and titles remain editable. Round 56 replaced the
 malformed thought-cloud image region on output 165 using exact Fall PDF page
 36; surrounding title/cloud objects remain editable. The title on outputs
-166–192 now fits one line. See the latest [runbook entries](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
+166–192 now fits one line. See the latest [runbook entries](../SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment).
 
 The 272-row map now contains a `round56b_visual_review` column. The separate
 [full-page review record](batch-01-round56b-full-page-review.csv) lists every

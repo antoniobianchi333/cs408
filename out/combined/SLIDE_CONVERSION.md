@@ -15,10 +15,11 @@ dimensions, and meaningful layout while keeping text, code, and ordinary
 shapes editable. Update the roundtrip log after each test.
 
 [Round 4](#round-4--checked) is the complete Part 1 comparison baseline.
-[Round 16](#round-16--test-anatomy-repairs-and-google-review) completed the
-38-slide Test Anatomy diagnostic. [Round 23](#round-23--ai-policy-subtitlelist-build)
-is the latest build-state pilot; [Round 17](#round-17--introduction-page-17-repair-pilot)
-is the latest one-slide repair pilot. Rounds 30–34 record WIP visual repairs;
+[Round 16](#round-16--test-anatomy-repairs-and-google-review-complete) completed the
+38-slide Test Anatomy diagnostic. [Round 23](#round-23--batch-1-introduction-page-12-ai-policy-build)
+records a Batch 1 paragraph-build pilot; [Round 94](#round-94--batch-2-slide-17-source-matched-layout-repair-pilot)
+is the latest native build-state repair pilot, for Batch 2 Input Space slide
+17. Rounds 30–34 record WIP visual repairs;
 [Round 37](#round-37--complete-build-dispositions-and-local-repair-set)
 records the completed build classifications; [Round 39](#round-39--source-page-24-and-page-61-repairs)
 records the local candidate and repair set; [Round 45](#round-45--full-wip-final-order-write-and-readback)
@@ -29,8 +30,8 @@ records the verified method for visible slide-anchored comments; [Round 49](#rou
 records the pre-repair full-deck comparison; [Round 50](#round-50--native-wip-repairs-and-post-repair-google-export)
 records the prior native repairs; [Round 51](#round-51--introduction-page-26-build-sequence-and-arrow-repair)
 records the nine-state Introduction page 26 repair and fresh Google PDF;
-[Round 52](#round-52--fault-error-page-65-build-mask-review) records the
-original page 65 mask defects; [Round 53](#round-53--fault-error-page-65-vector-layer-repair)
+[Round 52](#round-52--faulterror-page-65-build-mask-review-historical-superseded-by-round-53) records the
+original page 65 mask defects; [Round 53](#round-53--faulterror-page-65-vector-layer-repair-historical-superseded-by-round-56b)
 records their vector-layer repair, live WIP readback, fresh Google PDF, and
 focused review. Round 58 records Batch 1 acceptance; Batch 2 is active. The
 rounds below are evidence and historical checkpoints, not current blockers.
@@ -49,7 +50,7 @@ Use the [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) for the
 active source/build, repair, and acceptance work. The [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md)
 is a historical record; its acceptance status is final in the
 [Batch 1 acceptance record](final-batches/batch-01-acceptance.md). The archived
-[post-Round-16 snapshot](#open-work-after-round-16) is superseded by Round 17.
+[post-Round-16 snapshot](#open-work-after-round-16-superseded-by-round-17) is superseded by Round 17.
 
 ## Batch 1 reusable conversion and repair method
 
@@ -324,8 +325,8 @@ another example before using it across a batch.
 | A Google repair is visually correct but editability is uncertain | Read back native object types and representative text. For a claim that an object can be edited, separately make one reversible edit on a disposable copy and read it back. | Native text replacement and readback passed on a disposable Round 10 copy and on the requested Round 4 deck. A line-position change and restoration passed on a disposable Round 11 copy; the corresponding line-style update was rejected. See the [text edit record](GOOGLE_DRIVE_ACCESS.md#verified-live-text-edits) and [vector edit record](GOOGLE_DRIVE_ACCESS.md#verified-native-vector-object-edit). |
 | A diagram is intrinsically visual or survives no reliable native repair | First try rebuilding the affected lines, labels, or symbols as native editable objects. If that still fails, rasterize only the smallest meaning-bearing region and retain nearby text and labels as editable objects. | Rounds 8–10 recovered arrows and relation labels as native shapes/text. No whole-slide raster fallback was needed in these rounds. |
 | A diagram build has overlapping static and animated vectors | When native objects and rectangular masks cannot preserve the overlaps, inspect an exact-revision source-PDF SVG. Confirm its layer/group order against decoded animation events, remove only future layers for each static state, and keep the crop local to the complex diagram region; preserve surrounding editable text. Validate the source PDF hash, geometry, layer counts, decoded order, local previews, native readback, and fresh Google PDF. | Round 53 filtered 127 top-level SVG layers from exact Fall Fault/Error PDF page 65 to render seven RIPR states. This resolved gaps from rectangular masks while retaining each native title. This technique is source/revision-specific; do not infer build groups from SVG order without checking Keynote events. |
-| A clipped source picture imports as an oversized poster that covers editable content | Inspect the exact source PDF's SVG and identify the individual `<use>` image plus its ancestor clip/mask chain. Render only that object to a transparent cutout, retain its source placement, and replace only the mapped picture; keep nearby tables and text editable. | Round 93 used Fall Input Space page 17 `#image5` to replace the poster on shape 643. The crop exposed the editable table in Google Slides. This is tied to that PDF resource and shape map; verify bounds and source revision before reuse. |
-| Google font restoration changes mixed emphasis | Apply the intended weighted font family to each native paragraph or cell while explicitly preserving bold, italic, underline, and other mixed runs. Read back representative ranges and every table cell before relying on the style change. | Round 93 corrected Source Sans Pro in the slide 17 pilot; a family-only table update had reset bold. Applying font family and weight together restored the source styles. Export and inspect again after the final style update. |
+| A clipped source picture imports as an oversized poster that covers editable content | Inspect the exact source PDF's SVG and identify the individual `<use>` image plus its ancestor clip/mask chain. Render only that object to a transparent cutout, retain its source placement, and replace only the mapped picture; keep nearby tables and text editable. | Rounds 93–94 used Fall Input Space page 17 `#image5` to replace the poster on shape 643. The crop exposed the editable table in Google Slides. This is tied to that PDF resource and shape map; verify bounds and source revision before reuse. |
+| Google font restoration changes mixed emphasis | Apply the intended weighted font family to each native paragraph or cell while explicitly preserving bold, italic, underline, and other mixed runs. Read back representative ranges and every table cell before relying on the style change. | Round 93 corrected Source Sans Pro in the slide 17 pilot; a family-only table update had reset bold. Applying font family and weight together restored the source styles. Round 94 raised Key Idea text from 27 pt to the source-matched 36 pt and inspected a fresh Google PDF, restoring the exact three-line wrap. |
 
 For scale, group slides by recurring failure family and source layout, then
 apply the verified repair by a structural selector such as text, font,
@@ -372,7 +373,7 @@ The local candidate's baseline count is 111 pages including its two required
 dividers; meaningful static build states may increase it.
 
 The sequence CSVs are linked from the
-[Batch 1 workspace index](final-batches/README.md#batch-1-current-state). They
+[Batch 1 workspace index](final-batches/README.md). They
 record 113 build chunks across 17 active Introduction slides and 185 across 35
 active Fault/Error slides. These are not expansion counts: a slide can have
 many chunks for one animation, and some chunk effects may be automatic or
@@ -1320,7 +1321,7 @@ and a diagram element.
 
 All 260 pages were rendered and scanned. The following are representative
 defects found at the end of Round 3 outside the six repaired examples.
-Use the [current open-work list](#open-work-after-round-16) for
+Use the [historical Round 16 open-work snapshot](#open-work-after-round-16-superseded-by-round-17) for
 remaining Part 1 work.
 
 | Slide(s) | Finding | Repair to try |
@@ -1551,7 +1552,7 @@ structure with different title and text styling.
 #### Open-work snapshot after Round 7 (superseded by Round 8)
 
 This is the queue as it stood before Round 8. Slides 77–78 were repaired in
-that round; use the [current open-work list](#open-work-after-round-16) for
+that round; use the [historical Round 16 open-work snapshot](#open-work-after-round-16-superseded-by-round-17) for
 remaining work.
 
 - Merge the Google-verified repairs from Rounds 5–7 into a new 260-slide
@@ -2068,7 +2069,7 @@ Batch 2. Keep final batch decks at the shared Drive root above `Pilots`.
 
 This queue is preserved as the state before the CFG round. Slide 99–102 arrow
 repairs, slide 99 labels, and slide 102's code-frame fit have since been
-addressed. Use the [current open-work list](#open-work-after-round-16).
+addressed. Use the [historical Round 16 open-work snapshot](#open-work-after-round-16-superseded-by-round-17).
 
 - Merge verified repairs from Rounds 5–8 into a new 260-slide Part 1
   candidate. Round 8 adds no media or relationships. Use the
@@ -2175,7 +2176,7 @@ acceptance work below is still open.
    saved in `google-slides-pilot/cs408-fall-test-anatomy-round16-review/`.
    Slide 6 is the unchanged package/PDF control. Accepted residuals include
    the visible `3.` on slide 25's blank code row and the diagram-only image
-   patches on slides 4–5; see the [Round 16 record](#round-16--test-anatomy-repairs-and-google-review).
+   patches on slides 4–5; see the [Round 16 record](#round-16--test-anatomy-repairs-and-google-review-complete).
 2. **Do not reopen content selection.** Outcomes for all 57 candidate rows are
    recorded. Use complete Fall sources for Fall-covered topics. The selected
    complete older-only topics are: archived concurrency-testing lab
@@ -4732,7 +4733,7 @@ recorded in Round 78 below. Slide 11 still has table wrapping/overlap concerns,
 and slide 15's surrounding objects need careful source comparison. Batch 2
 remains unaccepted.
 
-## Round 78 — Batch 2 Input Space slide 17 portrait and editable-layout pilot
+## Historical Round 78 — Batch 2 Input Space slide 17 portrait and editable-layout pilot (superseded by Round 94)
 
 **Recorded:** 2026-11-30 00:15 EST (`America/Indiana/Indianapolis`). Batch 2
 is active and not accepted. Round 93 repaired Input Space source slide 17 and
@@ -4791,7 +4792,7 @@ the body. A later native title-font update set the title to Source Sans Pro
 been visually exported. Re-export and inspect that pilot before treating the
 pilot repair set as visually complete.
 
-### Current Batch 2 state and next work
+### Historical Batch 2 state at Round 78
 
 Current Drive metadata/readback confirms the full WIP remains titled
 `CS408 Batch 2 - WIP - needs fixes` in the project root with 92 ordered slides.
@@ -4806,3 +4807,66 @@ repair into the local candidate; repair and inspect Input Space slides 11 and
 revision, reconcile into that same native deck, read back slide order/objects
 and 9 pt notes, export a fresh full Google PDF, and inspect every page before
 accepting Batch 2. A successful pilot is not batch acceptance.
+
+## Round 94 — Batch 2 slide 17 source-matched layout repair pilot
+
+**Recorded:** 2026-11-30 00:37 EST (`America/Indiana/Indianapolis`). Batch 2
+remains active and unaccepted. This round completed the slide 17 follow-up
+that was open in Round 93; it did not write to the full Batch 2 WIP or export a
+new full-deck PDF. Round 74 remains the latest full WIP Google export.
+
+### Local source repair and package validation
+
+The tracked
+[`repair_batch02_inputspace_page17_portrait.py`](repair_batch02_inputspace_page17_portrait.py)
+now restores the exact portrait clipping from Fall Input Space PDF page 17's
+SVG `#image5`, replacing only source picture shape 643. It also widens editable
+body shape 639 to 920 pt while preserving its original x/y position and height.
+The repaired static PPTX is
+`out/.build/batch-02/repaired/input-space-page17-portrait-r94-static.pptx`;
+the expanded candidate is
+`out/.build/batch-02/assembled/batch-02-build-expansion-r94.pptx` with a 356-row
+map. These large generated files remain under ignored `out/.build/`.
+
+The expanded candidate has 356 ordered slides: 308 source-build-state rows,
+46 other source-slide rows, and two dividers. Local package checks found 356
+slide parts and 356 note pages, valid ZIP integrity, map/order agreement, and
+9 pt note metadata on every slide. Slide 17 remains eight ordered states at
+outputs 217–224. The repair retains editable title, body, Key Idea, code, and
+4×5 table; only the source portrait is image-backed.
+
+### Google pilot, native readback, and visual check
+
+The nine-slide pilot (one divider plus eight states) is
+[in `Pilots`](https://docs.google.com/presentation/d/1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc/edit),
+ID `1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc`. Native readback returned
+nine ordered slides at revision `1pLsxVTH4MD9DQ`; the p9 notes are 9 pt and its
+native objects remain title `p9_i638`, body `p9_i639`, table `p9_i641`, portrait
+`p9_i643`, code `p9_i645`, and Key Idea `p9_i647`. Source Sans Pro was restored
+on the title (59 pt), body (36 pt), Key Idea (36 pt), and table, preserving
+mixed bold/underline runs and cell emphasis. The body width is 920 pt.
+
+Source PDF metrics showed the Key Idea should wrap to three lines like the
+36 pt body. A prior 27 pt native style wrapped it to two lines; changing only
+the font size to 36 pt preserved Source Sans Pro and its bold/underline runs,
+and restored the source-matched three-line wrap. The fresh connected Google
+PDF after that final style update is
+`out/.build/batch-02/pilots/slide17-google-review-r94-source-size-final/presentation.pdf`:
+nine pages, 139,266 bytes, SHA256
+`0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`. Its final
+page was visually compared with exact Fall PDF page 17. The complete latest
+pilot render exists; rebuild and inspect the nine-page contact sheet to verify
+the progression of all eight states.
+
+### Current Batch 2 state and next work
+
+The existing native full WIP remains the 92-slide root deck at the last fully
+logged revision `l-oeZoiXRn3Mfg`; Round 74 remains its latest full Google PDF.
+The Round 94 candidate and pilot have not been reconciled into the WIP, and no
+full-WIP write occurred. Next, inspect the latest nine-slide contact sheet;
+repair and source-check Input Space slides 11 and 15; review all 356 candidate
+slides and their maps; re-read exact WIP metadata and revision immediately
+before a write; reconcile into that same presentation; read back native order,
+objects, and 9 pt notes; export and inspect a fresh full Google PDF page by
+page; then record exceptions and acceptance evidence. Do not begin Batch 3
+until every Batch 2 check passes.

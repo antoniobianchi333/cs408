@@ -62,7 +62,7 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 00:37 Indianapolis time (Round 94 slide 17 visual repair pilot)
+## Current progress — Batch 2, 2026-11-30 00:52 Indianapolis time (Round 94 slide 17 visual repair pilot)
 
 Batch 1 is accepted. Batch 2 is active and not accepted. The existing native
 Google Slides WIP remains in the shared project root as [CS408 Batch 2 - WIP -
@@ -388,7 +388,7 @@ sandbox attempt exited while the Codex CLI loaded its status screen; STATUS
 was updated before the successful escalation.
 
 For details, see the [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md),
-[Round 54–56 runbook](out/combined/SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment),
+[Round 54–56 runbook](out/combined/SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment),
 [current plan](out/PLAN.md), and [Drive access guide](out/combined/GOOGLE_DRIVE_ACCESS.md).
 All 16 batches remain the required course sequence. Keep working through all
 16; no approval delay or failed intermediate operation ends the project.

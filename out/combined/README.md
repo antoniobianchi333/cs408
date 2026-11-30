@@ -27,6 +27,14 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
+**Current final-batch status:** Batch 1 is accepted and Batch 2 is active,
+unaccepted. Round 94 has a 356-slide local candidate and a visually checked
+nine-slide Input Space slide 17 pilot; the full candidate has not been
+reconciled into the existing 92-slide WIP. Follow the [active plan](../PLAN.md),
+[Batch 2 diagnostic](final-batches/batch-02-diagnostic.md), and
+[Round 94 evidence](SLIDE_CONVERSION.md#round-94--batch-2-slide-17-source-matched-layout-repair-pilot)
+for the current repair queue and verified next steps.
+
 ## Test the editable import first
 
 The Round 4 PPTX is the historical full Part 1 comparison baseline; its local
@@ -55,7 +63,7 @@ and confirms slide 6 is unchanged against the Round 15 baseline. The September
 PDF predates the October Keynote revision; newer content on slides 6 and 21 is
 kept. See the
 [Round 15 baseline](SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic),
-[Round 16 review](SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review),
+[Round 16 review](SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete),
 and [PDF coverage audit](SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
 
 Round 14 is the latest older-topic conversion pilot: it imports the complete
@@ -467,7 +475,7 @@ accepted; continue independent work when a dependency is delayed.
 
 ## Verification
 
-### Active Batch 2 checkpoint — 2026-11-30 00:15 Indianapolis time (Round 93)
+### Active Batch 2 checkpoint — 2026-11-30 00:52 Indianapolis time (Round 94)
 
 The existing native Batch 2 WIP is still the 92-slide project-root deck
 `CS408 Batch 2 - WIP - needs fixes`, ID
@@ -476,7 +484,7 @@ The existing native Batch 2 WIP is still the 92-slide project-root deck
 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The Round 93 local candidate has 356 ordered slides: 308 source-build states,
+The Round 94 local candidate has 356 ordered slides: 308 source-build states,
 46 other source-slide rows, and two dividers. All 17 Test Anatomy builds are
 classified (15 expansions / 83 states and two static builds). All 38 selected,
 unskipped Input Space builds are classified (29 expansions / 225 states and
@@ -490,22 +498,24 @@ ten states at outputs 215–224, with editable partition lines 806–808. Source
 slide 32's movie-start event maps to one static poster composite because there
 is no playable movie asset. The local PPTX repair restores 312 cells across 21
 editable tables. A nine-slide
-[Google pilot](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit)
-now tests the Round 93 Input Space slide 17 repair. It uses the exact clipped
-portrait from Fall PDF page 17 and keeps the
-table, text, and code editable. Native readback confirms Source Sans Pro
-styling, preserved bold emphasis, a 4×5 table, and a 920 pt body-box width. The
-pilot PDF was visually inspected after the image, table, body, and text repairs;
-its final title-font metadata change is confirmed by native readback but still
-needs a fresh visual export. Pilot metadata confirms it is in `Pilots`; the
-full candidate and pilot do not replace the existing 92-slide project-root
-WIP. Round 74 remains the latest full-batch Google PDF. No full-batch WIP write
-or fresh full export occurred in Round 93. Finish local repairs and slide
-review, reconcile into the same WIP, read back native order and objects, export
-and inspect a fresh Google PDF page by page, and complete the full acceptance
-gate before Batch 3. See the [current plan](../PLAN.md), [Batch 2
-diagnostic](final-batches/batch-02-diagnostic.md), and [Round 78 runbook
-entry](SLIDE_CONVERSION.md#round-78--batch-2-input-space-slide-17-portrait-and-editable-layout-pilot).
+[Google pilot](https://docs.google.com/presentation/d/1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc/edit)
+contains the divider and all eight ordered Input Space slide 17 states. It uses
+the exact clipped portrait from Fall PDF page 17 and keeps the table, text, and
+code editable. Native readback at revision `1pLsxVTH4MD9DQ` confirms Source Sans
+Pro styling, preserved bold/underline runs, a 4×5 table, a 920 pt body width,
+and 9 pt notes. The Key Idea is 36 pt; a fresh Google PDF after that change
+matches the source's three-line wrap on page 17. The PDF has nine pages, is
+139,266 bytes, and has SHA256
+`0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`.
+Pilot metadata confirms it is in `Pilots`; neither the pilot nor local
+candidate replaces the existing 92-slide project-root WIP. Round 74 remains
+the latest full-batch Google PDF. No full-batch WIP write or fresh full export
+occurred in Round 94. Review the latest pilot state progression, repair slides
+11 and 15, review the full candidate, reconcile into the same WIP, read back
+native order and objects, export and inspect a fresh full Google PDF page by
+page, and complete the full acceptance gate before Batch 3. See the [current
+plan](../PLAN.md), [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md),
+and [Round 94 runbook entry](SLIDE_CONVERSION.md#round-94--batch-2-slide-17-source-matched-layout-repair-pilot).
 
 The editable decks now use one notes master per file. The repair preserved all
 2,235 slide XML parts, 805 note pages, and 694 images byte for byte. The

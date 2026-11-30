@@ -92,7 +92,7 @@ confirmed. At the Round 51 checkpoint, follow-up remained open for outputs 210�
 then inspected all 272 mapped pages. The same full-batch WIP remains in the
 project root, while tests only belong in `Pilots`. The latest full-page review
 is recorded in the [Batch 1 diagnostic](../final-batches/batch-01-diagnostic.md)
-and the [Round 54–56 runbook entries](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
+and the [Round 54–56 runbook entries](../SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment).
 
 Rounds 52–56 were repairs to the same full WIP, not pilots. Round 53 repaired
 outputs 210–216 from exact page 65 vector layers; Round 55 repaired outputs
@@ -103,7 +103,7 @@ editable. Round 56b exported and inspected all 272 mapped pages. The current
 PDF is 272 pages and SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. The
 full review record and map are in `final-batches/`; see the [Round 54–56
-runbook](../SLIDE_CONVERSION.md#round-54--fault-error-page-69-body-alignment).
+runbook](../SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment).
 
 ## Round 40 API and note-format pilot
 
@@ -116,7 +116,7 @@ that an empty speaker-notes placeholder needs one ordinary-space run before
 `updateTextStyle` can set its size. All nine pilot slides now have note runs at
 9 pt. Check note text size by metadata only; do not inspect notes visually.
 The runbook records the exact API and package evidence in the
-[Round 40 entry](../SLIDE_CONVERSION.md#round-40--speaker-notes-and-structural-insertion-pilot).
+[Round 40 entry](../SLIDE_CONVERSION.md#round-40--9-pt-notes-on-every-slide-and-structural-insertion-pilot).
 
 ## Recent Batch 1 verification pilot: Round 28
 
@@ -180,9 +180,9 @@ rev2 uses DrawingML subscript formatting and passed the four-page Google
 render review. The older Spring Keynote is unavailable, so its source
 notes/builds are not part of this reconstruction.
 
-## Current scale pilot: Part 2 rev3
+## Recorded scale pilot: Part 2 rev3
 
-The current large pilot is the 232-slide
+This historical large pilot is the 232-slide
 `Part 2 rev3 PPTX` (recorded local artifact: `cs408-editable-part-02-scale-rev3.pptx`; may be absent from this checkout), imported as
 [native Google Slides](https://docs.google.com/presentation/d/1OTrLWNKqwFOokESPsZuoBoqWI6Qjm-7IxiSmsa0f50I/edit).
 Its Google PDF (recorded local artifact: `cs408-editable-part-02-scale-rev3-google.pdf`; may be absent from this checkout),

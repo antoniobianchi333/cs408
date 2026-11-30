@@ -63,7 +63,7 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-30 00:15 Indianapolis time (Round 93 portrait pilot)
+### Batch 2 current checkpoint — 2026-11-30 00:52 Indianapolis time (Round 94 slide 17 pilot)
 
 Batch 2 is active and not accepted. The same native 92-slide Google WIP remains
 in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
@@ -72,7 +72,7 @@ ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
 revision: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`.
 
-The Round 93 local expanded candidate has 356 slides: 308 build-state rows,
+The Round 94 local expanded candidate has 356 slides: 308 build-state rows,
 46 other source-slide rows, and two divider rows. It contains all 17 classified
 Test Anatomy build slides (15 sequences / 83 states and two static builds) and
 all 38 selected, unskipped Input Space build slides (29 sequences / 225 states
@@ -92,28 +92,30 @@ LibreOffice PDF are diagnostic only; the local PDF is not Google acceptance
 evidence.
 
 The exact Fall portrait and table-overlap repair for Input Space slide 17 has
-passed a small [nine-slide Google pilot](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit).
-Its editable table and text remain
-native; native readback confirms Source Sans Pro styling, preserved bold runs,
-and a 920 pt body box. The fresh pilot PDF was visually inspected before a
-final title-font metadata update; the latest title style is confirmed by native
-readback and still needs a fresh visual export. The current repair script is
-[`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
+passed a small [nine-slide Google pilot](https://docs.google.com/presentation/d/1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc/edit).
+It contains one divider and all eight ordered states. Its editable table and
+text remain native; readback at revision `1pLsxVTH4MD9DQ` confirms Source Sans
+Pro, preserved bold/underline runs, 9 pt notes, and a 920 pt body box. The Key
+Idea was increased from 27 pt to 36 pt to match the exact Fall source's
+three-line wrap. A fresh nine-page Google PDF after that change has 139,266
+bytes and SHA256
+`0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`; its last
+page was visually compared with exact Fall PDF page 17. The current repair
+script is [`repair_batch02_inputspace_page17_portrait.py`](../repair_batch02_inputspace_page17_portrait.py).
 
 The existing native WIP remains the 92-slide project-root deck at the last
 fully logged revision `l-oeZoiXRn3Mfg`, with Round 74 as its latest full Google
-PDF. Current Drive metadata/readback confirms the exact WIP title, project-root
-parent, and 92 ordered slide IDs. Round 93 made no full-WIP write or fresh
-full-deck export, and the 356-slide candidate has not been reconciled. Slide
-11/15 geometry, remaining full-candidate visual review, full WIP reconciliation,
-native order/object readback, and complete Google PDF inspection remain open.
-Finish local visual repair, reconcile into the same deck, and record acceptance
-before Batch 3.
+PDF. Round 94 made no full-WIP write or fresh full-deck export, and the
+356-slide candidate has not been reconciled. Review the latest pilot state
+progression, repair slide 11 and 15 geometry, inspect all 356 candidate slides,
+re-read the WIP metadata and revision immediately before a write, reconcile
+into the same deck, read back native order/objects, and complete full Google
+PDF review before acceptance and Batch 3.
 
 
 The exact Fall references, visual repairs, and reference gap remain documented
 in the [diagnostic](batch-02-diagnostic.md) and
-[conversion runbook](../SLIDE_CONVERSION.md#round-78--batch-2-input-space-slide-17-portrait-and-editable-layout-pilot).
+[conversion runbook](../SLIDE_CONVERSION.md#round-94--batch-2-slide-17-source-matched-layout-repair-pilot).
 
 ### Historical Batch 2 checkpoint — 2026-11-29 19:42 EST (superseded by Round 72)
 
@@ -253,7 +255,7 @@ applied that plan at revision `iFundVtnBZdjXg`; the fresh readback matches all
 272 IDs in candidate order. Round 46 verified the native note metadata at 9 pt;
 see the [per-slide note audit](batch-01-round45-native-note-audit.csv). Round
 49's historical baseline is superseded by the
-[Round 51 diagnostic](batch-01-diagnostic.md#round-51-introduction-page-26-build-sequence-and-arrow-repair)
+[Round 51 diagnostic](batch-01-diagnostic.md)
 and [runbook](../SLIDE_CONVERSION.md#round-51--introduction-page-26-build-sequence-and-arrow-repair).
 Continue repairing the same WIP and inspect changed pages and neighboring
 states before acceptance. See the [Round 45 order record](../SLIDE_CONVERSION.md#round-45--full-wip-final-order-write-and-readback),

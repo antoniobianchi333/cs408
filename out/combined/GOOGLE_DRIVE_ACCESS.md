@@ -1420,9 +1420,9 @@ then repair the same native WIP in place, read back its new order and objects,
 and export a fresh Google PDF through the documented no-curl connected helper.
 Keep every Drive operation serial with at least 5.5 seconds between calls.
 
-## Round 78 current Drive state — 2026-11-30 00:15 Indianapolis time
+## Historical Round 78 Drive state — 2026-11-30 00:15 Indianapolis time (superseded by Round 79)
 
-The current native Batch 2 WIP was rechecked by exact metadata and Slides
+The native Batch 2 WIP was rechecked by exact metadata and Slides
 readback in the designated project root. Drive reports the title
 `CS408 Batch 2 - WIP - needs fixes`, parent folder
 `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`, and 92 ordered slide IDs. The last fully
@@ -1432,7 +1432,7 @@ latest full Google PDF: 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`. Round 93
 made no write to the full WIP and did not export a new full-deck PDF.
 
-The nine-slide Round 93 Input Space slide 17 pilot is
+The nine-slide Round 93 Input Space slide 17 pilot was
 [in `Pilots`](https://docs.google.com/presentation/d/1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw/edit),
 ID `1nTY9AnBM6Qr4YX5A9WP0C8MKyvjg0ok9mjXbGg3Q-bw`. Metadata confirms native
 Google Slides MIME type and parent folder
@@ -1445,9 +1445,41 @@ compatibility path; no shell/network downloader was used. The inspected PDF is
 native title-font change was confirmed by readback but has not yet had a fresh
 PDF export. Keep the pilot in `Pilots`; it is not a full-batch deck.
 
-The Round 93 local candidate has 356 ordered slides/map rows and 9 pt notes.
+The Round 93 local candidate had 356 ordered slides/map rows and 9 pt notes.
 It remains under ignored `out/.build/` and has not been reconciled into the
 existing WIP. Continue using the existing root presentation for the full batch;
 do not create a duplicate. Drive calls remain serial with at least 5.5 seconds
 between them. Keep PDF export on the documented connected helper route and do
 not use `curl` or another shell/network downloader for Drive or signed URLs.
+
+## Round 79 current Drive and pilot state — 2026-11-30 00:52 Indianapolis time
+
+The Batch 2 full WIP remains the existing native presentation
+[`CS408 Batch 2 - WIP - needs fixes`](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit)
+in project root `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`. Its last fully logged
+readback is 92 slides at revision `l-oeZoiXRn3Mfg`; Round 74 remains the latest
+full Google PDF (92 pages, 6,746,826 bytes, SHA256
+`2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`). No
+full-WIP write or fresh full export occurred in Round 94. Re-read exact Drive
+metadata and revision immediately before the next write.
+
+The latest small slide-17 pilot is
+[`Round 94`](https://docs.google.com/presentation/d/1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc/edit),
+ID `1F6imTRux8s7g5xLlMLTQ0pGmFr0V8DK0sSSSY7s_BOc`, in `Pilots`
+(`1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`). Its native readback confirms nine
+ordered slides at revision `1pLsxVTH4MD9DQ`, Source Sans Pro text, the
+source-matched 36 pt Key Idea, a 920 pt body box, an editable 4×5 table,
+preserved bold and underline runs, and 9 pt notes. The fresh Google PDF has
+nine pages, 139,266 bytes, SHA256
+`0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`; page 9
+was visually checked against exact Fall PDF page 17. The complete latest pilot
+state progression remains to be reviewed at contact-sheet scale.
+
+The Round 94 local candidate has 356 ordered slides and 9 pt note metadata.
+It remains an ignored local build artifact and has not replaced or been
+reconciled into the full WIP. Google Drive “Allow all tools” and the
+session-wide project `libreoffice --headless` authorization are active; no
+permission is pending. Keep operations serial with at least 5.5 seconds
+between calls, use only the project folder and its `Pilots` subfolder, and
+export Google PDFs through the connected helper. Never use a shell/network
+downloader for Drive or signed references.
