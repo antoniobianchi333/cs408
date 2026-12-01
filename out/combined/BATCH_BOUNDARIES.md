@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-11-30
+**Updated:** 2026-12-01 13:45 Indianapolis time (Round 174 documentation coherence pass)
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
 2026-11-29. Its same native Google Slides deck remains in the shared Drive
 root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
@@ -18,33 +18,18 @@ records the passed gate. Batch 2 is active; continue through Batch 16 in order.
 Do not abandon the project because an individual source, approval, or operation
 is delayed. No reason is a good reason to stop before all 16 batches pass
 acceptance; keep advancing independent work and resume the delayed dependency.
-Batch 2 remains active and unaccepted; see the [current diagnostic](final-batches/batch-02-diagnostic.md)
-and the [Round 147 review map](final-batches/batch-02-round147-slide34-review.csv) plus [current conversion notes](SLIDE_CONVERSION.md).
-See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment)
-and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
+See the current Batch 2 conversion checkpoint below for the live WIP, review,
+and next-step status.
 
-## Current conversion checkpoint — 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review)
+See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment) and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
-Batch 1 is accepted; Batch 2 is active and unaccepted. Its same root WIP now
-has 123 slides at revision `mFFs3B0UYqh35w`. The fresh Round 151 Google PDF has
-123 pages, 6,796,125 bytes, SHA256
-`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Outputs
-295–297 are ordered at positions 104–106 after the ten states at 94–103;
-outputs 298 and 299 follow at positions 107 and 108. The 356-row map has 123
-slides in the WIP and 233 remaining to integrate. Round 150 resized the
-editable poster at WIP page 84; its fresh Google page matches exact Fall PDF
-page 32. Round 151 repaired output 299 / page 108 against exact Fall page 37:
-Source Sans Pro title/body and seven editable bullet circles match; native note
-placeholder is 9 pt. Duplicated-state note verification and full source
-comparison remain open. Output 298 / WIP page 107 retains four Keynote example
-values absent from Fall PDF page 36; a complete exact-revision export is
-requested in `MANUALLYCONVERT.md`. See the [current diagnostic]
-(final-batches/batch-02-diagnostic.md), [R148 review map]
-(final-batches/batch-02-round148-slide35-review.csv), [R149 review map]
-(final-batches/batch-02-round149-slide36-review.csv), [R150 poster review]
-(final-batches/batch-02-round150-poster-review.csv), [R151 page review]
-(final-batches/batch-02-round151-slide37-review.csv), and [PLAN.md](../PLAN.md).
-The 16 boundaries below remain fixed.
+## Current conversion checkpoint — 2026-12-01 13:38 Indianapolis (Round 174)
+
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same full-size native WIP is in the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 176 slides at revision `NWh5i7q4plPKTQ`. Its fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. The complete 356-row map has outputs through 178 integrated; 178 planned outputs remain.
+
+Rounds 170–173 reviewed outputs 162–169. Round 174 integrated outputs 170–178 / WIP pages 52–60 as nine ordered states for Input Space Keynote slide 9. Text, callouts, and native line arrows remain editable; partial states have no empty trailing bullets. All 176 slide notes pass the 9 pt audit. Pages 52–60 were inspected at 150 dpi against exact Fall page 9 and the Round 112 pilot. The solid editable arrows approximate the source's textured hand-drawn strokes; this visible difference is recorded. See the [R174 review map](final-batches/batch-02-round174-slide09-review.csv), [native generator](repair_batch02_round174_slide09_native.py), [conversion runbook](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178), and [active diagnostic](final-batches/batch-02-diagnostic.md).
+
+Continue at output 179 / WIP page 61 / Fall PDF page 10 / Keynote slide 10. The output 298 / WIP page 107 / Fall page 36 discrepancy still needs a complete exact-revision source export. The previous output-357 pointer was invalid: the selected Fall PDF ends at page 52, the selected Keynote has 57 nodes (five skipped), and the map ends at output 356. Full-deck review, map/order validation, exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 until Batch 2 passes its complete gate.
 
 ## Fixed rules
 

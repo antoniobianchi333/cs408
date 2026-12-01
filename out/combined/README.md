@@ -27,32 +27,26 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-**Current final-batch status — 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review):** Batch 1 is
-accepted. Batch 2 is active and unaccepted. Its same native Google Slides WIP
-is in the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-revision `mFFs3B0UYqh35w`, with 123 slides. The fresh Round 151 Google PDF has
-123 pages, is 6,796,125 bytes, and has SHA256
-`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Input
-Space source slide 34's ten states occupy WIP positions 94–103; outputs
-295–297 occupy 104–106; outputs 298–299 follow at 107–108. Native readback
-confirms order and editable text/table objects. Pages 104–108 were rendered or
-checked directly for state order, continuity, and repairs. Round 150 resized the
-editable poster on page 84 to match exact Fall page 32. Round 151 repaired
-output 299 / page 108 against Fall PDF page 37 by restoring Source Sans Pro and
-adding seven editable source-sized bullet circles; its note placeholder reads
-9 pt. The map has 356 output rows; 123 slides are in the WIP and 233 remain.
-Output 298 / page 107 still has four editable example values absent from the
-available Fall PDF page 36; a complete exact-revision export is requested.
-Duplicated-state note verification and full-deck source comparison remain open.
-See [R148 review](final-batches/batch-02-round148-slide35-review.csv),
-[R149 source/build review](final-batches/batch-02-round149-slide36-review.csv),
-[R150 poster review](final-batches/batch-02-round150-poster-review.csv), [R151
-slide review](final-batches/batch-02-round151-slide37-review.csv), [active
-plan](../PLAN.md), and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
+## Current final-batch status — 2026-12-01 13:45 Indianapolis (Round 174)
 
-The review notes for Rounds 108–150 below are historical pilot or integration
-checkpoints. Their older WIP counts and next actions were superseded; use the
-Round 151 checkpoint above and the active diagnostic for current state and queue.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Its same root WIP has 176 ordered slides at revision `NWh5i7q4plPKTQ`. The fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. The complete 356-row map has outputs through 178 integrated and 178 remaining.
+
+Rounds 170–173 reviewed outputs 162–169. Round 174 integrated outputs 170–178 / WIP pages 52–60 as nine ordered states for Input Space Keynote slide 9. Text, callouts, and arrows remain editable; empty trailing bullets were removed. The notes audit finds only nonempty 9 pt note runs across all 176 slides. The nine pages were reviewed at 150 dpi against exact Fall PDF page 9 and the Round 112 pilot. The editable solid arrows visibly simplify the source's textured hand-drawn strokes; this is documented. See the [R174 review map](final-batches/batch-02-round174-slide09-review.csv), [repair generator](repair_batch02_round174_slide09_native.py), [R173 review map](final-batches/batch-02-round173-slide08-review.csv), and [active diagnostic](final-batches/batch-02-diagnostic.md).
+
+Continue at output 179 / WIP page 61 / Fall PDF page 10 / Keynote slide 10. Its one-state Round 113 Key Idea font repair is pilot-verified and still needs full-WIP verification. The earlier output-357 pointer was wrong: the selected Fall PDF ends at page 52 and the output map ends at 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its exact-revision source remains requested. Full-deck review, map/order validation, exception logging, and Batch 2 acceptance remain open. Keep full-size decks in the project root and small tests in `Pilots`; do not start Batch 3 before Batch 2 passes.
+
+### Historical Round 167 focused review — outputs 340–347
+
+Outputs 340–347 / exact Fall page 50 / Keynote slide 55 passed focused review.
+The map and review record preserve each source/build state, WIP position,
+native ID, editable objects, notes, and visual evidence. Editable
+text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
+image fallback. The Fall PDF omits connector arrows that the later Keynote
+build encodes; the visual source/build delta is documented. For current status,
+continue at output 179 and use the [Round 174 review map](final-batches/batch-02-round174-slide09-review.csv), [Round 174 repair generator](repair_batch02_round174_slide09_native.py), [active diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
+
+The dated pilot and integration notes below are historical checkpoints. Use
+the Round 174 checkpoint above and linked plan/diagnostic for live status.
 
 ## Test the editable import first
 
@@ -470,33 +464,13 @@ the exact Fall PDF shows only the final state. The user confirmed the schedule
 slide is fine, so no exception remains; see the [Batch 1 acceptance
 record](final-batches/batch-01-acceptance.md).
 
-Round 57 passed local package and source/order reconciliation against a fresh
-full native readback. Its temporary validation copy has 272 linked 9 pt notes
-pages, valid ZIP integrity, and no unresolved internal relationships. All 272
-slides reconcile to the candidate map with zero changed mappings and zero
-gaps. The Round 56b visual review records 271 no-new-defect outcomes and one
-user-confirmed fine outcome; this is a review count, not a repaired-slide
-count. See the [Round 57 runbook entry](SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
-
-All 52 build dispositions are complete: 37 source slides expand into 198
-cumulative states and 15 remain static. Round 46 verified 689 speaker-note
-runs across 272 slides at 9 pt, including 411 blank-note anchors; see the
-[per-slide audit CSV](final-batches/batch-01-round45-native-note-audit.csv).
-The user confirmed native Slides `insertComment` produced visible “my test
-comment 3” on slide 1; see the Round 48 workflow. Keep the schedule object
-`p26` at output 29 unchanged. Batch 2 is active. Continue uploading, fixing,
-and verifying the remaining batches in order through Batch 16. A plan, pilot,
-partial batch, or successful import does not complete the project. The 16 batch
-boundaries are fixed in
-[BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md); maps and acceptance records live in
-`final-batches/`. No reason is a good reason to stop before all 16 batches are
-accepted; continue independent work when a dependency is delayed.
+Batch 2 remains active and unaccepted. Its 176-slide WIP at revision `NWh5i7q4plPKTQ` and Round 174 focused review are summarized in the live checkpoint above. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. Continue at output 179. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
 
 ## Verification
 
-The Batch 2 records below are historical checkpoints. Use the Round 151 status above and the linked active plan/diagnostic for the current WIP state and next steps.
+The dated Batch 2 records below are historical checkpoints. Use the Round 174 status above and the linked active plan/diagnostic for the current WIP state and next steps.
 
-### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 151)
+### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 152)
 
 The existing native Batch 2 WIP is still the 92-slide project-root deck
 `CS408 Batch 2 - WIP - needs fixes`, ID
@@ -588,8 +562,7 @@ to 22 pt, and widens the final `null` text box. The six-page Google PDF is
 pages were visually checked in order against the exact Fall source; the table,
 labels, examples, and callout remain editable. Local notes XML retains 9 pt text.
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
-WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
-(combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
+WIP and inspect the complete 356-slide deck. See the [R115 repair generator](repair_batch02_inputspace_slide13_build_table_examples.py) and
 [review map](final-batches/batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
@@ -604,8 +577,7 @@ complete page was visually compared with exact Fall PDF page 14. Native
 readback confirms 21 editable elements, a 3-row by 5-column table, and 9 pt
 speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
-See the [R116 repair generator]
-(combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
+See the [R116 repair generator](repair_batch02_inputspace_slide14_table_examples.py) and [review
 map](final-batches/batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
@@ -616,8 +588,7 @@ Google PDF is 234,645 bytes, SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
 reuses existing pilot evidence and does not create a new deck. The line objects
 and crossed table remain editable. Full-WIP integration and full-export review
-remain open. See the [R117 review map]
-(combined/final-batches/batch-02-round117-slide15-review.csv).
+remain open. See the [R117 review map](final-batches/batch-02-round117-slide15-review.csv).
 
 
 

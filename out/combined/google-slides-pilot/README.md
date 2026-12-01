@@ -20,28 +20,11 @@ Pilots are methods work, not project completion. No reason is a good reason to
 stop before all 16 final batches pass acceptance; continue the batch sequence
 while any later batch remains.
 
-## Current project checkpoint — 2026-11-30 18:40 Indianapolis, Round 151 slide 37 review
+## Current project checkpoint — 2026-12-01 13:45 Indianapolis (Round 174)
 
-Batch 1 is accepted; Batch 2 is active and unaccepted. Its full 123-slide WIP
-remains in the shared project root, not Drive `Pilots`, at revision
-`mFFs3B0UYqh35w`. Outputs 295–297 are integrated at positions 104–106; outputs
-298–299 follow at positions 107–108. The Round 151 export is 123 pages. The
-editable Triangle Example poster at WIP page 84 matches exact Fall PDF page 32.
-Round 151 repaired output 299 against exact Fall page 37, restoring Source Sans
-Pro and seven editable source-sized bullet circles; native readback confirms
-the 9 pt note placeholder. Candidate output 298 has a PDF/Keynote source
-discrepancy still under review.
-The pilot that established the Round 148 repair remains in Drive
-`Pilots` under [`CS408 Batch 2 R148 - Input Space slide 35 states 295-297 - Pilot`](https://docs.google.com/presentation/d/1v1gm9QsaSK8j7glFkWmZiGEy4juO7KGcLOw4RwC-dLE).
-See the [Round 148 review map](../final-batches/batch-02-round148-slide35-review.csv),
-[R149 source/build review](../final-batches/batch-02-round149-slide36-review.csv),
-[R150 poster review](../final-batches/batch-02-round150-poster-review.csv),
-[R151 review](../final-batches/batch-02-round151-slide37-review.csv),
-and [active diagnostic](../final-batches/batch-02-diagnostic.md). The PDF/Keynote
-delta at output 298 is under review; do not alter its native content until an
-exact-revision reference is available. Keep this
-folder for small isolated tests only. Use the [current plan](../../PLAN.md)
-for the work queue; older pilot entries are historical evidence.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same root WIP has 176 ordered slides at revision `NWh5i7q4plPKTQ`; its fresh Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. Outputs 170–178 / WIP pages 52–60 are integrated and focused-reviewed as the nine-state Input Space slide 9 sequence. Native readback confirms editable text, callouts, two line arrows, correct cumulative visibility, and 9 pt notes. All 176 nonempty note runs pass the 9 pt audit. The editable arrows are straight solid lines while the source uses textured hand-drawn strokes; this visual approximation is logged. See the [R174 review map](../final-batches/batch-02-round174-slide09-review.csv), [repair generator](../repair_batch02_round174_slide09_native.py), and [active diagnostic](../final-batches/batch-02-diagnostic.md).
+
+The connected export/render helper saved the 176-page PDF, and pages 52–60 were rendered at 150 dpi and inspected against exact Fall PDF page 9 and the Round 112 pilot. Continue at output 179 / Fall page 10 / Keynote slide 10. Output 298's exact-revision source reference, full-deck review, map/order validation, and Batch 2 acceptance remain open. Keep full-size decks in the project root; only small tests belong in `Pilots`.
 
 ## Round 41 grouped-object and editable-text pilot
 
@@ -408,8 +391,7 @@ dark-gray editable text because Slides does not retain the source outline
 effect. All 17 page elements remain editable; there are no images. The fresh
 one-page Google PDF is 55,587 bytes, SHA256
 `b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`, and was
-inspected against exact Fall PDF page 26. See the [R131 review map]
-(../final-batches/batch-02-round131-slide26-review.csv).
+inspected against exact Fall PDF page 26. See the [R131 review map](../final-batches/batch-02-round131-slide26-review.csv).
 
 ## Round 132 — Input Space slide 27
 
@@ -421,8 +403,7 @@ matches the source; dark-gray editable text keeps “one” visible where the
 white outline could not survive import. All 17 page elements are editable, no
 images. The fresh one-page PDF is 55,445 bytes, SHA256
 `6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
-inspected against exact Fall PDF page 27. See the [R132 review map]
-(../final-batches/batch-02-round132-slide27-review.csv).
+inspected against exact Fall PDF page 27. See the [R132 review map](../final-batches/batch-02-round132-slide27-review.csv).
 
 ## Round 133 — Input Space slide 28 (in progress)
 
@@ -436,5 +417,4 @@ image elements. Source Sans Pro was restored on title/body/table runs, but the
 update also cleared source bold on body ranges and table headers/first-column
 labels. The repair is pending after two project write-quota 429s; revision
 `J8RRYzkGi3f7-A` remains current. No final PDF visual review has been recorded
-yet. See the [R133 review map]
-(../final-batches/batch-02-round133-slide28-review.csv).
+yet. See the [R133 review map](../final-batches/batch-02-round133-slide28-review.csv).

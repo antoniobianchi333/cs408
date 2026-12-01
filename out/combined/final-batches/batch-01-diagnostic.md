@@ -35,8 +35,8 @@ The latest Google PDF is
 exported from the connected Drive/Slides tools using the documented no-curl
 path. Round 56b inspected all 272 pages in 34 source-mapped contact sheets.
 Outputs 165–192 received focused high-resolution follow-up. The full sweep
-identified no new visual defect beyond the known user-owned schedule
-exception. Where a source PDF includes only a build's final state, the
+identified no new visual defect. The user later confirmed output 29 is fine,
+so no acceptance exception remains. Where a source PDF includes only a build's final state, the
 intermediate slides were checked against decoded Keynote order and cumulative
 progression.
 
@@ -838,8 +838,8 @@ records for the native Google links and PDF renders.
 
 ## Historical questions and blockers before acceptance (closed by Round 58)
 
-- The full 272-page R56b visual sweep is complete; no new defect was identified
-  beyond the known user-owned schedule exception at output 29 (`p26`). The 272
+- The full 272-page R56b visual sweep is complete; no new defect was identified.
+  The user confirmed output 29 (`p26`) is fine, so no exception remains. The 272
   page-level outcomes are recorded in
   [`batch-01-round56b-full-page-review.csv`](batch-01-round56b-full-page-review.csv).
   The original map also preserves the decoded build state and chunk IDs. No

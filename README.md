@@ -46,16 +46,45 @@ record the implementation and import check.
 ## Slide-conversion project navigation
 
 - [Current plan, checkpoint, estimates, and open issues](out/PLAN.md)
+- [Live project STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
 - [Manual PDF export requests](out/MANUALLYCONVERT.md)
 - [Final 16 batch boundaries](out/combined/BATCH_BOUNDARIES.md)
 - [Conversion and repair runbook](out/combined/SLIDE_CONVERSION.md)
 - [Google Drive access and export procedure](out/combined/GOOGLE_DRIVE_ACCESS.md)
+- [Google Slides pilot folder guide](out/combined/google-slides-pilot/README.md)
 - [Combined source collection, audits, maps, and scripts](out/combined/README.md)
 - [Final batch maps and records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md) · [acceptance record](out/combined/final-batches/batch-01-acceptance.md)
-- [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv) · [Round 148 review map](out/combined/final-batches/batch-02-round148-slide35-review.csv) · [Round 149 source/build review](out/combined/final-batches/batch-02-round149-slide36-review.csv) · [Round 150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv) · [Round 151 slide 37 review](out/combined/final-batches/batch-02-round151-slide37-review.csv)
+- [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv) · [Round 148 review map](out/combined/final-batches/batch-02-round148-slide35-review.csv) · [Round 149 source/build review](out/combined/final-batches/batch-02-round149-slide36-review.csv) · [Round 150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv) · [Round 151 slide 37 review](out/combined/final-batches/batch-02-round151-slide37-review.csv) · [Round 152 slide 38 review](out/combined/final-batches/batch-02-round152-slide38-review.csv) · [Round 153 slide 39 review](out/combined/final-batches/batch-02-round153-slide39-review.csv) · [Round 154 slide 40 review](out/combined/final-batches/batch-02-round154-slide40-review.csv) · [Round 155 slide 41 review](out/combined/final-batches/batch-02-round155-slide41-review.csv) · [Round 156 slide 42 review](out/combined/final-batches/batch-02-round156-slide42-review.csv) · [Round 157 slide 43 review](out/combined/final-batches/batch-02-round157-slide43-review.csv) · [Round 158 slide 44 review](out/combined/final-batches/batch-02-round158-slide44-review.csv) · [Round 159 slide 45 review](out/combined/final-batches/batch-02-round159-slide45-review.csv) · [Round 160 slide 45 repair review](out/combined/final-batches/batch-02-round160-slide45-review.csv) · [Round 161 slide 46 font review (superseded)](out/combined/final-batches/batch-02-round161-slide46-review.csv) · [Round 162 slide 46 bullet review](out/combined/final-batches/batch-02-round162-slide46-review.csv) · [Round 163 slide 46 review](out/combined/final-batches/batch-02-round163-slide46-review.csv) · [Round 164 historical slide 47 review](out/combined/final-batches/batch-02-round164-slide47-review.csv) · [Round 165 review for outputs 321–334](out/combined/final-batches/batch-02-round165-slide48-review.csv) · [Round 166 review for outputs 335–339](out/combined/final-batches/batch-02-round166-slide49-review.csv) · [Round 167 review for outputs 340–347](out/combined/final-batches/batch-02-round167-slide50-review.csv) · [Round 168 review for outputs 348–350](out/combined/final-batches/batch-02-round168-slide51-review.csv) · [Round 169 review for outputs 351–356](out/combined/final-batches/batch-02-round169-slide52-review.csv) · [Round 170 review for outputs 162–163](out/combined/final-batches/batch-02-round170-slides04-05-review.csv) · [Round 171 review for output 164](out/combined/final-batches/batch-02-round171-slide06-review.csv)
 - [Batch 2 Round 147 native repair request generator](out/combined/repair_batch02_round147_slide34_native.py)
 - [Batch 2 Round 151 slide 37 native repair generator](out/combined/repair_batch02_round151_slide37_native.py)
+- [Batch 2 Round 152 slide 38 native repair generator](out/combined/repair_batch02_round152_slide38_native.py)
+- [Batch 2 Round 170 agenda and legend native repair generator](out/combined/repair_batch02_round170_agenda_legend_native.py)
+- [Batch 2 Round 171 page 6 agenda repair generator](out/combined/repair_batch02_round171_slide06_agenda.py)
+- [Batch 2 Round 172 page 7 native build-state repair generator](out/combined/repair_batch02_round172_inputspace_slide07_native.py)
+- [Batch 2 Round 173 page 8 native build-state repair generator](out/combined/repair_batch02_round173_slide08_native.py)
+- [Batch 2 Round 174 page 9 native build-state repair generator](out/combined/repair_batch02_round174_slide09_native.py)
+- [Batch 2 Round 172 page 7 source/build review map](out/combined/final-batches/batch-02-round172-slide07-review.csv) · [Round 173 page 8 review map](out/combined/final-batches/batch-02-round173-slide08-review.csv)
+- [Batch 2 Round 174 page 9 review map](out/combined/final-batches/batch-02-round174-slide09-review.csv)
+- [Batch 2 Round 153 slide 39 native repair generator](out/combined/repair_batch02_round153_slide39_native.py)
+- [Batch 2 Round 154 slide 40 native repair generator](out/combined/repair_batch02_round154_slide40_native.py)
+- [Batch 2 Round 155 slide 41 native repair generator](out/combined/repair_batch02_round155_slide41_native.py)
+- [Batch 2 Round 156 slide 42 native repair generator](out/combined/repair_batch02_round156_slide42_native.py)
+- [Batch 2 Round 157 slide 43 native repair generator](out/combined/repair_batch02_round157_slide43_native.py)
+- [Batch 2 Round 158 slide 44 native repair generator](out/combined/repair_batch02_round158_slide44_native.py)
+- [Batch 2 Round 159 slide 45 native build generator](out/combined/repair_batch02_round159_slide45_native.py)
+- [Batch 2 Round 160 slide 45 bullet repair generator](out/combined/repair_batch02_round160_slide45_bullets.py)
+- [Batch 2 Round 161 slide 46 font repair generator](out/combined/repair_batch02_round161_slide46_native.py)
+- [Batch 2 Round 162 slide 46 bullet and text-inset repair generator](out/combined/repair_batch02_round162_slide46_bullet.py)
+- [Batch 2 Round 163 slide 46 table-width assessment and restore generator](out/combined/repair_batch02_round163_slide46_table_columns.py)
+- [Batch 2 Round 164 slide 47 build expansion and repair generator](out/combined/repair_batch02_round164_slide47_builds.py)
+- [Batch 2 Round 165 note-size and empty-note repair generator](out/combined/repair_batch02_round165_note_sizes.py)
+- [Batch 2 Round 165 slide 48 build, formula, title, and geometry repair generator](out/combined/repair_batch02_round165_slide48_builds.py)
+- [Batch 2 Round 166 slide 49 build-state and typography repair generator](out/combined/repair_batch02_round166_slide49_builds.py)
+- [Batch 2 Round 167 slide 50 build and native repair generator](out/combined/repair_batch02_round167_slide50_builds.py)
+- [Batch 2 Round 167 source-derived symbol asset builder](out/combined/prepare_batch02_round167_symbol_assets.py)
+- [Batch 2 Round 168 slide 51 build and text-wrap repair generator](out/combined/repair_batch02_round168_slide51_builds.py)
+- [Batch 2 Round 169 slide 52 build and bullet-geometry repair generator](out/combined/repair_batch02_round169_slide52_builds.py)
 - Artifact locations: [`out/combined/`](out/combined/) for durable sources, maps and scripts; [`out/combined/final-batches/`](out/combined/final-batches/) for batch records; ignored [`out/.build/`](out/.build/) for rebuildable PPTX, PDFs, renders, and temporary files.
 
 The detailed combined-collection index links the source-selection audits, inventories, conversion scripts, maps, and per-round review records. Historical round entries preserve their recorded state; use the dated current checkpoint at the top of this README and `out/PLAN.md` for live status.
@@ -79,39 +108,19 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review)
+## Current progress — Batch 2, 2026-12-01 13:45 Indianapolis (Round 174)
 
-Batch 1 is accepted. Batch 2 remains active and unaccepted. The same native
-Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
-needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at revision
-`mFFs3B0UYqh35w`, with 123 slides. The Round 151 full Google PDF has 123 pages,
-6,796,125 bytes, SHA256
-`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Ten
-ordered states for Input Space PDF page 34 occupy positions 94–103; outputs
-295–297, the three states for PDF page 35 / Keynote slide 36, occupy positions
-104–106. Candidate outputs 298 and 299 are WIP pages 107 and 108. Round 151
-restored Source Sans Pro 59 pt/36 pt typography on output 299 and replaced
-oversized imported bullets with seven editable circles at the source positions;
-the fresh Google page was visually checked against exact Fall PDF page 37.
-Native readback confirms the 9 pt speaker-note placeholder on that page. The
-R151 full-deck renderer stopped during the batch render, but the complete 123-page
-PDF was saved and page 108 was rendered directly. The pilot and all three states
-were compared with exact Fall PDF page 35; native repairs restored Source Sans
-Pro table typography (28 pt, with the source's 24 pt cell) and bold labels.
-The expanded map has 356 rows; 123 are integrated and 233 remain. Round 150
-resized the editable Triangle Example poster on WIP page 84; its fresh Google
-render matches exact Fall page 32 in size and top-right position. A source/build
-delta is also open at WIP page 107 / candidate output 298: the
-editable Keynote-derived slide has four examples absent from Fall PDF page 36.
-A full-deck exact-revision PDF request is recorded in MANUALLYCONVERT.md. Full
-batch review and native 9 pt note readback remain open. See the [Round 148
-review map](out/combined/final-batches/batch-02-round148-slide35-review.csv),
-[R149 review map](out/combined/final-batches/batch-02-round149-slide36-review.csv),
-[R150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv), [R151 slide review](out/combined/final-batches/batch-02-round151-slide37-review.csv),
-and [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root native WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 176 slides at revision `NWh5i7q4plPKTQ`. Its fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. Outputs 170–178 / WIP pages 52–60 are integrated and focused-reviewed against exact Fall PDF page 9 and the Round 112 pilot. The complete 356-row map now has outputs through 178; 178 rows remain.
 
-Older Round 120–147 paragraphs below are historical evidence; their WIP counts and next-action notes describe earlier checkpoints and are superseded by Round 151.
+Round 174 adds nine ordered static states for Input Space Keynote slide 9. Text and callouts remain editable, and the two arrows are editable native lines. The first export showed inherited bullets on empty trailing paragraphs; those were removed and a fresh export confirmed the repair. All 176 slides pass the nonempty speaker-note 9 pt audit. The source uses textured hand-drawn arrows while Google renders the editable lines as solid arrows; this visual approximation is recorded. See the [R174 review map](out/combined/final-batches/batch-02-round174-slide09-review.csv), [R174 generator](out/combined/repair_batch02_round174_slide09_native.py), [active diagnostic](out/combined/final-batches/batch-02-diagnostic.md), and [conversion runbook](out/combined/SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178).
+
+Continue at output 179 / WIP page 61 / Fall PDF page 10 / Keynote slide 10. Its one-state Round 113 Key Idea font repair is pilot-verified and still needs full-WIP verification. Output 298 / WIP page 107 / Fall page 36 still contains four editable examples absent from the available PDF; the complete exact-revision source export remains requested. Full-deck review, map/order validation, remaining exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
+
+The latest successful usage reading is `5h 98% left · weekly 6% left` at 13:45 Indianapolis. Google Drive “Allow all tools” and the session-wide project LibreOffice authorization are active; no approval is pending. STATUS was refreshed at 13:45 Indianapolis and includes the complete Manual Convert and Plan text in Arial 8 pt. `GOAL.md` remains unchanged.
+
+Earlier Round 120–173 paragraphs below are historical evidence; use the Round
+174 checkpoint and linked plan/diagnostic for live status.
+
 
 The Round 126 local expanded-candidate snapshot had 356 ordered slides: 308 generated
 build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
@@ -156,8 +165,7 @@ Source Sans Pro, bold emphasis, and source indents. Native readback confirms
 seven ordered states, 33.12 pt body and Arial bullets, and 9 pt notes. Its
 final seven-page Google PDF is 39,776 bytes, SHA256
 `703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`; all
-pages match the exact source progression. See the [R126 review map]
-(out/combined/final-batches/batch-02-round126-slide21-review.csv) and [repair
+pages match the exact source progression. See the [R126 review map](out/combined/final-batches/batch-02-round126-slide21-review.csv) and [repair
 script](out/combined/repair_batch02_inputspace_slide21_bullets.py).
 Round 127 reviews outputs 240–249 / Input Space slide 22 against exact Fall
 PDF page 22. The ten ordered states retain editable text and diagram objects.
@@ -182,8 +190,7 @@ on paragraphs 2–3 keeps the final bullet above the diagram. The two-page
 Google PDF is 70,287 bytes, SHA256
 `300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; native
 readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
-zero image elements. See the [R129 review map]
-(out/combined/final-batches/batch-02-round129-slide24-review.csv).
+zero image elements. See the [R129 review map](out/combined/final-batches/batch-02-round129-slide24-review.csv).
 Round 130 reviews output 253 / Input Space slide 25 against exact Fall PDF
 page 25. The native repair restores source font metrics, bullets and emphasis,
 widens the `b1`–`b4` labels, and rotates the question text with its editable
@@ -206,25 +213,22 @@ text for the otherwise invisible white outlined word “one”. All 17 page
 elements remain editable with zero images; the one-page Google PDF is 55,587
 bytes, SHA256
 `b517b59376e293e8bf8e0c61485a3b50724049e636167887a9c181f4ca910c7`, and was
-inspected against exact Fall PDF page 26. See the [R131 review map]
-(out/combined/final-batches/batch-02-round131-slide26-review.csv).
+inspected against exact Fall PDF page 26. See the [R131 review map](out/combined/final-batches/batch-02-round131-slide26-review.csv).
 Round 132 reviews output 255 / Input Space slide 27. Widening the native body
 box restores source-like wrapping and keeps the last bullet above the diagram;
 the dark-gray “one” remains editable. The 17-element slide has no image
 fallback. Its one-page Google PDF is 55,445 bytes, SHA256
 `6651b933a5fbb60afcd1e8c37425b900b74c39c6b14ac7dc528d1b831d7e6cd4`; it was
-inspected against exact Fall PDF page 27. See the [R132 review map]
-(out/combined/final-batches/batch-02-round132-slide27-review.csv).
+inspected against exact Fall PDF page 27. See the [R132 review map](out/combined/final-batches/batch-02-round132-slide27-review.csv).
 Round 133 completed pilot review for outputs 256–259 / Input Space slide 28,
 then its native table, font, and emphasis repairs were integrated into the
 same root WIP. The four-state pilot PDF has 4 pages, 42,103 bytes, SHA256
 `9e761c4fc534eaf216af63155e4a8c09c21d4f0fec10a4c1e737065be3ad3779`; all
 pages were checked against exact Fall PDF page 28. Outputs 66–68 now also have
 the verified native repairs for source slides 26–28. Historical Round 133 checkpoint: the 356-slide candidate
-had not yet been reconciled into the then-92-slide root WIP. See the [R133 review map]
-(out/combined/final-batches/batch-02-round133-slide28-review.csv) and [local
+had not yet been reconciled into the then-92-slide root WIP. See the [R133 review map](out/combined/final-batches/batch-02-round133-slide28-review.csv) and [local
 table repair](out/combined/repair_batch02_inputspace_slide28_table.py). Its
-next-export instruction was superseded by the Round 151 checkpoint above. See
+next-export instruction was superseded by the current Round 174 checkpoint. See
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
 [PPTX repair](out/combined/repair_batch02_inputspace_slide18.py), and
 [native Slides repair request builder](out/combined/repair_batch02_inputspace_slide18_native.py).
@@ -296,8 +300,7 @@ to 22 pt, and widens the final `null` text box. The six-page Google PDF is
 pages were visually checked in order against the exact Fall source; the table,
 labels, examples, and callout remain editable. Local notes XML retains 9 pt text.
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
-WIP and inspect the complete 356-slide deck. See the [R115 repair generator]
-(combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
+WIP and inspect the complete 356-slide deck. See the [R115 repair generator](out/combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
 [review map](out/combined/final-batches/batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
@@ -312,8 +315,7 @@ complete page was visually compared with exact Fall PDF page 14. Native
 readback confirms 21 editable elements, a 3-row by 5-column table, and 9 pt
 speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
-See the [R116 repair generator]
-(combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
+See the [R116 repair generator](out/combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
 map](out/combined/final-batches/batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
@@ -324,8 +326,7 @@ Google PDF is 234,645 bytes, SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
 reuses existing pilot evidence and does not create a new deck. The line objects
 and crossed table remain editable. Full-WIP integration and full-export review
-remain open. See the [R117 review map]
-(combined/final-batches/batch-02-round117-slide15-review.csv).
+remain open. See the [R117 review map](out/combined/final-batches/batch-02-round117-slide15-review.csv).
 
 Round 118 verifies outputs 212–216 / Input Space source slide 16. The build map
 hides editable Key Idea panel shape 636 and text shape 637 until the fifth
@@ -335,8 +336,7 @@ restores the exact Fall PDF page 16 callout wrap. All five pilot pages match
 the source. The Google PDF is 283,754 bytes, SHA256
 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This
 small pilot is not full-WIP integration; continue at output 225 / slide 18
-after using the already-reviewed slide 17 evidence. See the [R118 review map]
-(out/combined/final-batches/batch-02-round118-slide16-review.csv).
+after using the already-reviewed slide 17 evidence. See the [R118 review map](out/combined/final-batches/batch-02-round118-slide16-review.csv).
 
 
 
@@ -358,9 +358,9 @@ Google PDF (139,266 bytes, SHA256
 `0aa5a37f8d26fa3cfb2a7f868fe2c662ea585b11a96c35fd7fbe0edea4411852`)
 visually matched the exact Fall PDF page 17's three-line Key Idea wrap.
 
-The existing native Google WIP remains at 92 slides, with Round 74 still its
-latest full-deck Google PDF; no full-batch write or fresh full export has
-occurred. Round 98 removes an unmapped prompt from Test Anatomy slide 4 states
+At the historical Round 98 checkpoint, the existing native Google WIP had 92
+slides and Round 74 was its latest full-deck Google PDF; no full-batch write
+or fresh full export had occurred at that time. Round 98 removes an unmapped prompt from Test Anatomy slide 4 states
 at outputs 9–18. The tracked repair and an 11-slide Google pilot verify the
 clean title, ordered diagram sequence, and 9 pt notes; the 11-page PDF is
 157,649 bytes, SHA256
@@ -422,7 +422,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 | 1. Locate the source | Use the [combined collection guide](out/combined/README.md) to map a combined slide number to its source deck, saved build, and editable batch. | The matching Keynote or PowerPoint, source PDF, and combined slide numbers. |
 | 2. Build and diagnose the current batch | Follow the [conversion runbook](out/combined/SLIDE_CONVERSION.md). Reuse verified rules; create only small pilots for unfamiliar slide families. Add one full-slide solid pale-yellow (`#FFF2CC`) editable divider before every original source deck. Center the exact source filename in 24 pt bold Arial and the following topic in 28 pt regular Arial. Map each divider separately. Build and repair the reproducible PPTX locally before import. | The current batch PPTX, its ordered source/build map, divider rows, and local diagnostics. |
 | 3. Upload and verify in Google | Use the [Google Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) for paced imports, native readback, PDF export, and the browser fallback. Put every full-batch WIP or accepted deck directly in the shared folder root; put only small isolated tests in `Pilots`. | The batch's native deck URL, structural readback, Google PDF, and page-by-page review. |
-| 4. Compare and improve | Follow the [roundtrip checks](out/combined/SLIDE_CONVERSION.md#run-and-evaluate-a-google-roundtrip) and run the [local audit script](out/combined/google-slides-pilot/audit_conversion_pilot.py). Check page order, content and code, image crops, graph endpoints, and actual editability. Record where each defect first appeared and retest the smallest repair. Periodically delete per-slide PNG renders when the matching PDF can recreate them; keep review contact sheets, active exception images, repair crops, and source media. | The comparison result, a reusable repair rule, any exceptions, and what remains open. |
+| 4. Compare and improve | Follow the [roundtrip checks](out/combined/SLIDE_CONVERSION.md#run-and-evaluate-a-google-roundtrip) and run the [local audit script](out/combined/google-slides-pilot/audit_conversion_pilot.py). Check page order, content and code, image crops, graph endpoints, and actual editability. Record where each defect first appeared and retest the smallest repair. After recording findings and hashes in durable records, delete disposable render PNGs and contact sheets when useful; keep source or repair images only while an active script or unresolved review needs them. | The comparison result, a reusable repair rule, any exceptions, and what remains open. |
 | 5. Apply verified repairs to the batch | Keep one full-batch WIP deck in the shared Drive root and apply confirmed visual fixes in that same native deck. Keep the local PPTX and maps as the reproducible source; use local rebuilds when a structural or content change requires them, then reconcile the WIP deck and verify the affected order/pages. | A versioned WIP deck, its PDF comparison, and an updated runbook. |
 
 ## Project documents

@@ -4,7 +4,10 @@
 
 Keep durable scripts, maps, manifests, and compact reports in Git. Generated
 PPTX/PDF/render outputs belong under ignored `out/.build/`; historical local
-artifact paths in round records may not exist in a fresh checkout.
+artifact paths in round records may not exist in a fresh checkout. After
+recording visual findings and checksums in durable records, remove disposable
+PNG renders/contact sheets; retain repair/source PNGs that active scripts still
+consume until they are regenerated or no longer needed.
 
 Use this guide for the part of the conversion that runs in Google. The
 local PPTX and the page map identify the exact test input. A native Google
@@ -21,13 +24,16 @@ completed the first full-deck visual scan; Round 49 recorded the pre-repair
 records the Introduction build repair, and Rounds 53–56b record the latest native
 Fault/Error repairs, export, and full-page review. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
-confirmation. Current WIP and export evidence is recorded at the end of this
-guide.
+confirmation. The current session and Batch 2 WIP checkpoint is in
+[Verified for this project](#verified-for-this-project); detailed current page-repair
+evidence is in the [Round 174 runbook entry](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178).
+The remaining round records are historical technical evidence; use the current
+plan and diagnostic for active work.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
 page 2–3 states and three page 27 states in an 8-slide native pilot. Round 29
 repaired output pages 2 and 64 directly in the same full WIP. The fresh
 142-page Google PDF was inspected against exact Fall cover references; its
-native revision and checksum are recorded at the end of this guide and in the
+native revision and checksum are recorded in that historical checkpoint and in the
 [Round 29 runbook entry](SLIDE_CONVERSION.md#round-29--batch-1-cover-photo-and-panels-in-full-wip).
 Round 16's Test Anatomy repair
 pilot is complete: native readback confirms 38 ordered slides, and all 38
@@ -37,7 +43,7 @@ pilot. Round 12 revision 2 is a technical pilot
 for rebuilding four older TCM pages; those pages are not selected for final
 content. See the
 [readback and visual review](SLIDE_CONVERSION.md#round-12--editable-test-case-minimization-supplement).
-The latest diagram-repair pilot is
+An early diagram-editability pilot is
 [Round 11 revision 4](SLIDE_CONVERSION.md#round-11--cfg-label-fit-with-original-fonts).
 Native text edit/readback was separately verified on a disposable Round 10
 copy and on the requested Round 4 deck. A reversible vector-position edit
@@ -109,30 +115,12 @@ time and keep the same pacing before larger imports, exports, or readbacks.
   [Google Drive troubleshooting](https://help.openai.com/en/articles/10929079#troubleshoot-google-drive)
 
 ## Verified for this project
+**Latest usage and conversion checkpoint — 2026-12-01 13:45 Indianapolis; usage read 13:45:** `python3 codex_usage.py read` returned `5h 98% left · weekly 6% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. The same project-root WIP has 176 ordered slides at revision `NWh5i7q4plPKTQ`. The fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. Outputs 170–178 / WIP pages 52–60 pass focused review against exact Fall PDF page 9 and the Round 112 build pilot. Text, callouts, editable native arrows, cumulative state order, and the absence of empty trailing bullets were checked. The source's textured arrow strokes render as straight solid editable lines; this style approximation is documented. All 176 slides pass the 9 pt nonempty speaker-note audit. See the [Round 174 review map](final-batches/batch-02-round174-slide09-review.csv) and [runbook evidence](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178). The 356-row map contains outputs through 178; 178 remain. Output 298's exact-revision source reference, full-deck review, final map/order validation, and acceptance remain open. Continue at output 179 / Fall page 10 / Keynote slide 10.
 
-**Current session — 2026-11-30 18:40 Indianapolis:** Google Drive “Allow all
-tools” and the session-wide project `libreoffice --headless` authorization
-remain active; no approval is pending. Drive metadata previously confirmed the
-existing STATUS Google Doc is in the CS 408 project root. The latest recorded
-`python3 codex_usage.py read` output is `5h 75% left · weekly 26% left` at
-18:23; copy it when STATUS is next updated. The same root WIP now has 123 slides
-at revision `mFFs3B0UYqh35w`. Round 151's full Google PDF has 123 pages,
-6,796,125 bytes, SHA256
-`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Round 148's repair for Batch 2
-outputs 295–297 / Fall PDF page 35 / Keynote slide 36 is integrated into the
-same root WIP, now 123 slides at revision `8MSJcl8vOaFoWg`. Round 150 repaired
-the editable poster at WIP page 84 and checked the fresh Google PDF page
-against Fall page 32. Round 151 repaired output 299 / WIP page 108 with native
-Source Sans Pro text and editable bullet shapes, then compared it with exact
-Fall PDF page 37; its note placeholder reads 9 pt. Round 149's source
-discrepancy at WIP page 107 / output 298 is recorded in MANUALLYCONVERT.md.
-Continue using Drive only within
-the documented CS 408 folder; keep full batch decks in its root and small tests
-in `Pilots`. If a future command is blocked, first update STATUS with the exact
-command and scope, then use the platform permission flow.
+**Earlier same-session checkpoint — 2026-12-01 03:41 Indianapolis:** Google Drive “Allow all tools” and the session-wide project LibreOffice headless authorization were active. A sandbox usage-helper attempt at 03:37 exited while loading the Codex CLI status screen; after STATUS recorded it, the approved platform command flow succeeded at 03:41 with `5h 99% left · weekly 17% left`. At that time, the Batch 2 WIP was revision `GDKEFNGuy3VzUg`, and Round 161 was the latest Google PDF. Later R162–R174 repairs and the current Round 174 checkpoint supersede that deck state. See the [Round 161 review map](final-batches/batch-02-round161-slide46-review.csv) for the historical evidence.
 
 
-**Current-session authorization check (November 29, 2026):** listing the exact
+**Historical authorization-helper record (November 29, 2026):** listing the exact
 project folder works, and the native Google Doc `STATUS` has been read and
 edited there. The user changed the Google Drive plugin setting to “Allow all
 tools”. This setting does not change the working scope: use Drive for this
@@ -910,7 +898,7 @@ maps cover all 272 candidate rows. See the
 [correspondence reconciler](reconcile_batch01_wip_candidate.py). This step was
 read-only; the WIP remains at revision `To489WEWXyjpnw`.
 
-## Round 40 current Drive state and insertion pilot
+## Round 40 Drive-state snapshot and insertion pilot (historical)
 
 The same full native WIP remains at the shared project root, with 142 ordered
 slides and native revision `81I4pqOtZCYd2A`. Round 40 updated speaker notes
@@ -1474,7 +1462,7 @@ do not create a duplicate. Drive calls remain serial with at least 5.5 seconds
 between them. Keep PDF export on the documented connected helper route and do
 not use `curl` or another shell/network downloader for Drive or signed URLs.
 
-## Round 79 current Drive and pilot state — 2026-11-30 01:07 Indianapolis time
+## Historical Round 79 Drive and pilot checkpoint — 2026-11-30 01:07 Indianapolis time
 
 The Batch 2 full WIP remains the existing native presentation
 [`CS408 Batch 2 - WIP - needs fixes`](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit)
@@ -1510,7 +1498,7 @@ export Google PDFs through the connected helper. Never use a shell/network
 downloader for Drive or signed references.
 
 
-## Round 80 current Drive and pilot state — 2026-11-30 02:08 Indianapolis time
+## Historical Round 80 Drive and pilot checkpoint — 2026-11-30 02:08 Indianapolis time
 
 The Batch 2 project-root WIP remains the existing native deck with 92 slides;
 Round 74 is still the latest full-batch Google PDF. Round 97's 21-slide pilot
@@ -1525,7 +1513,7 @@ future full-deck write, re-read exact metadata and revision and continue using
 the same root WIP. Keep Drive calls serial, at least 5.5 seconds apart, and use
 the connected export helper rather than a shell downloader.
 
-## Round 81 current Drive and pilot state — 2026-11-30 02:21 Indianapolis time
+## Historical Round 81 Drive and pilot checkpoint — 2026-11-30 02:21 Indianapolis time
 
 Round 98's Test Anatomy source-slide-4 repair pilot is verified as a native
 Google presentation in the `Pilots` folder, ID
@@ -1539,7 +1527,7 @@ Batch 2 WIP remains unreconciled at 92 slides; Round 74 remains its latest full
 Google PDF. Re-read WIP metadata/revision before any write.
 
 
-## Round 82 current Drive and pilot state — 2026-11-30 02:33 Indianapolis time
+## Historical Round 82 Drive and pilot checkpoint — 2026-11-30 02:33 Indianapolis time
 
 The R101 Test Anatomy source-slide-10 pilot is the native Google Slides file
 `1DTivP0dB1-JzC8G4fRPsMMBUMrO9-T4MnfKGp7CHE2s` in `Pilots`. It has seven slides
@@ -1549,7 +1537,7 @@ The full Batch 2 WIP remains the existing 92-slide root deck; Round 74 remains
 its latest full Google PDF. No full-WIP write occurred.
 
 
-## Round 83 current Drive and pilot state — 2026-11-30 02:37 Indianapolis time
+## Historical Round 83 Drive and pilot checkpoint — 2026-11-30 02:37 Indianapolis time
 
 The R102 Test Anatomy source-slide-11 pilot, ID
 `1L3zTwfAVVDvMsQxkUxBJCsFqnOpFaHHJSzWubbOVsQQ`, is a six-slide native Google
@@ -1681,6 +1669,12 @@ When `python3 codex_usage.py read` failed in the filesystem sandbox, STATUS
 was updated before requesting command escalation. The platform `exec_command`
 flow with `sandbox_permissions: "require_escalated"` then ran the exact
 project command successfully and returned `5h 91% left · weekly 39% left`.
+On 2026-12-01 at 04:23 Indianapolis time, the same read command succeeded in
+the sandbox with the already-approved project prefix and returned
+`5h 95% left · weekly 16% left`; no new approval was needed. Check the active
+permission state and try the approved read first. If a future execution really
+requires escalation, update STATUS with that exact command and scope before
+using the platform permission flow.
 Drive access and session-wide LibreOffice authorization were active; no Drive
 or LibreOffice approval was pending. Do not substitute a chat-only request for
 the command permission flow. Before any future command escalation, first write
