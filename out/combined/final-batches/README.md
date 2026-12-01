@@ -17,10 +17,10 @@ PNG that an active rebuild script still consumes until it is regenerated or
 no longer needed.
 The 2026-12-01 cleanup removed 1,022 Round 153–157 PNGs (319,941,780 bytes)
 and 677 disposable Round 161–163 low-resolution/intermediate PNGs
-(56,812,042 bytes). The current WIP is the Round 177 197-page export at revision
-`qgi0qhPkzE5znQ`; the PDF and focused pages are rebuildable under ignored
-`.build/` from the connected Slides export helper. The Round 177 export was
-rendered at 36 dpi and pages 80–84 at 150 dpi. The Round 167 source-derived
+(56,812,042 bytes). The current WIP is the Round 178 202-page export at revision
+`XqIo36AWp4tutw`; the PDF and focused pages are rebuildable under ignored
+`.build/` from the connected Slides export helper. The Round 178 export was
+rendered at 36 dpi and pages 85–90 at 150 dpi. The Round 167 source-derived
 AppleSymbols image is rebuildable from the tracked asset builder. After durable
 review evidence is recorded, remove disposable renders; retain source or repair
 assets only while an active script needs them. The cleanup paths and
@@ -84,11 +84,13 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177)
+### Batch 2 current checkpoint — 2026-12-01 16:03 Indianapolis (America/Indiana/Indianapolis) (Round 179)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root native WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 197 ordered slides at revision `qgi0qhPkzE5znQ`. The fresh Round 177 Google PDF has 197 pages, 7,381,687 bytes, SHA256 `bc647a60d96faadfdcba60777e0a2dfab425d583f1c0b385561e65cf19f690b1`. The complete 356-row map now covers outputs through 202; 154 planned output rows remain. Outputs 198–202 / WIP pages 80–84 / Fall PDF page 12 / Input Space Keynote slide 12 passed focused review as five ordered cumulative states. Native readback confirms editable Source Sans Pro 34 pt text, bold “Step 2:”, source-matched nested-bullet wrapping, editable table/diagram/example objects, and 9 pt speaker notes on all five states. Pages 80–84 were inspected at 150 dpi against the exact Fall PDF. See the [R177 review map](final-batches/batch-02-round177-slide12-review.csv), [native repair generator](repair_batch02_round177_slide12_native.py), and [runbook entry](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 202 ordered slides at revision `pM0riyLU2eCeGg`. The fresh Round 179 Google PDF has 202 pages, 7,414,824 bytes, SHA256 `238c15ebd85f67872c3043cd6f537ccf1eeaeaaf491bbc8567928e0852186620`. The complete 356-row map covers outputs through 209; 147 planned output rows remain. Output 209 / WIP page 91 / Fall PDF page 14 / Input Space Keynote slide 14 passed focused review as one static state. Native readback confirms 21 editable elements, a 3-row by 5-column table, all 12 example/value and membership labels at 22 pt, widened null box, and 9 pt notes. Page 91 was inspected at 150 dpi against exact Fall PDF page 14 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The table header and example labels fit on single lines; the table, text, source photo, diagram, and code remain editable. See the [R179 review map](batch-02-round179-slide14-review.csv), [Round 116 repair generator](../repair_batch02_inputspace_slide14_table_examples.py), and [active diagnostic](batch-02-diagnostic.md).
 
-Continue in source order at output 203 / WIP page 85 / Fall PDF page 13 / Input Space Keynote slide 13, then through output 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source export remains requested. Full-deck review, final map/order validation, remaining exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
+Output 209 passed the Round 179 focused review. See the [R179 review map](batch-02-round179-slide14-review.csv), [R116 native repair generator](../repair_batch02_inputspace_slide14_table_examples.py), [active diagnostic](batch-02-diagnostic.md), and [plan](../../PLAN.md).
+
+Outputs 203–208 passed the Round 178 focused review. See the [R178 review map](batch-02-round178-slide13-review.csv), [native generator](../repair_batch02_round178_slide13_native.py), [active diagnostic](batch-02-diagnostic.md), and [plan](../../PLAN.md).
 
 Outputs 198–202 passed the Round 177 focused review. See the [R177 review map](batch-02-round177-slide12-review.csv), [native generator](../repair_batch02_round177_slide12_native.py), [active diagnostic](batch-02-diagnostic.md), and [plan](../../PLAN.md).
 Outputs 180–197 passed the Round 176 focused review. The editable content and state sequence match the exact Fall source; the minor bullet-glyph size difference is recorded. The [R176 review map](batch-02-round176-slide11-review.csv), [native generator](../repair_batch02_round176_slide11_native.py), [active diagnostic](batch-02-diagnostic.md), and [plan](../../PLAN.md) preserve the live evidence.

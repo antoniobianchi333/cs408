@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177 focused review)
+**Updated:** 2026-12-01 16:03 Indianapolis (America/Indiana/Indianapolis) (America/Indiana/Indianapolis) (Round 179 focused review)
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
 2026-11-29. Its same native Google Slides deck remains in the shared Drive
 root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
@@ -23,11 +23,12 @@ and next-step status.
 
 See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment) and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
-## Current conversion checkpoint — 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177)
+## Current conversion checkpoint — 2026-12-01 16:03 Indianapolis (America/Indiana/Indianapolis) (Round 179)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root native WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 197 ordered slides at revision `qgi0qhPkzE5znQ`. The fresh Round 177 Google PDF has 197 pages, 7,381,687 bytes, SHA256 `bc647a60d96faadfdcba60777e0a2dfab425d583f1c0b385561e65cf19f690b1`. The complete 356-row map now covers outputs through 202; 154 planned output rows remain. Outputs 198–202 / WIP pages 80–84 / Fall PDF page 12 / Input Space Keynote slide 12 passed focused review as five ordered cumulative states. Native readback confirms editable Source Sans Pro 34 pt text, bold “Step 2:”, source-matched nested-bullet wrapping, editable table/diagram/example objects, and 9 pt speaker notes on all five states. Pages 80–84 were inspected at 150 dpi against the exact Fall PDF. See the [R177 review map](final-batches/batch-02-round177-slide12-review.csv), [native repair generator](repair_batch02_round177_slide12_native.py), and [runbook entry](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 202 ordered slides at revision `pM0riyLU2eCeGg`. The fresh Round 179 Google PDF has 202 pages, 7,414,824 bytes, SHA256 `238c15ebd85f67872c3043cd6f537ccf1eeaeaaf491bbc8567928e0852186620`. The complete 356-row map covers outputs through 209; 147 planned output rows remain. Output 209 / WIP page 91 / Fall PDF page 14 / Input Space Keynote slide 14 passed focused review as one static state. Native readback confirms 21 editable elements, a 3-row by 5-column table, all 12 example/value and membership labels at 22 pt, widened null box, and 9 pt notes. Page 91 was inspected at 150 dpi against exact Fall PDF page 14 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The table header and example labels fit on single lines; the table, text, source photo, diagram, and code remain editable. See the [R179 review map](final-batches/batch-02-round179-slide14-review.csv), [Round 116 native repair generator](repair_batch02_inputspace_slide14_table_examples.py), and [runbook entry](SLIDE_CONVERSION.md#round-179--input-space-slide-14-output-209).
 
-Continue in source order at output 203 / WIP page 85 / Fall PDF page 13 / Input Space Keynote slide 13, then through output 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source export remains requested. Full-deck review, final map/order validation, remaining exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
+The 16 conceptual batch boundaries remain fixed. Batch 2 stays active and unaccepted; do not start Batch 3 before all Batch 2 gates pass.
+
 ## Fixed rules
 
 - Follow the completed source-selection decisions in the
