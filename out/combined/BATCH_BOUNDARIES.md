@@ -1,18 +1,18 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-12-01 16:31 Indianapolis (America/Indiana/Indianapolis), Round 180 in progress
+**Updated:** 2026-12-01 17:37 Indianapolis (America/Indiana/Indianapolis), Round 180 focused review passed.
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
 2026-11-29. The current Batch 2 WIP has 203 ordered slides at revision
-`mUCvXG1Iw0JAoA`; it remains unaccepted. Round 180 inserted outputs 210–211
-for Input Space slide 15 at WIP pages 92–93. Their ordered first-diagonal and
-completed-X states are structurally present. Focused comparison with exact
-Fall PDF page 15 found photo crop/position and label wrapping defects on both
-states. Repair and review those pages, reconcile their map, then continue at
-output 212 / WIP page 94 / Fall page 16 / Keynote slide 16. The current Round
-180 Google PDF has 203 pages, 7,421,836 bytes, SHA256
-`44067c752034a03c4eb23002e5c540b90c20c1b1435858aa894e68d22d06f2bf`. Output
-298 remains an exact-revision source discrepancy. Do not begin Batch 3 before
-Batch 2 passes its full acceptance gate.
+`9LYIMh9mkhQ_LA`; it remains unaccepted. Round 180 outputs 210–211 are WIP
+pages 92–93 for Input Space slide 15. Both states passed focused 150 dpi
+comparison with exact Fall PDF page 15. The fresh Google PDF has 203 pages,
+7,286,508 bytes, SHA256
+`841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. The
+[Round 180 review map](final-batches/batch-02-round180-slide15-review.csv) and
+356-row source/build map are reconciled. Continue at output 212 / WIP page 94 /
+Fall page 16 / Keynote slide 16. Output 298 remains an exact-revision source
+discrepancy. Do not begin Batch 3 before Batch 2 passes its full acceptance
+gate.
 
 ## Fixed rules
 

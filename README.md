@@ -55,7 +55,7 @@ record the implementation and import check.
 - [Combined source collection, audits, maps, and scripts](out/combined/README.md)
 - [Final batch maps and records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md) · [acceptance record](out/combined/final-batches/batch-01-acceptance.md)
-- [Batch 2 Round 180 state repair generator](out/combined/repair_batch02_round179_slide15_builds.py) · [Round 179 review map](out/combined/final-batches/batch-02-round179-slide14-review.csv)
+- [Batch 2 Round 180 build and repair generator](out/combined/repair_batch02_round179_slide15_builds.py) · [Round 180 review map](out/combined/final-batches/batch-02-round180-slide15-review.csv) · [Round 179 review map](out/combined/final-batches/batch-02-round179-slide14-review.csv)
 - [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv) · [Round 148 review map](out/combined/final-batches/batch-02-round148-slide35-review.csv) · [Round 149 source/build review](out/combined/final-batches/batch-02-round149-slide36-review.csv) · [Round 150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv) · [Round 151 slide 37 review](out/combined/final-batches/batch-02-round151-slide37-review.csv) · [Round 152 slide 38 review](out/combined/final-batches/batch-02-round152-slide38-review.csv) · [Round 153 slide 39 review](out/combined/final-batches/batch-02-round153-slide39-review.csv) · [Round 154 slide 40 review](out/combined/final-batches/batch-02-round154-slide40-review.csv) · [Round 155 slide 41 review](out/combined/final-batches/batch-02-round155-slide41-review.csv) · [Round 156 slide 42 review](out/combined/final-batches/batch-02-round156-slide42-review.csv) · [Round 157 slide 43 review](out/combined/final-batches/batch-02-round157-slide43-review.csv) · [Round 158 slide 44 review](out/combined/final-batches/batch-02-round158-slide44-review.csv) · [Round 159 slide 45 review](out/combined/final-batches/batch-02-round159-slide45-review.csv) · [Round 160 slide 45 repair review](out/combined/final-batches/batch-02-round160-slide45-review.csv) · [Round 161 slide 46 font review (superseded)](out/combined/final-batches/batch-02-round161-slide46-review.csv) · [Round 162 slide 46 bullet review](out/combined/final-batches/batch-02-round162-slide46-review.csv) · [Round 163 slide 46 review](out/combined/final-batches/batch-02-round163-slide46-review.csv) · [Round 164 historical slide 47 review](out/combined/final-batches/batch-02-round164-slide47-review.csv) · [Round 165 review for outputs 321–334](out/combined/final-batches/batch-02-round165-slide48-review.csv) · [Round 166 review for outputs 335–339](out/combined/final-batches/batch-02-round166-slide49-review.csv) · [Round 167 review for outputs 340–347](out/combined/final-batches/batch-02-round167-slide50-review.csv) · [Round 168 review for outputs 348–350](out/combined/final-batches/batch-02-round168-slide51-review.csv) · [Round 169 review for outputs 351–356](out/combined/final-batches/batch-02-round169-slide52-review.csv) · [Round 170 review for outputs 162–163](out/combined/final-batches/batch-02-round170-slides04-05-review.csv) · [Round 171 review for output 164](out/combined/final-batches/batch-02-round171-slide06-review.csv)
 - [Batch 2 Round 147 native repair request generator](out/combined/repair_batch02_round147_slide34_native.py)
 - [Batch 2 Round 151 slide 37 native repair generator](out/combined/repair_batch02_round151_slide37_native.py)
@@ -111,11 +111,11 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-12-01 16:31 Indianapolis (America/Indiana/Indianapolis) (Round 180 in progress)
+## Current progress — Batch 2, 2026-12-01 17:37 Indianapolis (America/Indiana/Indianapolis) (Round 180 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 203 ordered slides at revision `mUCvXG1Iw0JAoA`. Round 180 inserted outputs 210–211 / WIP pages 92–93 for Input Space Keynote slide 15 / exact Fall PDF page 15. Output 210 (`r179o210`) shows the first red diagonal; output 211 (`p55`) retains both diagonals as the completed state. The 356-output source/build plan now has 145 planned rows after output 211, but the two inserted states are not yet visually repaired or fully reconciled in the review map. The fresh Round 180 Google PDF has 203 pages, 7,421,836 bytes, SHA256 `44067c752034a03c4eb23002e5c540b90c20c1b1435858aa894e68d22d06f2bf`. Focused review against exact Fall page 15 found two open import defects on both states: the photo is the wrong crop/position, and the editable example/member labels wrap and overlap. Repair the image using the source-matched crop while keeping surrounding content editable, reduce the labels to fit, and widen/reposition the null box. Then export a fresh Google PDF, inspect both pages at 150 dpi, complete the Round 180 review record and source/build map updates, and continue with output 212 / WIP page 94 / Fall page 16 / Input Space Keynote slide 16. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; an exact-revision reference remains requested. Full-deck review, final map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open. Do not begin Batch 3 before every Batch 2 gate passes.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 203 ordered slides at revision `9LYIMh9mkhQ_LA`. Round 180 outputs 210–211 / WIP pages 92–93 represent Input Space Keynote slide 15 / exact Fall PDF page 15. Output 210 (`r179o210`) shows the first red diagonal; output 211 (`p55`) shows the completed X. The fresh Google PDF has 203 pages, 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Both pages passed focused 150 dpi review against exact Fall page 15. We repaired the table width, null box, and 22 pt editable example/member labels. Both slides retain editable text, table, and diagram; the source-matched photo is one native image object. The retained photo needed recreation with explicit geometry after `replaceImage` rendered it too small. The [two-row Round 180 review map](out/combined/final-batches/batch-02-round180-slide15-review.csv) and [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) are updated. There are 145 planned output rows after output 211. Continue at output 212 / WIP page 94 / Fall page 16 / Input Space Keynote slide 16. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its exact-revision reference remains requested. Full-deck review, final map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
 
-Usage-helper reading at 16:31 Indianapolis: `5h 80% left · weekly 4% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. STATUS was updated at 16:24 Indianapolis with the current work, complete Manual Convert content, and complete Plan content, all text Arial 8 pt. `GOAL.md` is unchanged.
+The sandbox usage-helper attempt at 17:31 exited during Codex CLI startup; the platform-flow retry succeeded at 17:31 with `5h 72% left · weekly 2% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. STATUS was refreshed at 17:37 with this work state and the complete Manual Convert and Plan content, with every character Arial 8 pt. `GOAL.md` is unchanged.
 
 Earlier Round 179 and preceding paragraphs are historical evidence; use this Round 180 checkpoint, the active diagnostic, and `out/PLAN.md` for live status.
 
@@ -318,15 +318,18 @@ root WIP after full-candidate reconciliation, then inspect the complete deck.
 See the [R116 repair generator](out/combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
 map](out/combined/final-batches/batch-02-round116-slide14-review.csv).
 
-Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
+### Historical pilot notes — Round 117–118 (current WIP work is above)
+
+Round 117 rechecked outputs 210–211 / Input Space slide 15 using the prior
 R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then
 the completed X, in decoded Keynote order; both pages were compared with exact
 Fall PDF page 15. The current pilot revision is `yzoS-V6LRu6U3w`; its 21-page
 Google PDF is 234,645 bytes, SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
 reuses existing pilot evidence and does not create a new deck. The line objects
-and crossed table remain editable. Full-WIP integration and full-export review
-remain open. See the [R117 review map](out/combined/final-batches/batch-02-round117-slide15-review.csv).
+and crossed table remain editable. Round 180 later integrated and reviewed
+outputs 210–211 in the full WIP; the R117 map is retained as pilot evidence.
+See the [R117 review map](out/combined/final-batches/batch-02-round117-slide15-review.csv).
 
 Round 118 verifies outputs 212–216 / Input Space source slide 16. The build map
 hides editable Key Idea panel shape 636 and text shape 637 until the fifth
@@ -335,8 +338,9 @@ confirms Source Sans Pro 36 pt with the original bold, blue, and green runs
 restores the exact Fall PDF page 16 callout wrap. All five pilot pages match
 the source. The Google PDF is 283,754 bytes, SHA256
 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This
-small pilot is not full-WIP integration; continue at output 225 / slide 18
-after using the already-reviewed slide 17 evidence. See the [R118 review map](out/combined/final-batches/batch-02-round118-slide16-review.csv).
+small pilot was not full-WIP integration at that checkpoint. The current next
+step is output 212 / WIP page 94: integrate this five-state group, then outputs
+217–224 for slide 17. See the [R118 review map](out/combined/final-batches/batch-02-round118-slide16-review.csv).
 
 
 

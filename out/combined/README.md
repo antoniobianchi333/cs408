@@ -27,15 +27,15 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-01 16:31 Indianapolis (America/Indiana/Indianapolis) (Round 180 in progress)
+## Current final-batch status — 2026-12-01 17:37 Indianapolis (America/Indiana/Indianapolis) (Round 180 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 203 ordered slides at revision `mUCvXG1Iw0JAoA`. Round 180 inserted outputs 210–211 / WIP pages 92–93 for Input Space Keynote slide 15 / exact Fall PDF page 15. Output 210 (`r179o210`) shows the first red diagonal; output 211 (`p55`) retains both diagonals as the completed state. The 356-output source/build plan now has 145 planned rows after output 211, but the two inserted states are not yet visually repaired or fully reconciled in the review map. The fresh Round 180 Google PDF has 203 pages, 7,421,836 bytes, SHA256 `44067c752034a03c4eb23002e5c540b90c20c1b1435858aa894e68d22d06f2bf`. Focused review against exact Fall page 15 found two open import defects on both states: the photo is the wrong crop/position, and the editable example/member labels wrap and overlap. Repair the image using the source-matched crop while keeping surrounding content editable, reduce the labels to fit, and widen/reposition the null box. Then export a fresh Google PDF, inspect both pages at 150 dpi, complete the Round 180 review record and source/build map updates, and continue with output 212 / WIP page 94 / Fall page 16 / Input Space Keynote slide 16. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; an exact-revision reference remains requested. Full-deck review, final map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open. Do not begin Batch 3 before every Batch 2 gate passes.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 203 ordered slides at revision `9LYIMh9mkhQ_LA`. Round 180 outputs 210–211 / WIP pages 92–93 represent Input Space Keynote slide 15 / exact Fall PDF page 15. Output 210 (`r179o210`) shows the first red diagonal; output 211 (`p55`) shows the completed X. The fresh Google PDF has 203 pages, 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Both pages passed focused 150 dpi review against exact Fall page 15. The table, text, labels, and diagram remain editable; the photo is one native image object. The retained photo had to be recreated with explicit geometry after `replaceImage` rendered it too small. The [two-row Round 180 review map](final-batches/batch-02-round180-slide15-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) are updated. There are 145 planned output rows after output 211. Continue at output 212 / WIP page 94 / Fall page 16 / Input Space Keynote slide 16. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its exact-revision reference remains requested. Full-deck review, final map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
 
 The source-selection decisions and 16 conceptual boundaries are unchanged.
-The current focused repair is tracked in
-[the Round 180 generator](repair_batch02_round179_slide15_builds.py); after it
-passes visual review, add the Round 180 review map beside the existing
-[356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+The completed Round 180 repair is tracked in
+[the Round 180 generator](repair_batch02_round179_slide15_builds.py), and its
+focused review is recorded in the [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv)
+beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
 
 ### Historical Round 167 focused review — outputs 340–347
 
@@ -59,7 +59,7 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. For current status,
-that older pointer is superseded by Round 180; use the [Round 179 review map](final-batches/batch-02-round179-slide14-review.csv), [Round 116 native generator](repair_batch02_inputspace_slide14_table_examples.py), [active diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
+that older pointer is superseded by Round 180; use the Round 180 checkpoint above, [active diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md). The Round 179/116 map and generator remain historical technical records.
 
 The dated pilot and integration notes below are historical checkpoints. Use
 the Round 180 checkpoint above and linked plan/diagnostic for live status.
@@ -480,11 +480,11 @@ the exact Fall PDF shows only the final state. The user confirmed the schedule
 slide is fine, so no exception remains; see the [Batch 1 acceptance
 record](final-batches/batch-01-acceptance.md).
 
-This is a historical checkpoint: the WIP then had 202 slides at revision `pM0riyLU2eCeGg`, and Round 179 reviewed output 209. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical too. Use the Round 180 status at the top; outputs 210–211 need repair before moving to output 212. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
+This is a historical checkpoint: the WIP then had 202 slides at revision `pM0riyLU2eCeGg`, and Round 179 reviewed output 209. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical too. Outputs 210–211 have since passed focused Round 180 review. Use the current status at the top and continue at output 212. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
 
 ## Verification
 
-The dated Batch 2 records below are historical checkpoints. Use the Round 178 status above and the linked active plan/diagnostic for the current WIP state and next steps.
+The dated Batch 2 records below are historical checkpoints. Use the current status at the top and the linked active plan/diagnostic for the current WIP state and next steps.
 
 ### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 152)
 

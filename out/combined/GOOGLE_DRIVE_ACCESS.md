@@ -26,7 +26,7 @@ Fault/Error repairs, export, and full-page review. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
 confirmation. The current session and Batch 2 WIP checkpoint is in
 [Verified for this project](#verified-for-this-project); detailed current page-repair
-evidence is in the [Round 178 runbook entry](SLIDE_CONVERSION.md#round-179--input-space-slide-14-output-209).
+evidence is in the [Round 180 runbook entry](SLIDE_CONVERSION.md#round-180--input-space-slide-15-outputs-210211-focused-review-passed).
 The remaining round records are historical technical evidence; use the current
 plan and diagnostic for active work.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
@@ -115,7 +115,7 @@ time and keep the same pacing before larger imports, exports, or readbacks.
   [Google Drive troubleshooting](https://help.openai.com/en/articles/10929079#troubleshoot-google-drive)
 
 ## Verified for this project
-**Latest usage and conversion checkpoint — 2026-12-01 16:31 Indianapolis (America/Indiana/Indianapolis); usage read 16:31:** `python3 codex_usage.py read` returned `5h 80% left · weekly 4% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. The same project-root WIP has 203 ordered slides at revision `mUCvXG1Iw0JAoA`. Round 180 inserted outputs 210–211 / WIP pages 92–93 for Input Space slide 15. The 203-page Google PDF is 7,421,836 bytes, SHA256 `44067c752034a03c4eb23002e5c540b90c20c1b1435858aa894e68d22d06f2bf`. Focused comparison to exact Fall page 15 found the photo crop/position and wrapping labels need repair; the states remain unaccepted. Repair both pages, export and inspect the new PDF, update the build map/review record, then continue at output 212 / WIP page 94 / Fall page 16 / Keynote slide 16. The 356-output plan has 145 rows after output 211. Output 298's exact-revision reference, full-deck review, map/order validation, note audit, and acceptance remain open. See the active [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [conversion runbook](SLIDE_CONVERSION.md).
+**Latest usage and conversion checkpoint — 2026-12-01 17:37 Indianapolis (America/Indiana/Indianapolis); usage read 17:31:** the sandbox `python3 codex_usage.py read` attempt exited while Codex CLI loaded its status screen; the platform-flow retry succeeded with `5h 72% left · weekly 2% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. The same project-root WIP has 203 ordered slides at revision `9LYIMh9mkhQ_LA`. Round 180 outputs 210–211 / WIP pages 92–93 passed focused visual review at 150 dpi against exact Fall page 15. Its fresh 203-page Google PDF is 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. The two-row [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv) and 356-row source/build map are reconciled. Continue at output 212 / WIP page 94 / Fall page 16 / Keynote slide 16. There are 145 planned rows after output 211. Output 298's exact-revision reference, full-deck review, map/order validation, note audit, and acceptance remain open. See the active [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [conversion runbook](SLIDE_CONVERSION.md).
 
 **Earlier same-session checkpoint — 2026-12-01 03:41 Indianapolis:** Google Drive “Allow all tools” and the session-wide project LibreOffice headless authorization were active. A sandbox usage-helper attempt at 03:37 exited while loading the Codex CLI status screen; after STATUS recorded it, the approved platform command flow succeeded at 03:41 with `5h 99% left · weekly 17% left`. At that time, the Batch 2 WIP was revision `GDKEFNGuy3VzUg`, and Round 161 was the latest Google PDF. Later R162–R180 work supersedes that deck state. See the [Round 161 review map](final-batches/batch-02-round161-slide46-review.csv) for the historical evidence.
 
@@ -1760,3 +1760,21 @@ confirm whether it changed. Here it remained `J8RRYzkGi3f7-A`, so neither
 emphasis request applied. Continue local validation/documentation and resume
 with one small consolidated write after quota recovery, guarded by the fresh
 revision. Keep each independent Drive/Slides call serial and paced.
+
+## Round 180 — native picture frame repair on output 211
+
+The full Batch 2 deck remains the same project-root presentation. Output 211
+is WIP page 93 / native slide `p55`; output 210 is page 92 / `r179o210`.
+After replacing `p55_i610`, Google readback retained a tiny effective image
+frame, and the fresh PDF showed the photo too small. Recreating only the photo
+as native image `p55_photo_repaired_r180` with an explicit 2,480,699 ×
+3,404,881 EMU size, position `(2,551, 6,347,880)`, and `SEND_TO_BACK` restored
+the source crop while preserving editable text, table, labels, and diagram.
+The clone's replaced photo retained its correct frame. This is an
+object-specific recovery: when `replaceImage` produces a bad result despite
+matching transform readback, compare rendered PDF output, then recreate that
+picture with explicit size/position and z-order. The fresh full PDF was
+exported with the connected Slides helper through its bounded
+`include_base64: true` compatibility path; no shell downloader was used. See
+the [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv)
+and [runbook evidence](SLIDE_CONVERSION.md#round-180--input-space-slide-15-outputs-210211-focused-review-passed).
