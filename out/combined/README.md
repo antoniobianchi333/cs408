@@ -27,11 +27,16 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-01 17:37 Indianapolis (America/Indiana/Indianapolis) (Round 180 focused review passed)
+## Current final-batch status — 2026-12-01 17:57 Indianapolis (America/Indiana/Indianapolis) (Round 181 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 203 ordered slides at revision `9LYIMh9mkhQ_LA`. Round 180 outputs 210–211 / WIP pages 92–93 represent Input Space Keynote slide 15 / exact Fall PDF page 15. Output 210 (`r179o210`) shows the first red diagonal; output 211 (`p55`) shows the completed X. The fresh Google PDF has 203 pages, 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Both pages passed focused 150 dpi review against exact Fall page 15. The table, text, labels, and diagram remain editable; the photo is one native image object. The retained photo had to be recreated with explicit geometry after `replaceImage` rendered it too small. The [two-row Round 180 review map](final-batches/batch-02-round180-slide15-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) are updated. There are 145 planned output rows after output 211. Continue at output 212 / WIP page 94 / Fall page 16 / Input Space Keynote slide 16. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its exact-revision reference remains requested. Full-deck review, final map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 207 ordered slides at revision `kRk3MWmi36SvVQ`. Round 181 outputs 212–216 / WIP pages 94–98 are five cumulative states for Input Space Keynote slide 16 / exact Fall PDF page 16. The final editable Key Idea callout appears only in state 5. The fresh Google PDF has 207 pages, 7,295,821 bytes, SHA256 `6ad75b1c52854c67d0f3057149ead9d660661bd987ef612cd0cb6a5a70232711`; all five pages passed focused 150 dpi review. See the [Round 181 review map](final-batches/batch-02-round181-slide16-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). Continue at output 217 / WIP page 99 / Fall page 17 / Input Space Keynote slide 17. Output 298 has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, note audit, map/order validation, and Batch 2 acceptance remain open.
 
 The source-selection decisions and 16 conceptual boundaries are unchanged.
+The completed Round 181 repair is tracked in
+[the Round 181 generator](repair_batch02_round181_slide16_native.py), and its
+focused review is recorded in the [Round 181 review map](final-batches/batch-02-round181-slide16-review.csv)
+beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+
 The completed Round 180 repair is tracked in
 [the Round 180 generator](repair_batch02_round179_slide15_builds.py), and its
 focused review is recorded in the [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv)
@@ -45,7 +50,7 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. Use the current
-Round 180 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
+Round 181 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
 for live status.
 
 The dated pilot and integration notes below are historical checkpoints. Use
