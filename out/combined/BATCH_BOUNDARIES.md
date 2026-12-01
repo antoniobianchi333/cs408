@@ -1,33 +1,18 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-12-01 16:03 Indianapolis (America/Indiana/Indianapolis) (America/Indiana/Indianapolis) (Round 179 focused review)
+**Updated:** 2026-12-01 16:31 Indianapolis (America/Indiana/Indianapolis), Round 180 in progress
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
-2026-11-29. Its same native Google Slides deck remains in the shared Drive
-root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
-slides at revision `LKa7qE7SnaYQHQ`. Output 29 / schedule object `p26` is
-unchanged after the user confirmed it is fine. The latest Google PDF has 272
-pages, is 8,082,562 bytes, and has SHA256
-`7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. Round
-56b inspected every mapped page in 34 contact sheets. Rounds 54–56 repaired
-outputs 224–225, 240–246, and 165 and adjusted title fit across outputs
-166–192. No new visual defect was identified in the full sweep. The updated
-[272-row review record](final-batches/batch-01-round56b-full-page-review.csv)
-and [source/build map](final-batches/batch-01-round39-expanded-map.csv) preserve
-page outcomes and provenance. The [Batch 1 acceptance record](final-batches/batch-01-acceptance.md)
-records the passed gate. Batch 2 is active; continue through Batch 16 in order.
-Do not abandon the project because an individual source, approval, or operation
-is delayed. No reason is a good reason to stop before all 16 batches pass
-acceptance; keep advancing independent work and resume the delayed dependency.
-See the current Batch 2 conversion checkpoint below for the live WIP, review,
-and next-step status.
-
-See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment) and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
-
-## Current conversion checkpoint — 2026-12-01 16:03 Indianapolis (America/Indiana/Indianapolis) (Round 179)
-
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 202 ordered slides at revision `pM0riyLU2eCeGg`. The fresh Round 179 Google PDF has 202 pages, 7,414,824 bytes, SHA256 `238c15ebd85f67872c3043cd6f537ccf1eeaeaaf491bbc8567928e0852186620`. The complete 356-row map covers outputs through 209; 147 planned output rows remain. Output 209 / WIP page 91 / Fall PDF page 14 / Input Space Keynote slide 14 passed focused review as one static state. Native readback confirms 21 editable elements, a 3-row by 5-column table, all 12 example/value and membership labels at 22 pt, widened null box, and 9 pt notes. Page 91 was inspected at 150 dpi against exact Fall PDF page 14 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The table header and example labels fit on single lines; the table, text, source photo, diagram, and code remain editable. See the [R179 review map](final-batches/batch-02-round179-slide14-review.csv), [Round 116 native repair generator](repair_batch02_inputspace_slide14_table_examples.py), and [runbook entry](SLIDE_CONVERSION.md#round-179--input-space-slide-14-output-209).
-
-The 16 conceptual batch boundaries remain fixed. Batch 2 stays active and unaccepted; do not start Batch 3 before all Batch 2 gates pass.
+2026-11-29. The current Batch 2 WIP has 203 ordered slides at revision
+`mUCvXG1Iw0JAoA`; it remains unaccepted. Round 180 inserted outputs 210–211
+for Input Space slide 15 at WIP pages 92–93. Their ordered first-diagonal and
+completed-X states are structurally present. Focused comparison with exact
+Fall PDF page 15 found photo crop/position and label wrapping defects on both
+states. Repair and review those pages, reconcile their map, then continue at
+output 212 / WIP page 94 / Fall page 16 / Keynote slide 16. The current Round
+180 Google PDF has 203 pages, 7,421,836 bytes, SHA256
+`44067c752034a03c4eb23002e5c540b90c20c1b1435858aa894e68d22d06f2bf`. Output
+298 remains an exact-revision source discrepancy. Do not begin Batch 3 before
+Batch 2 passes its full acceptance gate.
 
 ## Fixed rules
 
