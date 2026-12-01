@@ -26,7 +26,7 @@ Fault/Error repairs, export, and full-page review. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
 confirmation. The current session and Batch 2 WIP checkpoint is in
 [Verified for this project](#verified-for-this-project); detailed current page-repair
-evidence is in the [Round 174 runbook entry](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178).
+evidence is in the [Round 177 runbook entry](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
 The remaining round records are historical technical evidence; use the current
 plan and diagnostic for active work.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five
@@ -115,9 +115,9 @@ time and keep the same pacing before larger imports, exports, or readbacks.
   [Google Drive troubleshooting](https://help.openai.com/en/articles/10929079#troubleshoot-google-drive)
 
 ## Verified for this project
-**Latest usage and conversion checkpoint — 2026-12-01 13:45 Indianapolis; usage read 13:45:** `python3 codex_usage.py read` returned `5h 98% left · weekly 6% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. The same project-root WIP has 176 ordered slides at revision `NWh5i7q4plPKTQ`. The fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. Outputs 170–178 / WIP pages 52–60 pass focused review against exact Fall PDF page 9 and the Round 112 build pilot. Text, callouts, editable native arrows, cumulative state order, and the absence of empty trailing bullets were checked. The source's textured arrow strokes render as straight solid editable lines; this style approximation is documented. All 176 slides pass the 9 pt nonempty speaker-note audit. See the [Round 174 review map](final-batches/batch-02-round174-slide09-review.csv) and [runbook evidence](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178). The 356-row map contains outputs through 178; 178 remain. Output 298's exact-revision source reference, full-deck review, final map/order validation, and acceptance remain open. Continue at output 179 / Fall page 10 / Keynote slide 10.
+**Latest usage and conversion checkpoint — 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis); usage read 15:24:** `python3 codex_usage.py read` returned `5h 87% left · weekly 5% left`. Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. The same project-root WIP has 197 ordered slides at revision `qgi0qhPkzE5znQ`. The fresh Round 177 Google PDF has 197 pages, 7,381,687 bytes, SHA256 `bc647a60d96faadfdcba60777e0a2dfab425d583f1c0b385561e65cf19f690b1`. Outputs 198–202 / WIP pages 80–84 / Fall page 12 passed focused review as five static cumulative states. The body uses editable Source Sans Pro 34 pt, restores bold emphasis and source line breaks; all five speaker notes read back at 9 pt. Pages 80–84 were inspected at 150 dpi against exact Fall PDF page 12. The map covers outputs through 202; 154 remain. Continue at output 203 / Fall page 13 / Keynote slide 13. Output 298's exact-revision reference, full-deck review, map/order validation, and acceptance remain open. See the [Round 177 review map](final-batches/batch-02-round177-slide12-review.csv) and [runbook evidence](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
 
-**Earlier same-session checkpoint — 2026-12-01 03:41 Indianapolis:** Google Drive “Allow all tools” and the session-wide project LibreOffice headless authorization were active. A sandbox usage-helper attempt at 03:37 exited while loading the Codex CLI status screen; after STATUS recorded it, the approved platform command flow succeeded at 03:41 with `5h 99% left · weekly 17% left`. At that time, the Batch 2 WIP was revision `GDKEFNGuy3VzUg`, and Round 161 was the latest Google PDF. Later R162–R174 repairs and the current Round 174 checkpoint supersede that deck state. See the [Round 161 review map](final-batches/batch-02-round161-slide46-review.csv) for the historical evidence.
+**Earlier same-session checkpoint — 2026-12-01 03:41 Indianapolis:** Google Drive “Allow all tools” and the session-wide project LibreOffice headless authorization were active. A sandbox usage-helper attempt at 03:37 exited while loading the Codex CLI status screen; after STATUS recorded it, the approved platform command flow succeeded at 03:41 with `5h 99% left · weekly 17% left`. At that time, the Batch 2 WIP was revision `GDKEFNGuy3VzUg`, and Round 161 was the latest Google PDF. Later R162–R177 repairs and the current Round 177 checkpoint supersede that deck state. See the [Round 161 review map](final-batches/batch-02-round161-slide46-review.csv) for the historical evidence.
 
 
 **Historical authorization-helper record (November 29, 2026):** listing the exact
@@ -1236,7 +1236,7 @@ The STATUS Google Doc remains the same native file in the project
 root. Its refresh at this checkpoint was 2026-11-29 17:09 EST
 (`America/Indiana/Indianapolis`), with no Drive or LibreOffice approval
 pending. `python3 codex_usage.py read` succeeded at 17:09 Indianapolis time
-with `5h 92% left · weekly 57% left`. These values are historical. Continue
+with `5h 90% left · weekly 57% left`. These values are historical. Continue
 using only the project folder, space Drive calls by at least 5.5 seconds, and
 update STATUS about hourly and after major milestones in the required order.
 

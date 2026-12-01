@@ -27,14 +27,11 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-01 13:45 Indianapolis (Round 174)
+## Current final-batch status — 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. Its same root WIP has 176 ordered slides at revision `NWh5i7q4plPKTQ`. The fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. The complete 356-row map has outputs through 178 integrated and 178 remaining.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root native WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 197 ordered slides at revision `qgi0qhPkzE5znQ`. The fresh Round 177 Google PDF has 197 pages, 7,381,687 bytes, SHA256 `bc647a60d96faadfdcba60777e0a2dfab425d583f1c0b385561e65cf19f690b1`. The complete 356-row map now covers outputs through 202; 154 planned output rows remain. Outputs 198–202 / WIP pages 80–84 / Fall PDF page 12 / Input Space Keynote slide 12 passed focused review as five ordered cumulative states. Native readback confirms editable Source Sans Pro 34 pt text, bold “Step 2:”, source-matched nested-bullet wrapping, editable table/diagram/example objects, and 9 pt speaker notes on all five states. Pages 80–84 were inspected at 150 dpi against the exact Fall PDF. See the [R177 review map](final-batches/batch-02-round177-slide12-review.csv), [native repair generator](repair_batch02_round177_slide12_native.py), and [runbook entry](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
 
-Rounds 170–173 reviewed outputs 162–169. Round 174 integrated outputs 170–178 / WIP pages 52–60 as nine ordered states for Input Space Keynote slide 9. Text, callouts, and arrows remain editable; empty trailing bullets were removed. The notes audit finds only nonempty 9 pt note runs across all 176 slides. The nine pages were reviewed at 150 dpi against exact Fall PDF page 9 and the Round 112 pilot. The editable solid arrows visibly simplify the source's textured hand-drawn strokes; this is documented. See the [R174 review map](final-batches/batch-02-round174-slide09-review.csv), [repair generator](repair_batch02_round174_slide09_native.py), [R173 review map](final-batches/batch-02-round173-slide08-review.csv), and [active diagnostic](final-batches/batch-02-diagnostic.md).
-
-Continue at output 179 / WIP page 61 / Fall PDF page 10 / Keynote slide 10. Its one-state Round 113 Key Idea font repair is pilot-verified and still needs full-WIP verification. The earlier output-357 pointer was wrong: the selected Fall PDF ends at page 52 and the output map ends at 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its exact-revision source remains requested. Full-deck review, map/order validation, exception logging, and Batch 2 acceptance remain open. Keep full-size decks in the project root and small tests in `Pilots`; do not start Batch 3 before Batch 2 passes.
-
+Continue in source order at output 203 / WIP page 85 / Fall PDF page 13 / Input Space Keynote slide 13, then through output 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source export remains requested. Full-deck review, final map/order validation, remaining exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
 ### Historical Round 167 focused review — outputs 340–347
 
 Outputs 340–347 / exact Fall page 50 / Keynote slide 55 passed focused review.
@@ -43,10 +40,10 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. For current status,
-continue at output 179 and use the [Round 174 review map](final-batches/batch-02-round174-slide09-review.csv), [Round 174 repair generator](repair_batch02_round174_slide09_native.py), [active diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
+continue at output 203 and use the [Round 177 review map](final-batches/batch-02-round177-slide12-review.csv), [Round 177 native generator](repair_batch02_round177_slide12_native.py), [active diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
 
 The dated pilot and integration notes below are historical checkpoints. Use
-the Round 174 checkpoint above and linked plan/diagnostic for live status.
+the Round 177 checkpoint above and linked plan/diagnostic for live status.
 
 ## Test the editable import first
 
@@ -464,11 +461,11 @@ the exact Fall PDF shows only the final state. The user confirmed the schedule
 slide is fine, so no exception remains; see the [Batch 1 acceptance
 record](final-batches/batch-01-acceptance.md).
 
-Batch 2 remains active and unaccepted. Its 176-slide WIP at revision `NWh5i7q4plPKTQ` and Round 174 focused review are summarized in the live checkpoint above. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. Continue at output 179. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
+Batch 2 remains active and unaccepted. Its 197-slide WIP at revision `qgi0qhPkzE5znQ` and Round 177 focused review are summarized in the live checkpoint above. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. Continue at output 203. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
 
 ## Verification
 
-The dated Batch 2 records below are historical checkpoints. Use the Round 174 status above and the linked active plan/diagnostic for the current WIP state and next steps.
+The dated Batch 2 records below are historical checkpoints. Use the Round 176 status above and the linked active plan/diagnostic for the current WIP state and next steps.
 
 ### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 152)
 
@@ -529,9 +526,10 @@ Source Sans Pro 32 pt restores the exact three-line wrap with bold, underline,
 and color emphasis preserved; the one-page Google PDF matches exact Fall page
 10 and native notes read back at 9 pt. The final PDF is 61,506 bytes; SHA256
 `310615aa57ada53ea1ff492a3abc384c381ca137acc83de799de6c2d1ae7a1c2`. This is
-pilot evidence only. See the [R113 request generator](repair_batch02_inputspace_slide10_keyidea.py)
-and [review map](final-batches/batch-02-round113-slide10-review.csv). Apply it
-to the full WIP with the live Key Idea object ID.
+pilot evidence was integrated into the full WIP and superseded by Round 175.
+See the [R113 request generator](repair_batch02_inputspace_slide10_keyidea.py),
+[R113 pilot review map](final-batches/batch-02-round113-slide10-review.csv),
+and [R175 full-WIP review map](final-batches/batch-02-round175-slide10-review.csv).
 
 
 

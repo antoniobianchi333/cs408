@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Updated:** 2026-12-01 13:45 Indianapolis time (Round 174 documentation coherence pass)
+**Updated:** 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177 focused review)
 **Status:** The 16 conceptual boundaries remain fixed. Batch 1 was accepted on
 2026-11-29. Its same native Google Slides deck remains in the shared Drive
 root, titled `CS408 Batch 1 - accepted - 272 slides (Round 57)`, with 272
@@ -23,14 +23,11 @@ and next-step status.
 
 See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment) and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
-## Current conversion checkpoint — 2026-12-01 13:38 Indianapolis (Round 174)
+## Current conversion checkpoint — 2026-12-01 15:24 Indianapolis (America/Indiana/Indianapolis) (Round 177)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same full-size native WIP is in the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 176 slides at revision `NWh5i7q4plPKTQ`. Its fresh Round 174 Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2193c48e4a22e3d331044c933a985af7d4d8dcb33a77c7`. The complete 356-row map has outputs through 178 integrated; 178 planned outputs remain.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root native WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 197 ordered slides at revision `qgi0qhPkzE5znQ`. The fresh Round 177 Google PDF has 197 pages, 7,381,687 bytes, SHA256 `bc647a60d96faadfdcba60777e0a2dfab425d583f1c0b385561e65cf19f690b1`. The complete 356-row map now covers outputs through 202; 154 planned output rows remain. Outputs 198–202 / WIP pages 80–84 / Fall PDF page 12 / Input Space Keynote slide 12 passed focused review as five ordered cumulative states. Native readback confirms editable Source Sans Pro 34 pt text, bold “Step 2:”, source-matched nested-bullet wrapping, editable table/diagram/example objects, and 9 pt speaker notes on all five states. Pages 80–84 were inspected at 150 dpi against the exact Fall PDF. See the [R177 review map](final-batches/batch-02-round177-slide12-review.csv), [native repair generator](repair_batch02_round177_slide12_native.py), and [runbook entry](SLIDE_CONVERSION.md#round-177--input-space-slide-12-outputs-198202).
 
-Rounds 170–173 reviewed outputs 162–169. Round 174 integrated outputs 170–178 / WIP pages 52–60 as nine ordered states for Input Space Keynote slide 9. Text, callouts, and native line arrows remain editable; partial states have no empty trailing bullets. All 176 slide notes pass the 9 pt audit. Pages 52–60 were inspected at 150 dpi against exact Fall page 9 and the Round 112 pilot. The solid editable arrows approximate the source's textured hand-drawn strokes; this visible difference is recorded. See the [R174 review map](final-batches/batch-02-round174-slide09-review.csv), [native generator](repair_batch02_round174_slide09_native.py), [conversion runbook](SLIDE_CONVERSION.md#round-174--input-space-page-9-outputs-170-178), and [active diagnostic](final-batches/batch-02-diagnostic.md).
-
-Continue at output 179 / WIP page 61 / Fall PDF page 10 / Keynote slide 10. The output 298 / WIP page 107 / Fall page 36 discrepancy still needs a complete exact-revision source export. The previous output-357 pointer was invalid: the selected Fall PDF ends at page 52, the selected Keynote has 57 nodes (five skipped), and the map ends at output 356. Full-deck review, map/order validation, exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 until Batch 2 passes its complete gate.
-
+Continue in source order at output 203 / WIP page 85 / Fall PDF page 13 / Input Space Keynote slide 13, then through output 356. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source export remains requested. Full-deck review, final map/order validation, remaining exception logging, and Batch 2 acceptance remain open. Do not begin Batch 3 before Batch 2 passes every gate.
 ## Fixed rules
 
 - Follow the completed source-selection decisions in the
