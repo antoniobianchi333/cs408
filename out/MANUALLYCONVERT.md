@@ -1,11 +1,12 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-11-30 17:25 Indianapolis time, Batch 2 Round 147 Input Space slide 34 integration. No manual PDF export is requested. Exact Fall pages 34–35 cover the current review, and exact Fall page 32 is available for the poster-size repair.
-No manual PDF exports are currently requested. The Test Anatomy Fall PDF has the same
+**Last checked:** 2026-11-30 18:40 Indianapolis time, Batch 2 Round 151 slide 37 review. One full-deck manual PDF export is requested as a last resort; the existing Fall PDF page 36 omits example values found in the selected Keynote slide. Exact Fall page 32 verified the poster resize; exact Fall page 37 verified the repaired WIP page 108.
+The Test Anatomy Fall PDF has the same
 37-page span as the Keynote but predates a later Keynote update; use it as a
-documented comparison reference while checking the newer source delta. Do not
-request a manual export unless exact-source rendering or another reliable
-reference is needed after the available local methods are tried.
+documented comparison reference while checking the newer source delta. The
+Input Space slide 37 discrepancy meets the manual-export condition: available
+PDF and local rendering methods were tried, but no exact-revision PDF was
+produced.
 
 **Keep-going rule:** a missing manual export is a reference task, not a reason
 to stop the project. No reason is a good reason to stop before all 16 batches
@@ -20,4 +21,4 @@ The active Batch 2 sources have local full-deck PDFs. Test Anatomy's 37-page PDF
 
 ## Keynote files to export
 
-No manual PDF exports are requested at this time.
+- **Batch 2 — `slides/04-408st-input-space-partitioning.key`, complete deck, preserve original order.** Round 149 compared the current WIP's source-slide-37 page (WIP page 107) with exact Fall PDF page 36. The PDF shows the triangle table but omits the four example values present in the selected Keynote content and native editable WIP objects. Page 37 of the PDF contains a separate seven-value list. The local `libreoffice --headless --convert-to pdf` attempt produced no PDF, so a complete Keynote PDF export is requested to determine whether this is a revision difference or a WIP mismatch. Do not export only selected pages.

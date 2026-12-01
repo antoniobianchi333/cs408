@@ -1,6 +1,94 @@
 # Batch 2 diagnostic — active, not accepted
 
-**Updated:** 2026-11-30 17:23 Indianapolis time (`America/Indiana/Indianapolis`), Round 147.
+**Updated:** 2026-11-30 18:40 Indianapolis time (`America/Indiana/Indianapolis`), Round 151 slide 37 review. Batch 2 is active and not accepted; the latest WIP has 123 slides at revision `mFFs3B0UYqh35w`, with a 123-page Round 151 Google PDF.
+
+## Round 151 — Input Space PDF page 37 / Keynote slide 38 / output 299
+
+Candidate output 299 is WIP page 108 / native slide `p77`. The exact Fall PDF
+page 37 uses Source Sans Pro; the Google import had widened the Arial title so
+it collided with the right triangle logo. A revision-guarded native repair
+restored the editable title to Source Sans Pro 59 pt and the body to Source Sans
+Pro 36 pt. The Google importer also rendered the source's 45% bullet glyphs at
+full body size. The repair removes that oversized list formatting, keeps the
+seven list lines editable, and creates seven editable ellipse bullets matching
+the source positions and size. It also adjusts body indent, line spacing, and
+vertical position. Logos, line, title, and body remain native editable objects.
+
+Native readback at revision `mFFs3B0UYqh35w` confirms 12 page elements, all
+seven list items, the title/body font sizes, and a 9 pt speaker-note placeholder.
+The fresh full Google export has 123 pages, 6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Its
+page 108 was rendered directly and visually compared with exact Fall PDF page
+37 (SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`);
+the title, list text, bullet placement/size, line spacing, logos, and title rule
+match. The full `pdftoppm` pass stopped before finishing all 123 page images;
+the complete Google PDF was saved and page 108 was rendered directly. The
+[Round 151 review map](batch-02-round151-slide37-review.csv) records evidence.
+This is a page-level check; full-batch review and acceptance remain open.
+
+The reusable native request generator is
+[`repair_batch02_round151_slide37_native.py`](../repair_batch02_round151_slide37_native.py).
+It emits the source font, text geometry, and editable bullet-shape operations;
+apply its revision-guarded request to the same live WIP only after a fresh read.
+
+## Round 150 — Triangle Example poster resize, output 275 / WIP page 84
+
+The editable poster image `p72_i1392` was undersized compared with exact Fall
+PDF page 32. Native readback before the repair confirmed the existing image was
+editable. Its bounds were resized and repositioned in place to match the source
+poster region; no other page objects changed. The fresh Google export has 123
+pages, 6,795,579 bytes, SHA256
+`fbc148d8d0c57d48abbcc5a7a1a717807f66b6bea6f390dd07255a31d3881682`. The
+full-deck renderer stopped before completing all PNGs, but page 84 was rendered
+directly and visually checked against exact Fall PDF page 32. The poster now
+matches the source's top-right size and placement while remaining an editable
+native image. Native readback confirms slide `p72` still has the original text,
+code, line, and image elements. The [Round 150 review map]
+(batch-02-round150-poster-review.csv) records the page-level result. Full-deck
+source review and Batch 2 acceptance remain open.
+
+## Round 149 — source/build alignment check for output 298
+
+Candidate output 298 maps to Input Space PDF page 36 / Keynote slide 37 and is
+already represented at WIP page 107 as native slide `p76`. Native readback at
+revision `T3tvF-P-3lBXjw` confirms the editable title, two-row source table,
+line/images, and four editable triangle example values. WIP page 108 (`p77`)
+contains the seven-value examples list from the following Keynote slide / Fall
+PDF page 37. The available exact Fall PDF page 36 shows the table but omits the
+four example values present on native WIP page 107. The source Keynote build
+sequence also contains those values. This is a source-revision discrepancy;
+do not remove or flatten the native objects until an exact-revision visual
+reference resolves it.
+
+A full-deck PDF export of `04-408st-input-space-partitioning.key` is now listed
+in [`MANUALLYCONVERT.md`](../../MANUALLYCONVERT.md). The authorized local
+`libreoffice --headless --convert-to pdf` attempt produced no PDF. The [R149
+review record](batch-02-round149-slide36-review.csv) records the native page and
+discrepancy. Continue independent Batch 2 review while this complete-deck
+reference is obtained.
+
+## Round 148 — Input Space PDF page 35 / Keynote slide 36 / outputs 295–297
+
+The three-state source group was repaired in the small Google Slides pilot
+[`CS408 Batch 2 R148 - Input Space slide 35 states 295-297 - Pilot`](https://docs.google.com/presentation/d/1v1gm9QsaSK8j7glFkWmZiGEy4juO7KGcLOw4RwC-dLE)
+and integrated into the same root WIP in place. The root presentation now has
+123 slides at revision `T3tvF-P-3lBXjw`. Native readback confirms positions
+104–106 contain the three ordered states with editable text/table objects;
+position 107 is the next source slide. The repaired table uses Source Sans Pro
+28 pt, except the source's 24 pt `Equalateral` cell, and bold labels remain
+intact. The pilot's three-page PDF (76,361 bytes, SHA256
+`3ab29190adbd13a3ccad1bc09708ee43b6081955b21e99be939387311593e1b1`) and all
+three integrated states were inspected against exact Fall PDF page 35. The
+fresh full-WIP Google PDF has 123 pages, 6,795,588 bytes, SHA256
+`aa1e76638a70e5e9b03f9fea0a0ea6b51ef2b0015a3ef1e6663609c3d9379b4b`; pages
+104–107 were rendered and checked for state order and continuity into the
+following slide. The source map identifies PPTX table frame 1418 and text shape
+1412. Code styling remains separate. The connector does not expose notes-page
+metadata, so 9 pt native note verification for duplicated states remains open.
+The [Round 148 review map](batch-02-round148-slide35-review.csv) records the
+source/build and WIP page mapping. This does not complete the full-batch review.
+
+See the [Round 148 conversion notes](../SLIDE_CONVERSION.md#round-148--input-space-pdf-page-35-three-state-pilot).
 
 ## Round 147 — Input Space slide 34 / outputs 285–294
 
@@ -8,7 +96,7 @@ The same root WIP now has 121 slides at revision `mkRLjum1T1SkRw`. The fresh
 Round 147 Google PDF has 121 pages, 6,787,638 bytes, SHA256
 `81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. Ten
 cumulative states for source slide 34 occupy WIP positions 94–103; position
-104 is the next original source slide 35. Full-WIP pages 94–104 were rendered
+104 is Fall PDF page 35 / Keynote slide 36. Full-WIP pages 94–104 were rendered
 at 120 dpi and inspected against exact Fall PDF pages 34–35. The final state
 retains the editable title/body, triangle pictures, line, and populated table.
 The R147 pilot export is ten pages (81,217 bytes, SHA256
@@ -33,15 +121,15 @@ paragraphs left by trimming. The [request generator](../repair_batch02_round147_
 records the native operation batch. The connected Slides response does not
 expose notes pages; the notes body was copied by `duplicateObject`, but native
 9 pt metadata for these ten states is still an open check. Batch 2 remains
-unaccepted; 235 of 356 mapped rows remain to integrate, the slide 32 poster at
+unaccepted; 235 of 356 mapped rows remained to integrate, the slide 32 poster at
 page 84 remains undersized, and full-deck review is pending.
 
 See the [R147 review map](batch-02-round147-slide34-review.csv) and the
 [Round 147 conversion notes](../SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration).
 
-**Historical-entry note:** Every section below Round 147 records the state at
+**Historical-entry note:** Every section below Round 148 records the state at
 its own round. Earlier instructions and WIP counts are superseded by the
-current Round 147 checkpoint and ordered queue at the top of this diagnostic.
+current Round 151 checkpoint and ordered queue at the top of this diagnostic.
 
 ## Round 146 — Input Space slide 33 / outputs 276–284
 

@@ -27,24 +27,32 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-**Current final-batch status — 2026-11-30 17:23 Indianapolis (Round 147):** Batch 1 is
+**Current final-batch status — 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review):** Batch 1 is
 accepted. Batch 2 is active and unaccepted. Its same native Google Slides WIP
 is in the project root as [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-revision `mkRLjum1T1SkRw`, with 121 slides. The fresh Round 147 Google PDF has
-121 pages, is 6,787,638 bytes, and has SHA256
-`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`.
-Input Space source slide 34's ten states occupy WIP positions 94–103; position
-104 is source slide 35. Pages 94–104 were reviewed against exact Fall PDF pages
-34–35. The expanded map has 356 rows, so 235 remain to integrate. Output page
-84's Triangle Example poster is undersized against exact Fall PDF page 32, and
-native 9 pt note readback for the duplicated states remains open. See the
-[active plan](../PLAN.md), [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md),
-[R147 review map](final-batches/batch-02-round147-slide34-review.csv), and
-[356-row map](final-batches/batch-02-expanded-slide-map.csv).
+revision `mFFs3B0UYqh35w`, with 123 slides. The fresh Round 151 Google PDF has
+123 pages, is 6,796,125 bytes, and has SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Input
+Space source slide 34's ten states occupy WIP positions 94–103; outputs
+295–297 occupy 104–106; outputs 298–299 follow at 107–108. Native readback
+confirms order and editable text/table objects. Pages 104–108 were rendered or
+checked directly for state order, continuity, and repairs. Round 150 resized the
+editable poster on page 84 to match exact Fall page 32. Round 151 repaired
+output 299 / page 108 against Fall PDF page 37 by restoring Source Sans Pro and
+adding seven editable source-sized bullet circles; its note placeholder reads
+9 pt. The map has 356 output rows; 123 slides are in the WIP and 233 remain.
+Output 298 / page 107 still has four editable example values absent from the
+available Fall PDF page 36; a complete exact-revision export is requested.
+Duplicated-state note verification and full-deck source comparison remain open.
+See [R148 review](final-batches/batch-02-round148-slide35-review.csv),
+[R149 source/build review](final-batches/batch-02-round149-slide36-review.csv),
+[R150 poster review](final-batches/batch-02-round150-poster-review.csv), [R151
+slide review](final-batches/batch-02-round151-slide37-review.csv), [active
+plan](../PLAN.md), and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
 
-The review notes for Rounds 108–146 below are historical pilot or integration
+The review notes for Rounds 108–150 below are historical pilot or integration
 checkpoints. Their older WIP counts and next actions were superseded; use the
-Round 147 checkpoint above for current state and queue.
+Round 151 checkpoint above and the active diagnostic for current state and queue.
 
 ## Test the editable import first
 
@@ -486,9 +494,9 @@ accepted; continue independent work when a dependency is delayed.
 
 ## Verification
 
-The Batch 2 records below are historical checkpoints. Use the Round 147 status above and the linked active plan/diagnostic for the current WIP state and next steps.
+The Batch 2 records below are historical checkpoints. Use the Round 151 status above and the linked active plan/diagnostic for the current WIP state and next steps.
 
-### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 147)
+### Historical Batch 2 checkpoint — 2026-11-30 07:06 Indianapolis time (Round 118; superseded by Round 151)
 
 The existing native Batch 2 WIP is still the 92-slide project-root deck
 `CS408 Batch 2 - WIP - needs fixes`, ID

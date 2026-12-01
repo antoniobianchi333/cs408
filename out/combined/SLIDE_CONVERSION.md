@@ -52,20 +52,33 @@ is a historical record; its acceptance status is final in the
 [Batch 1 acceptance record](final-batches/batch-01-acceptance.md). The archived
 [post-Round-16 snapshot](#open-work-after-round-16-superseded-by-round-17) is superseded by Round 17.
 
-## Current project checkpoint — Batch 2, 2026-11-30 17:23 Indianapolis (Round 147)
+## Current project checkpoint — Batch 2, 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review)
 
 Batch 1 is accepted. Batch 2 is active and unaccepted. The same root Google
-Slides WIP has 121 slides at revision `mkRLjum1T1SkRw`; its fresh Round 147 PDF
-has 121 pages, 6,787,638 bytes, SHA256
-`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. The
-expanded Batch 2 map has 356 rows; 121 are integrated and 235 remain. Output
-positions 94–103 are the ten ordered Input Space source-slide-34 states,
-visually checked against exact Fall pages 34–35. Native 9 pt note metadata on
-these duplicated slides is not confirmed. Output page 84's poster-size repair
-and full-deck review remain open. The [active plan](../PLAN.md),
-[Batch 2 diagnostic](final-batches/batch-02-diagnostic.md), and
-[Round 147 evidence](SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration) are
-the live work references; earlier round logs are dated historical evidence.
+Slides WIP has 123 slides at revision `mFFs3B0UYqh35w`; its fresh Round 151 PDF
+has 123 pages, 6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. The
+expanded Batch 2 map has 356 rows; 123 slides are in the WIP and 233 remain.
+Output positions 94–103 are the ten ordered Input Space source-slide-34
+states; outputs 295–297 / Fall PDF page 35 / Keynote slide 36 occupy positions
+104–106; outputs 298–299 follow at 107–108. Native readback confirms the
+editable table/text and order. The fresh full-WIP PDF pages 104–108 were
+rendered or inspected directly for order, continuity, and the Round 151 page
+repair. The pilot and integrated slide states preserve the repaired Source Sans
+Pro table cells (28 pt; 24 pt for the source exception) and bold labels. Native
+9 pt notes for duplicated build states are not confirmed. Round 150 repaired the
+editable poster on WIP page 84 against exact Fall page 32. Round 151 repaired
+output 299 / WIP page 108 against exact Fall page 37: Source Sans Pro title/body,
+source-sized bullet circles, text indent and line spacing; the 9 pt note
+placeholder was read back. Full-deck source comparison remains open. Candidate
+output 298 / WIP page 107 contains Keynote example values not shown on Fall PDF
+page 36; request a complete exact-revision PDF before changing it. The [active
+plan](../PLAN.md), [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md),
+[Round 148 review map](final-batches/batch-02-round148-slide35-review.csv),
+[R149 source/build review](final-batches/batch-02-round149-slide36-review.csv),
+[R150 poster review](final-batches/batch-02-round150-poster-review.csv), and
+[R151 slide review](final-batches/batch-02-round151-slide37-review.csv) are the
+live work references; older round logs are dated historical evidence.
 
 ## Batch 1 reusable conversion and repair method
 
@@ -2699,6 +2712,11 @@ removed 3,409 per-page PNG renders (761.2 MiB) with nearby PDFs and 393
 superseded Round 23 page renders (about 55.6 MiB); the PDFs and 18 current
 comparison sheets remain. The `.build` directory fell from 2.7 GiB to 2.0 GiB.
 Repeat this cleanup periodically after a review/export cycle.
+Before deleting superseded candidate or render snapshots, inventory their file
+types and recover any unique repair finding into the tracked runbook, diagnostic,
+map, or repair script. Keep the active candidate and any source/media input
+needed to reproduce its repairs; generated review images and old exports are
+safe to remove once their durable evidence is recorded.
 
 ## Round 25 — Batch 1 Course Grading table typography
 
@@ -3490,7 +3508,7 @@ and acceptance evidence are still required. Batch 1 is not accepted.
 
 ## Reusable conversion and repair lessons
 
-These rules consolidate evidence from the source audits and Rounds 16–44.
+These rules consolidate evidence from the source audits and Rounds 16–151.
 Follow them across all 16 batches and keep batch-specific evidence in each
 diagnostic and map.
 
@@ -3544,6 +3562,15 @@ diagnostic and map.
   Google repair restored Source Sans Pro. LibreOffice lacked Bebas Neue and
   Source Sans Pro and substituted DejaVu Sans. Use Google's fresh PDF for
   font-sensitive acceptance.
+- Inspect exact-source typography and list metrics after Google import rather
+  than assuming PowerPoint formatting transferred faithfully. In Round 151,
+  the input PPTX encoded 45% bullet size, but Google rendered those bullets at
+  full body-text size. The repair kept the seven list lines editable, removed
+  the imported bullet formatting, and added seven editable ellipse shapes at
+  measured source positions and size. Restore the intended font family before
+  changing text geometry; Source Sans Pro 59 pt / 36 pt fixed title overlap
+  without shrinking text. Recheck title, body start, bullet size, spacing, and
+  logos together in a fresh Google PDF page.
 - Set every speaker-note run to 9 pt, including an ordinary-space run on an
   otherwise empty notes body. Preserve authored notes. Verify note styles by
   native text metadata only; never inspect notes visually. A local package
@@ -3583,6 +3610,10 @@ diagnostic and map.
   for Drive files or signed references; pace connected Drive calls by at least
   5.5 seconds. Keep full working decks in the project root and small pilots
   only in Pilots.
+- A complete Google PDF export can be saved even when a full `pdftoppm` pass
+  stops before all page images are written. Keep the complete PDF, render the
+  affected page directly, and record that the full-deck PNG pass was incomplete;
+  a focused page check does not replace the later full-batch visual review.
 - Acceptance is batch-wide: source/build/divider map, local package checks,
   native order/object readback, correct notes metadata, fresh Google PDF,
   every-page source comparison, exception log, and acceptance date. Do not
@@ -5582,9 +5613,112 @@ speaker-note runs. The fresh 112-page PDF is 6,771,462 bytes, SHA256
 is recorded in [R146](final-batches/batch-02-round146-slide33-review.csv).
 Continue at candidate output 285 / source slide 34. Batch 2 remains unaccepted;
 244 of the 356 mapped output rows are not yet in the WIP, and full-page review
-remains open. The source slide 32 poster at WIP page 84 still needs its size
-checked against exact Fall PDF page 32.
+remains open. The source slide 32 poster at WIP page 84 was resized and checked
+against exact Fall PDF page 32 in [Round 150](#round-150--triangle-example-poster-resize-at-wip-page-84).
 
+
+## Round 151 — Input Space PDF page 37 typography and bullet repair
+
+Candidate output 299 / Keynote slide 38 is WIP page 108. Comparing the exact
+Fall PDF page 37 with the native Google import exposed two separate import
+differences: Google substituted Arial for Source Sans Pro, widening the title
+into the triangle logo, and rendered PowerPoint's 45% bullets at full body-text
+size. Native readback showed the title and body remained editable. The repair
+restored Source Sans Pro at 59 pt and 36 pt, respectively; removed the
+oversized list formatting; and added seven editable ellipse bullets at
+measured source positions and size. Body indent, line spacing, and vertical
+position were also corrected. Logos, rule, title, and body remain native
+objects; no image fallback was used.
+
+The guarded native edit advanced the same root WIP to revision
+`mFFs3B0UYqh35w` with 123 slides. Readback confirms the repaired editable
+objects and 9 pt note placeholder. The complete fresh Google PDF has 123
+pages, 6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Its
+full-deck `pdftoppm` pass stopped early, but page 108 was rendered directly
+from that PDF and compared with exact Fall PDF page 37 (SHA256
+`e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The
+page-level comparison passed for title placement, list text and geometry,
+logos, and title rule. This does not replace full-deck review. The tracked
+[`repair_batch02_round151_slide37_native.py`](repair_batch02_round151_slide37_native.py)
+emits revision-guarded requests; read current native object IDs and revision
+before reuse. See the [R151 review map](final-batches/batch-02-round151-slide37-review.csv)
+and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
+
+## Round 150 — Triangle Example poster resize at WIP page 84
+
+Candidate output 275 / Input Space source slide 32 is represented at WIP page
+84. Exact Fall PDF page 32 shows the poster image occupying the upper-right
+region. Native readback before the edit confirmed that image `p72_i1392` was
+already editable but substantially undersized. The existing image was resized
+and moved in place, preserving its aspect ratio and all other native objects.
+The page dimensions and exact-PDF poster bounds determined the new placement;
+the native title, prompt, and code were not changed.
+
+The revision-guarded update advanced the same WIP to revision `8MSJcl8vOaFoWg`.
+The fresh Google PDF has 123 pages, 6,795,579 bytes, SHA256
+`fbc148d8d0c57d48abbcc5a7a1a717807f66b6bea6f390dd07255a31d3881682`. The
+helper saved the complete PDF, but its full-deck `pdftoppm` pass stopped before
+completing. Page 84 was rendered directly and visually compared with exact Fall
+PDF page 32; the poster now matches source size and top-right position. The
+[R150 review map](final-batches/batch-02-round150-poster-review.csv) records
+the native page, editable object, repair, and fresh export. Full-deck review
+and other acceptance checks remain open.
+
+## Round 149 — source/build alignment check for Input Space output 298
+
+Candidate output 298 maps to Input Space Fall PDF page 36 / Keynote slide 37
+and is represented at WIP page 107 as native slide `p76`. A revision-guarded
+readback at `T3tvF-P-3lBXjw` confirms an editable title, table, line, images,
+and four example values. WIP page 108 (`p77`) contains the seven-value list
+from the next source slide / Fall PDF page 37. The existing Fall PDF page 36
+shows the table but not the four example values present in the selected
+Keynote-derived native slide. Since the source build sequence confirms those
+values, treat this as a source-revision discrepancy until an exact-revision
+visual reference resolves it; do not remove the native objects based on the
+incomplete comparison.
+
+The full-deck local `libreoffice --headless --convert-to pdf` attempt on
+`slides/04-408st-input-space-partitioning.key` produced no PDF. A complete
+manual Keynote export is listed in [`MANUALLYCONVERT.md`](../MANUALLYCONVERT.md).
+The [Round 149 review map](final-batches/batch-02-round149-slide36-review.csv)
+records the readback and reference gap. No slide write was made in this round.
+
+## Round 148 — Input Space PDF page 35 three-state repair and WIP integration
+
+Candidate outputs 295–297 are the three ordered states of Input Space Fall PDF
+page 35 / Keynote slide 36. The local converted source identifies editable
+table frame 1418 and text shape 1412. Source-matched repairs set the table to
+Source Sans Pro 28 pt while retaining the source's 24 pt `Equalateral` cell
+and bold styling. Prompt/body typography and bullet indents were repaired in
+the native pilot; code styling remains separate.
+
+The small Google pilot readback confirms three ordered slides with editable
+table/text. Its fresh three-page Google PDF (76,361 bytes, SHA256
+`3ab29190adbd13a3ccad1bc09708ee43b6081955b21e99be939387311593e1b1`) was
+inspected against exact Fall PDF page 35. The `Isosceles` cell fits on one line,
+and the question then answer reveals match source order.
+
+After rereading the root WIP's live metadata and revision, two copies were
+inserted in place after the existing source slide. The WIP now has 123 slides at
+revision `T3tvF-P-3lBXjw`; native readback confirms the three states at
+positions 104–106 and the following source slide at position 107. Editable
+text/table objects and their styles were read back. The fresh full-WIP Google
+PDF has 123 pages, 6,795,588 bytes, SHA256
+`aa1e76638a70e5e9b03f9fea0a0ea6b51ef2b0015a3ef1e6663609c3d9379b4b`. Its pages
+104–107 were rendered and checked for reveal order and continuity; the pilot
+and integrated states were compared with exact Fall page 35. The [Round 148
+review map](final-batches/batch-02-round148-slide35-review.csv) links all three
+candidate outputs to source build states and native WIP positions. The main
+source/build map marks these rows integrated with page-level review complete;
+batch-wide review remains pending.
+
+The connector does not expose notes pages, so native 9 pt speaker-note
+metadata for the duplicated states remains unverified. Keep that as an open
+acceptance check; do not claim a native pass from the local candidate alone.
+Batch 2 remains unaccepted. Continue with the next complete mapped source group
+and preserve source/topic order in the same WIP. See the [Batch 2
+diagnostic](final-batches/batch-02-diagnostic.md#round-148--input-space-pdf-page-35--keynote-slide-36--outputs-295297).
 
 ## Round 147 — Input Space slide 34 build integration
 
@@ -5620,7 +5754,7 @@ records these requests.
 The same WIP now has 121 slides at revision `mkRLjum1T1SkRw`. Its fresh Google
 PDF has 121 pages, 6,787,638 bytes, SHA256
 `81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`. Pages
-94–103 match the ten states, and page 104 is the next source slide 35; these
+94–103 match the ten states, and page 104 is Fall PDF page 35 / Keynote slide 36; these
 pages were inspected at 120 dpi against exact Fall pages 34–35. The new native
 slides inherit the source speaker-note body through duplication, but this
 connector response does not expose note pages. Native 9 pt verification is

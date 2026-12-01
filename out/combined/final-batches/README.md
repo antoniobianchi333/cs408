@@ -68,23 +68,35 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-11-30 17:23 Indianapolis time (Round 147 Input Space slide 34 integrated)
+### Batch 2 current checkpoint — 2026-11-30 18:40 Indianapolis time (Round 151 slide 37 review)
 
-Batch 2 is active and not accepted. The same native 121-slide Google WIP remains
-in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, last verified at revision
-`mkRLjum1T1SkRw`. Round 147 is the latest full Google PDF: 121 pages,
-6,787,638 bytes, SHA256
-`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`.
-Input Space slide 34's ten ordered states occupy WIP positions 94–103; position
-104 is source slide 35. Pages 94–104 were reviewed against exact Fall PDF pages
-34–35. The WIP has 121 of 356 mapped rows (about 34%); 235 remain to integrate.
-See the [R147 review map](batch-02-round147-slide34-review.csv) and the
-[Round 147 conversion notes](../SLIDE_CONVERSION.md#round-147--input-space-slide-34-build-integration).
-The native 9 pt speaker-note check on the new states remains open because the
-Slides connector response does not expose speaker-note pages.
+Batch 2 is active and not accepted. The same native Google WIP now has 123
+slides in the project root at [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+revision `mFFs3B0UYqh35w`. The fresh Round 151 Google PDF has 123 pages,
+6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Input
+Space slide 34's ten states occupy positions 94–103; outputs 295–297 for slide
+35 occupy positions 104–106; outputs 298–299 follow at positions 107–108.
+Native readback confirms state order and editable table/text. Pages 104–108 were
+rendered or checked directly for ordered states, continuity, and the R151 page
+repair. The Round 148 pilot and integrated states preserve Source Sans Pro table
+text (28 pt, with the 24 pt source exception) and bold labels. There are 123 of
+356 map output slides in the WIP and 233 to integrate. The [Round 148 review
+map](batch-02-round148-slide35-review.csv) links its source build rows to WIP
+pages. Round 150 resized the editable poster at WIP page 84; its fresh Google
+page matches exact Fall PDF page 32. Round 151 repaired output 299 at page 108:
+Source Sans Pro text and seven editable bullet circles match Fall page 37; the
+native note placeholder reads 9 pt. Duplicated-state note check and full-deck
+source comparison remain open. Output 298's source-revision discrepancy
+remains open; its full-deck PDF reference request is in `MANUALLYCONVERT.md`.
+See the [R150 review map](batch-02-round150-poster-review.csv) and [R151 review
+map](batch-02-round151-slide37-review.csv).
+See the [R147 review map]
+(batch-02-round147-slide34-review.csv), [Round 148 conversion notes]
+(../SLIDE_CONVERSION.md#round-148--input-space-pdf-page-35-three-state-pilot),
+and [active diagnostic](batch-02-diagnostic.md).
 
-The current Round 126 local expanded candidate has 356 slides: 308 build-state rows,
+The Round 126 local expanded-candidate snapshot had 356 slides: 308 build-state rows,
 46 other source-slide rows, and two divider rows. It contains all 17 classified
 Test Anatomy build slides (15 sequences / 83 states and two static builds) and
 all 38 selected, unskipped Input Space build slides (29 sequences / 225 states

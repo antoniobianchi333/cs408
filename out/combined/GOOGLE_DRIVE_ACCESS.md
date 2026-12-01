@@ -110,15 +110,26 @@ time and keep the same pacing before larger imports, exports, or readbacks.
 
 ## Verified for this project
 
-**Current session — 2026-11-30 17:26 Indianapolis:** Drive metadata readback succeeded for
-the existing STATUS Google Doc and confirmed it is in the CS 408 project root.
-The connected Drive tools are available, the user has enabled “Allow all
- tools,” and the session-wide project `libreoffice --headless` authorization
-is active. The allowed work scope remains only the documented CS 408 folder;
-keep full batch decks in its root and small tests in `Pilots`. The latest
-`python3 codex_usage.py read` output is `5h 40% left · weekly 31% left`.
-No approval is currently pending. If a future command is blocked, first update
-STATUS with the exact command and scope, then use the platform permission flow.
+**Current session — 2026-11-30 18:40 Indianapolis:** Google Drive “Allow all
+tools” and the session-wide project `libreoffice --headless` authorization
+remain active; no approval is pending. Drive metadata previously confirmed the
+existing STATUS Google Doc is in the CS 408 project root. The latest recorded
+`python3 codex_usage.py read` output is `5h 75% left · weekly 26% left` at
+18:23; copy it when STATUS is next updated. The same root WIP now has 123 slides
+at revision `mFFs3B0UYqh35w`. Round 151's full Google PDF has 123 pages,
+6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Round 148's repair for Batch 2
+outputs 295–297 / Fall PDF page 35 / Keynote slide 36 is integrated into the
+same root WIP, now 123 slides at revision `8MSJcl8vOaFoWg`. Round 150 repaired
+the editable poster at WIP page 84 and checked the fresh Google PDF page
+against Fall page 32. Round 151 repaired output 299 / WIP page 108 with native
+Source Sans Pro text and editable bullet shapes, then compared it with exact
+Fall PDF page 37; its note placeholder reads 9 pt. Round 149's source
+discrepancy at WIP page 107 / output 298 is recorded in MANUALLYCONVERT.md.
+Continue using Drive only within
+the documented CS 408 folder; keep full batch decks in its root and small tests
+in `Pilots`. If a future command is blocked, first update STATUS with the exact
+command and scope, then use the platform permission flow.
 
 
 **Current-session authorization check (November 29, 2026):** listing the exact

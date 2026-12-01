@@ -23,16 +23,28 @@ and the [Round 147 review map](final-batches/batch-02-round147-slide34-review.cs
 See the [Round 54–58 runbook](SLIDE_CONVERSION.md#round-54--faulterror-page-69-body-alignment)
 and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
-## Current conversion checkpoint — 2026-11-30 17:23 Indianapolis
+## Current conversion checkpoint — 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review)
 
-Batch 1 is accepted; Batch 2 is active and unaccepted. The same root WIP has
-121 slides at revision `mkRLjum1T1SkRw`; Round 147's 121-page Google PDF and
-its comparison of positions 94–104 against exact Fall pages 34–35 are recorded
-in the [current diagnostic](final-batches/batch-02-diagnostic.md) and
-[review map](final-batches/batch-02-round147-slide34-review.csv). The 356-row
-map has 235 rows left to integrate. The page 84 poster-size issue and new
-native note-size check remain open. Use [PLAN.md](../PLAN.md) for the ordered
-next steps; the 16 boundaries below remain fixed.
+Batch 1 is accepted; Batch 2 is active and unaccepted. Its same root WIP now
+has 123 slides at revision `mFFs3B0UYqh35w`. The fresh Round 151 Google PDF has
+123 pages, 6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Outputs
+295–297 are ordered at positions 104–106 after the ten states at 94–103;
+outputs 298 and 299 follow at positions 107 and 108. The 356-row map has 123
+slides in the WIP and 233 remaining to integrate. Round 150 resized the
+editable poster at WIP page 84; its fresh Google page matches exact Fall PDF
+page 32. Round 151 repaired output 299 / page 108 against exact Fall page 37:
+Source Sans Pro title/body and seven editable bullet circles match; native note
+placeholder is 9 pt. Duplicated-state note verification and full source
+comparison remain open. Output 298 / WIP page 107 retains four Keynote example
+values absent from Fall PDF page 36; a complete exact-revision export is
+requested in `MANUALLYCONVERT.md`. See the [current diagnostic]
+(final-batches/batch-02-diagnostic.md), [R148 review map]
+(final-batches/batch-02-round148-slide35-review.csv), [R149 review map]
+(final-batches/batch-02-round149-slide36-review.csv), [R150 poster review]
+(final-batches/batch-02-round150-poster-review.csv), [R151 page review]
+(final-batches/batch-02-round151-slide37-review.csv), and [PLAN.md](../PLAN.md).
+The 16 boundaries below remain fixed.
 
 ## Fixed rules
 

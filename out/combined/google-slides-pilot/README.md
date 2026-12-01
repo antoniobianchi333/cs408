@@ -20,17 +20,28 @@ Pilots are methods work, not project completion. No reason is a good reason to
 stop before all 16 final batches pass acceptance; continue the batch sequence
 while any later batch remains.
 
-## Current project checkpoint — 2026-11-30 17:27 Indianapolis, Round 147
+## Current project checkpoint — 2026-11-30 18:40 Indianapolis, Round 151 slide 37 review
 
-Batch 1 is accepted; Batch 2 is active and unaccepted. The full Batch 2 deck
-is maintained in the shared project root, not in Drive `Pilots`. Its latest
-verified root WIP has 121 slides at revision `mkRLjum1T1SkRw`; Round 147's
-121-page Google PDF and source comparison are documented in the
-[Batch 2 review record](../final-batches/batch-02-round147-slide34-review.csv)
-and [active diagnostic](../final-batches/batch-02-diagnostic.md). Keep this
+Batch 1 is accepted; Batch 2 is active and unaccepted. Its full 123-slide WIP
+remains in the shared project root, not Drive `Pilots`, at revision
+`mFFs3B0UYqh35w`. Outputs 295–297 are integrated at positions 104–106; outputs
+298–299 follow at positions 107–108. The Round 151 export is 123 pages. The
+editable Triangle Example poster at WIP page 84 matches exact Fall PDF page 32.
+Round 151 repaired output 299 against exact Fall page 37, restoring Source Sans
+Pro and seven editable source-sized bullet circles; native readback confirms
+the 9 pt note placeholder. Candidate output 298 has a PDF/Keynote source
+discrepancy still under review.
+The pilot that established the Round 148 repair remains in Drive
+`Pilots` under [`CS408 Batch 2 R148 - Input Space slide 35 states 295-297 - Pilot`](https://docs.google.com/presentation/d/1v1gm9QsaSK8j7glFkWmZiGEy4juO7KGcLOw4RwC-dLE).
+See the [Round 148 review map](../final-batches/batch-02-round148-slide35-review.csv),
+[R149 source/build review](../final-batches/batch-02-round149-slide36-review.csv),
+[R150 poster review](../final-batches/batch-02-round150-poster-review.csv),
+[R151 review](../final-batches/batch-02-round151-slide37-review.csv),
+and [active diagnostic](../final-batches/batch-02-diagnostic.md). The PDF/Keynote
+delta at output 298 is under review; do not alter its native content until an
+exact-revision reference is available. Keep this
 folder for small isolated tests only. Use the [current plan](../../PLAN.md)
-for the work queue. Round-specific pilot entries below are historical evidence;
-their old full-WIP counts and next steps have been superseded by Round 147.
+for the work queue; older pilot entries are historical evidence.
 
 ## Round 41 grouped-object and editable-text pilot
 

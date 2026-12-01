@@ -1,6 +1,6 @@
 # CS 408 slide conversion plan
 
-**Updated:** 2026-11-30 17:23 Indianapolis time, Round 147 checkpoint
+**Updated:** 2026-11-30 18:40 Indianapolis time, Round 151 slide 37 review
 
 ## Current status
 
@@ -26,43 +26,54 @@ Treat every temporary failure as a dependency: continue independent work and
 resume the blocked step when it is available.
 
 Batch 2 covers Week 2's complete Fall Test Anatomy and Input Space Partitioning
-decks. Its 121-slide native Google WIP remains in the project root as [CS408
-Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
-last verified at revision `mkRLjum1T1SkRw`. Round 147 exported 121 pages
-(6,787,638 bytes, SHA256
-`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`). Ten
-cumulative states for Input Space source slide 34 occupy positions 94–103, and
-position 104 is the next original source slide. The pilot and WIP export pages
-94–104 match the exact Fall PDF pages 34–35 in build and deck order. The [R147
-review record](combined/final-batches/batch-02-round147-slide34-review.csv)
-documents the table repair, native duplication, and remaining note verification.
+decks. Its same native Google WIP remains in the project root as [CS408 Batch 2 -
+WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
+with 123 slides at revision `mFFs3B0UYqh35w`. The Round 151 Google PDF has 123
+pages (6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`). Input
+Space slide 34's ten cumulative states occupy positions 94–103; outputs
+295–297, the three states for Fall PDF page 35 / Keynote slide 36, occupy
+positions 104–106; outputs 298 and 299 follow at 107 and 108. The [R147 review
+record](combined/final-batches/batch-02-round147-slide34-review.csv), [R148
+review record](combined/final-batches/batch-02-round148-slide35-review.csv),
+and [R151 review record](combined/final-batches/batch-02-round151-slide37-review.csv)
+document the native order, repairs, page checks, and remaining note verification.
 
 The expanded Batch 2 source/build map has 356 ordered rows. The live WIP
-contains 121 (about 34%); 235 mapped rows remain to be integrated. Output page
-84's Triangle Example poster is still smaller than exact Fall PDF page 32.
-Continue at candidate output 295 / Input Space source slide 35; complete its
-three states in order, then continue through the remaining mapped groups. The
-new duplicated slides' native 9 pt speaker-note readback and the full-deck
-source comparison remain open. Before any write, reread live Drive metadata and
-revision. Keep one WIP deck in the project root and continue editing that same
-file in place.
+contains 123 (about 35%); 233 mapped rows remain to be integrated. Round 148's
+three states were repaired in an editable pilot, integrated in place, read back
+natively, and checked in the fresh full-WIP PDF on pages 104–108. Exact Fall
+page 35 comparison confirms the state progression and repaired table fit.
+Round 150 repaired the editable Triangle Example poster at WIP page 84; fresh
+Google PDF page 84 matches exact Fall PDF page 32 in size and placement. Round
+151 repaired output 299 / WIP page 108 against exact Fall page 37: Source Sans
+Pro 59 pt title and 36 pt body, source-matched bullet size and position using
+editable ellipse shapes, source text indent and line spacing. Native readback
+confirms 12 page elements and a 9 pt note placeholder. Native 9 pt note
+verification for duplicated build states remains open. Candidate output 298 /
+WIP page 107 still has four editable example values absent from PDF page 36;
+the exact-revision PDF request is listed in MANUALLYCONVERT.md. Notes for
+duplicated build states and full-deck source comparison remain open. Before
+each write, reread live Drive metadata and revision; keep editing this same
+root WIP.
 
-### Current ordered work and estimates — Round 147
+### Current ordered work and estimates — Round 151
 
-1. Continue at candidate output 295 / Input Space source slide 35. Review and
-   repair the complete three-state build against exact Fall PDF page 35; budget
-   about 25–45 minutes.
-2. Reconcile each subsequent complete source group into the same root WIP,
-   preserving whole-deck/topic order, build states, and editable objects.
-3. Continue until all 356 mapped rows are represented, then validate local
-   order/content, native order and objects, 9 pt speaker notes, and the full
-   fresh Google PDF. Inspect every page against the best exact source; allow
-   several hours for the complete Batch 2 review.
-4. Repair the poster-size exception on output page 84 and all confirmed visual
-   defects, close the native note-size check and other exceptions, then accept
-   Batch 2 only after every gate passes. Begin Batch 3 afterward.
+1. Resolve the source/build reference for candidate output 298 / Fall PDF page
+   36 / Keynote slide 37. The editable WIP page 107 includes four example
+   values not visible on PDF page 36; a complete Keynote PDF export is listed
+   in MANUALLYCONVERT.md after the local conversion attempt produced no output.
+2. Continue at candidate output 300 / Input Space PDF page 38 / WIP page 109;
+   check the complete source slide and repair it before proceeding to the next
+   mapped row. Preserve source-deck/topic order, build states, and editability.
+3. Integrate the remaining 233 mapped rows, refreshing native readback and the
+   full Google PDF after each structural repair set; fix any confirmed defects.
+4. Verify local package order/content and native 9 pt speaker notes; the Slides
+   connector currently omits notes-page data, so identify a supported check.
+   Complete source comparison and visual review for all pages, then accept Batch
+   2 only after every gate passes. Begin Batch 3 afterward.
 
-The dated pilot notes below are historical evidence; their original next steps describe their own checkpoint. Use the Round 147 queue above and at the bottom of this plan for current work.
+The dated pilot notes below are historical evidence; their original next steps describe their own checkpoint. Use the Round 151 queue above and at the bottom of this plan for current work.
 
 Historical Round 74 evidence: at revision `l-oeZoiXRn3Mfg`, its then-current WIP had 92 pages, 6,746,826 bytes, SHA256
 `2af0d6e3e838de895f207a2dd3162ee6c17cd70dd5a3f7a786b8177603e62f1d`, stored
@@ -901,11 +912,11 @@ batch size, API behavior, and review effort become measurable.
 
 ## Planned work and estimates
 
-### Batch 2 next steps, in order — Round 147
+### Batch 2 next steps, in order — Round 148
 
-1. Review and integrate candidate outputs 295–297 / Input Space source slide 35
-   against exact Fall PDF page 35; preserve its three ordered build states.
-   Estimate: 25–45 active minutes.
+1. Integrate the source-matched three-state native pilot for candidate outputs
+   295–297 / Fall PDF page 35 / Keynote slide 36 into the same root WIP.
+   Estimate: 20–40 active minutes plus paced Drive calls.
 2. Continue through complete source groups in map order, applying tracked local
    and native repairs to the same root WIP. Re-read live Drive metadata and
    revision before each write set.
@@ -942,12 +953,21 @@ behavior and for full-deck visual review.
 ## Current open issues
 
 Batch 1 is accepted. Batch 2 is the only active batch and remains unaccepted.
-The live native deck has 121 slides of 356 mapped rows (about 34%); 235 rows
-remain to integrate. The R147 source-slide-34 states are visually checked, but
-the new duplicated slides' native 9 pt note metadata is not yet confirmed.
-Output page 84's Triangle Example poster remains smaller than its exact Fall
-PDF reference (page 32). Full-deck source comparison and acceptance checks are
-still open. These are current Batch 2 tasks, not reasons to skip ahead.
+The live native deck has 123 slides of 356 mapped rows (about 35%); 233 rows
+remain to integrate. Round 148 outputs 295–297 / Fall PDF page 35 / Keynote
+slide 36 are integrated at WIP positions 104–106. The fresh 123-page Google
+PDF is recorded above; pages 104–108 confirm state order, continuity, and the
+Round 151 page repair. The
+exact-source pilot and full-WIP states show the repaired editable table and
+one-line `Isosceles` cell. Native 9 pt note metadata for duplicated states is
+not confirmed because the connector omits notes-page data. The native editable
+page 107 has a table and four example values, while exact Fall PDF page 36
+shows only the table; the exact-revision comparison remains open and a complete
+Keynote PDF export is requested in MANUALLYCONVERT.md. Round 151 repaired and
+visually checked output 299 / WIP page 108 against Fall page 37. Round 150 repaired the
+editable poster at WIP page 84 and verified its size and placement against
+exact Fall PDF page 32. Full-deck source comparison and acceptance checks
+remain open.
 
 The Test Anatomy Fall PDF predates its latest Keynote; record and use the
 verified source delta when reviewing that deck. Input Space has a complete
@@ -980,21 +1000,20 @@ evidence, not full-WIP integration. See the
 [R118 review map](combined/final-batches/batch-02-round118-slide16-review.csv)
 and [Batch 2 diagnostic](combined/final-batches/batch-02-diagnostic.md).
 
-## Next action — Round 147
+## Next action — continue Batch 2 after Round 151
 
-1. Continue at candidate output 295 / Input Space source slide 35. Review and
-   repair its three ordered states against exact Fall PDF page 35; estimated
-   25–45 active minutes.
-2. Continue integrating complete source groups in order into the same native
-   root WIP, resolving each group's documented repairs and preserving all
-   source/build mappings.
-3. Integrate all 356 mapped rows, validate local package order and content,
-   verify native order/objects and 9 pt speaker notes, then export a fresh
-   Google PDF and inspect every page against the best available exact source.
-4. Repair the poster-size exception at WIP page 84 and close the new-note and
-   other review exceptions. Accept Batch 2 only after its full gate passes;
-   then start Batch 3. Refresh this plan and STATUS after major milestones and
-   about hourly during sustained work.
+1. Resolve output 298's PDF/Keynote source delta with the complete manual
+   export requested in MANUALLYCONVERT.md; keep the editable native objects
+   and record the disposition against the exact-revision reference.
+2. Continue at output 300 / WIP page 109, then proceed through remaining map
+   rows in order, refreshing native readback and the full Google PDF after
+   structural repair sets.
+3. Address any confirmed visual defects. Verify local package order/content
+   and native 9 pt notes via
+   a supported route; the Slides connector omits notes-page data.
+4. Complete source comparison for every page, record exceptions and evidence,
+   and accept Batch 2 only after all gates pass. Then start Batch 3. Refresh this
+   plan and STATUS after milestones and about hourly during sustained work.
 
 These active-time estimates exclude Drive pacing and external wait time. Batch
 2 remains unaccepted until every completion check passes.

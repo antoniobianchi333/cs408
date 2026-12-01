@@ -16,10 +16,10 @@ The final delivery target is **16 conceptual batches**, roughly one lecture
 week each. Keep every original source deck and topic whole; adjust batch slide
 counts to preserve those boundaries.
 
-**Finish batches in order.** Complete Batch 1 end to end—source/build map,
+**Finish batches in order.** Complete each batch end to end—source/build map,
 conversion, repairs, local checks, Google import, native readback, Google PDF,
-page-by-page review, and documentation—before beginning Batch 2. Apply the
-same gate to each following batch. Every full batch deck, including its WIP
+page-by-page review, and documentation—before beginning the next batch. Apply
+the same gate to all 16 batches. Every full batch deck, including its WIP
 working copy, belongs directly in the shared Google Drive folder root, one
 level above `Pilots`. Use `CS408 Batch <n> - WIP - needs fixes` for an active
 full-batch deck; rename that same file only after acceptance, using
@@ -53,8 +53,9 @@ record the implementation and import check.
 - [Combined source collection, audits, maps, and scripts](out/combined/README.md)
 - [Final batch maps and records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md) · [acceptance record](out/combined/final-batches/batch-01-acceptance.md)
-- [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv)
+- [Batch 2 active diagnostic](out/combined/final-batches/batch-02-diagnostic.md) · [356-row source/build map](out/combined/final-batches/batch-02-expanded-slide-map.csv) · [Round 147 review map](out/combined/final-batches/batch-02-round147-slide34-review.csv) · [Round 148 review map](out/combined/final-batches/batch-02-round148-slide35-review.csv) · [Round 149 source/build review](out/combined/final-batches/batch-02-round149-slide36-review.csv) · [Round 150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv) · [Round 151 slide 37 review](out/combined/final-batches/batch-02-round151-slide37-review.csv)
 - [Batch 2 Round 147 native repair request generator](out/combined/repair_batch02_round147_slide34_native.py)
+- [Batch 2 Round 151 slide 37 native repair generator](out/combined/repair_batch02_round151_slide37_native.py)
 - Artifact locations: [`out/combined/`](out/combined/) for durable sources, maps and scripts; [`out/combined/final-batches/`](out/combined/final-batches/) for batch records; ignored [`out/.build/`](out/.build/) for rebuildable PPTX, PDFs, renders, and temporary files.
 
 The detailed combined-collection index links the source-selection audits, inventories, conversion scripts, maps, and per-round review records. Historical round entries preserve their recorded state; use the dated current checkpoint at the top of this README and `out/PLAN.md` for live status.
@@ -78,26 +79,41 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-11-30 17:23 Indianapolis (Round 147)
+## Current progress — Batch 2, 2026-11-30 18:40 Indianapolis (Round 151 slide 37 review)
 
 Batch 1 is accepted. Batch 2 remains active and unaccepted. The same native
 Google Slides WIP is in the shared project root as [CS408 Batch 2 - WIP -
 needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, at revision
-`mkRLjum1T1SkRw`, with 121 slides. Round 147 is a fresh full-WIP Google PDF:
-121 pages, 6,787,638 bytes, SHA256
-`81a2cb4474340711f95bebe85fc38697e58492aed5e4dfc726c4969addefdfb2`.
-Ten ordered states for Input Space source slide 34 occupy positions 94–103;
-page 104 is the next original source slide 35. The pilot and fresh full-deck
-pages 94–104 were inspected against exact Fall PDF pages 34–35. The WIP
-contains 121 of 356 mapped rows (about 34%); 235 remain to integrate. Output
-page 84 still has a Triangle Example poster smaller than exact Fall page 32.
-The full-deck comparison, native note-size check for the new states, and
-remaining repairs are open. See the [R147 review record](out/combined/final-batches/batch-02-round147-slide34-review.csv).
+`mFFs3B0UYqh35w`, with 123 slides. The Round 151 full Google PDF has 123 pages,
+6,796,125 bytes, SHA256
+`21a0e215355c7d6338bbf9cb6bbfdf5fdc946a7ab73c97029d7c29a9b81cef6a`. Ten
+ordered states for Input Space PDF page 34 occupy positions 94–103; outputs
+295–297, the three states for PDF page 35 / Keynote slide 36, occupy positions
+104–106. Candidate outputs 298 and 299 are WIP pages 107 and 108. Round 151
+restored Source Sans Pro 59 pt/36 pt typography on output 299 and replaced
+oversized imported bullets with seven editable circles at the source positions;
+the fresh Google page was visually checked against exact Fall PDF page 37.
+Native readback confirms the 9 pt speaker-note placeholder on that page. The
+R151 full-deck renderer stopped during the batch render, but the complete 123-page
+PDF was saved and page 108 was rendered directly. The pilot and all three states
+were compared with exact Fall PDF page 35; native repairs restored Source Sans
+Pro table typography (28 pt, with the source's 24 pt cell) and bold labels.
+The expanded map has 356 rows; 123 are integrated and 233 remain. Round 150
+resized the editable Triangle Example poster on WIP page 84; its fresh Google
+render matches exact Fall page 32 in size and top-right position. A source/build
+delta is also open at WIP page 107 / candidate output 298: the
+editable Keynote-derived slide has four examples absent from Fall PDF page 36.
+A full-deck exact-revision PDF request is recorded in MANUALLYCONVERT.md. Full
+batch review and native 9 pt note readback remain open. See the [Round 148
+review map](out/combined/final-batches/batch-02-round148-slide35-review.csv),
+[R149 review map](out/combined/final-batches/batch-02-round149-slide36-review.csv),
+[R150 poster review](out/combined/final-batches/batch-02-round150-poster-review.csv), [R151 slide review](out/combined/final-batches/batch-02-round151-slide37-review.csv),
+and [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md).
 
-Older Round 120–146 paragraphs below are historical evidence; their WIP counts and next-action notes describe earlier checkpoints and are superseded by Round 147.
+Older Round 120–147 paragraphs below are historical evidence; their WIP counts and next-action notes describe earlier checkpoints and are superseded by Round 151.
 
-The current Round 126 local expanded candidate has 356 ordered slides: 308 generated
+The Round 126 local expanded-candidate snapshot had 356 ordered slides: 308 generated
 build-state rows, 46 other source-slide rows, and two dividers. All 356 slides
 have 9 pt speaker-note metadata. Test Anatomy’s 17 build-bearing slides are
 classified (15 expansions into 83 states and two static builds). Input Space’s
@@ -208,7 +224,7 @@ the verified native repairs for source slides 26–28. Historical Round 133 chec
 had not yet been reconciled into the then-92-slide root WIP. See the [R133 review map]
 (out/combined/final-batches/batch-02-round133-slide28-review.csv) and [local
 table repair](out/combined/repair_batch02_inputspace_slide28_table.py). Its
-next-export instruction was superseded by the Round 147 checkpoint above. See
+next-export instruction was superseded by the Round 151 checkpoint above. See
 [Batch 2 diagnostic](out/combined/final-batches/batch-02-diagnostic.md),
 [PPTX repair](out/combined/repair_batch02_inputspace_slide18.py), and
 [native Slides repair request builder](out/combined/repair_batch02_inputspace_slide18_native.py).
