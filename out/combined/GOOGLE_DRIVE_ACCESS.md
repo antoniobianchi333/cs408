@@ -115,7 +115,7 @@ time and keep the same pacing before larger imports, exports, or readbacks.
   [Google Drive troubleshooting](https://help.openai.com/en/articles/10929079#troubleshoot-google-drive)
 
 ## Verified for this project
-**Latest conversion checkpoint — 2026-12-01 17:57 Indianapolis (America/Indiana/Indianapolis):** Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. Usage helper ran at 17:57 (`5h 68% left · weekly 2% left`). The same project-root WIP has 207 ordered slides at revision `kRk3MWmi36SvVQ`. Round 181 outputs 212–216 / WIP pages 94–98 passed focused 150 dpi visual review against exact Fall page 16. The fresh Google PDF has 207 pages, 7,295,821 bytes, SHA256 `6ad75b1c52854c67d0f3057149ead9d660661bd987ef612cd0cb6a5a70232711`. See the [Round 181 review map](final-batches/batch-02-round181-slide16-review.csv). Continue at output 217 / WIP page 99 / Fall page 17 / Keynote slide 17; 140 planned rows remain. Output 298's exact-revision reference, full-deck review, map/order validation, note audit, and acceptance remain open.
+**Latest conversion checkpoint — 2026-12-01 19:12 Indianapolis (America/Indiana/Indianapolis):** Google Drive “Allow all tools” and session-wide project `libreoffice --headless` authorization are active; no approval is pending. Usage helper ran at 19:12 (`5h 94% left · weekly 99% left`). The same project-root WIP has 214 ordered slides at revision `jbJBIpCEWQEBuQ`. Round 183 output 225 / WIP page 107 was repaired in place and passed focused 150 dpi review against exact Fall page 18. The fresh Google PDF has 214 pages, 7,313,211 bytes, SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. See the [Round 183 review map](final-batches/batch-02-round183-slide18-review.csv) and [conversion runbook](SLIDE_CONVERSION.md#round-183--input-space-slide-18-output-225-focused-review-passed). Continue at output 226 / WIP page 108 / Fall page 19 / Keynote slide 19; 131 planned output rows remain. Output 298's exact-revision source, full-deck review, map/order validation, note audit, and acceptance remain open.
 
 **Earlier same-session checkpoint — 2026-12-01 03:41 Indianapolis:** Google Drive “Allow all tools” and the session-wide project LibreOffice headless authorization were active. A sandbox usage-helper attempt at 03:37 exited while loading the Codex CLI status screen; after STATUS recorded it, the approved platform command flow succeeded at 03:41 with `5h 99% left · weekly 17% left`. At that time, the Batch 2 WIP was revision `GDKEFNGuy3VzUg`, and Round 161 was the latest Google PDF. Later R162–R180 work supersedes that deck state. See the [Round 161 review map](final-batches/batch-02-round161-slide46-review.csv) for the historical evidence.
 
@@ -235,6 +235,13 @@ and deck IDs returned by imports; do not inventory unrelated Drive content.
    matching roundtrip log entry.
 
 ## Download the Google-rendered PDF
+
+### Connected PDF helper recovery for missing mounts
+
+The Slides helper's streamed `include_base64: false` result can contain a `file_uri` without a mounted `workspace_path`. If so, use the documented bounded `include_base64: true` compatibility path through the connected Drive tool. Some connector responses include both the base64 PDF and a stale `file_uri`; remove the stale `file_uri`/`download_url` fields from the in-memory connector result before passing it to the official helper so its validated base64 receiver handles the PDF. Never fetch signed references with shell tools.
+
+If wrapping the helper's `tools.exec_command`, pass `tty: true` receiver sessions straight back to the helper. The Perl stdin receiver intentionally stays open while the helper sends framed base64; waiting for that TTY process to exit before sending frames deadlocks the transfer. Poll only ordinary non-TTY commands such as a PDF rasterization session.
+
 
 **No-curl rule: never use `curl` or another shell/network client to retrieve
 Google file references or signed download URLs.** The root cause of the old

@@ -20,11 +20,11 @@ Pilots are methods work, not project completion. No reason is a good reason to
 stop before all 16 final batches pass acceptance; continue the batch sequence
 while any later batch remains.
 
-## Current project checkpoint — 2026-12-01 17:57 Indianapolis (America/Indiana/Indianapolis) (Round 181 focused review passed)
+## Current project checkpoint — 2026-12-01 19:12 Indianapolis (America/Indiana/Indianapolis) (Round 183 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 207 ordered slides at revision `kRk3MWmi36SvVQ`. Round 181 outputs 212–216 / WIP pages 94–98 are five cumulative states for Input Space Keynote slide 16 / exact Fall PDF page 16. The final editable Key Idea callout appears only in state 5. The fresh Google PDF has 207 pages, 7,295,821 bytes, SHA256 `6ad75b1c52854c67d0f3057149ead9d660661bd987ef612cd0cb6a5a70232711`; all five pages passed focused 150 dpi review. See the [Round 181 review map](final-batches/batch-02-round181-slide16-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). Continue at output 217 / WIP page 99 / Fall page 17 / Input Space Keynote slide 17. Output 298 has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, note audit, map/order validation, and Batch 2 acceptance remain open.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 214 ordered slides at revision `jbJBIpCEWQEBuQ`. Round 183 output 225 / WIP page 107 / native `p58` passed focused review against exact Fall PDF page 18. The 4×5 table, Source Sans Pro title/body/banner, Source Code Pro code, and already matching portrait remain editable/native; the note reads back at 9 pt. The fresh Google PDF has 214 pages and SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. Continue at output 226 / WIP page 108 / Fall page 19 / Keynote slide 19. See the [Round 183 review map](../final-batches/batch-02-round183-slide18-review.csv) and [conversion runbook](../SLIDE_CONVERSION.md#round-183--input-space-slide-18-output-225-focused-review-passed).
 
-## Round 41 grouped-object and editable-text pilot
+
 ## Round 41 grouped-object and editable-text pilot
 
 The 11-slide [Round 41 API test deck](https://docs.google.com/presentation/d/1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0/edit)

@@ -2,9 +2,11 @@
 """Build native Slides API repairs for Batch 2 output 225 / source slide 18.
 
 Use on the imported full Batch 2 WIP only after reading its current revision and
-the target slide/object IDs. The table remains native and editable. The portrait
-is the only picture repair. `image_uris` is an absolute local PNG path; pass it
-as the batch-update sidecar parameter while using the emitted requests.
+the target slide/object IDs. The default requests repair text, banner geometry,
+and editable table styling while preserving the current portrait. Optional
+picture arguments recreate the portrait only if a fresh visual comparison
+shows that the existing crop needs repair. When used, `image_uris` is an
+absolute local PNG path for the batch-update sidecar parameter.
 """
 
 from __future__ import annotations
@@ -25,9 +27,9 @@ TABLE_VALUES = (
 def build_requests(
     slide_id: str,
     table_shape_id: str,
-    picture_shape_id: str,
-    portrait_object_id: str,
-    portrait_path: str,
+    picture_shape_id: str | None = None,
+    portrait_object_id: str | None = None,
+    portrait_path: str | None = None,
 ) -> list[dict]:
     requests: list[dict] = [
         {
@@ -166,31 +168,34 @@ def build_requests(
                 ]
             )
 
-    # Recreate after the other requests; a final image create reliably places
-    # the photo above imported opaque overlays while preserving the source crop.
-    requests.append({"deleteObject": {"objectId": f"{slide_id}_i{picture_shape_id}"}})
-    requests.append(
-        {
-            "createImage": {
-                "objectId": portrait_object_id,
-                "url": portrait_path,
-                "elementProperties": {
-                    "pageObjectId": slide_id,
-                    "size": {
-                        "width": {"magnitude": 1714500, "unit": "EMU"},
-                        "height": {"magnitude": 2667000, "unit": "EMU"},
+    if picture_shape_id is not None:
+        if portrait_object_id is None or portrait_path is None:
+            raise ValueError("portrait object ID and image path are required with picture_shape_id")
+        # Recreate after the other requests; a final image create reliably places
+        # the photo above imported opaque overlays while preserving the source crop.
+        requests.append({"deleteObject": {"objectId": f"{slide_id}_i{picture_shape_id}"}})
+        requests.append(
+            {
+                "createImage": {
+                    "objectId": portrait_object_id,
+                    "url": portrait_path,
+                    "elementProperties": {
+                        "pageObjectId": slide_id,
+                        "size": {
+                            "width": {"magnitude": 1714500, "unit": "EMU"},
+                            "height": {"magnitude": 2667000, "unit": "EMU"},
+                        },
+                        "transform": {
+                            "scaleX": 1,
+                            "scaleY": 1,
+                            "translateX": 0,
+                            "translateY": 7086600,
+                            "unit": "EMU",
+                        },
                     },
-                    "transform": {
-                        "scaleX": 1,
-                        "scaleY": 1,
-                        "translateX": 0,
-                        "translateY": 7086600,
-                        "unit": "EMU",
-                    },
-                },
+                }
             }
-        }
-    )
+        )
     return requests
 
 
@@ -198,12 +203,15 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("slide_id", help="Native Slides page objectId")
     parser.add_argument("--table-shape-id", required=True)
-    parser.add_argument("--picture-shape-id", required=True)
-    parser.add_argument("--portrait-object-id", required=True)
-    parser.add_argument("--portrait", type=Path, required=True)
+    parser.add_argument("--picture-shape-id", help="Existing picture shape ID to replace")
+    parser.add_argument("--portrait-object-id", help="New native picture object ID")
+    parser.add_argument("--portrait", type=Path, help="Exact portrait crop PNG")
     args = parser.parse_args()
-    if not args.portrait.is_file():
+    if args.picture_shape_id and (not args.portrait_object_id or not args.portrait):
+        parser.error("portrait replacement requires --portrait-object-id and --portrait")
+    if args.portrait and not args.portrait.is_file():
         raise SystemExit(f"portrait crop does not exist: {args.portrait}")
+    image_uris = str(args.portrait) if args.portrait else None
     print(
         json.dumps(
             {
@@ -212,9 +220,9 @@ def main() -> None:
                     args.table_shape_id,
                     args.picture_shape_id,
                     args.portrait_object_id,
-                    str(args.portrait),
+                    image_uris,
                 ),
-                "image_uris": str(args.portrait),
+                **({"image_uris": image_uris} if image_uris else {}),
             },
             separators=(",", ":"),
         )
