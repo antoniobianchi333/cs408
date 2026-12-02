@@ -1,6 +1,6 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-12-02 10:27 Indianapolis time (America/Indiana/Indianapolis), Drive root listing finds the WIP but direct file operations return 404.
+**Last checked:** 2026-12-02 10:47 Indianapolis time (America/Indiana/Indianapolis), Drive root listing finds the WIP but direct file operations return 404.
 
 Batch 1 is accepted; Batch 2 remains active and unaccepted. The same root WIP has 250 ordered slides at last verified revision `84kxTfYwAIxq_w`; the 356-row map marks 106 as missing. Rounds 232–233 integrated 12 Test Anatomy states. Outputs 3–7 match exact Fall PDF page 2. The Round 233 Google export has 250 pages; inspection found malformed imported diagram paths at WIP page 17/output 18. A project-root listing and scoped search find the WIP, but metadata, Slides read, raw fetch, PDF export, revision history, and targeted editor-share all return HTTP 404; Batch 1 and the authorized R98 Pilot read successfully. Google Drive is set to Allow all actions, and no approval is pending. Round 236 confirms PDF page 8 is native p4 / output 9; output 8 remains absent and requires insertion. Output 19 remains missing, and output 298 remains the exact-revision source request. Full-source review, note audit, package/order checks, remaining build integration, and acceptance remain open.
 
