@@ -20,9 +20,9 @@ Pilots are methods work, not project completion. No reason is a good reason to
 stop before all 16 final batches pass acceptance; continue the batch sequence
 while any later batch remains.
 
-## Current project checkpoint — 2026-12-01 19:12 Indianapolis (America/Indiana/Indianapolis) (Round 183 focused review passed)
+## Current project checkpoint — 2026-12-01 20:15 Indianapolis (America/Indiana/Indianapolis) (Round 184 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 214 ordered slides at revision `jbJBIpCEWQEBuQ`. Round 183 output 225 / WIP page 107 / native `p58` passed focused review against exact Fall PDF page 18. The 4×5 table, Source Sans Pro title/body/banner, Source Code Pro code, and already matching portrait remain editable/native; the note reads back at 9 pt. The fresh Google PDF has 214 pages and SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. Continue at output 226 / WIP page 108 / Fall page 19 / Keynote slide 19. See the [Round 183 review map](../final-batches/batch-02-round183-slide18-review.csv) and [conversion runbook](../SLIDE_CONVERSION.md#round-183--input-space-slide-18-output-225-focused-review-passed).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `hvyZ-ixAgCRxNg`. Round 184 outputs 226–231 / WIP pages 108–113 / Input Space slide 19 passed focused review against decoded build order and exact Fall PDF page 19. The 3×4 table and text remain editable; all 12 values, source-matched table rules, and 9 pt notes passed native readback. The fresh Google PDF has 219 pages and SHA256 `03b70bb368dc5eda7530a97f9dbb4407451ac4916cc93278cdd61ccace27fdc2`. Continue at output 232 / WIP page 114 / Fall page 20 / Keynote slide 20. See the [Round 184 review map](../final-batches/batch-02-round184-slide19-review.csv) and [conversion runbook](../SLIDE_CONVERSION.md#round-184--input-space-slide-19-outputs-226231-focused-review-passed).
 
 
 ## Round 41 grouped-object and editable-text pilot

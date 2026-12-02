@@ -27,12 +27,15 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-01 19:12 Indianapolis (America/Indiana/Indianapolis) (Round 183 focused review passed)
+## Current final-batch status — 2026-12-01 20:15 Indianapolis (America/Indiana/Indianapolis) (Round 184 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 214 ordered slides at revision `jbJBIpCEWQEBuQ`. Round 183 repaired output 225 / WIP page 107 / native `p58` against exact Fall PDF page 18. This is a single static All-at-Once state, so slide count and order remain unchanged. Native readback confirms editable Source Sans Pro title/body/banner, Source Code Pro code, all 20 cells in the centered/MIDDLE editable 4×5 table, the preserved source-matched portrait, and 9 pt speaker notes. The fresh Google PDF has 214 pages, 7,313,211 bytes, SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. Output page 107 passed 150 dpi comparison against exact Fall page 18 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). See the [Round 183 review map](final-batches/batch-02-round183-slide18-review.csv), [native generator](repair_batch02_inputspace_slide18_native.py), and 356-row map. Continue at output 226 / WIP page 108 / Fall page 19 / Keynote slide 19; 131 planned outputs remain. Output 298 still has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `hvyZ-ixAgCRxNg`. Round 184 integrated six ordered states as outputs 226–231 / WIP pages 108–113 for Input Space slide 19. Native readback confirms editable text and the full 3×4 table with all 12 values, source-matched table rules, and 9 pt notes. The fresh Google PDF has 219 pages, 7,324,246 bytes, SHA256 `03b70bb368dc5eda7530a97f9dbb4407451ac4916cc93278cdd61ccace27fdc2`; pages 108–113 passed 150 dpi review, and page 113 matches exact Fall page 19 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). See the [Round 184 review map](final-batches/batch-02-round184-slide19-review.csv), [native generator](repair_batch02_inputspace_slide19_native.py), and 356-row map. Continue at output 232 / WIP page 114 / Fall page 20 / Keynote slide 20; 125 planned outputs remain. Output 298 still has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
 
 
 The source-selection decisions and 16 conceptual boundaries are unchanged.
+The completed Round 184 repair is tracked in
+[the Round 184 native generator](repair_batch02_inputspace_slide19_native.py), and its focused review is recorded in the [Round 184 review map](final-batches/batch-02-round184-slide19-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+
 The completed Round 183 repair is tracked in
 [the Round 183 native generator](repair_batch02_inputspace_slide18_native.py), and its focused review is recorded in the [Round 183 review map](final-batches/batch-02-round183-slide18-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
 
@@ -59,11 +62,11 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. Use the current
-Round 183 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
+Round 184 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
 for live status.
 
 The dated pilot and integration notes below are historical checkpoints. Use
-the Round 183 checkpoint above, the active diagnostic, and [plan](../PLAN.md).
+the Round 184 checkpoint above, the active diagnostic, and [plan](../PLAN.md).
 
 
 ## Test the editable import first
@@ -610,11 +613,11 @@ and crossed table remain editable. At that pilot checkpoint, full-WIP
 integration and full-export review remained open; Round 180 later integrated
 outputs 210–211 and reviewed the fresh full export. See the [R117 review
 map](final-batches/batch-02-round117-slide15-review.csv) and the current
-Round 183 checkpoint above.
+Round 184 checkpoint above.
 
 
 
-Round 118 verifies outputs 212–216 / Input Space slide 16 in a five-page Google pilot against exact Fall PDF page 16. The editable Key Idea panel and text appear only in the final state; Source Sans Pro 36 pt restores the exact three-line wrap while preserving mixed emphasis. The PDF has 283,754 bytes and SHA256 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This is historical pilot evidence, not the current integration state: outputs 180–225 have since been integrated, and output 225 passed focused full-WIP review in Round 183. Continue at output 226 / WIP page 108 / Fall PDF page 19; the full Batch 2 acceptance review remains open.
+Round 118 verifies outputs 212–216 / Input Space slide 16 in a five-page Google pilot against exact Fall PDF page 16. The editable Key Idea panel and text appear only in the final state; Source Sans Pro 36 pt restores the exact three-line wrap while preserving mixed emphasis. The PDF has 283,754 bytes and SHA256 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This is historical pilot evidence, not the current integration state: outputs 180–231 have since been integrated, and outputs 226–231 passed focused full-WIP review in Round 184. Continue at output 232 / WIP page 114 / Fall PDF page 20; the full Batch 2 acceptance review remains open.
 
 Round 104 repairs expanded output 109 / Input Space source slide 1. The editable
 title panel and source Bebas Neue 97 pt title are layered above the photo and

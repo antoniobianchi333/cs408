@@ -7,14 +7,17 @@ the original behind those copies as the final state, and trim only paragraphs
 that have not yet appeared. Keep the static editable 3×4 table and bullet
 structure in every state. Restore Source Sans Pro only on the title and prose;
 preserve Source Code Pro and mixed formula runs. The notes are inherited at
-9 pt and must be read back on all six slides. This script only emits JSON; it
-makes no Drive calls.
+9 pt and must be read back on all six slides. The native repair also restores
+the bold predicate emphasis and source-weighted table separators. This script
+only emits JSON; it makes no Drive calls.
 
 Example:
   python3 out/combined/repair_batch02_inputspace_slide19_native.py duplicate
   python3 out/combined/repair_batch02_inputspace_slide19_native.py reorder
   python3 out/combined/repair_batch02_inputspace_slide19_native.py content
   python3 out/combined/repair_batch02_inputspace_slide19_native.py empty-bullets
+  python3 out/combined/repair_batch02_inputspace_slide19_native.py bold-predicate
+  python3 out/combined/repair_batch02_inputspace_slide19_native.py table-borders
 """
 
 from __future__ import annotations
@@ -26,7 +29,7 @@ PRESENTATION_ID = "1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs"
 SOURCE = "p59"
 OUTPUTS = tuple(range(226, 231))
 CLONES = tuple(f"r184o{output}" for output in OUTPUTS)
-INSERTION_INDEX = 112  # move p59 after five copies at WIP pages 108–112
+INSERTION_INDEX = 113  # move p59 after five copies at WIP pages 108–112
 ELEMENT_IDS = (658, 659, 660, 661, 662)
 TITLE = 658
 BODY = 659
@@ -139,14 +142,52 @@ def empty_bullet_cleanup_requests() -> list[dict]:
     return requests
 
 
+def bold_predicate_requests() -> list[dict]:
+    """Restore the source's purple bold emphasis in every build state."""
+    return [{"updateTextStyle": {
+        "objectId": f"{slide_id}_i{BODY}",
+        "textRange": {"type": "FIXED_RANGE", "startIndex": 27, "endIndex": 36},
+        "style": {"bold": True},
+        "fields": "bold",
+    }} for slide_id in (*CLONES, SOURCE)]
+
+
+def table_border_requests() -> list[dict]:
+    """Match the 3 pt header/first-column rules and 2 pt inner rules."""
+    requests = []
+    for slide_id in (*CLONES, SOURCE):
+        table_id = f"{slide_id}_i{ELEMENT_IDS[-1]}"
+        rules = (
+            ({"rowIndex": 0, "columnIndex": 0}, 1, 4, "BOTTOM", 3),
+            ({"rowIndex": 0, "columnIndex": 0}, 3, 1, "RIGHT", 3),
+            ({"rowIndex": 0, "columnIndex": 1}, 3, 1, "RIGHT", 2),
+            ({"rowIndex": 0, "columnIndex": 2}, 3, 1, "RIGHT", 2),
+        )
+        for location, row_span, column_span, edge, points in rules:
+            requests.append({"updateTableBorderProperties": {
+                "objectId": table_id,
+                "tableRange": {"location": location, "rowSpan": row_span,
+                               "columnSpan": column_span},
+                "borderPosition": edge,
+                "tableBorderProperties": {"weight": {
+                    "magnitude": points, "unit": "PT",
+                }},
+                "fields": "weight",
+            }})
+    return requests
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("phase", choices=("duplicate", "reorder", "content", "empty-bullets"))
+    parser.add_argument("phase", choices=("duplicate", "reorder", "content",
+        "empty-bullets", "bold-predicate", "table-borders"))
     parser.add_argument("--insertion-index", type=int, default=INSERTION_INDEX)
     args = parser.parse_args()
     requests = (duplicate_requests() if args.phase == "duplicate" else
                 reorder_requests(args.insertion_index) if args.phase == "reorder" else
                 empty_bullet_cleanup_requests() if args.phase == "empty-bullets" else
+                bold_predicate_requests() if args.phase == "bold-predicate" else
+                table_border_requests() if args.phase == "table-borders" else
                 content_requests())
     print(json.dumps({"presentationId": PRESENTATION_ID, "phase": args.phase,
                       "requests": requests}, ensure_ascii=False, indent=2))
