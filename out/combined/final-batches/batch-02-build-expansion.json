@@ -5732,7 +5732,7 @@
       "build_chunk_ids": [
         "1853443"
       ],
-      "review_status": "Sequence inventory confirms a single All at Once event/chunk with no paragraph sub-build. The whole source slide is retained in the static candidate; full visual review against the exact source PDF and native Google readback remain part of batch acceptance."
+      "review_status": "Round 245 full-WIP review passed: output 45/page 45/native p16 is the single complete All-at-Once state; the source inventory confirms no additional state. Editable title, code, question, citation, blue callout shape/text and rule remain intact; image layering restored with alpha 0.80 wash. Native notes all 9 pt. Google PDF page 45 compared with exact Fall PDF page 14 (267 pages, 8,036,340 bytes, SHA256 38fc1f38eb649542f17b3bf56f4f93da9160d9ecaf99938407086523993fddd9). See batch-02-round245-test-anatomy-slides12-15-visual-review.csv."
     },
     {
       "source_filename": "03-408st-Test-Anatomy.key",
