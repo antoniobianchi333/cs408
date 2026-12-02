@@ -267,7 +267,7 @@
       "converted_pptx_slide": 7,
       "decision": "One By Paragraph Keynote build reveals 7 ordered text paragraphs in one editable source text shape (397). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "7 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 7 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "Round 242 inserted outputs 22–27 before retained final output 28. Native readback confirms paragraph counts 1–7, source order, and 9 pt notes. Google PDF pages 22–28 were inspected; final state matches exact Fall PDF page 6. See batch-02-round242-test-anatomy-slide7-review.csv.",
       "states": [
         {
           "label": "1/7",
@@ -357,7 +357,7 @@
       "converted_pptx_slide": 10,
       "decision": "One By Paragraph Keynote build reveals 6 ordered text paragraphs in one editable source text shape (411). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "6 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "R101 removes the unmapped prompt, fades the hand illustration to its source treatment, and places the editable image behind the title/code/definition. Seven-slide Google pilot matches Fall PDF p.9 across six ordered states; notes read back at 9 pt. Full-batch reconciliation and review remain pending.",
+      "review_status": "Round 243 full-WIP integration passed: outputs 31–35 inserted before retained state 36, pages 31–36 in source order at revision MQ7p_BUJEQlEbA. Native readback confirms six cumulative definition states, editable text/code/title, pale background image, and 9 pt notes. Google PDF pages 31–36 reviewed against exact Fall page 9 (267 pages, 8,036,227 bytes, SHA256 5cd455f32faec02da412418fa3be4e4377ffd1fd049daa4e92988857ff058847). See batch-02-round243-test-anatomy-slide10-review.csv.",
       "states": [
         {
           "label": "1/6",
@@ -436,7 +436,7 @@
       "converted_pptx_slide": 11,
       "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (417). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "R102 removes the unmapped prompt, fades the anatomy image to 15%, and places it behind text for outputs 37–41. Six-slide Google pilot matches exact Fall PDF p.10 across five ordered states; native note metadata is 9 pt. Full-batch review pending.",
+      "review_status": "Round 244 full-WIP integration passed: outputs 37–40 inserted before retained state 41, pages 37–41 in source order at revision MQ7p_BUJEQlEbA. Native readback confirms five cumulative anatomy states, editable text/code/title/rule, 0.80-alpha white wash over image, no empty trailing bullets, and 9 pt notes. Google PDF pages 37–41 reviewed against exact Fall page 10 (267 pages, 8,036,227 bytes, SHA256 5cd455f32faec02da412418fa3be4e4377ffd1fd049daa4e92988857ff058847). See batch-02-round244-test-anatomy-slide11-review.csv.",
       "states": [
         {
           "label": "1/5",
@@ -2560,7 +2560,7 @@
       "converted_pptx_slide": 16,
       "decision": "The first four chunks reveal four ordered paragraphs in editable shape 629; the final chunk adds the separate Key Idea callout in editable shape 637. Preserve all five cumulative states in build-chunk playback order.",
       "build_status": "Five cumulative static states: four paragraph reveals followed by the Key Idea callout.",
-  "review_status": "Round 118 validates outputs 212–216 as five cumulative states against exact Fall PDF page 16. Hide Key Idea background shape 636 with text shape 637 in states 1–4; the final state keeps both editable objects. The native pilot restores Source Sans Pro 36 pt on the final callout and preserves the source bold/color runs. Pilot visual/readback evidence is in batch-02-round118-slide16-review.csv; full-WIP integration and full-deck review remain open.",
+      "review_status": "Round 118 validates outputs 212–216 as five cumulative states against exact Fall PDF page 16. Hide Key Idea background shape 636 with text shape 637 in states 1–4; the final state keeps both editable objects. The native pilot restores Source Sans Pro 36 pt on the final callout and preserves the source bold/color runs. Pilot visual/readback evidence is in batch-02-round118-slide16-review.csv; full-WIP integration and full-deck review remain open.",
       "states": [
         {
           "label": "1/5",
@@ -2571,10 +2571,10 @@
             "visible_paragraphs": {
               "629": 1
             },
-        "hidden_shape_ids": [
-          "636",
-          "637"
-        ]
+            "hidden_shape_ids": [
+              "636",
+              "637"
+            ]
           }
         },
         {
@@ -2586,10 +2586,10 @@
             "visible_paragraphs": {
               "629": 2
             },
-        "hidden_shape_ids": [
-          "636",
-          "637"
-        ]
+            "hidden_shape_ids": [
+              "636",
+              "637"
+            ]
           }
         },
         {
@@ -2601,10 +2601,10 @@
             "visible_paragraphs": {
               "629": 3
             },
-        "hidden_shape_ids": [
-          "636",
-          "637"
-        ]
+            "hidden_shape_ids": [
+              "636",
+              "637"
+            ]
           }
         },
         {
@@ -2616,10 +2616,10 @@
             "visible_paragraphs": {
               "629": 4
             },
-        "hidden_shape_ids": [
-          "636",
-          "637"
-        ]
+            "hidden_shape_ids": [
+              "636",
+              "637"
+            ]
           }
         },
         {

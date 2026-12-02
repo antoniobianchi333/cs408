@@ -1,0 +1,2 @@
+round,output_slide,wip_page,native_slide_id,source_deck,source_slide,build_state,source_reference,google_pdf_pages,google_pdf_sha256,speaker_note_font_pt,native_elements,content_readback,visual_review,revision
+239,8,8,r239o8,03-408st-Test-Anatomy.key,3,static,slides/f26-pdfs/03-408st-Test-Anatomy.pdf page 3,251,629756cc8aef3e4f53f6fbc949980dd6e1fd65082b56bc3d61b0ee31e4359421,9,"title, editable code box, rule",native title/code/rule readback passed,Google PDF page 8 visually matches source PDF page 3,V8kcByiFf1mCyg

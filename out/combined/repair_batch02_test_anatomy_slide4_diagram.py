@@ -28,7 +28,7 @@ import argparse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-PRESENTATION_ID = "1HsgXNJ7KM8oRSr-OpyC0z-T-y_MYTO2dHB3e0Kx85yBs"
+PRESENTATION_ID = "1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs"
 SOURCE_PDF = Path(__file__).resolve().parents[2] / "slides/f26-pdfs/03-408st-Test-Anatomy.pdf"
 EXPECTED_SOURCE_SHA256 = "1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8"
 SLIDES = {
@@ -129,6 +129,26 @@ def source_connectors(root: ET.Element) -> list[list[tuple[float, float, float, 
     return curves
 
 
+def source_straight_connectors(root: ET.Element) -> list[list[tuple[float, float, float, float]]]:
+    """Return the three source paths that contain straight L segments only."""
+    surface = root.find(f"{SVG_NS}g[@id='surface1']")
+    if surface is None:
+        raise ValueError("Could not find SVG surface1")
+    paths = []
+    for path in surface.findall(f".//{SVG_NS}path"):
+        style, d = path.get("style", ""), path.get("d", "")
+        if "fill:none" not in style or "stroke:rgb(0%,0%,0%)" not in style:
+            continue
+        if "C" in d or not 50 <= len(d) < 80 or "L" not in d:
+            continue
+        tx, ty = transform_offset(path)
+        if 480 <= ty <= 710:
+            paths.append(path_segments(d, tx, ty))
+    if len(paths) != 3:
+        raise ValueError(f"Expected 3 straight source connectors; found {len(paths)}")
+    return paths
+
+
 def source_arrowheads(root: ET.Element) -> list[tuple[tuple[float, float], ...]]:
     surface = root.find(f"{SVG_NS}g[@id='surface1']")
     assert surface is not None
@@ -225,19 +245,37 @@ def build(svg_path: Path, selected_outputs: set[int] | None = None) -> dict:
         raise ValueError(f"Fall source PDF checksum changed: {actual_hash}")
     root = ET.parse(svg_path).getroot()
     curves = source_connectors(root)
+    straight = source_straight_connectors(root)
     arrows = source_arrowheads(root)
     requests: list[dict] = []
     for output, slide_id in SLIDES.items():
         if selected_outputs is not None and output not in selected_outputs:
             continue
+        if output in {17, 18}:
+            # Replace the Round 238 curve-only pass with the complete source
+            # geometry, including three omitted straight connectors.
+            for i, segments in enumerate(curves, 1):
+                for j, _ in enumerate(segments, 1):
+                    requests.append({"deleteObject": {"objectId": f"r234o{output}_c{i:02d}_s{j:02d}"}})
+            for i in range(1, len(arrows) + 1):
+                requests.append({"deleteObject": {"objectId": f"r234o{output}_a{i:02d}"}})
         # These are the only native elements replaced. The editable circles,
         # labels, code, legend, target region, and slide title are retained.
-        for suffix in range(FIRST_BROKEN_SOURCE_OBJECT, LAST_BROKEN_SOURCE_OBJECT + 1):
-            requests.append({"deleteObject": {"objectId": f"{slide_id}_i{suffix}"}})
+        if output not in {17, 18}:
+            for suffix in range(FIRST_BROKEN_SOURCE_OBJECT, LAST_BROKEN_SOURCE_OBJECT + 1):
+                requests.append({"deleteObject": {"objectId": f"{slide_id}_i{suffix}"}})
+        # Google imported one straight connector as a long malformed custom
+        # path at object 306. Replace it along with all three PDF line paths.
+        requests.append({"deleteObject": {"objectId": f"{slide_id}_i306"}})
         new_ids = []
         for i, segments in enumerate(curves, 1):
             for j, segment in enumerate(segments, 1):
                 object_id = f"r234o{output}_c{i:02d}_s{j:02d}"
+                new_ids.append(object_id)
+                requests.extend(create_line(slide_id, object_id, segment))
+        for i, segments in enumerate(straight, 1):
+            for j, segment in enumerate(segments, 1):
+                object_id = f"r234o{output}_l{i:02d}_s{j:02d}"
                 new_ids.append(object_id)
                 requests.extend(create_line(slide_id, object_id, segment))
         for i, triangle in enumerate(arrows, 1):
@@ -257,6 +295,7 @@ def build(svg_path: Path, selected_outputs: set[int] | None = None) -> dict:
         "outputs": list(SLIDES),
         "source_pdf_sha256": actual_hash,
         "connectors": len(curves),
+        "straight_connectors": len(straight),
         "arrowheads": len(arrows),
         "replaced_source_object_ids": [
             f"{FIRST_BROKEN_SOURCE_OBJECT}–{LAST_BROKEN_SOURCE_OBJECT}"
