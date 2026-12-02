@@ -40,6 +40,15 @@ PARAGRAPHS = (
 )
 BODY_FONT = 33.12
 TITLE_FONT = 59
+# The WIP is a 1024 x 768 pt Google Slides deck. The exact-source PDF and
+# Google export renders used here are 2134 px wide, so use the actual page
+# width rather than assuming the common 720 pt widescreen page.
+PIXELS_PER_POINT = 2134 / 1024
+WIP_BULLET_CENTERS = ((126, 448), (168, 618), (226, 705), (226, 792),
+                      (226, 879), (168, 966), (226, 1136))
+SOURCE_BULLET_CENTERS = ((148.5, 455), (190.5, 633), (248.5, 725),
+                         (248.5, 816), (248.5, 908), (190.5, 999),
+                         (248.5, 1178))
 BOLD_RANGES = ((3, 23), (35, 44), (46, 55), (57, 67))
 FINAL_BOLD_RANGES = ((295, 314),)
 
@@ -193,14 +202,90 @@ def bullet_font_requests(states: tuple[str, ...]) -> list[dict]:
     return requests
 
 
+def bullet_shape_requests() -> list[dict]:
+    """Mask mismatched imported list glyphs and overlay source-sized editable dots.
+
+    Google Slides ties bullet glyph text styling to paragraph text styling, so
+    the native API cannot keep Source Sans Pro body text while independently
+    restoring the Arial bullet. The white masks cover only the left-gutter
+    marker; the replacement dots are editable native ellipse shapes measured
+    from the exact Fall PDF and positioned using the 150 dpi Google export.
+    """
+    requests: list[dict] = []
+    for state, slide_id in enumerate((*CLONES, SOURCE), start=1):
+        marks = []
+        for bullet_index, ((old_x, old_y), (src_x, src_y)) in enumerate(
+                zip(WIP_BULLET_CENTERS, SOURCE_BULLET_CENTERS), start=1):
+            if bullet_index > state:
+                break
+            # R186 used a 720 pt page-width assumption and placed these shapes
+            # incorrectly. R187 replaces them using the live 1024 pt page.
+            mask_id = f"r187b{233 + state - 1}mask{bullet_index}"
+            dot_id = f"r187b{233 + state - 1}dot{bullet_index}"
+            mask_size = 40 / PIXELS_PER_POINT
+            dot_size = 7.5
+            old_x_pt, old_y_pt = old_x / PIXELS_PER_POINT, old_y / PIXELS_PER_POINT
+            src_x_pt, src_y_pt = src_x / PIXELS_PER_POINT, src_y / PIXELS_PER_POINT
+            requests.append({"createShape": {
+                "objectId": mask_id,
+                "shapeType": "RECTANGLE",
+                "elementProperties": {
+                    "pageObjectId": slide_id,
+                    "size": {"width": {"magnitude": mask_size, "unit": "PT"},
+                             "height": {"magnitude": mask_size, "unit": "PT"}},
+                    "transform": {"scaleX": 1, "scaleY": 1,
+                                  "translateX": old_x_pt - mask_size / 2,
+                                  "translateY": old_y_pt - mask_size / 2,
+                                  "unit": "PT"},
+                },
+            }})
+            requests.append({"updateShapeProperties": {
+                "objectId": mask_id,
+                "shapeProperties": {
+                    "shapeBackgroundFill": {"solidFill": {
+                        "color": {"rgbColor": {"red": 1, "green": 1, "blue": 1}},
+                        "alpha": 1,
+                    }},
+                    "outline": {"propertyState": "NOT_RENDERED"},
+                },
+                "fields": "shapeBackgroundFill,outline.propertyState",
+            }})
+            requests.append({"createShape": {
+                "objectId": dot_id,
+                "shapeType": "ELLIPSE",
+                "elementProperties": {
+                    "pageObjectId": slide_id,
+                    "size": {"width": {"magnitude": dot_size, "unit": "PT"},
+                             "height": {"magnitude": dot_size, "unit": "PT"}},
+                    "transform": {"scaleX": 1, "scaleY": 1,
+                                  "translateX": src_x_pt - dot_size / 2,
+                                  "translateY": src_y_pt - dot_size / 2,
+                                  "unit": "PT"},
+                },
+            }})
+            requests.append({"updateShapeProperties": {
+                "objectId": dot_id,
+                "shapeProperties": {
+                    "shapeBackgroundFill": {"solidFill": {
+                        "color": {"rgbColor": {"red": 0, "green": 0, "blue": 0}},
+                        "alpha": 1,
+                    }},
+                    "outline": {"propertyState": "NOT_RENDERED"},
+                },
+                "fields": "shapeBackgroundFill,outline.propertyState",
+            }})
+    return requests
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("phase", choices=("duplicate", "reorder", "content",
-        "bullet-font-test", "bullet-font"))
+        "bullet-font-test", "bullet-font", "bullet-shapes"))
     args = parser.parse_args()
     requests = (duplicate_requests() if args.phase == "duplicate" else
                 reorder_requests() if args.phase == "reorder" else
                 content_requests() if args.phase == "content" else
+                bullet_shape_requests() if args.phase == "bullet-shapes" else
                 bullet_font_requests(CLONES[:1]) if args.phase == "bullet-font-test" else
                 bullet_font_requests((*CLONES, SOURCE)))
     print(json.dumps({"presentationId": PRESENTATION_ID, "phase": args.phase,

@@ -15,13 +15,15 @@ Disposable render PNGs and contact sheets may be deleted after their findings
 and hashes are recorded in the durable maps/runbooks. Keep any source or repair
 PNG that an active rebuild script still consumes until it is regenerated or
 no longer needed.
-The 2026-12-01 cleanup removed 1,022 Round 153–157 PNGs (319,941,780 bytes) and 677 disposable Round 161–163 low-resolution/intermediate PNGs (56,812,042 bytes). Those cleanup counts and Round 178 render notes are historical. The active WIP remains in the shared root with 219 slides at revision `-JAQkk34rJcs7w`; its fresh 219-page Google PDF is 7,325,431 bytes with SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`. Round 185 output 232 / WIP page 114 passed focused 150 dpi review against exact Fall PDF page 20; the [Round 185 review map](batch-02-round185-slide20-review.csv) records native readback, editable line repair, and evidence.
+The 2026-12-01 cleanup removed 1,022 Round 153–157 PNGs (319,941,780 bytes) and 677 disposable Round 161–163 low-resolution/intermediate PNGs (56,812,042 bytes); these are historical cleanup counts. The former 234-slide Round 191 checkpoint is superseded by the active Batch 2 checkpoint above. Its focused evidence remains in the [Round 191 review map](batch-02-round191-slide25-review.csv).
 Rebuildable PDFs and focused renders remain under ignored `out/.build/` and may
 be absent from a fresh checkout. The Round 167 source-derived AppleSymbols
 image is rebuildable from the tracked asset builder. After durable review
 evidence is recorded, remove disposable renders; retain source or repair assets
 only while an active script needs them. The cleanup paths and render-recovery
 lesson are in the [conversion runbook](../SLIDE_CONVERSION.md#2026-12-01-png-review-render-cleanup).
+
+**Active Batch 2 checkpoint (2026-12-02, 07:35 Indianapolis):** the root WIP has 238 slides, while the 356-output map/local candidate identify 118 missing states. Round 231 removed 27 stale prompt overlays; its PDF and repair evidence are linked below. Batch 2 remains unaccepted. See [diagnostic](batch-02-diagnostic.md), [Round 231 alignment](batch-02-round231-live-wip-alignment.csv), and [Round 231 repair map](batch-02-round231-stale-prompt-repair-review.csv).
 
 ## Required batch artifacts
 
@@ -42,6 +44,8 @@ explicit rectangle geometry for the generated text boxes so Google Slides
 retains them. The divider gets its own generated row in the map.
 Do not split source decks, topics, or meaningful build sequences at batch
 boundaries.
+
+**Superseded Round 230 checkpoint — 2026-12-02 07:05 Indianapolis time (America/Indiana/Indianapolis):** R222–R230 passed focused review for outputs 313–356. R229 repaired the malformed imported diagram in outputs 348–350 using a source-exact lower-region image while preserving editable recap text. Output 298 remains a source-revision discrepancy with an open exact-revision PDF request. The project-root WIP has 238 slides at revision `U7VtyfQIdGrbyw`; its fresh Google PDF is 7,866,836 bytes, SHA256 `ff628d7888eec767cc8c3a0fcdd55af25abfb45bb1a487f1866d29b88d51cdaa`. All 356 output/source-state rows are accounted for. Continue the full 238-page review from WIP page 1, then reconcile maps, notes and local package before acceptance. See [R230](batch-02-round230-slide57-review.csv), [R229](batch-02-round229-slide56-review.csv), [R228](batch-02-round228-slide55-review.csv), the [diagnostic](batch-02-diagnostic.md), and the [plan](../../PLAN.md). Batch 2 remains unaccepted.
 
 Batch 2's current 356-row output map is tracked as
 [`batch-02-expanded-slide-map.csv`](batch-02-expanded-slide-map.csv). It records
@@ -80,13 +84,21 @@ the passed gate. Batch 2 is active. Continue through Batch 16 in order. No
 reason is a good reason to stop before all 16 batches pass acceptance; keep
 advancing independent work and resume delayed operations.
 
-### Batch 2 current checkpoint — 2026-12-02 00:16 Indianapolis (America/Indiana/Indianapolis) (Round 185 focused review passed)
+### Historical Round 190 checkpoint — 2026-12-02 02:24 Indianapolis (America/Indiana/Indianapolis)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `-JAQkk34rJcs7w`. Round 185 repaired output 232 / WIP page 114 / native slide `p60`, the static Input Space slide 20. Readback confirms editable text and diagram objects, six straight lines, a 24-segment native line chain for the source Bézier, and 9 pt speaker notes. The fresh Google PDF has 219 pages, 7,325,431 bytes, SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`; output 232 matches exact Fall PDF page 20 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Continue at output 233 / WIP page 115 / Fall page 21; 124 planned outputs remain. Output 298's four examples and exact-revision source discrepancy, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
+### Batch 2 current checkpoint — 2026-12-02 08:43 Indianapolis time (America/Indiana/Indianapolis), Round 233 export inspected
 
-The [Round 185 native generator](../repair_batch02_inputspace_slide20_native.py) and [one-row review map](batch-02-round185-slide20-review.csv) preserve source/build mapping and repair evidence. Round 184 evidence remains in the [six-row review map](batch-02-round184-slide19-review.csv) and [native generator](../repair_batch02_inputspace_slide19_native.py).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Scoped Drive search finds the same root WIP [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0z-T-y_MYTO2dHB3e0Kx85yBs/edit), but direct Drive metadata and native Slides reads return HTTP 404; the authorized R98 Pilot reads successfully, and no approval prompt is pending. The last verified native state is 250 ordered slides at revision `84kxTfYwAIxq_w`; the 356-output map has 106 missing outputs. Round 232 outputs 3–7 passed review against exact Fall PDF page 2. Round 233 added outputs 10–17 and exported 250 pages (7,945,372 bytes, SHA256 `a007efc7788bd553da58f4d677480796fe374d6169cf53c56e8bc586e8b4896c`). Output 18 has malformed diagram paths; its editable repair generator is ready for the same WIP after native readback returns. Round 236 confirms PDF page 8 is native p4 / output 9; output 8 remains absent and requires insertion. Output 19 and output 298 also remain open. Continue local source/build validation and repair preparation; see the [Round 233 review map](batch-02-round233-test-anatomy-build-review.csv), [diagnostic](batch-02-diagnostic.md), and [plan](../../PLAN.md).
 
-The [Round 183 generator](../repair_batch02_inputspace_slide18_native.py), [one-row review map](batch-02-round183-slide18-review.csv), and [356-row output map](batch-02-expanded-slide-map.csv) preserve source/build mapping, native IDs, editability, note readback, PDF evidence, and the choice to preserve the already matching portrait.
+Round 234 has a prepared [editable diagram-path repair generator](../repair_batch02_test_anatomy_slide4_diagram.py); apply it only after native Slides readback returns a current revision.
+
+The prepared [Round 235 output 19 state generator](../repair_batch02_test_anatomy_slide5_first_state.py) duplicates the retained final `p6` slide and removes only future group 388; run it after inserting output 8, then read back position and objects.
+
+The [Round 192 review map](batch-02-round192-slide26-review.csv) and [native repair generator](../repair_batch02_inputspace_slide26_native.py) preserve the current evidence. See the [Round 191 review map](batch-02-round191-slide25-review.csv) and [356-row source/build map](batch-02-expanded-slide-map.csv).
+
+The earlier Round 191 and Round 190 checkpoints below are historical.
+
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit). It has 234 ordered slides at native revision `WGLDQIp84JVf_A`. Round 190 outputs 251–252 / WIP pages 133–134 / Input Space slide 24 passed focused review against the R129 two-state pilot and exact Fall PDF page 24. Output 251 retains the popped callout shape without the later question text; output 252 adds its question as editable 32 pt Source Sans Pro text rotated to the source callout's slope. The title is 59 pt Source Sans Pro; body paragraphs are 36/34/34 pt with editable emphasis and 16.2 pt bullet markers. Both states retain editable diagram and callout shapes, contain no image fallback, and read back with 9 pt speaker notes. The fresh 234-page Google PDF has 7,427,586 bytes, SHA256 `d906e9d8c15244c096e89835279b2fbdc92ffad926c83b3a883577680e6ffaf5`. The callout intentionally overlaps underlying body/diagram content as in the source build. Continue at output 253 / WIP page 135 / Fall page 25 / Input Space slide 25; 104 planned outputs remain. Output 298 still has four editable examples absent from the available PDF; exact-revision source comparison, full-deck review, map/order validation, complete 9 pt note audit, exception recording, and Batch 2 acceptance remain open. See the [Round 190 review map](batch-02-round190-slide24-review.csv), [native repair generator](../repair_batch02_inputspace_slide24_native.py), [Round 189 review map](batch-02-round189-slide23-review.csv), and [356-row source/build map](batch-02-expanded-slide-map.csv).
 
 ## Round 129 — Input Space slide 24
 

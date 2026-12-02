@@ -4,6 +4,13 @@
 [Google Drive access](GOOGLE_DRIVE_ACCESS.md) ·
 [Pilot folder guide](google-slides-pilot/README.md)
 
+**Current checkpoint — 2026-12-02 09:16 Indianapolis time (America/Indiana/Indianapolis):** Batch 1 is accepted; Batch 2 remains active and unaccepted. Scoped Drive search finds the same root WIP [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0z-T-y_MYTO2dHB3e0Kx85yBs/edit), but direct Drive metadata and native Slides reads return HTTP 404; the authorized R98 Pilot reads successfully, and no approval prompt is pending. The last verified native state is 250 ordered slides at revision `84kxTfYwAIxq_w`; the 356-output map has 106 missing outputs. Round 232 outputs 3–7 passed review against exact Fall PDF page 2. Round 233 added outputs 10–17 and exported 250 pages (7,945,372 bytes, SHA256 `a007efc7788bd553da58f4d677480796fe374d6169cf53c56e8bc586e8b4896c`). Focused review found malformed diagram paths at WIP page 17/output 18; repair these in the same deck when native readback returns. Round 236 confirms PDF page 8 is native p4 / output 9, despite visual similarity to source page 3; output 8 remains absent and requires insertion. Output 19 and output 298 also remain open. Continue independent source/build validation and repair preparation. See the [Round 233 review](final-batches/batch-02-round233-test-anatomy-build-review.csv), [diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
+
+Round 236 source slide 3 mapping review: [map](final-batches/batch-02-round236-slide03-review.csv).
+
+Current Round 233 evidence and repair entry points: [ten-state build review](final-batches/batch-02-round233-test-anatomy-build-review.csv), [editable diagram path repair generator](repair_batch02_test_anatomy_slide4_diagram.py), [356-output map](final-batches/batch-02-expanded-slide-map.csv), and [active diagnostic](final-batches/batch-02-diagnostic.md).
+Current Batch 2 build repairs: [Round 234 diagram paths](repair_batch02_test_anatomy_slide4_diagram.py), [Round 235 output 19](repair_batch02_test_anatomy_slide5_first_state.py). Round 235 runs after output 8 is inserted and native readback confirms the insertion point.
+
 The source inventory contains 2,235 visible slides from 57 Spring-centered
 candidate decks. It is the comparison baseline, not the final selection.
 Content selection is closed for all 57 candidates: use Fall's complete source
@@ -27,33 +34,11 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-02 00:16 Indianapolis (America/Indiana/Indianapolis) (Round 185 focused review passed)
+## Current final-batch status — 2026-12-02 09:16 Indianapolis time (America/Indiana/Indianapolis), Round 236 source slide 3 mapping reviewed
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `-JAQkk34rJcs7w`. Round 185 repaired output 232 / WIP page 114 / native slide `p60`, the static Input Space slide 20 / exact Fall PDF page 20. The title, prose, and tree labels remain editable; the six straight branches are native lines and the source Bézier is represented by 24 editable line segments. Native readback confirms the old import strokes are hidden rather than deleted, the inaccurate preset curve is removed, and the speaker note is 9 pt. The fresh Google PDF has 219 pages, 7,325,431 bytes, SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`; page 114 passed focused 150 dpi review against the exact Fall source. See the [Round 185 review map](final-batches/batch-02-round185-slide20-review.csv), [native generator](repair_batch02_inputspace_slide20_native.py), and [356-row map](final-batches/batch-02-expanded-slide-map.csv). Continue at output 233 / WIP page 115 / Fall page 21 / Keynote slide 21; 124 planned outputs remain after output 232. Output 298 still has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Scoped Drive search finds the same root WIP [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0z-T-y_MYTO2dHB3e0Kx85yBs/edit), updated at 07:59 Indianapolis time, but native Slides metadata, outline, and page reads return HTTP 404 for this WIP; the authorized R98 Pilot reads successfully. The last verified native state is 250 ordered slides at revision `84kxTfYwAIxq_w`; the 356-output map has 106 missing outputs. Round 232 outputs 3–7 passed review against exact Fall PDF page 2. Round 233 added outputs 10–17 and exported 250 pages (7,945,372 bytes, SHA256 `a007efc7788bd553da58f4d677480796fe374d6169cf53c56e8bc586e8b4896c`). Focused review found malformed diagram paths at WIP page 17/output 18; repair these in the same deck when native Slides readback is available, then re-export and inspect pages 8–18 against Fall PDF pages 4–5. Output 8, output 19, and output 298 remain open. No approval is pending; Google Drive search and session-wide LibreOffice permissions are active. See the [Round 233 review map](final-batches/batch-02-round233-test-anatomy-build-review.csv), [diagnostic](final-batches/batch-02-diagnostic.md), and [plan](../PLAN.md).
 
-
-The source-selection decisions and 16 conceptual boundaries are unchanged.
-The completed Round 185 repair is tracked in
-[the Round 185 native generator](repair_batch02_inputspace_slide20_native.py), and its focused review is recorded in the [Round 185 review map](final-batches/batch-02-round185-slide20-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
-The [Round 184 native generator](repair_batch02_inputspace_slide19_native.py) and [six-row review map](final-batches/batch-02-round184-slide19-review.csv) retain the preceding repair evidence.
-
-The completed Round 183 repair is tracked in
-[the Round 183 native generator](repair_batch02_inputspace_slide18_native.py), and its focused review is recorded in the [Round 183 review map](final-batches/batch-02-round183-slide18-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
-
-The completed Round 182 repair is tracked in
-[the Round 182 generator](repair_batch02_round182_slide17_native.py), and its
-focused review is recorded in the [Round 182 review map](final-batches/batch-02-round182-slide17-review.csv)
-beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
-
-The completed Round 181 repair is tracked in
-[the Round 181 generator](repair_batch02_round181_slide16_native.py), and its
-focused review is recorded in the [Round 181 review map](final-batches/batch-02-round181-slide16-review.csv)
-beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
-
-The completed Round 180 repair is tracked in
-[the Round 180 generator](repair_batch02_round179_slide15_builds.py), and its
-focused review is recorded in the [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv)
-beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+The [Round 192 review map](final-batches/batch-02-round192-slide26-review.csv), [native repair generator](repair_batch02_inputspace_slide26_native.py), [Round 191 review map](final-batches/batch-02-round191-slide25-review.csv), and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) preserve current repair evidence.
 
 ### Historical Round 167 focused review — outputs 340–347
 
@@ -674,3 +659,6 @@ Its Google PDF control matches the Round 4 export pixel for pixel. A local
 LibreOffice render substituted a wider font for Bebas Neue; use Google's PDF
 to judge the import and do not reduce a font solely to compensate for that
 local substitution. See the runbook for reusable rules and current open work.
+
+
+Current Batch 2 work is recorded in the [Round 236 source slide 3 mapping review](final-batches/batch-02-round236-slide03-review.csv), the [Round 233 ten-state Test Anatomy review map](final-batches/batch-02-round233-test-anatomy-build-review.csv), and the [356-output source/build map](final-batches/batch-02-expanded-slide-map.csv). The last verified WIP has 250 pages; the corrected map has 106 outputs missing. Output 8 is absent, and page 17 has a malformed diagram import to repair after native readback returns. Native Slides reads currently return HTTP 404 for the WIP.
