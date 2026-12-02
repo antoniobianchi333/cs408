@@ -496,7 +496,7 @@
       ]
     },
     {
-      "output_slide": 18,
+      "output_slide": 47,
       "source_filename": "03-408st-Test-Anatomy.key",
       "source_topic": "Unit/Integration Testing and RIPR",
       "source_keynote_slide_order": 17,
@@ -504,7 +504,7 @@
       "converted_pptx_slide": 17,
       "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (460). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "Round 247 integrated outputs 47–50 as the first four cumulative states and retained p18 at output 51 as 5/5. Native readback confirms the exact order, five paragraph counts, 0.80-alpha background washes, editable source objects, and 9 pt speaker notes. Fresh Google PDF pages 47–51 were reviewed against exact Fall PDF page 16 plus the decoded five-chunk Keynote sequence. See batch-02-round247-test-anatomy-slide17-review.csv.",
       "states": [
         {
           "label": "1/5",
@@ -561,6 +561,20 @@
             }
           }
         }
+      ],
+      "live_wip_positions": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "native_slide_ids": [
+        "r247o47",
+        "r247o48",
+        "r247o49",
+        "r247o50",
+        "p18"
       ]
     },
     {

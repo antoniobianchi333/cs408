@@ -1,0 +1,3 @@
+round,map_output,wip_page,native_slide_id,source_deck,source_slide_order,source_state,prior_map_position,current_verified_position,live_revision,evidence
+247,8,8,r239o8,03-408st-Test-Anatomy.key,3,source slide 3 candidate,8,8,K7t2tXo2KwBuUA,"Fresh get_presentation readback returns p3 at page 7, r239o8 at page 8, and p4 at page 9. Output 8 remains mapped to r239o8 at page 8."
+247,9,9,p4,03-408st-Test-Anatomy.key,4,build state 1/10,8,9,K7t2tXo2KwBuUA,"Fresh get_presentation readback returns p3 at page 7, r239o8 at page 8, and p4 at page 9. Corrected the duplicate page-8 assignment in the 356-output map; no slide content or order was changed."
