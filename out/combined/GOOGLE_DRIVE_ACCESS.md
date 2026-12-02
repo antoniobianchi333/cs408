@@ -26,7 +26,7 @@ Fault/Error repairs, export, and full-page review. Rounds 48–50 also
 document the verified native Slides comment workflow and follow-up user
 confirmation. The current session and Batch 2 WIP checkpoint is in
 [Verified for this project](#verified-for-this-project); detailed current page-repair
-evidence is in the [Round 181 runbook entry](SLIDE_CONVERSION.md#round-181--input-space-slide-16-outputs-212216-focused-review-passed).
+evidence is in the [Round 183 runbook entry](SLIDE_CONVERSION.md#round-183--input-space-slide-18-output-225-focused-review-passed).
 The remaining round records are historical technical evidence; use the current
 plan and diagnostic for active work.
 Rounds 26–27 expanded the local Batch 1 candidate; Round 28 verified the five

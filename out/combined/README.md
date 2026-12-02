@@ -59,7 +59,7 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. Use the current
-Round 182 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
+Round 183 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
 for live status.
 
 The dated pilot and integration notes below are historical checkpoints. Use
@@ -482,7 +482,7 @@ the exact Fall PDF shows only the final state. The user confirmed the schedule
 slide is fine, so no exception remains; see the [Batch 1 acceptance
 record](final-batches/batch-01-acceptance.md).
 
-This is a historical checkpoint: the WIP then had 202 slides at revision `pM0riyLU2eCeGg`, and Round 179 reviewed output 209. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical too. Outputs 210–211 have since passed focused Round 180 review. Use the current status at the top and continue at output 225. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
+This is a historical checkpoint: the WIP then had 202 slides at revision `pM0riyLU2eCeGg`, and Round 179 reviewed output 209. The 147-slide Round 165 and 151-slide Round 166 snapshots below are historical too. Outputs 210–211 have since passed focused Round 180 review. Use the current status at the top and the active queue in `out/PLAN.md`; the historical next pointer to output 225 is superseded. Output 298's exact-revision reference, full-deck review, deckwide note audit, map/order validation, and Batch 2 gate remain open. See the [current Batch 2 diagnostic](final-batches/batch-02-diagnostic.md) and [plan](../PLAN.md).
 
 ## Verification
 
@@ -606,12 +606,15 @@ Fall PDF page 15. The current pilot revision is `yzoS-V6LRu6U3w`; its 21-page
 Google PDF is 234,645 bytes, SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
 reuses existing pilot evidence and does not create a new deck. The line objects
-and crossed table remain editable. Full-WIP integration and full-export review
-remain open. See the [R117 review map](final-batches/batch-02-round117-slide15-review.csv).
+and crossed table remain editable. At that pilot checkpoint, full-WIP
+integration and full-export review remained open; Round 180 later integrated
+outputs 210–211 and reviewed the fresh full export. See the [R117 review
+map](final-batches/batch-02-round117-slide15-review.csv) and the current
+Round 183 checkpoint above.
 
 
 
-Round 118 verifies outputs 212–216 / Input Space slide 16 in a five-page Google pilot against exact Fall PDF page 16. The editable Key Idea panel and text appear only in the final state; Source Sans Pro 36 pt restores the exact three-line wrap while preserving mixed emphasis. The PDF has 283,754 bytes and SHA256 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This pilot is not full-WIP integration. Continue at output 225 / slide 18 after using the existing full review of slide 17. Outputs 180–224 still need full-WIP integration and full-export confirmation.
+Round 118 verifies outputs 212–216 / Input Space slide 16 in a five-page Google pilot against exact Fall PDF page 16. The editable Key Idea panel and text appear only in the final state; Source Sans Pro 36 pt restores the exact three-line wrap while preserving mixed emphasis. The PDF has 283,754 bytes and SHA256 `73677f6da5e6e8824ca14182aea723cdff7176d57d666f34793063a90e9fff0a`. This is historical pilot evidence, not the current integration state: outputs 180–225 have since been integrated, and output 225 passed focused full-WIP review in Round 183. Continue at output 226 / WIP page 108 / Fall PDF page 19; the full Batch 2 acceptance review remains open.
 
 Round 104 repairs expanded output 109 / Input Space source slide 1. The editable
 title panel and source Bebas Neue 97 pt title are layered above the photo and

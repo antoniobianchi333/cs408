@@ -36,7 +36,7 @@ The fresh Google PDF has 214 pages, 7,313,279 bytes, SHA256 `e9eacb3573628556a99
 
 The tracked [native request generator](../repair_batch02_round181_slide16_native.py) duplicated live slide `p56` into four clones and moved the original to the fifth/final state. Outputs 212–215 reveal the four editable paragraphs cumulatively; output 216 adds the Key Idea callout. Both editable callout objects were removed from states 1–4. Source Sans Pro 36 pt was restored on the final callout while preserving bold and color runs.
 
-The same project-root WIP has 207 ordered slides at revision `kRk3MWmi36SvVQ`. Outputs 212–216 occupy WIP pages 94–98 as `r181o212`–`r181o215` and `p56`. Native readback confirms expected element counts, callout visibility, and 9 pt notes. The fresh Google PDF has 207 pages, 7,295,821 bytes, SHA256 `6ad75b1c52854c67d0f3057149ead9d660661bd987ef612cd0cb6a5a70232711`. Pages 94–98 passed 150 dpi review against exact Fall PDF page 16. The [five-row review map](batch-02-round181-slide16-review.csv) and 356-row source/build map preserve mappings and evidence. Batch 2 remains unaccepted. This was the active pointer at Round 181; Round 182 has since passed focused review. Continue at output 225 / WIP page 107 / Fall page 18 / Keynote slide 18.
+The same project-root WIP has 207 ordered slides at revision `kRk3MWmi36SvVQ`. Outputs 212–216 occupy WIP pages 94–98 as `r181o212`–`r181o215` and `p56`. Native readback confirms expected element counts, callout visibility, and 9 pt notes. The fresh Google PDF has 207 pages, 7,295,821 bytes, SHA256 `6ad75b1c52854c67d0f3057149ead9d660661bd987ef612cd0cb6a5a70232711`. Pages 94–98 passed 150 dpi review against exact Fall PDF page 16. The [five-row review map](batch-02-round181-slide16-review.csv) and 356-row source/build map preserve mappings and evidence. Batch 2 remains unaccepted. This was the active pointer at Round 181; Rounds 182–183 have since passed focused review. The current pointer is output 226 / WIP page 108 / Fall page 19 / Keynote slide 19.
 
 ## Historical Round 179 — Input Space slide 14, output 209
 
@@ -118,7 +118,7 @@ The final Google PDF has 176 pages, 7,269,165 bytes, SHA256 `16363e78397d6640eb2
 
 The first 72 dpi helper rendering exceeded its local process wait after saving a valid PDF and producing the pages. A fresh helper run at 36 dpi completed the full 176-page render; the nine changed pages were then rendered at 150 dpi for inspection. A direct connector fetch returned extracted slide text rather than PDF bytes; use the documented export/render helper and bounded `include_base64: true` wrapper for the local PDF handoff.
 
-This Round 175 next pointer was superseded by Rounds 176–180 above. Round 182 has since passed focused review; continue at output 225 / WIP page 107 / Fall PDF page 18 / Keynote slide 18. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source PDF remains requested. There are 145 planned output rows after output 211. Full-deck review, map/order validation, remaining exceptions, and Batch 2 acceptance remain open.
+This Round 175 next pointer was superseded by Rounds 176–180 above. Round 183 has since passed focused review; the current pointer is output 226 / WIP page 108 / Fall PDF page 19 / Keynote slide 19. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; its complete exact-revision source PDF remains requested. There are 145 planned output rows after output 211. Full-deck review, map/order validation, remaining exceptions, and Batch 2 acceptance remain open.
 
 ## Round 173 — Input Space page 8, outputs 167–169
 
@@ -130,7 +130,7 @@ The fresh 168-page Google PDF has SHA256 `0f7adedcdaac832f29e427faf00bb727357285
 
 The working expanded map was found with only 166 rows even though the tracked baseline had 356. Rows 1–166 from the active copy were preserved; baseline rows 167–356 were restored and outputs 167–169 were updated from this review. The resulting map has 356 data rows and contiguous output IDs; selected content and batch boundaries did not change.
 
-This Round 173 next pointer was superseded by Rounds 174–180. Round 182 has since passed focused review; continue at output 225 / WIP page 107 / Fall PDF page 18 / Keynote slide 18. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; the complete exact-revision source PDF remains requested. Do not begin Batch 3 until the complete Batch 2 gate passes.
+This Round 173 next pointer was superseded by Rounds 174–180. Round 183 has since passed focused review; the current pointer is output 226 / WIP page 108 / Fall PDF page 19 / Keynote slide 19. Output 298 / WIP page 107 / Fall page 36 still has four editable examples absent from the available PDF; the complete exact-revision source PDF remains requested. Do not begin Batch 3 until the complete Batch 2 gate passes.
 
 ## Round 172 — Input Space page 7, outputs 165–166
 
@@ -857,7 +857,7 @@ round did not perform it.
 The [Round 148 review map](batch-02-round148-slide35-review.csv) records the
 source/build and WIP page mapping. This does not complete the full-batch review.
 
-See the [Round 148 conversion notes](../SLIDE_CONVERSION.md#round-148--input-space-pdf-page-35-three-state-pilot).
+See the [Round 148 conversion notes](../SLIDE_CONVERSION.md#round-148--input-space-pdf-page-35-three-state-repair-and-wip-integration).
 
 ## Round 147 — Input Space slide 34 / outputs 285–294
 
@@ -899,7 +899,7 @@ See the [R147 review map](batch-02-round147-slide34-review.csv) and the
 
 **Historical-entry note:** Every section below Round 154 records the state at
 its own round. Earlier instructions and WIP counts are superseded by the
-current Round 182 checkpoint above and ordered queue in PLAN.md.
+current Round 183 checkpoint above and ordered queue in PLAN.md.
 
 ## Round 146 — Input Space slide 33 / outputs 276–284
 
@@ -1376,12 +1376,11 @@ the 92-slide root WIP was unchanged. The five outputs still need integration
 into the current 203-slide WIP and a fresh full-deck export review. See the
 [R118 review map](batch-02-round118-slide16-review.csv).
 
-This next pointer was current in the Round 118 era and was superseded by later
-rounds. Round 121 reviewed outputs 226–231; Round 182 most recently completed
-outputs 210–211. For live work, integrate outputs 212–216, then 217–224, as
-listed in the current integration queue above. Outputs 180–197 and 198–211
-have since been integrated and received focused reviews; full-deck comparison
-and Batch 2 acceptance remain open.
+This next pointer was current in the Round 118 era and has been superseded.
+Round 121 reviewed outputs 226–231 in a pilot. Full-WIP integration and
+focused review later completed for outputs 180–225 through Rounds 174–183.
+The active queue above resumes at output 226; full-deck comparison and Batch 2
+acceptance remain open.
 
 The latest full Google PDF is Round 74 at revision
 `l-oeZoiXRn3Mfg`: 92 pages, 6,746,826 bytes, SHA256
