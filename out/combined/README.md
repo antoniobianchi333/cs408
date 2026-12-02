@@ -27,14 +27,15 @@ Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay,
 Deterministic Execution, and Static Testing Tools. Conversion and source/build
 mapping remain to be completed in their assigned batches.
 
-## Current final-batch status — 2026-12-01 20:15 Indianapolis (America/Indiana/Indianapolis) (Round 184 focused review passed)
+## Current final-batch status — 2026-12-02 00:16 Indianapolis (America/Indiana/Indianapolis) (Round 185 focused review passed)
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `hvyZ-ixAgCRxNg`. Round 184 integrated six ordered states as outputs 226–231 / WIP pages 108–113 for Input Space slide 19. Native readback confirms editable text and the full 3×4 table with all 12 values, source-matched table rules, and 9 pt notes. The fresh Google PDF has 219 pages, 7,324,246 bytes, SHA256 `03b70bb368dc5eda7530a97f9dbb4407451ac4916cc93278cdd61ccace27fdc2`; pages 108–113 passed 150 dpi review, and page 113 matches exact Fall page 19 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). See the [Round 184 review map](final-batches/batch-02-round184-slide19-review.csv), [native generator](repair_batch02_inputspace_slide19_native.py), and 356-row map. Continue at output 232 / WIP page 114 / Fall page 20 / Keynote slide 20; 125 planned outputs remain. Output 298 still has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. The same project-root WIP is [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit), with 219 ordered slides at revision `-JAQkk34rJcs7w`. Round 185 repaired output 232 / WIP page 114 / native slide `p60`, the static Input Space slide 20 / exact Fall PDF page 20. The title, prose, and tree labels remain editable; the six straight branches are native lines and the source Bézier is represented by 24 editable line segments. Native readback confirms the old import strokes are hidden rather than deleted, the inaccurate preset curve is removed, and the speaker note is 9 pt. The fresh Google PDF has 219 pages, 7,325,431 bytes, SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`; page 114 passed focused 150 dpi review against the exact Fall source. See the [Round 185 review map](final-batches/batch-02-round185-slide20-review.csv), [native generator](repair_batch02_inputspace_slide20_native.py), and [356-row map](final-batches/batch-02-expanded-slide-map.csv). Continue at output 233 / WIP page 115 / Fall page 21 / Keynote slide 21; 124 planned outputs remain after output 232. Output 298 still has four editable examples absent from the available PDF; its exact-revision reference, full-deck review, map/order validation, deckwide note audit, exceptions, and Batch 2 acceptance remain open.
 
 
 The source-selection decisions and 16 conceptual boundaries are unchanged.
-The completed Round 184 repair is tracked in
-[the Round 184 native generator](repair_batch02_inputspace_slide19_native.py), and its focused review is recorded in the [Round 184 review map](final-batches/batch-02-round184-slide19-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+The completed Round 185 repair is tracked in
+[the Round 185 native generator](repair_batch02_inputspace_slide20_native.py), and its focused review is recorded in the [Round 185 review map](final-batches/batch-02-round185-slide20-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
+The [Round 184 native generator](repair_batch02_inputspace_slide19_native.py) and [six-row review map](final-batches/batch-02-round184-slide19-review.csv) retain the preceding repair evidence.
 
 The completed Round 183 repair is tracked in
 [the Round 183 native generator](repair_batch02_inputspace_slide18_native.py), and its focused review is recorded in the [Round 183 review map](final-batches/batch-02-round183-slide18-review.csv) beside the [356-row output map](final-batches/batch-02-expanded-slide-map.csv).
@@ -62,11 +63,11 @@ native ID, editable objects, notes, and visual evidence. Editable
 text/shapes/arrows remain native; only a four-glyph AppleSymbols group is an
 image fallback. The Fall PDF omits connector arrows that the later Keynote
 build encodes; the visual source/build delta is documented. Use the current
-Round 184 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
+Round 185 checkpoint and [active diagnostic](final-batches/batch-02-diagnostic.md)
 for live status.
 
 The dated pilot and integration notes below are historical checkpoints. Use
-the Round 184 checkpoint above, the active diagnostic, and [plan](../PLAN.md).
+the Round 185 checkpoint above, the active diagnostic, and [plan](../PLAN.md).
 
 
 ## Test the editable import first
