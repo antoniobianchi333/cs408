@@ -663,3 +663,7 @@ local substitution. See the runbook for reusable rules and current open work.
 
 
 Current Batch 2 work is recorded in the [Round 236 source slide 3 mapping review](final-batches/batch-02-round236-slide03-review.csv), the [Round 233 ten-state Test Anatomy review map](final-batches/batch-02-round233-test-anatomy-build-review.csv), and the [356-output source/build map](final-batches/batch-02-expanded-slide-map.csv). The last verified WIP has 250 pages; the corrected map has 106 outputs missing. Output 8 is absent, and page 17 has a malformed diagram import to repair after native readback returns. Native Slides reads currently return HTTP 404 for the WIP.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

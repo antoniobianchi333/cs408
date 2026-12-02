@@ -167,3 +167,7 @@ repair count is not yet established; the PDF and checksum are recorded in the
 [Round 47 runbook entry](out/combined/SLIDE_CONVERSION.md#round-47--full-wip-google-export-and-visual-scan).
 Batch 1 still needs confirmed repairs, a post-repair export and review, the
 exception record, and acceptance. Do not start Batch 2 yet.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

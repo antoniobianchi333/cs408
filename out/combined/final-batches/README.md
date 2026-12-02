@@ -704,3 +704,7 @@ Add one record per batch here as it is completed. Do not label a batch
 complete based only on a successful import, matching page count, or a text
 alignment score. Acceptance requires visual inspection of every exported
 Google PDF page and documented resolution of every flagged mismatch.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

@@ -1148,3 +1148,7 @@ temporary approval, source, tool, or session delay is not a reason to mark the
 project stalled or abandon it: record the specific dependency in STATUS, keep
 working on independent tasks, and resume the dependent step when available. The
 goal is complete only after all 16 full batches are uploaded and verified.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

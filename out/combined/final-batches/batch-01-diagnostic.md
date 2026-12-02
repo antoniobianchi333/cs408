@@ -855,3 +855,7 @@ records for the native Google links and PDF renders.
 - `MANUALLYCONVERT.md` remains empty: no exact-reference PDF gap for Batch 1
   requires a manual Keynote export. Resolve source coverage gaps for later
   batches when they become active.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

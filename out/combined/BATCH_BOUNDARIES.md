@@ -86,3 +86,7 @@ repair record, and acceptance date. A group is not complete until the map
 includes every original source deck, every generated divider, every
 meaningful build state, and every final output slide, and the Google PDF has
 been reviewed page by page against the best available exact-revision source.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

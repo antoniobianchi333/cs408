@@ -34,3 +34,7 @@ The user confirmed the only remaining page-level disposition: output 29 / `p26` 
 No reason is a good reason to stop before all 16 batches pass their acceptance
 gates. Keep progressing after this Batch 1 acceptance and through every later
 batch.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.

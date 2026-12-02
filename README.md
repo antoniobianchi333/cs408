@@ -799,3 +799,7 @@ R101 also repairs Test Anatomy source slide 10, outputs 31–36: the unmapped pr
 
 
 R102 repairs Test Anatomy source slide 11 outputs 37–41 using the same source-matched pale image treatment and text stacking. The six-slide pilot contact sheet is visually checked against Fall PDF page 10; its PDF SHA256 is `f9611b7598d14f286fd66f36ef9ee22213985beed070ed37b3293c90a1413392`. Full candidate review remains open.
+
+## Persistent project continuity rule
+
+**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.
