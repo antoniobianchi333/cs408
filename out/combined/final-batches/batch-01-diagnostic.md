@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-11-29 after Round 58
+**Updated:** 2026-12-03 12:41 EST Indianapolis time; the live accepted deck was rechecked against its recorded revision and acceptance PDF.
 **Status:** Batch 1 is accepted. The source/build order is decoded and all 52
 build-bearing source slides are classified: 37 expand into 198 cumulative
 states and 15 remain static. The 272-row source/build map matches the 272-slide
@@ -12,7 +12,11 @@ independent work whenever a dependency is delayed.
 The repair queues and “not accepted” statements in older sections below are
 historical checkpoints from before Round 58. They are superseded by the
 passed [Batch 1 acceptance record](batch-01-acceptance.md); Batch 1 has no open
-acceptance exception. Current project work is Batch 2.
+acceptance exception. The 2026-12-03 live recheck confirms the accepted Drive
+deck remains at the exact accepted revision and 272-slide count; see the
+[acceptance record](batch-01-acceptance.md). Per the user's instruction,
+Batch 3 must wait until Batch 2 also receives an explicit visual double-check
+and passes its acceptance gate. Current project work is Batch 2.
 
 ## Accepted native deck and visual review
 

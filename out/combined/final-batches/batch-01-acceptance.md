@@ -3,6 +3,19 @@
 **Status:** Accepted on 2026-11-29.
 **Acceptance review:** Round 58, following the Round 57 structural validation.
 
+## Live visual-status double-check — 2026-12-03
+
+The accepted deck was rechecked before proceeding to Batch 3, as the user
+directed. Fresh Drive metadata confirms the same native presentation ID, the
+accepted title, native Slides MIME type, and CS 408 project-root parent. Its
+Drive `modifiedTime` remains 2026-11-29T18:22:54.504Z. A fresh Slides readback
+confirms 272 slides at revision `LKa7qE7SnaYQHQ`, exactly the revision recorded
+at acceptance. The deck has not changed since the 272-page Google PDF and
+Round 56b full-page visual review recorded below, so that acceptance evidence
+still describes the current deck. No new visual discrepancy or acceptance
+exception was found; Batch 1 remains accepted. Batch 3 remains on hold until
+Batch 2 also passes its current-WIP visual double-check and acceptance gate.
+
 ## Native deck and evidence
 
 - Native Google Slides deck: [CS408 Batch 1 - accepted - 272 slides (Round 57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit), Drive ID `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Fresh metadata after the in-place rename confirms native Slides MIME type and parent folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`.

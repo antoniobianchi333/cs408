@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Boundary status:** the source-selection audit and all 16 conceptual boundaries are complete. The boundary definitions below remain authoritative and unchanged. Batch 1 is accepted; Batch 2 is active and unaccepted. For live slide count, revision, next output, and remaining acceptance work, use the [current plan](../PLAN.md) and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
+**Boundary status — 2026-12-03 15:56 EST Indianapolis time:** source-selection and all 16 boundaries are complete and unchanged. Batch 1 is accepted and visually double-checked. Batch 2 is active and unaccepted. Round 310 repaired and full-size reviewed output 2; the 356-slide WIP at `sTPlwCN5ZubEPA` has a fresh 356-page Google PDF, 8,875,051 bytes, SHA256 `4fda58e00aaabe7e017f1a0bcd61e577f40380fcf7044ce9c149af2118699eae`. Round 309 screened outputs 1–267; detailed follow-up and source/build reconciliation remain open. Current native IDs align with all 356 map positions, both dividers pass native-style readback, and all 1,441 note runs are 9 pt. Output 298 awaits the complete Keynote PDF; output 2 has a documented lower-title width difference of about 2%. Do not start Batch 3 until Batch 1 and Batch 2 have both been double-checked and Batch 2 passes acceptance. See the [current plan](../PLAN.md) and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
 
 ## Fixed rules
 
