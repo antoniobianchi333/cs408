@@ -18,6 +18,8 @@ Batch 2 also passes its current-WIP visual double-check and acceptance gate.
 
 ## Native deck and evidence
 
+The ignored local PDF/render scratch used during acceptance was purged on 2026-12-03 to recover disk space. Its page count, byte size, hash, tracked review CSV, source/build map, and live accepted Drive deck remain the durable acceptance evidence; historical `.build` paths are provenance only and are not expected to exist.
+
 - Native Google Slides deck: [CS408 Batch 1 - accepted - 272 slides (Round 57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit), Drive ID `1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME`. Fresh metadata after the in-place rename confirms native Slides MIME type and parent folder `16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`.
 - The live presentation was read before acceptance at revision `LKa7qE7SnaYQHQ`: 272 slides in the final candidate order. Output 29 is native slide object `p26`; its schedule content was left unchanged.
 - Latest Google PDF: 272 pages, 8,082,562 bytes, SHA256 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. The full export and 272-page visual review are recorded in the Round 56b review CSV. All pages were compared against the best available exact-revision Fall PDF; intermediate build states were checked against decoded Keynote order where PDFs show only final states.

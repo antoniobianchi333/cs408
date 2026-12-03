@@ -1,8 +1,10 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-12-03 16:58 EST Indianapolis time; Round 312 reviewed outputs 42–51 on the current Batch 2 export. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request.
+**Last checked:** 2026-12-03 17:08 EST Indianapolis time; Round 312 reviewed outputs 42–51 on the current Batch 2 export. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request.
 
 Batch 1 remains accepted after today’s live check. Batch 2 is active and unaccepted: native WIP revision `EENXVG5tHbTwhA`, 356 slides; latest Google PDF SHA256 `2f27c57fa5569fef9ee328ae32d56aeaf08a7dabeafebe38fcd0a686b179cf0a`. Round 312 reviewed outputs 42–51 against exact Fall pages/build order, including the repaired editable output 45 callout. Continue full-size review for outputs 1–41 and 52–267; output 298 still needs the complete exact-revision Keynote PDF. Source/build reconciliation, exception disposition, package/order checks, and Batch 2 acceptance remain open. Batch 3 stays on hold pending both visual double-checks and Batch 2 acceptance. Drive and LibreOffice permissions are active; the usage helper timed out, so current percentages are unavailable. `GOAL.md` is unchanged.
+
+Scratch cleanup on 2026-12-03 removed ignored `out/.build/`, Python caches, and the temporary page-bbox file after review evidence was captured. No source PDFs or course PNG assets were deleted.
 
 The Test Anatomy Fall PDF has the same
 37-page span as the Keynote but predates a later Keynote update; use it as a

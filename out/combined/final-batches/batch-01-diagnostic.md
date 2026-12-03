@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-12-03 16:58 EST Indianapolis time; the accepted live deck was rechecked earlier today against its recorded revision and acceptance PDF. Batch 2 remains the active unaccepted batch; see its diagnostic and the root plan for current work.
+**Updated:** 2026-12-03 17:08 EST Indianapolis time; the accepted live deck was rechecked earlier today against its recorded revision and acceptance PDF. Batch 2 remains the active unaccepted batch; see its diagnostic and the root plan for current work.
 **Status:** Batch 1 is accepted. The source/build order is decoded and all 52
 build-bearing source slides are classified: 37 expand into 198 cumulative
 states and 15 remain static. The 272-row source/build map matches the 272-slide
@@ -32,9 +32,9 @@ native readback confirms their exact filename/topic text. Output 63 is an
 Introduction build state, not the second divider; page 63 was the position in
 the earlier 142-slide WIP before build-state integration.
 
-The latest Google PDF is
-`out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf`,
-272 pages, 8,082,562 bytes, SHA256
+The latest Google PDF is the Round 56b connected export. Its local ignored
+`.build` copy was removed in the 2026-12-03 scratch cleanup. The durable
+evidence is 272 pages, 8,082,562 bytes, SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. It was
 exported from the connected Drive/Slides tools using the documented no-curl
 path. Round 56b inspected all 272 pages in 34 source-mapped contact sheets.
@@ -94,10 +94,12 @@ inferred.
 
 The user confirmed on 2026-11-29 that output 29 / `p26` is fine as it stands;
 no correction was required. All Batch 1 gates pass, and the full evidence is in
-the [acceptance record](batch-01-acceptance.md). Batch 2 may proceed. Older
-open-work statements below belong to their dated checkpoints and are
-superseded by Round 58. Continue the ordered project through Batch 16 and
-accept each complete batch before starting the next.
+the [acceptance record](batch-01-acceptance.md). Batch 2 is now active and
+unaccepted; Batch 3 remains on hold until Batch 1 and Batch 2 are both
+double-checked and Batch 2 passes acceptance. Older open-work statements below
+belong to their dated checkpoints and are superseded by Round 58. Continue the
+ordered project through Batch 16 and accept each complete batch before starting
+the next.
 
 ## Round 58 — Batch 1 acceptance
 
