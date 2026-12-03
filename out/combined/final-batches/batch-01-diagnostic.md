@@ -552,7 +552,7 @@ need a separate review because one active slide can have many build chunks.
 [`audit_batch_source_alignment.py`](../audit_batch_source_alignment.py)
 produced an ordered text-based page alignment. It proposes 30 Introduction
 and 79 Fault/Error candidate slide matches. The four CSVs linked from the
-[batch workspace index](README.md) preserve both the page proposals and the
+[batch workspace index](../../../README.md#final-batch-workspace-and-acceptance-records) preserve both the page proposals and the
 audit of unmatched candidate slides. Alignment scores are triage evidence;
 they do not prove visual correctness or source visibility.
 

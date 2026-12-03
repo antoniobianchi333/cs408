@@ -92,9 +92,22 @@ def typography_requests() -> list[dict]:
             }},
             {"updateParagraphStyle": {
                 "objectId": body_id,
+                "textRange": {"type": "FIXED_RANGE", "startIndex": 0, "endIndex": 62},
+                "style": {
+                    "indentStart": {"magnitude": 22.223, "unit": "PT"},
+                    "indentFirstLine": {"magnitude": 17.188, "unit": "PT"},
+                },
+                "fields": "indentStart,indentFirstLine",
+            }},
+            {"updateParagraphStyle": {
+                "objectId": body_id,
                 "textRange": {"type": "FIXED_RANGE", "startIndex": 62, "endIndex": 125},
-                "style": {"indentEnd": {"magnitude": 24, "unit": "PT"}},
-                "fields": "indentEnd",
+                "style": {
+                    "indentStart": {"magnitude": 38.467, "unit": "PT"},
+                    "indentFirstLine": {"magnitude": 37.188, "unit": "PT"},
+                    "indentEnd": {"magnitude": 42.112, "unit": "PT"},
+                },
+                "fields": "indentStart,indentFirstLine,indentEnd",
             }},
         ])
     return requests

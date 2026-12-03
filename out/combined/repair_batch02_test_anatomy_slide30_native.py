@@ -88,7 +88,7 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
             }},
             {"updateTextStyle": {
                 "objectId": title, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 60, "unit": "PT"}},
+                "style": {"fontFamily": "Source Sans Pro", "fontSize": {"magnitude": 60, "unit": "PT"}},
                 "fields": "fontFamily,fontSize",
             }},
             {"updateParagraphStyle": {
@@ -118,13 +118,19 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                              "text": "of faults are integration-related!"}},
             {"updatePageElementTransform": {
                 "objectId": banner_text, "applyMode": "ABSOLUTE",
-                "transform": {"scaleX": 2.14896, "scaleY": 0.15528,
-                              "translateX": 3696840, "translateY": 7360200,
+                "transform": {"scaleX": 1.35, "scaleY": 0.38,
+                              "shearX": 0.040, "shearY": -0.117,
+                              "translateX": 6100000, "translateY": 7000000,
                               "unit": "EMU"},
             }},
+            {"deleteText": {
+                "objectId": banner_text, "textRange": {"type": "ALL"},
+            }},
+            {"insertText": {"objectId": banner_text, "insertionIndex": 0,
+                             "text": "of faults are\nintegration-related!"}},
             {"updateTextStyle": {
                 "objectId": banner_text, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 36, "unit": "PT"},
+                "style": {"fontFamily": "Source Sans Pro", "fontSize": {"magnitude": 36, "unit": "PT"},
                           "foregroundColor": {"opaqueColor": {"rgbColor": {"red": 1, "green": 1, "blue": 1}}}},
                 "fields": "fontFamily,fontSize,foregroundColor",
             }},
@@ -134,6 +140,10 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                 "style": {"fontSize": {"magnitude": 40, "unit": "PT"}},
                 "fields": "fontSize",
             }},
+            {"updateParagraphStyle": {
+                "objectId": banner_text, "textRange": {"type": "ALL"},
+                "style": {"alignment": "START"}, "fields": "alignment",
+            }},
             {"updatePageElementTransform": {
                 "objectId": percent_text, "applyMode": "ABSOLUTE",
                 "transform": {"scaleX": 0.78672, "scaleY": 0.89676,
@@ -142,9 +152,13 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
             }},
             {"updateTextStyle": {
                 "objectId": percent_text, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 88, "unit": "PT"},
+                "style": {"fontFamily": "Source Sans Pro", "fontSize": {"magnitude": 88, "unit": "PT"},
                           "foregroundColor": {"opaqueColor": {"rgbColor": {"red": 0.9411765, "green": 0.79607844, "blue": 0.3372549}}}},
                 "fields": "fontFamily,fontSize,foregroundColor",
+            }},
+            {"updateParagraphStyle": {
+                "objectId": percent_text, "textRange": {"type": "ALL"},
+                "style": {"alignment": "CENTER"}, "fields": "alignment",
             }},
         ])
         if slide != SOURCE_SLIDE:
@@ -153,9 +167,9 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                     "objectId": wash, "shapeType": "RECTANGLE",
                     "elementProperties": {
                         "pageObjectId": slide,
-                        "size": {"width": {"magnitude": 13004800, "unit": "EMU"},
-                                 "height": {"magnitude": 9753600, "unit": "EMU"}},
-                        "transform": {"scaleX": 1, "scaleY": 1,
+                        "size": {"width": {"magnitude": 3000000, "unit": "EMU"},
+                                 "height": {"magnitude": 3000000, "unit": "EMU"}},
+                        "transform": {"scaleX": 4.3349, "scaleY": 3.2512,
                                       "translateX": 0, "translateY": 0, "unit": "EMU"},
                     },
                 }},
@@ -184,7 +198,7 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                 }},
                 {"updateTextStyle": {
                     "objectId": body, "textRange": {"type": "ALL"},
-                    "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 36, "unit": "PT"}},
+                    "style": {"fontFamily": "Source Sans Pro", "fontSize": {"magnitude": 36, "unit": "PT"}},
                     "fields": "fontFamily,fontSize",
                 }},
             ])
@@ -219,9 +233,19 @@ def cleanup_requests() -> list[dict]:
     return []
 
 
+def fit_requests() -> list[dict]:
+    """Give the contract-mismatch paragraph enough width on states 3–8."""
+    return [{"updateParagraphStyle": {
+        "objectId": f"{slide}_i{BODY_ID}",
+        "textRange": {"type": "FIXED_RANGE", "startIndex": 75, "endIndex": 130},
+        "style": {"indentEnd": {"magnitude": -75, "unit": "PT"}},
+        "fields": "indentEnd",
+    }} for slide in (*CLONES[2:], SOURCE_SLIDE)]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("phase", choices=("duplicate", "content", "visual", "cleanup"))
+    parser.add_argument("phase", choices=("duplicate", "content", "visual", "cleanup", "fit"))
     parser.add_argument("--offset", type=int, default=0,
                         help="visual phase only: first slide in the clone/source sequence")
     parser.add_argument("--limit", type=int,
@@ -230,7 +254,8 @@ def main() -> None:
     requests = {"duplicate": duplicate_requests,
                 "content": content_requests,
                 "visual": lambda: visual_requests(args.offset, args.limit),
-                "cleanup": cleanup_requests}[args.phase]()
+                "cleanup": cleanup_requests,
+                "fit": fit_requests}[args.phase]()
     print(json.dumps({"presentationId": PRESENTATION_ID,
                       "sourceSlide": SOURCE_SLIDE,
                       "phase": args.phase,
