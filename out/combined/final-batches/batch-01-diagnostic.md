@@ -852,9 +852,10 @@ records for the native Google links and PDF renders.
   131, 210–216, 224–225, 240–246, 165, and 166–192 title fit, plus 276
   blank-bullet removals across 132 slides. Their detailed evidence is in the
   chronological runbook entries.
-- `MANUALLYCONVERT.md` remains empty: no exact-reference PDF gap for Batch 1
-  requires a manual Keynote export. Resolve source coverage gaps for later
-  batches when they become active.
+- Batch 1 had no exact-reference PDF gap requiring a manual Keynote export.
+  The current `MANUALLYCONVERT.md` now has one separate Batch 2 request for a
+  complete exact-revision Input Space PDF; that does not change Batch 1's
+  accepted status.
 
 ## Persistent project continuity rule
 

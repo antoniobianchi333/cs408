@@ -2,11 +2,19 @@
 
 **Drive 404 rule:** if any Drive/Slides request returns 404, double-check the exact ID against fresh metadata from the CS 408 project root or the canonical saved link, correct any copied-ID error, and retry a read before diagnosing access or connector failure. Keep making independent local progress while resolving it. Continue independent local work and observe the documented serial call interval.
 
-**Updated:** 2026-12-02 20:14 EST Indianapolis time; latest live Drive read verified the Round 257 WIP (290 slides).
+**Updated:** 2026-12-02 20:35 EST Indianapolis time; Round 259 focused review completed at WIP page 82.
 
-Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80 as three ordered cumulative paragraph states. The latest verified native order has editable slides r257o78, r257o79, and retained p28 at WIP pages 78–80. Fresh project-folder listing and exact metadata confirm the same native Google Slides WIP, ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, directly in the project root; fresh Slides readback confirms 290 ordered slides at revision `je_Fbhs539Wopw`. The latest checked Google PDF is still the Round 257 290-page export (8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`); pages 78–80 passed focused review against exact Fall PDF page 26. The source/build map has 290 contiguous live positions and 66 outputs awaiting integration. Recent Drive listing, metadata, and Slides reads succeeded with no 404; no Drive or LibreOffice permission is pending. If a 404 recurs, verify the exact ID against fresh project-root metadata or its canonical link, correct any copied-ID error, and retry a read before diagnosing access. At 20:13 Indianapolis time, `python3 codex_usage.py read` exited with `TimeoutError`; current percentages are unavailable and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, the deckwide 9 pt notes audit, exception log, and Batch 2 acceptance remain open.
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Rounds 258–259 reviewed Test Anatomy source orders 28–29 / exact Fall PDF pages 27–28 at outputs 81–82 as static slides: zero source build events/chunks and no transition; native `p29`/`p30` have title/picture objects in order and 9 pt notes; both Google PDF pages visually match their exact source pages. The WIP remains at 290 ordered slides, revision `je_Fbhs539Wopw`, with no edit or fresh export needed. Its last checked Google PDF is the Round 257 290-page export (8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`). The source/build map has 290 contiguous live positions and 66 outputs awaiting integration. Recent Drive and Slides reads succeeded with no 404; no Drive or LibreOffice permission is pending. If a 404 recurs, verify the exact ID against fresh project-root metadata or its canonical link, correct any copied-ID error, and retry a read before diagnosing access. At 20:13 Indianapolis time, `python3 codex_usage.py read` exited with `TimeoutError`; current percentages are unavailable and 97%/100% is historical. Continue at output 83 / source order 30 / exact Fall PDF page 29. Full-batch page review, output 298 source-revision reconciliation, the deckwide 9 pt notes audit, exception log, and Batch 2 acceptance remain open.
 
 Round-specific sections below preserve evidence from those rounds. Treat their next-step pointers as historical; use the opening checkpoint and `out/PLAN.md` for live status and current work.
+
+## Round 259 — Test Anatomy source slide 29, output 82
+
+Source order 29 is a single static state (zero builds/chunks and no transition). The full-WIP native read confirms `p30` at page 82, with source title/picture objects and speaker-note runs at 9 pt. Google PDF page 82 visually matches exact Fall PDF page 28, so no repair was needed. The [review map](final-batches/batch-02-round259-test-anatomy-slide29-review.csv) records the map and review result; the WIP revision and PDF remain unchanged from Round 257. Continue at output 83 / source order 30.
+
+## Round 258 — Test Anatomy source slide 28, output 81
+
+Source order 28 is a single static state (zero builds/chunks and no transition). The full-WIP native read confirms `p29` at page 81, with source title/picture objects and speaker-note runs at 9 pt. Google PDF page 81 visually matches exact Fall PDF page 27, so no repair was needed. The [review map](final-batches/batch-02-round258-test-anatomy-slide28-review.csv) records the map and review result; the WIP revision and PDF remain unchanged from Round 257. Continue at output 82 / source order 29.
 
 ## Round 257 — Test Anatomy source slide 27, outputs 78–80
 
@@ -907,8 +915,9 @@ Fall schedule repairs; include complete older Verified Distributed Systems
 and Semantic/Latent Concurrency Bug Detection units; exclude the older mixed
 Regression/Integration and Fall 2025 Review decks. Slide/build maps and
 conversion remain open. Before the Round 23 full-deck upload, the November 27
-read-only Drive root listing returned only `Pilots`. The current 142-slide
-WIP deck is now in the root; its placement is documented in the
+read-only Drive root listing returned only `Pilots`. At that historical
+pre-Round-23 checkpoint, the 142-slide WIP deck had just been placed in the
+root; its placement is documented in the
 [Drive guide](GOOGLE_DRIVE_ACCESS.md#pilot-and-final-batch-folder-organization).
 
 ## Required live status document
@@ -984,8 +993,10 @@ batch size, API behavior, and review effort become measurable.
   Tools. Their decisions are in the [selection audit](older-topic-selection-audit.csv).
   Do not append isolated older examples or criteria to Fall-covered topics.
 - Use existing full-deck PDFs first and verify that they match the selected
-  Keynote revision. Manual PDF export by the user is a last resort; the
-  [request list](../MANUALLYCONVERT.md) currently has no entries.
+  Keynote revision. Manual PDF export by the user is a last resort. The current
+  [request list](../MANUALLYCONVERT.md) has one open request for a complete
+  exact-revision PDF of Input Space Partitioning source slide 37; use the
+  documented full-deck procedure and clear the entry when fulfilled.
 - Preserve original order. **Never split an original source deck or a topic.**
   A block boundary is valid only after a complete source deck and a complete
   topic. Keep adjacent decks together when one topic spans them; keep an
