@@ -1381,6 +1381,8 @@ The current Google PDF has 272 pages, is 8,082,562 bytes, and has SHA256
 `7dc1fafffdb1605f620ec39ac258bc12e9220fe058ec830b6764e3ba7d5a9ccf`. It is
 saved under ignored
 `out/.build/batch-01/round56b-posttransform-google-export/presentation.pdf`.
+That local scratch copy was removed in the 2026-12-03 cleanup; the path above
+is historical provenance. Its hash and tracked page-review evidence remain.
 The connector's bounded `include_base64: true` compatibility path was used
 with the documented `slides-stdin-receiver.pl`; no `curl` or shell/network
 downloader was used. If a rendering helper times out after exporting, verify
