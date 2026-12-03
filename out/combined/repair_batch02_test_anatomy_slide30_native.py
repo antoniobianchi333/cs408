@@ -80,36 +80,15 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
         requests.extend([
             {"updatePageElementsZOrder": {
                 "pageElementObjectIds": [image], "operation": "SEND_TO_BACK"}},
-            {"createShape": {
-                "objectId": wash, "shapeType": "RECTANGLE",
-                "elementProperties": {
-                    "pageObjectId": slide,
-                    "size": {"width": {"magnitude": 13004800, "unit": "EMU"},
-                             "height": {"magnitude": 9753600, "unit": "EMU"}},
-                    "transform": {"scaleX": 1, "scaleY": 1,
-                                  "translateX": 0, "translateY": 0, "unit": "EMU"},
-                },
-            }},
-            {"updateShapeProperties": {
-                "objectId": wash,
-                "shapeProperties": {
-                    "shapeBackgroundFill": {"solidFill": {
-                        "color": {"rgbColor": {"red": 1, "green": 1, "blue": 1}},
-                        "alpha": 0.80,
-                    }},
-                    "outline": {"propertyState": "NOT_RENDERED"},
-                },
-                "fields": "shapeBackgroundFill.solidFill,outline",
-            }},
             {"updatePageElementTransform": {
                 "objectId": title, "applyMode": "ABSOLUTE",
-                "transform": {"scaleX": 2.54, "scaleY": 0.28,
-                              "translateX": 762000, "translateY": 571500,
+                "transform": {"scaleX": 3.69996, "scaleY": 0.71964,
+                              "translateX": 952560, "translateY": 254160,
                               "unit": "EMU"},
             }},
             {"updateTextStyle": {
                 "objectId": title, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 42, "unit": "PT"}},
+                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 60, "unit": "PT"}},
                 "fields": "fontFamily,fontSize",
             }},
             {"updateParagraphStyle": {
@@ -121,13 +100,14 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                 "transform": {"scaleX": 2.03, "translateX": 1460500,
                               "translateY": 1181100, "unit": "EMU"},
             }},
-            # Source card is an editable, rotated blue rectangle at the foot
-            # of the page. Matrix shear components encode the 8-degree tilt.
+            # Use the exact PPTX source extents. The imported custom freeform
+            # already carries the angled card outline, so its transform needs
+            # only the source position and uniform 14.4x scale.
             {"updatePageElementTransform": {
                 "objectId": banner, "applyMode": "ABSOLUTE",
-                "transform": {"scaleX": 10.21, "scaleY": 9.60,
-                              "shearX": 1.337, "shearY": -1.421,
-                              "translateX": 2565400, "translateY": 5207000,
+                "transform": {"scaleX": 14.4, "scaleY": 14.4,
+                              "shearX": 0, "shearY": 0,
+                              "translateX": 3696840, "translateY": 6355440,
                               "unit": "EMU"},
             }},
             {"deleteText": {
@@ -135,34 +115,62 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                 "textRange": {"type": "ALL"},
             }},
             {"insertText": {"objectId": banner_text, "insertionIndex": 0,
-                             "text": "of faults are\nintegration-related!"}},
+                             "text": "of faults are integration-related!"}},
             {"updatePageElementTransform": {
                 "objectId": banner_text, "applyMode": "ABSOLUTE",
-                "transform": {"scaleX": 1.35, "scaleY": 0.29,
-                              "shearX": 0.040, "shearY": -0.117,
-                              "translateX": 4127500, "translateY": 4775200,
+                "transform": {"scaleX": 2.14896, "scaleY": 0.15528,
+                              "translateX": 3696840, "translateY": 7360200,
                               "unit": "EMU"},
             }},
             {"updateTextStyle": {
                 "objectId": banner_text, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 32, "unit": "PT"},
+                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 36, "unit": "PT"},
                           "foregroundColor": {"opaqueColor": {"rgbColor": {"red": 1, "green": 1, "blue": 1}}}},
                 "fields": "fontFamily,fontSize,foregroundColor",
             }},
+            {"updateTextStyle": {
+                "objectId": banner_text,
+                "textRange": {"type": "FIXED_RANGE", "startIndex": 33, "endIndex": 34},
+                "style": {"fontSize": {"magnitude": 40, "unit": "PT"}},
+                "fields": "fontSize",
+            }},
             {"updatePageElementTransform": {
                 "objectId": percent_text, "applyMode": "ABSOLUTE",
-                "transform": {"scaleX": 0.86, "scaleY": 0.34,
-                              "shearX": 0.047, "shearY": -0.060,
-                              "translateX": 2692400, "translateY": 4724400,
+                "transform": {"scaleX": 0.78672, "scaleY": 0.89676,
+                              "translateX": 3834000, "translateY": 7490880,
                               "unit": "EMU"},
             }},
             {"updateTextStyle": {
                 "objectId": percent_text, "textRange": {"type": "ALL"},
-                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 76, "unit": "PT"},
+                "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 88, "unit": "PT"},
                           "foregroundColor": {"opaqueColor": {"rgbColor": {"red": 0.9411765, "green": 0.79607844, "blue": 0.3372549}}}},
                 "fields": "fontFamily,fontSize,foregroundColor",
             }},
         ])
+        if slide != SOURCE_SLIDE:
+            requests.extend([
+                {"createShape": {
+                    "objectId": wash, "shapeType": "RECTANGLE",
+                    "elementProperties": {
+                        "pageObjectId": slide,
+                        "size": {"width": {"magnitude": 13004800, "unit": "EMU"},
+                                 "height": {"magnitude": 9753600, "unit": "EMU"}},
+                        "transform": {"scaleX": 1, "scaleY": 1,
+                                      "translateX": 0, "translateY": 0, "unit": "EMU"},
+                    },
+                }},
+                {"updateShapeProperties": {
+                    "objectId": wash,
+                    "shapeProperties": {
+                        "shapeBackgroundFill": {"solidFill": {
+                            "color": {"rgbColor": {"red": 1, "green": 1, "blue": 1}},
+                            "alpha": 0.80,
+                        }},
+                        "outline": {"propertyState": "NOT_RENDERED"},
+                    },
+                    "fields": "shapeBackgroundFill.solidFill,outline",
+                }},
+            ])
         # Output 83 is the first All-at-Once callout state and has no body
         # object. Later clones progressively reveal body paragraphs.
         clone_index = CLONES.index(slide) if slide in CLONES else len(CLONES)
@@ -170,18 +178,18 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
             requests.extend([
                 {"updatePageElementTransform": {
                     "objectId": body, "applyMode": "ABSOLUTE",
-                    "transform": {"scaleX": 2.95, "scaleY": 1.20,
-                                  "translateX": 101600, "translateY": 1333500,
+                    "transform": {"scaleX": 3.88404, "scaleY": 2.53236,
+                                  "translateX": 676440, "translateY": 1809000,
                                   "unit": "EMU"},
                 }},
                 {"updateTextStyle": {
                     "objectId": body, "textRange": {"type": "ALL"},
-                    "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 24, "unit": "PT"}},
+                    "style": {"fontFamily": "Arial", "fontSize": {"magnitude": 36, "unit": "PT"}},
                     "fields": "fontFamily,fontSize",
                 }},
             ])
             visible_end = BODY_END if slide == SOURCE_SLIDE else TRIM_STARTS[clone_index]
-            for start, end in ((75, 93), (131, 146), (204, 213), (244, 276), (277, 296)):
+            for start, end in ((75, 93), (131, 146), (205, 214), (245, 276), (277, 296)):
                 if end <= visible_end:
                     requests.append({"updateTextStyle": {
                         "objectId": body,
@@ -189,13 +197,20 @@ def visual_requests(offset: int = 0, limit: int | None = None) -> list[dict]:
                         "style": {"bold": True}, "fields": "bold",
                     }})
         requests.extend([
-            {"deleteObject": {"objectId": f"{slide}_i541"}},
+            {"updatePageElementTransform": {
+                "objectId": blue_rule, "applyMode": "ABSOLUTE",
+                "transform": {"scaleX": 2.93904,
+                              "translateX": 2093760, "translateY": 1710360,
+                              "unit": "EMU"},
+            }},
             {"updatePageElementsZOrder": {
                 "pageElementObjectIds": [title, blue_rule, banner, banner_text, percent_text]
                     + ([body] if clone_index else []),
                 "operation": "BRING_TO_FRONT",
             }},
         ])
+        if slide != SOURCE_SLIDE:
+            requests.append({"deleteObject": {"objectId": f"{slide}_i541"}})
     return requests
 
 
