@@ -1,17 +1,19 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-12-03 17:08 EST Indianapolis time; Round 312 reviewed outputs 42–51 on the current Batch 2 export. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request.
+**Last checked:** 2026-12-03 18:01 EST Indianapolis time; Round 323 reviewed outputs 3–7 on the current Batch 2 export. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request.
 
-Batch 1 remains accepted after today’s live check. Batch 2 is active and unaccepted: native WIP revision `EENXVG5tHbTwhA`, 356 slides; latest Google PDF SHA256 `2f27c57fa5569fef9ee328ae32d56aeaf08a7dabeafebe38fcd0a686b179cf0a`. Round 312 reviewed outputs 42–51 against exact Fall pages/build order, including the repaired editable output 45 callout. Continue full-size review for outputs 1–41 and 52–267; output 298 still needs the complete exact-revision Keynote PDF. Source/build reconciliation, exception disposition, package/order checks, and Batch 2 acceptance remain open. Batch 3 stays on hold pending both visual double-checks and Batch 2 acceptance. Drive and LibreOffice permissions are active; the usage helper timed out, so current percentages are unavailable. `GOAL.md` is unchanged.
+Batch 1 remains accepted. Batch 2 is active and unaccepted. The current 356-slide native WIP is revision `BM-jAnGLduUrXg`; its Google PDF has 356 pages, 8,874,342 bytes, SHA256 `f5605e104595ca036bc50e896c8d0db995317301a33a712d59f7c39a8f5cb743`. Round 323 restored Source Sans Pro across outputs 3–7 and passed full-size review against exact Fall page 2. Round 322 output 21 / Test Anatomy source slide 6 maps to page 6 of a 38-page LibreOffice PDF rendered from the exact current Keynote. The Test Anatomy Fall PDF is 37 pages and omits that current slide; the LibreOffice PDF has font/build-rendering differences on other pages, so use the Fall PDF where available and the LibreOffice page 6 only for this missing slide. This resolved the Test Anatomy reference gap without a manual export. Input Space output 298 still needs the complete exact-revision Keynote PDF. Full-size follow-up for remaining unresolved pages, source/build reconciliation, exception disposition, package/order checks, and Batch 2 acceptance remain open. Batch 3 stays on hold pending both visual double-checks and Batch 2 acceptance. Drive and LibreOffice permissions are active; the usage helper timed out, so current percentages are unavailable. `GOAL.md` is unchanged.
 
 Scratch cleanup on 2026-12-03 removed ignored `out/.build/`, Python caches, and the temporary page-bbox file after review evidence was captured. No source PDFs or course PNG assets were deleted.
 
-The Test Anatomy Fall PDF has the same
-37-page span as the Keynote but predates a later Keynote update; use it as a
-documented comparison reference while checking the newer source delta. The
-Input Space slide 37 discrepancy meets the manual-export condition: available
-PDF and local rendering methods were tried, but no exact-revision PDF was
-produced.
+The Test Anatomy Fall PDF has 37 pages and predates a later Keynote update.
+Authorized LibreOffice conversion of the exact current `.key` produced a
+38-page PDF, identifying the missing source slide 6 at page 6. Its font and
+build rendering differs on other pages, so use the exact Fall PDF for pages it
+covers and the current-Keynote LibreOffice page 6 only for this source delta.
+No manual Test Anatomy export is needed. The Input Space slide 37 discrepancy
+still meets the manual-export condition: available PDF and local rendering
+methods were tried, but no exact-revision PDF was produced.
 
 **Keep-going rule:** a missing manual export is a reference task, not a reason
 to stop the project. No reason is a good reason to stop before all 16 batches
@@ -22,7 +24,7 @@ Use this list only as a last resort, after checking exact-revision PDFs already 
 
 Batch 1 is accepted. Its 272 source/build output rows are present in the native deck and map. The R56b full-page review compared the fresh Google export with the Fall Introduction and Fault/Error PDFs. Those PDFs also supplied source vector layers for Fault/Error build repairs and the source image for page 36. Intermediate animation states were assessed using decoded Keynote build order where the PDFs show only the final state. No source-page or reference gap required a manual export.
 
-The active Batch 2 sources have local full-deck PDFs. Test Anatomy's 37-page PDF is dated earlier than its latest Keynote; compare the entire deck, identify the newer content/build delta, and document the limit. Input Space Partitioning has a complete 52-page Fall PDF. Other batches still have selected Fall Keynotes without matching full-deck PDFs. Resolve each gap only when its batch becomes active, using exact-revision local PDFs or another documented reference first. Add a deck here only after those options fail. See the [PDF coverage audit](combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
+The active Batch 2 sources have local PDFs. Test Anatomy has both the 37-page Fall PDF and a 38-page PDF from the exact current Keynote via authorized LibreOffice; use the former for covered pages and the latter's page 6 only for the current-source slide omitted by Fall. Input Space Partitioning has a complete 52-page Fall PDF, but slide 37 needs an exact-revision reference. Other batches still have selected Fall Keynotes without matching full-deck PDFs. Resolve each gap only when its batch becomes active, using exact-revision local PDFs or another documented reference first. Add a deck here only after those options fail. See the [PDF coverage audit](combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
 
 ## Keynote files to export
 
