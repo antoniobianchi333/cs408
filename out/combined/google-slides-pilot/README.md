@@ -7,6 +7,8 @@ outputs and transfer scratch in ignored `out/.build/`, not here. The Google
 Drive `Pilots` folder is narrower and holds only small isolated native test
 decks.
 
+Current batch status and ordered work live in the [root README](../../../README.md), [plan](../../PLAN.md), and [Batch 2 diagnostic](../final-batches/batch-02-diagnostic.md). Scratch review exports and renders are disposable once their tracked review maps and findings are recorded; they are regenerated from authoritative sources and the connected Google export. The 2026-12-03 cleanup purged the ignored `out/.build/` tree and Python cache after documenting the Round 312 review; do not treat an absent `.build` artifact as lost source evidence.
+
 Persistent source/build maps, scripts, and the editable-parts manifest stay in
 `out/combined/`. Temporary full-batch PPTX candidates and local PDF renders
 belong in ignored `out/.build/batch-NN/` directories; they are regenerable and

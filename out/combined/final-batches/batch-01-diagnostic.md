@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-12-03 12:41 EST Indianapolis time; the live accepted deck was rechecked against its recorded revision and acceptance PDF.
+**Updated:** 2026-12-03 16:58 EST Indianapolis time; the accepted live deck was rechecked earlier today against its recorded revision and acceptance PDF. Batch 2 remains the active unaccepted batch; see its diagnostic and the root plan for current work.
 **Status:** Batch 1 is accepted. The source/build order is decoded and all 52
 build-bearing source slides are classified: 37 expand into 198 cumulative
 states and 15 remain static. The 272-row source/build map matches the 272-slide
