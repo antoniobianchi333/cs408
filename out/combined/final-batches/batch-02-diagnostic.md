@@ -1,8 +1,14 @@
 # Batch 2 diagnostic — active, not accepted
 **Drive 404 rule:** if any Drive/Slides request returns 404, double-check the exact ID against fresh metadata from the CS 408 project root or the canonical saved link, correct any copied-ID error, and retry a read before diagnosing access or connector failure. Keep making independent local progress while resolving it.
-**Updated:** 2026-12-02 20:06 EST Indianapolis time, Round 257 reviewed outputs 78–80.
-Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80, three ordered cumulative paragraph states. Native order confirms editable slides r257o78, r257o79, and retained p28 at WIP pages 78, 79, and 80; the full WIP has 290 slides at revision je_Fbhs539Wopw. The title, body, blue rule, and picture remain editable, with the anatomy image behind an editable 0.80-alpha white wash. The first two states contain one and two paragraphs with no empty trailing bullet; all three have 9 pt notes. The fresh Google PDF has 290 pages, 8,050,311 bytes, SHA256 1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe; pages 78–80 passed focused comparison with exact Fall page 26 from slides/f26-pdfs/03-408st-Test-Anatomy.pdf (37 pages, SHA256 1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8). The source/build map has 290 contiguous live positions and 66 outputs still awaiting integration. Fresh project-root and WIP metadata are correct; native reads, writes, and export succeeded, with no 404. If a 404 recurs, verify the exact ID against its canonical link and fresh project-root metadata before diagnosing access. No Drive or LibreOffice permission is pending. At 20:06 Indianapolis time, python3 codex_usage.py read timed out opening Codex /status; percentages are unavailable, and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, deckwide notes audit, exception log, and Batch 2 acceptance remain open.
+**Updated:** 2026-12-02 20:14 EST Indianapolis time; latest live Drive read verified the Round 257 WIP (290 slides).
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80 as three ordered cumulative paragraph states. The latest verified native order has editable slides r257o78, r257o79, and retained p28 at WIP pages 78–80. Fresh project-folder listing and exact metadata confirm the same native Google Slides WIP, ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, directly in the project root; fresh Slides readback confirms 290 ordered slides at revision `je_Fbhs539Wopw`. The latest checked Google PDF is still the Round 257 290-page export (8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`); pages 78–80 passed focused review against exact Fall PDF page 26. The source/build map has 290 contiguous live positions and 66 outputs awaiting integration. Recent Drive listing, metadata, and Slides reads succeeded with no 404; no Drive or LibreOffice permission is pending. If a 404 recurs, verify the exact ID against fresh project-root metadata or its canonical link, correct any copied-ID error, and retry a read before diagnosing access. At 20:13 Indianapolis time, `python3 codex_usage.py read` exited with `TimeoutError`; current percentages are unavailable and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, the deckwide 9 pt notes audit, exception log, and Batch 2 acceptance remain open.
 
+
+## Round 257 — Test Anatomy source slide 27, outputs 78–80
+
+Three ordered cumulative paragraph states represent Keynote source order 27 / exact Fall PDF page 26. The [tracked native generator](../repair_batch02_test_anatomy_slide27_native.py) repairs image/title layering, adds two editable clones, and trims each clone at the verified paragraph boundary. Native readback confirms `r257o78`, `r257o79`, and retained `p28` at pages 78–80, exact cumulative text without trailing empty bullets, and 9 pt notes. All three Google PDF pages passed focused comparison against the exact Fall PDF. See the [three-row review map](batch-02-round257-test-anatomy-slide27-review.csv).
+
+The current WIP still has 290 ordered slides at revision `je_Fbhs539Wopw`; its latest checked PDF is 290 pages, 8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`. The live source/build map has 290 contiguous positions and 66 outputs still awaiting integration. Continue with output 81 / source order 28 / exact Fall page 27. Full-deck review, output 298 source-revision reconciliation, the all-slide notes audit, exceptions, and Batch 2 acceptance remain open.
 
 ## Round 256 — Test Anatomy static source slide 26, output 77
 
@@ -285,13 +291,13 @@ Round 180 duplicated source slide `p55`, placed clone `r179o210` immediately bef
 
 The fresh 203-page Google PDF is 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Outputs 210–211 and exact Fall PDF page 15 were rendered at 150 dpi. The two states are in decoded Keynote order and the completed state matches the source. The import repair sets editable example/member labels to 22 pt, widens the first table column while retaining native cells, and widens/repositions the null box. Both photo objects use the source-matched crop. On output 211, `replaceImage` produced a too-small image despite matching transforms; deleting and recreating only that image with explicit size/position, then sending it behind other objects, fixed the render. The table, text, diagram, and labels remain editable; the photo is one native image object. The two speaker notes had already been read back at 9 pt and were not edited. The [two-row review map](batch-02-round180-slide15-review.csv) and [356-row source/build map](batch-02-expanded-slide-map.csv) record the native IDs and evidence. Focused review passes; full-deck review, note audit, exceptions, and Batch 2 acceptance remain open. Continue at output 212 / WIP page 94 / Fall page 16 / Keynote slide 16.
 
-## Current integration queue — after Round 185
+## Historical integration queue — after Round 185 (superseded by the current checkpoint and PLAN.md)
 
 1. **Output 240 / Input Space slide 22:** continue in source order on the same WIP, verify the source/build disposition, repair from exact source evidence, and verify native order/editability/9 pt notes and focused Google-PDF pages.
 2. Continue through output 356. There are 117 planned output rows after output 239. Resolve output 298's four editable examples against the exact-revision PDF when source order reaches it.
 3. Finish complete page review, source/build map and slide-order reconciliation, note audit, exception log, and acceptance before starting Batch 3.
 
-The pilot-only queue later in this diagnostic is historical. Use this current queue and the dated round records for live status.
+The Round 185 queue above is historical. Use the Round 257 checkpoint at the top of this diagnostic and `out/PLAN.md` for live status and the next action.
 
 ## Round 182 — Input Space slide 17, outputs 217–224 (focused review passed)
 
@@ -1168,7 +1174,7 @@ See the [R147 review map](batch-02-round147-slide34-review.csv) and the
 
 **Historical-entry note:** Every section below Round 154 records the state at
 its own round. Earlier instructions and WIP counts are superseded by the
-current Round 184 checkpoint above and ordered queue in PLAN.md.
+current Round 257 checkpoint above and ordered queue in PLAN.md.
 
 ## Round 146 — Input Space slide 33 / outputs 276–284
 

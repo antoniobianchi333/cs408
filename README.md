@@ -47,12 +47,17 @@ record the implementation and import check.
 
 ## Slide-conversion project navigation
 
+This top-level README is the single project-wide navigation hub. Nested
+`README.md` files remain only as focused instructions for their batch, pilot, or
+course-material folders.
+
 - [Current plan, checkpoint, estimates, and open issues](out/PLAN.md)
 - [Live project STATUS Doc](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
 
-**Current checkpoint — 2026-12-02 20:06 EST Indianapolis time, Round 257 reviewed outputs 78–80.**
-Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80, three ordered cumulative paragraph states. Native order confirms editable slides r257o78, r257o79, and retained p28 at WIP pages 78, 79, and 80; the full WIP has 290 slides at revision je_Fbhs539Wopw. The title, body, blue rule, and picture remain editable, with the anatomy image behind an editable 0.80-alpha white wash. The first two states contain one and two paragraphs with no empty trailing bullet; all three have 9 pt notes. The fresh Google PDF has 290 pages, 8,050,311 bytes, SHA256 1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe; pages 78–80 passed focused comparison with exact Fall page 26 from slides/f26-pdfs/03-408st-Test-Anatomy.pdf (37 pages, SHA256 1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8). The source/build map has 290 contiguous live positions and 66 outputs still awaiting integration. Fresh project-root and WIP metadata are correct; native reads, writes, and export succeeded, with no 404. If a 404 recurs, verify the exact ID against its canonical link and fresh project-root metadata before diagnosing access. No Drive or LibreOffice permission is pending. At 20:06 Indianapolis time, python3 codex_usage.py read timed out opening Codex /status; percentages are unavailable, and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, deckwide notes audit, exception log, and Batch 2 acceptance remain open.
+**Current checkpoint — 2026-12-02 20:14 EST Indianapolis time; latest live Drive read verified the Round 257 WIP (290 slides).**
+Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80 as three ordered cumulative paragraph states. The latest verified native order has editable slides r257o78, r257o79, and retained p28 at WIP pages 78–80. Fresh project-folder listing and exact metadata confirm the same native Google Slides WIP, ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, directly in the project root; fresh Slides readback confirms 290 ordered slides at revision `je_Fbhs539Wopw`. The latest checked Google PDF is still the Round 257 290-page export (8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`); pages 78–80 passed focused review against exact Fall PDF page 26. The source/build map has 290 contiguous live positions and 66 outputs awaiting integration. Recent Drive listing, metadata, and Slides reads succeeded with no 404; no Drive or LibreOffice permission is pending. If a 404 recurs, verify the exact ID against fresh project-root metadata or its canonical link, correct any copied-ID error, and retry a read before diagnosing access. At 20:13 Indianapolis time, `python3 codex_usage.py read` exited with `TimeoutError`; current percentages are unavailable and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, the deckwide 9 pt notes audit, exception log, and Batch 2 acceptance remain open.
 - [Final 16 batch boundaries](out/combined/BATCH_BOUNDARIES.md)
+- [Batch 2 Round 257 outputs 78–80 review](out/combined/final-batches/batch-02-round257-test-anatomy-slide27-review.csv) · [native repair generator](out/combined/repair_batch02_test_anatomy_slide27_native.py)
 - [Batch 2 Round 256 output 77 review](out/combined/final-batches/batch-02-round256-test-anatomy-slide26-review.csv) · [native repair generator](out/combined/repair_batch02_test_anatomy_static_slide26_visual.py)
 - [Batch 2 Round 255 eight-state review](out/combined/final-batches/batch-02-round255-test-anatomy-slide25-review.csv) · [native build/visual repair generator](out/combined/repair_batch02_test_anatomy_slide25_native.py)
 - [Batch 2 Round 254 static-slide review](out/combined/final-batches/batch-02-round254-test-anatomy-slide24-review.csv) · [title fit repair](out/combined/repair_batch02_test_anatomy_slide24_titles.py) · [editable green-bullet repair](out/combined/repair_batch02_test_anatomy_slide24_bullet_colors.py) · [bullet alignment repair](out/combined/repair_batch02_test_anatomy_slide24_bullet_alignment.py)
@@ -62,7 +67,7 @@ Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded T
 - [Conversion and repair runbook](out/combined/SLIDE_CONVERSION.md)
 - [Google Drive access and export procedure](out/combined/GOOGLE_DRIVE_ACCESS.md)
 - [Google Slides pilot folder guide](out/combined/google-slides-pilot/README.md)
-- [Combined source collection, audits, maps, and scripts](out/combined/README.md)
+- [Combined source collection maps and audits](#source-and-slide-mapping)
 - [Final batch maps and records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic](out/combined/final-batches/batch-01-diagnostic.md) · [acceptance record](out/combined/final-batches/batch-01-acceptance.md)
 - [Batch 2 Round 180 build and repair generator](out/combined/repair_batch02_round179_slide15_builds.py) · [Round 180 review map](out/combined/final-batches/batch-02-round180-slide15-review.csv) · [Round 179 review map](out/combined/final-batches/batch-02-round179-slide14-review.csv)
@@ -117,7 +122,7 @@ Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded T
 - [Batch 2 Round 169 slide 52 build and bullet-geometry repair generator](out/combined/repair_batch02_round169_slide52_builds.py)
 - Artifact locations: [`out/combined/`](out/combined/) for durable sources, maps and scripts; [`out/combined/final-batches/`](out/combined/final-batches/) for batch records; ignored [`out/.build/`](out/.build/) for rebuildable PPTX, PDFs, renders, and temporary files.
 
-The detailed combined-collection index links the source-selection audits, inventories, conversion scripts, maps, and per-round review records. Historical round entries preserve their recorded state; use the dated current checkpoint at the top of this README and `out/PLAN.md` for live status.
+This top-level README is the single project-wide index for source-selection audits, inventories, conversion scripts, maps, and per-round review records. Historical round entries preserve their recorded state; use the dated current checkpoint at the top of this README and `out/PLAN.md` for live status.
 
 ## Batch 1 acceptance milestone — 2026-11-29, Round 58
 
@@ -138,14 +143,14 @@ the full acceptance gate. See the [current plan](out/PLAN.md), [conversion
 runbook](out/combined/SLIDE_CONVERSION.md#batch-1-reusable-conversion-and-repair-method),
 and [final-batch workspace](out/combined/final-batches/README.md).
 
-## Current progress — Batch 2, 2026-12-02 17:11 Indianapolis time (EST), Round 252 reviewed outputs 60–66
+## Historical progress checkpoints — Batch 2 (superseded by the current checkpoint above)
 Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 253 repaired and reviewed output 67 / native `p24` for Test Anatomy source order 23 / exact Fall PDF page 22. The source-node audit confirms zero build events, zero chunks, and no transition, so this remains one complete static state. A fresh Google PDF has 281 pages, 8,093,529 bytes, SHA256 `9addb7288c1e30b44c2e47ec77d22ea9bbffd0e054363b262d2496ec118abc99`; page 67 was locally rendered from the connected PDF after the helper stopped during full-deck rasterization, then compared with the exact source. Native title `p24_i498` is editable 36 pt Source Sans Pro with “Doubles” bold and blue; poster `p24_i497` remains an editable picture. Removing the import-only blank paragraph/bullet indent and widening the transparent text box restores the source three-line wrap. Notes read 9 pt. WIP `[CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit)` has 281 ordered slides at revision `lCLL2S5MClSgyw`; the 356-row live map has 281 unique contiguous positions and 75 unmapped outputs. At 17:29 Indianapolis time, a fresh WIP metadata read and project-root listing both succeeded and confirmed the canonical WIP ID/title and STATUS document; no current Drive connection errors or 404s were observed. If a future call returns 404, verify its exact ID against fresh project-root metadata or the canonical link, correct copied-ID errors, and retry a read before diagnosing access. No Drive or LibreOffice permission is pending. `python3 codex_usage.py read` timed out at 17:26 Indianapolis time while opening Codex `/status`, so current usage percentages are unavailable; 97%/100% is historical. Continue at output 68 / source order 24 / exact Fall PDF page 23. Full-batch review, output 298 source-revision discrepancy, deckwide note audit, exception log, and Batch 2 acceptance remain open.
 
 **Historical Round 250 checkpoint (superseded by Round 252).** At that checkpoint, output 58 / native `p21` had passed review against exact Fall PDF page 19; notes were 9 pt and native objects editable. Its 275-page PDF SHA256 was `693727f26f10f4d1a863b173e97a01269374639543d3cf5d2af930441f4dc1ad`. See the [Round 250 review map](out/combined/final-batches/batch-02-round250-test-anatomy-slide20-review.csv) and [repair generator](out/combined/repair_batch02_test_anatomy_static_slide20_visual.py).
 
-The current repair maps are [Round 245 source slides 12–15](out/combined/final-batches/batch-02-round245-test-anatomy-slides12-15-visual-review.csv), [Round 243 source slide 10](out/combined/final-batches/batch-02-round243-test-anatomy-slide10-review.csv), and [Round 244 source slide 11](out/combined/final-batches/batch-02-round244-test-anatomy-slide11-review.csv); see the native generators [for source slide 10](out/combined/repair_batch02_test_anatomy_slide10_native.py) and [source slide 11](out/combined/repair_batch02_test_anatomy_slide11_native.py). Rounds 241–242 remain linked from the [combined runbook index](out/combined/README.md).
+The current repair maps are [Round 245 source slides 12–15](out/combined/final-batches/batch-02-round245-test-anatomy-slides12-15-visual-review.csv), [Round 243 source slide 10](out/combined/final-batches/batch-02-round243-test-anatomy-slide10-review.csv), and [Round 244 source slide 11](out/combined/final-batches/batch-02-round244-test-anatomy-slide11-review.csv); see the native generators [for source slide 10](out/combined/repair_batch02_test_anatomy_slide10_native.py) and [source slide 11](out/combined/repair_batch02_test_anatomy_slide11_native.py). Rounds 241–242 are documented in the [conversion and repair runbook](out/combined/SLIDE_CONVERSION.md).
 
-Earlier round entries are historical evidence; use the Round 253 checkpoint, active diagnostic, and `out/PLAN.md` for live status.
+Earlier round entries are historical evidence; use the current checkpoint at the top, the active diagnostic, and `out/PLAN.md` for live status.
 
 
 The Round 126 local expanded-candidate snapshot had 356 ordered slides: 308 generated
@@ -445,11 +450,61 @@ every selected Fall Keynote, and the Test Anatomy PDF predates the latest
 Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
 [runbook](out/combined/SLIDE_CONVERSION.md#fall-pdf-coverage-and-keynote-preview-limits).
 
+## Source and slide mapping
+
+The older combined slide collection is a provenance and comparison baseline; its
+2,235 slides are not the final selected course set. Final source choices are
+recorded in the [57-deck source audit](out/combined/source-deck-topic-audit.csv),
+[older-topic selection audit](out/combined/older-topic-selection-audit.csv),
+and [Fall source-version crosswalk](out/combined/source-version-crosswalk.csv).
+Use the complete Fall source wherever Fall covers the topic, and include only
+complete selected older-only topics. Do not redo the content-selection audit.
+
+For a legacy combined-slide number, find the containing row in
+[out/combined/sources.csv](out/combined/sources.csv) or
+[out/combined/sources.json](out/combined/sources.json). The row's
+`first_slide`/`last_slide` gives the source range; subtract `first_slide` and
+add one to get the visible page within that source deck. When present,
+`visible_indices` maps that visible page to its saved Keynote slide/build, and
+`original_pdf_page_flags` records whether the combined page reused the paired
+PDF export. Use the [editable-parts manifest](out/combined/editable-parts-manifest.json)
+to locate the legacy PowerPoint part. These legacy maps help trace provenance;
+for active work, the batch's source/build map and native readback are
+authoritative.
+
+From the repository root, this lookup maps legacy combined slide 230 to its
+source deck and editable part:
+
+```sh
+slide=230
+jq --argjson slide "$slide" '
+  .[] | select(.first_slide <= $slide and $slide <= .last_slide)
+  | ($slide - .first_slide) as $offset
+  | {source, source_kind, paired_pdf, visible_page: ($offset + 1),
+     keynote_index: .visible_indices[$offset],
+     reused_original_pdf: .original_pdf_page_flags[$offset]}
+' out/combined/sources.json
+jq --argjson slide "$slide" '
+  .[] | select(.first_slide <= $slide and $slide <= .last_slide)
+  | {file, first_slide, last_slide}
+' out/combined/editable-parts-manifest.json
+```
+
+For final deliverables, follow [the 16 batch boundaries](out/combined/BATCH_BOUNDARIES.md)
+and the [final-batch workspace and records](out/combined/final-batches/README.md).
+Keep each source deck, topic, and meaningful build sequence whole and ordered.
+Keep reproducible scripts, maps, manifests, and concise evidence in Git; put
+rebuildable PPTX/PDF/render files in ignored `out/.build/`; put full-batch
+Google Slides decks in the shared project root and small isolated test decks
+in `Pilots`. The [runbook](out/combined/SLIDE_CONVERSION.md) and
+[Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) give the conversion and
+round-trip procedures.
+
 ## Documentation and workflow
 
 | Step | Instructions | What to keep |
 | --- | --- | --- |
-| 1. Locate the source | Use the [combined collection guide](out/combined/README.md) to map a combined slide number to its source deck, saved build, and editable batch. | The matching Keynote or PowerPoint, source PDF, and combined slide numbers. |
+| 1. Locate the source | Use the [source and slide mapping guide](#source-and-slide-mapping), then follow the active batch map and the [completed content audits](#project-documents). | The exact source deck/revision, source slide, build state, and current batch output position. |
 | 2. Build and diagnose the current batch | Follow the [conversion runbook](out/combined/SLIDE_CONVERSION.md). Reuse verified rules; create only small pilots for unfamiliar slide families. Add one full-slide solid pale-yellow (`#FFF2CC`) editable divider before every original source deck. Center the exact source filename in 24 pt bold Arial and the following topic in 28 pt regular Arial. Map each divider separately. Build and repair the reproducible PPTX locally before import. | The current batch PPTX, its ordered source/build map, divider rows, and local diagnostics. |
 | 3. Upload and verify in Google | Use the [Google Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) for paced imports, native readback, PDF export, and the browser fallback. Put every full-batch WIP or accepted deck directly in the shared folder root; put only small isolated tests in `Pilots`. | The batch's native deck URL, structural readback, Google PDF, and page-by-page review. |
 | 4. Compare and improve | Follow the [roundtrip checks](out/combined/SLIDE_CONVERSION.md#run-and-evaluate-a-google-roundtrip) and run the [local audit script](out/combined/google-slides-pilot/audit_conversion_pilot.py). Check page order, content and code, image crops, graph endpoints, and actual editability. Record where each defect first appeared and retest the smallest repair. After recording findings and hashes in durable records, delete disposable render PNGs and contact sheets when useful; keep source or repair images only while an active script or unresolved review needs them. | The comparison result, a reusable repair rule, any exceptions, and what remains open. |
@@ -467,7 +522,7 @@ Keynote. The exact gaps and the Round 15–17 diagnostics and repairs are in the
   above `Pilots`; refresh it hourly using the ordered fields in
   [the live plan](out/PLAN.md#required-live-status-document). Every character
   in STATUS must be Arial 8 pt; headings may be bold or italic but stay at 8 pt.
-- [Combined slide collection and source map](out/combined/README.md)
+- [Combined slide maps, manifests, and source audits](#source-and-slide-mapping)
 - [Final 16-batch boundaries and deck/topic sequence](out/combined/BATCH_BOUNDARIES.md)
 - [Final batch workspace and acceptance records](out/combined/final-batches/README.md)
 - [Batch 1 diagnostic, historical findings, and accepted status](out/combined/final-batches/batch-01-diagnostic.md)
@@ -531,7 +586,7 @@ remains user-owned and must not be edited unless the user says to do so.
 
 ## Working artifacts, scripts, and folders
 
-- [Combined collection folder](out/combined), [collection guide](out/combined/README.md),
+- [Combined collection folder](out/combined),
   [source map CSV](out/combined/sources.csv), [source map JSON](out/combined/sources.json),
   [Fall 2026 source-version crosswalk](out/combined/source-version-crosswalk.csv),
   [Fall PDF metadata/page-count audit](out/combined/fall-source-metadata.csv), and
