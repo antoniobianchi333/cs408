@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "status": "All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). All 38 selected, unskipped Input Space build-bearing slides are classified: 29 meaningful sequences expand into 225 cumulative states and 9 are retained as complete static slides. One additional Input Space build-bearing show-tree node (source order 35) is explicitly skipped and excluded. The current local candidate will contain 356 slides after rebuilding. All 7 previously unmatched selected Input Space build targets are visually resolved; the movie-start target is represented by its poster composite because no playable movie file is present. Round 103 removes 59 unprinted Test Anatomy prompt objects and restores the pale anatomy background on 30 placements; pilot verified, full WIP reconciliation pending.",
+  "status": "All 17 Test Anatomy build slides are classified (15 expansions into 83 states and 2 static non-expansions). All 38 selected, unskipped Input Space build-bearing slides are classified: 29 meaningful sequences expand into 225 cumulative states and 9 are retained as complete static slides. One additional Input Space build-bearing show-tree node (source order 35) is explicitly skipped and excluded. The current local candidate will contain 356 slides after rebuilding. All 7 previously unmatched selected Input Space build targets are visually resolved; the movie-start target is represented by its poster composite because no playable movie file is present. Round 103 removes 59 unprinted Test Anatomy prompt objects and restores the pale anatomy background on 30 placements; pilot verified, full WIP reconciliation pending. Test Anatomy source order 19 is explicitly classified as one static slide with no builds or transition. Test Anatomy source orders 20 and 21 are explicitly classified as one static slide each with no builds or transition.",
   "policy": "Follow decoded Keynote chunk playback order. Expand meaningful cumulative instructional states. Keep each source slide's generated states adjacent and preserve the exact source slide and build chunk mapping.",
   "require_classification": false,
   "expansions": [
@@ -578,7 +578,7 @@
       ]
     },
     {
-      "output_slide": 19,
+      "output_slide": 52,
       "source_filename": "03-408st-Test-Anatomy.key",
       "source_topic": "Unit/Integration Testing and RIPR",
       "source_keynote_slide_order": 18,
@@ -586,7 +586,7 @@
       "converted_pptx_slide": 18,
       "decision": "One By Paragraph Keynote build reveals 5 ordered text paragraphs in one editable source text shape (467). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "5 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 5 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "Round 248 full-WIP integration and visual review passed at revision 0J1DPENMxTP74w. Outputs 52–55 are inserted cumulative states 1/5–4/5; retained native p19 is output 56 / 5/5. Native readback confirms exact order, paragraph counts, 0.80-alpha wash behind editable source objects, preserved code/poster, and 9 pt notes. Fresh Google PDF pages 52–56 were reviewed against exact Fall PDF page 17 and all five Keynote build chunks. See batch-02-round248-test-anatomy-slide18-review.csv.",
       "states": [
         {
           "label": "1/5",
@@ -643,7 +643,25 @@
             }
           }
         }
-      ]
+      ],
+      "live_wip_positions": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "native_slide_ids": [
+        "r248o52",
+        "r248o53",
+        "r248o54",
+        "r248o55",
+        "p19"
+      ],
+      "google_pdf_sha256": "17bff04443545aae9f762d994f974617007fb9619d97fca17d355fe945948e2c",
+      "google_pdf_bytes": 8078009,
+      "google_pdf_pages": 275,
+      "live_revision": "0J1DPENMxTP74w"
     },
     {
       "output_slide": 28,
@@ -654,7 +672,7 @@
       "converted_pptx_slide": 27,
       "decision": "One By Paragraph Keynote build reveals 3 ordered text paragraphs in one editable source text shape (525). Each paragraph contributes to a meaningful instructional sequence; preserve all cumulative states.",
       "build_status": "3 cumulative paragraph states, ordered by Keynote build-chunk playback.",
-      "review_status": "Every chunk resolves to the same editable shape and the source PPTX contains exactly 3 visible paragraphs. Generated candidate output-order and paragraph-count readback is pending; full visual review remains open.",
+      "review_status": "Round 257 integrated and reviewed outputs 78–80 / native r257o78, r257o79, p28 against exact Fall PDF page 26. All three cumulative body states are ordered and editable; the prior empty trailing bullet was removed from the first two clones. The title, body, anatomy image, editable 0.80-alpha wash, and blue rule remain native; speaker notes are 9 pt. See batch-02-round257-test-anatomy-slide27-review.csv.",
       "states": [
         {
           "label": "1/3",
@@ -665,7 +683,9 @@
             "visible_paragraphs": {
               "525": 1
             }
-          }
+          },
+          "current_wip_position": 78,
+          "native_slide_object_id": "r257o78"
         },
         {
           "label": "2/3",
@@ -676,7 +696,9 @@
             "visible_paragraphs": {
               "525": 2
             }
-          }
+          },
+          "current_wip_position": 79,
+          "native_slide_object_id": "r257o79"
         },
         {
           "label": "3/3",
@@ -687,7 +709,9 @@
             "visible_paragraphs": {
               "525": 3
             }
-          }
+          },
+          "current_wip_position": 80,
+          "native_slide_object_id": "p28"
         }
       ]
     },
@@ -871,7 +895,7 @@
       "converted_pptx_slide": 25,
       "decision": "The source contains 7 ordered By Paragraph chunks followed by one All at Once editable code group. Expand the paragraph sequence cumulatively in chunk playback order, then reveal the complete code group as the final state.",
       "build_status": "8 cumulative animation-free states mapped to all 8 Keynote chunks.",
-      "review_status": "Crosswalk maps every paragraph chunk to one editable text shape and the final code chunk to a separate editable object. Local generated state/map validation remains required; visual and Google native review remain open.",
+      "review_status": "Round 255 inserted outputs 69–75 as cumulative editable body states and retained p26 as output 76 with the final editable code group. Native order and content readback passed at 288 slides; outputs 69–76 passed focused visual review against exact Fall PDF page 24. All notes read 9 pt; no whole-slide image fallback.",
       "states": [
         {
           "label": "1/8",
@@ -1115,7 +1139,7 @@
       "converted_pptx_slide": 22,
       "decision": "The first All at Once wipe is the green double arrow (converted editable freeform shape 493), visually located between the two benefit lists. The following six chunks build the three paragraphs in each editable text box: shape 494 on the right and shape 495 on the left. Preserve all seven chunks in playback order as cumulative static states.",
       "build_status": "Seven ordered cumulative states: arrow, three right-side paragraphs, then three left-side paragraphs.",
-      "review_status": "The source PDF page 21 shows the two lists and central double arrow. The converted candidate contains matching shape 493 at the arrow position and text shapes 494 and 495 at the two list positions. Keynote chunk playback order was reconciled with these editable objects; generated candidate and visual comparison remain to validate.",
+      "review_status": "Round 252 full-WIP integration verified all seven ordered cumulative states at WIP pages 60–66, native IDs r252o60–r252o65 then p23, against exact Fall PDF page 21. The arrow appears first, followed by right-side paragraphs Faster / Precise control / Easier fault isolation, then left-side Fidelity / Confidence / No false negatives. All seven native notes read at 9 pt. The imported list boxes were widened in the same WIP after PDF review so the longest phrases remain on one line. Google PDF: 281 pages, 8093493 bytes, SHA256 83176b49e911e5254184d6c23822fff14198fc872c9348f0f36dd932bed532ff; revision RQiPY6Q2Y7_XrA.",
       "states": [
         {
           "label": "1/7",
@@ -1127,7 +1151,11 @@
               "494",
               "495"
             ]
-          }
+          },
+          "google_output_slide": 60,
+          "native_slide_id": "r252o60",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "2/7",
@@ -1141,7 +1169,11 @@
             "hidden_shape_ids": [
               "495"
             ]
-          }
+          },
+          "google_output_slide": 61,
+          "native_slide_id": "r252o61",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "3/7",
@@ -1155,7 +1187,11 @@
             "hidden_shape_ids": [
               "495"
             ]
-          }
+          },
+          "google_output_slide": 62,
+          "native_slide_id": "r252o62",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "4/7",
@@ -1169,7 +1205,11 @@
             "hidden_shape_ids": [
               "495"
             ]
-          }
+          },
+          "google_output_slide": 63,
+          "native_slide_id": "r252o63",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "5/7",
@@ -1181,7 +1221,11 @@
               "494": 3,
               "495": 1
             }
-          }
+          },
+          "google_output_slide": 64,
+          "native_slide_id": "r252o64",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "6/7",
@@ -1193,7 +1237,11 @@
               "494": 3,
               "495": 2
             }
-          }
+          },
+          "google_output_slide": 65,
+          "native_slide_id": "r252o65",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         },
         {
           "label": "7/7",
@@ -1205,7 +1253,11 @@
               "494": 3,
               "495": 3
             }
-          }
+          },
+          "google_output_slide": 66,
+          "native_slide_id": "p23",
+          "review_map": "batch-02-round252-test-anatomy-slide22-review.csv",
+          "review_status": "exact-source visual review passed; editable native state and 9 pt notes read back"
         }
       ]
     },
@@ -5889,6 +5941,54 @@
         "1500315"
       ],
       "review_status": "The source Keynote package contains pasted-movie PNG poster assets but no playable movie file, and the converted PPTX contains no video relationship. The visual poster is represented by black frame shape 1391 plus separate editable picture 1392; compare this retained object-level poster against Fall PDF page 32 during full review."
+    },
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 19,
+      "reference_pdf_page": 18,
+      "converted_pptx_slide": 19,
+      "decision": "The exact source inventory reports zero build events, zero build chunks, and zero transitions. Preserve the complete editable slide once as one static state.",
+      "build_status": "No animation or transition; one complete static slide.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [],
+      "review_status": "Round 249 native p20 at output 57 and the Google PDF page 57 were reviewed against exact Fall PDF page 18. Editable title, body, code, image, rule, and 9 pt notes retained; code frame and paragraph indents measured and repaired. Native revision A-s-TXDQwhjdWg; PDF 8078558 bytes, SHA256 1a27017c3b76148f1da315f36200a352e227117d57ac258620ed3665df7c686e."
+    },
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 20,
+      "reference_pdf_page": 19,
+      "converted_pptx_slide": 20,
+      "decision": "The exact source inventory reports zero build events, zero build chunks, and zero transitions. Preserve the complete editable slide once as one static state.",
+      "build_status": "No animation or transition; one complete static slide.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [],
+      "review_status": "Round 250 native p21 at output 58 and Google PDF page 58 were reviewed against exact Fall PDF page 19. Editable title, body, code, image, rule, and 9 pt notes retained; title/body fonts, bold labels, code font, frame, and paragraph indents repaired. Native revision JRMrRdPlC8nzSw; PDF 8078643 bytes, SHA256 693727f26f10f4d1a863b173e97a01269374639543d3cf5d2af930441f4dc1ad."
+    },
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 21,
+      "reference_pdf_page": 20,
+      "converted_pptx_slide": 21,
+      "decision": "The source sequence inventory and source-node audit report zero build events, zero build chunks, and zero transitions. Preserve the complete editable slide once as one static state.",
+      "build_status": "No animation or transition; one complete static slide.",
+      "source_build_state": "single final static state",
+      "build_chunk_ids": [],
+      "review_status": "Round 251 native p22 at output 59 and Google PDF page 59 were reviewed against exact Fall PDF page 20. Editable title, body, code, image, rule, wash, and 9 pt notes retained; layering, image wash, fonts, code frame, paragraph indents, and three indented code lines repaired. Native revision 7v4GirVcHJhUbQ; PDF 8078834 bytes, SHA256 e2f7ba37686f865f79cc98ab955a4006d7357dab2d1424b1095b9e479f4f7c03."
+    },
+    {
+      "source_filename": "03-408st-Test-Anatomy.key",
+      "source_topic": "Unit/Integration Testing and RIPR",
+      "source_keynote_slide_order": 23,
+      "reference_pdf_page": 22,
+      "converted_pptx_slide": 23,
+      "decision": "The source-node inventory confirms zero decoded build events, zero chunks, and no transition. Preserve the complete editable page as one static state.",
+      "build_status": "No animation or transition; one complete static slide.",
+      "source_build_state": "single final static state; zero events, chunks, and transition",
+      "build_chunk_ids": [],
+      "review_status": "Round 253 full-WIP review passed for output 67 / native p24 against exact Fall PDF page 22. Source headline now matches its three-line wrap; image/text remain editable and notes read 9 pt. Google PDF revision lCLL2S5MClSgyw; see batch-02-round253-test-anatomy-slide23-review.csv."
     }
   ],
   "round103_global_overlay_repair": {
