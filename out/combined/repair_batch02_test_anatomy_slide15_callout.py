@@ -12,7 +12,7 @@ from __future__ import annotations
 import json
 
 PRESENTATION_ID = "1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs"
-EXPECTED_REVISION = "F0PkVkEJ9iXCNQ"
+EXPECTED_REVISION = "goi8deGRMU_XuQ"
 SLIDE_ID = "p16"  # Output 45; Test Anatomy source slide 15.
 TEXT_ID = "p16_i447"
 TEXT = "Take two minutes and brainstorm\neverything that can happen in the\narrange phase!"
@@ -44,7 +44,7 @@ def build_requests() -> list[dict]:
                 "shearY": -0.40090,
                 "scaleY": 0.36188,
                 "translateX": 2520135,
-                "translateY": 6213490,
+                "translateY": 6772290,
                 "unit": "EMU",
             },
         }},
