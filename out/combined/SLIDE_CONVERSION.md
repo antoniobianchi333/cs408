@@ -6,13 +6,15 @@
 
 Batch 1 is accepted; Batch 2 remains active and unaccepted. Round 257 expanded Test Anatomy Keynote source order 27 / exact Fall PDF page 26 into outputs 78–80 as three ordered cumulative paragraph states. The latest verified native order has editable slides r257o78, r257o79, and retained p28 at WIP pages 78–80. Fresh project-folder listing and exact metadata confirm the same native Google Slides WIP, ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, directly in the project root; fresh Slides readback confirms 290 ordered slides at revision `je_Fbhs539Wopw`. The latest checked Google PDF is still the Round 257 290-page export (8,050,311 bytes, SHA256 `1413ef2b8e1090c83bd3f3a44f51c631f6c4b7e1d634746e6da710b60356fbbe`); pages 78–80 passed focused review against exact Fall PDF page 26. The source/build map has 290 contiguous live positions and 66 outputs awaiting integration. Recent Drive listing, metadata, and Slides reads succeeded with no 404; no Drive or LibreOffice permission is pending. If a 404 recurs, verify the exact ID against fresh project-root metadata or its canonical link, correct any copied-ID error, and retry a read before diagnosing access. At 20:13 Indianapolis time, `python3 codex_usage.py read` exited with `TimeoutError`; current percentages are unavailable and 97%/100% is historical. Continue at output 81 / source order 28 / exact Fall PDF page 27. Full-batch page review, output 298 source-revision reconciliation, the deckwide 9 pt notes audit, exception log, and Batch 2 acceptance remain open.
 
+Round-specific sections below preserve evidence from those rounds. Treat their next-step pointers as historical; use the opening checkpoint and `out/PLAN.md` for live status and current work.
+
 ## Round 257 — Test Anatomy source slide 27, outputs 78–80
 
 The source has three ordered cumulative paragraph states. The [tracked native repair generator](repair_batch02_test_anatomy_slide27_native.py) repairs image/title layering, creates the first two editable states, and removes trailing empty bullets. Native readback confirms outputs 78–80 are `r257o78`, `r257o79`, and retained `p28`, with exact cumulative paragraph counts and 9 pt speaker notes. The [Round 257 review map](final-batches/batch-02-round257-test-anatomy-slide27-review.csv) records source/build IDs, native positions, and focused Google-PDF comparison against exact Fall page 26. The Round 257 export remains the latest checked 290-page PDF; page count and hash are in the current checkpoint above. Continue at output 81 / source order 28 / Fall page 27.
 
 ## Round 256 — Test Anatomy static source slide 26, output 77
 
-Output 77 is Test Anatomy Keynote source order 26 / exact Fall PDF page 25. The source inventory records one `All at Once` chunk and no meaningful intermediate state, so the source remains one complete static slide. Repair generator: [editable native repair](../repair_batch02_test_anatomy_static_slide26_visual.py). Review record: [one-row map](batch-02-round256-test-anatomy-slide26-review.csv).
+Output 77 is Test Anatomy Keynote source order 26 / exact Fall PDF page 25. The source inventory records one `All at Once` chunk and no meaningful intermediate state, so the source remains one complete static slide. Repair generator: [editable native repair](repair_batch02_test_anatomy_static_slide26_visual.py). Review record: [one-row map](final-batches/batch-02-round256-test-anatomy-slide26-review.csv).
 
 Fresh native readback confirms output/WIP page 77 is `p27`, the deck remains 288 slides at revision `f9hdxmSvX7Gd2g`, and the speaker note runs are 9 pt. The title, body, syntax-highlighted code, callout polygon, and callout text are editable. The anatomy poster remains an editable picture behind an editable 0.80-alpha white rectangle; the whole slide is not flattened. Google import had reduced the source callout to 15.91 pt and removed its line tilt. The repair restores 34 pt Arial, bold `Observe:`, the source break after “only,” and a transform aligned to the banner. Focused Google PDF page 77 matches the callout angle, width, line positions, and source layout.
 
@@ -21,17 +23,17 @@ The fresh Google export is 288 pages, 8,047,679 bytes, SHA256 `d0b61069ce8f3be83
 
 ## Round 255 — Test Anatomy source slide 25, outputs 69–76
 
-The source-node audit records two build events and eight chunks: seven ordered `By Paragraph` reveals in body shape 508, followed by one `All at Once` code-group reveal 509. The tracked [native repair generator](../repair_batch02_test_anatomy_slide25_native.py) duplicated editable native `p26` into outputs 69–75, trimmed future body paragraphs at verified character indices, removed the code group from those seven states, and retained `p26` as output 76 / 8/8. Native order and text readback confirm all cumulative body states. Every state retains the anatomy image, editable title/body/blue rule, and an editable 0.80-alpha white wash behind the text; no full-slide fallback was used.
+The source-node audit records two build events and eight chunks: seven ordered `By Paragraph` reveals in body shape 508, followed by one `All at Once` code-group reveal 509. The tracked [native repair generator](repair_batch02_test_anatomy_slide25_native.py) duplicated editable native `p26` into outputs 69–75, trimmed future body paragraphs at verified character indices, removed the code group from those seven states, and retained `p26` as output 76 / 8/8. Native order and text readback confirm all cumulative body states. Every state retains the anatomy image, editable title/body/blue rule, and an editable 0.80-alpha white wash behind the text; no full-slide fallback was used.
 
 Output 76 initially rendered the imported image above the title and the code list without the blank row shown in the source. The repair moved the editable anatomy image behind a white wash, brought the title/body/code to the front, and inserted the missing newline so the code frame divider falls between the comment and `__init__`. Slides renumbered the blank line as `3.`; a small editable white rectangle covers only that generated number on the white code-frame area, preserving the visible sequence 1, 2, 4, 5. A first content write was rejected atomically with HTTP 400: native paragraph metadata ended at index 280, but `deleteText` rejected end index 280 because its effective text length is 279. Correcting the range to end at 279 preserved the terminal newline; readback of all clones confirmed the intended cumulative text. A first mask export exposed that `createShape` normalized the native size to 3,000,000 EMU, regardless of requested size; derive the transform scale from the returned native size, then inspect a fresh Google PDF to ensure the editable shape covers only the intended region.
 
-Fresh native readback at revision `DDXJxgO1frelQw` confirms 288 ordered slides; outputs 69–76 are `r255o69`–`r255o75`, then `p26`. The eight states all retain 9 pt speaker-note runs. The exact Fall reference `slides/f26-pdfs/03-408st-Test-Anatomy.pdf` is 37 pages (SHA256 `1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8`). The fresh Google export is 288 pages, 8,047,574 bytes, SHA256 `9ac9a09750264e956a935d9323f76cc049641fc5adc8fc613d481d9af247ac43`. The helper saved the full PDF but its bulk `pdftoppm` stage failed; local focused renders of pages 69–76 were inspected against exact PDF page 24 and the ordered source build sequence. All eight pass. See the [eight-row review map](batch-02-round255-test-anatomy-slide25-review.csv), [356-row live map](batch-02-expanded-slide-map.csv), and [repair generator](../repair_batch02_test_anatomy_slide25_native.py). There are 288 contiguous mapped positions and 68 output rows without live WIP positions. Continue at output 77 / source order 26 / exact Fall page 25; Batch 2 remains unaccepted.
+Fresh native readback at revision `DDXJxgO1frelQw` confirms 288 ordered slides; outputs 69–76 are `r255o69`–`r255o75`, then `p26`. The eight states all retain 9 pt speaker-note runs. The exact Fall reference `slides/f26-pdfs/03-408st-Test-Anatomy.pdf` is 37 pages (SHA256 `1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8`). The fresh Google export is 288 pages, 8,047,574 bytes, SHA256 `9ac9a09750264e956a935d9323f76cc049641fc5adc8fc613d481d9af247ac43`. The helper saved the full PDF but its bulk `pdftoppm` stage failed; local focused renders of pages 69–76 were inspected against exact PDF page 24 and the ordered source build sequence. All eight pass. See the [eight-row review map](final-batches/batch-02-round255-test-anatomy-slide25-review.csv), [356-row live map](final-batches/batch-02-expanded-slide-map.csv), and [repair generator](repair_batch02_test_anatomy_slide25_native.py). There are 288 contiguous mapped positions and 68 output rows without live WIP positions. Continue at output 77 / source order 26 / exact Fall page 25; Batch 2 remains unaccepted.
 
 ## Round 254 — Test Anatomy static source slide 24, output 68
 
 Output 68 / native `p25` is Test Anatomy Keynote source order 24 / exact Fall PDF page 23. The source-node audit confirms zero build events, chunks, or transitions, so preserve one static state. The tracked [title fit](repair_batch02_test_anatomy_slide24_titles.py), [editable olive bullet repair](repair_batch02_test_anatomy_slide24_bullet_colors.py), and [source-aligned bullet text](repair_batch02_test_anatomy_slide24_bullet_alignment.py) repair the existing WIP in place. The two-line headline overflow was corrected while preserving separate editable title, suffix, and superscript number. Source-green second-level bullets were rebuilt as five editable `#4D6600` circles; their text paragraphs have no list glyph and align at the source x=122.6 pt column. The primary Driver/Stub bullets remain native list paragraphs. The footer citation, body text, 3 component boxes, labels, and dashed arrows remain native; no slide image fallback was used.
 
-Fresh native readback confirms 281 WIP slides at revision `eGpJyi6IoVLjAw`, output/page 68 is `p25`, the slide has 29 editable elements and zero image elements, and speaker notes are 9 pt. The fresh Google PDF has 281 pages, 8,037,237 bytes, SHA256 `b389cb68cf41907481ddadf987cddedba737ac9a58ae6d198408d341db2bf0c8`. The export helper saved the PDF but failed during full-deck `pdftoppm`; local `pdftoppm` rendered page 68, then it was inspected against exact Fall PDF page 23 (source SHA256 `1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8`). Title and subtitle one-line wraps, body line breaks and indents, bullet colors, citation, component boxes, labels, and dashed-arrow direction pass focused review. See the [review row](final-batches/batch-02-round254-test-anatomy-slide24-review.csv) and the [356-row source/build map](batch-02-expanded-slide-map.csv). The WIP has 281 ordered slides; 75 map rows still lack a live position. Continue at output 69 / source order 25 / exact Fall PDF page 24, with eight cumulative build states. Batch 2 remains unaccepted.
+Fresh native readback confirms 281 WIP slides at revision `eGpJyi6IoVLjAw`, output/page 68 is `p25`, the slide has 29 editable elements and zero image elements, and speaker notes are 9 pt. The fresh Google PDF has 281 pages, 8,037,237 bytes, SHA256 `b389cb68cf41907481ddadf987cddedba737ac9a58ae6d198408d341db2bf0c8`. The export helper saved the PDF but failed during full-deck `pdftoppm`; local `pdftoppm` rendered page 68, then it was inspected against exact Fall PDF page 23 (source SHA256 `1d41fb6a6f4971dce40a0c90be1c77b4b036900461546c2dd47c6809014697e8`). Title and subtitle one-line wraps, body line breaks and indents, bullet colors, citation, component boxes, labels, and dashed-arrow direction pass focused review. See the [review row](final-batches/batch-02-round254-test-anatomy-slide24-review.csv) and the [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). The WIP has 281 ordered slides; 75 map rows still lack a live position. Continue at output 69 / source order 25 / exact Fall PDF page 24, with eight cumulative build states. Batch 2 remains unaccepted.
 
 ## Round 253 — Test Anatomy static source slide 23, output 67
 
@@ -55,7 +57,7 @@ Output 57 / native `p20` is Test Anatomy Keynote source order 19, converted slid
 
 ## Round 248 — Test Anatomy source slide 18, outputs 52–56
 
-Outputs 52–55 are inserted cumulative states 1/5–4/5; retained native `p19` is output 56 / 5/5. The [tracked generator](repair_batch02_test_anatomy_slide18_native.py) trims the editable body at the five verified Keynote paragraph boundaries, removes empty terminal bullets, and places a 0.80-alpha white wash over the faded anatomy background while preserving the title, code, body, rules, and separate movie poster. Native readback at revision `0J1DPENMxTP74w` confirms the 275-slide order, paragraph counts, editable source elements, and 9 pt notes. The fresh Google PDF is 275 pages, 8,078,009 bytes, SHA256 `17bff04443545aae9f762d994f974617007fb9619d97fca17d355fe945948e2c`; pages 52–56 were inspected against exact Fall PDF page 17 and all five decoded Keynote chunks. All five states pass focused visual review. The [five-row review map](batch-02-round248-test-anatomy-slide18-review.csv) records each state. The 356-row map now has 275 unique contiguous live positions and 81 unmapped outputs. Continue at output 57.
+Outputs 52–55 are inserted cumulative states 1/5–4/5; retained native `p19` is output 56 / 5/5. The [tracked generator](repair_batch02_test_anatomy_slide18_native.py) trims the editable body at the five verified Keynote paragraph boundaries, removes empty terminal bullets, and places a 0.80-alpha white wash over the faded anatomy background while preserving the title, code, body, rules, and separate movie poster. Native readback at revision `0J1DPENMxTP74w` confirms the 275-slide order, paragraph counts, editable source elements, and 9 pt notes. The fresh Google PDF is 275 pages, 8,078,009 bytes, SHA256 `17bff04443545aae9f762d994f974617007fb9619d97fca17d355fe945948e2c`; pages 52–56 were inspected against exact Fall PDF page 17 and all five decoded Keynote chunks. All five states pass focused visual review. The [five-row review map](final-batches/batch-02-round248-test-anatomy-slide18-review.csv) records each state. The 356-row map now has 275 unique contiguous live positions and 81 unmapped outputs. Continue at output 57.
 ## Round 247 — Test Anatomy outputs 47–51, source slide 17
 
 Outputs 47–50 are four inserted cumulative states before retained final `p18` at output 51. The [native generator](repair_batch02_test_anatomy_slide17_native.py) cloned the live source slide, trimmed the editable body at source paragraph boundaries, removed empty trailing bullets, and applied the 0.80-alpha background wash while restoring title/content z-order. Native readback at revision `K7t2tXo2KwBuUA` confirms all five states in order, all 271 slides, and 9 pt notes. The fresh 271-page Google PDF is 8,050,232 bytes, SHA256 `199c98f9a96e26de47f12d97bd98ff91bcbab4019d9d334ee6f6fc7f87c8a23b`; pages 47–51 were reviewed against exact Fall PDF page 16 and the decoded five-chunk sequence. The helper stopped after 58 PNGs, but every target page was produced and inspected. Round 247 also corrected the mapped position for output 9 / `p4` from page 8 to page 9 using native order evidence; the 271 live positions are now unique and contiguous. See the [build review map](final-batches/batch-02-round247-test-anatomy-slide17-review.csv) and [live-order reconciliation](final-batches/batch-02-round247-live-order-reconciliation.csv). Continue at output 52.
@@ -70,11 +72,11 @@ The build inventory identifies source slide orders 12–14 as static, with no bu
 
 ## Round 243 — Test Anatomy source slide 10 cumulative definition states
 
-Outputs 31–35 are five inserted states before retained output 36 (6/6), all derived from the editable dictionary shape on native `p11`. The [tracked native generator](../repair_batch02_test_anatomy_slide10_native.py) clones the actual live element IDs, moves clones individually to preserve source order, trims at verified paragraph boundaries, and restores image/title layering with a white wash over the background and editable content in front. Native readback confirms the six cumulative paragraphs, 9 pt note runs, pages 31–36, and source order. The fresh 267-page Google PDF (8,036,227 bytes; SHA256 `5cd455f32faec02da412418fa3be4e4377ffd1fd049daa4e92988857ff058847`) was inspected on pages 31–36 against exact Fall PDF page 9. The retained final state matches the source. See the [six-output review map](final-batches/batch-02-round243-test-anatomy-slide10-review.csv).
+Outputs 31–35 are five inserted states before retained output 36 (6/6), all derived from the editable dictionary shape on native `p11`. The [tracked native generator](repair_batch02_test_anatomy_slide10_native.py) clones the actual live element IDs, moves clones individually to preserve source order, trims at verified paragraph boundaries, and restores image/title layering with a white wash over the background and editable content in front. Native readback confirms the six cumulative paragraphs, 9 pt note runs, pages 31–36, and source order. The fresh 267-page Google PDF (8,036,227 bytes; SHA256 `5cd455f32faec02da412418fa3be4e4377ffd1fd049daa4e92988857ff058847`) was inspected on pages 31–36 against exact Fall PDF page 9. The retained final state matches the source. See the [six-output review map](final-batches/batch-02-round243-test-anatomy-slide10-review.csv).
 
 ## Round 244 — Test Anatomy source slide 11 cumulative case-anatomy states
 
-Outputs 37–40 are four inserted cumulative states before retained output 41 (5/5), cloned from native `p12` using the freshly enumerated title, image, code, body, and rule IDs. The [tracked generator](../repair_batch02_test_anatomy_slide11_native.py) trims the editable five-paragraph text at verified boundaries, removes each empty terminal bullet with `deleteParagraphBullets`, moves the anatomy image behind a pale wash, and brings editable title/code/body/rule to the front. Native readback confirms outputs 37–41 are ordered, all note runs are 9 pt, and the wash has 0.80 alpha. The fresh 267-page PDF listed above was inspected on pages 37–41 against exact Fall PDF page 10; all five states progress title, setup, run, check, cleanup, and final output 41 matches the source. See the [five-output review map](final-batches/batch-02-round244-test-anatomy-slide11-review.csv). The export helper saved the valid PDF but its full-deck `pdftoppm` phase failed; `pdfinfo` confirmed 267 pages and focused local renders of pages 31–41 succeeded.
+Outputs 37–40 are four inserted cumulative states before retained output 41 (5/5), cloned from native `p12` using the freshly enumerated title, image, code, body, and rule IDs. The [tracked generator](repair_batch02_test_anatomy_slide11_native.py) trims the editable five-paragraph text at verified boundaries, removes each empty terminal bullet with `deleteParagraphBullets`, moves the anatomy image behind a pale wash, and brings editable title/code/body/rule to the front. Native readback confirms outputs 37–41 are ordered, all note runs are 9 pt, and the wash has 0.80 alpha. The fresh 267-page PDF listed above was inspected on pages 37–41 against exact Fall PDF page 10; all five states progress title, setup, run, check, cleanup, and final output 41 matches the source. See the [five-output review map](final-batches/batch-02-round244-test-anatomy-slide11-review.csv). The export helper saved the valid PDF but its full-deck `pdftoppm` phase failed; `pdfinfo` confirmed 267 pages and focused local renders of pages 31–41 succeeded.
 
 ## Round 242 — Test Anatomy source slide 7 cumulative paragraph states
 
@@ -129,93 +131,93 @@ R230 outputs 351–356 / slide 57 / Fall page 52 contains six cumulative editabl
 
 ## Round 220 — Input Space slide 47, outputs 304–309 (focused review passed)
 
-The six outputs occupy WIP pages 186–191 and map seven source chunks in order: the last two chunks reveal the same complete final paragraph and therefore share state 6/6. All six pages were checked against build order and Google export; the final state was compared with exact Fall PDF page 42. Text/rule remain editable, all notes read 9 pt, and no slide-specific exception remains. See the [six-row review map](combined/final-batches/batch-02-round220-slide47-review.csv). Continue at output 310 / WIP page 192 / Keynote slide 48 / Fall PDF page 43.
+The six outputs occupy WIP pages 186–191 and map seven source chunks in order: the last two chunks reveal the same complete final paragraph and therefore share state 6/6. All six pages were checked against build order and Google export; the final state was compared with exact Fall PDF page 42. Text/rule remain editable, all notes read 9 pt, and no slide-specific exception remains. See the [six-row review map](final-batches/batch-02-round220-slide47-review.csv). Continue at output 310 / WIP page 192 / Keynote slide 48 / Fall PDF page 43.
 
 ## Round 219 — Input Space slide 43, output 303 (focused review passed)
 
-Output 303 / WIP page 185 / Keynote slide 43 / Fall PDF page 41 is one complete static state. The editable prompt, code, rotated blue card and 3×9 table match the exact PDF. Native notes are 9 pt. See the [review map](combined/final-batches/batch-02-round219-slide43-review.csv).
+Output 303 / WIP page 185 / Keynote slide 43 / Fall PDF page 41 is one complete static state. The editable prompt, code, rotated blue card and 3×9 table match the exact PDF. Native notes are 9 pt. See the [review map](final-batches/batch-02-round219-slide43-review.csv).
 
 ## Round 218 — Input Space slides 41–42, outputs 301–302 (focused review passed)
 
-Both static outputs match exact Fall PDF pages 39–40. Native tables, code, prompt and 9 pt notes were read back; see the [two-row review map](combined/final-batches/batch-02-round218-slides41-42-review.csv).
+Both static outputs match exact Fall PDF pages 39–40. Native tables, code, prompt and 9 pt notes were read back; see the [two-row review map](final-batches/batch-02-round218-slides41-42-review.csv).
 
 ## Round 217 — Input Space slide 40, output 300 (focused review passed)
 
-Output 300 / WIP page 182 matches exact Fall PDF page 38: editable discount-code example and prompt, with 9 pt notes. See the [review map](combined/final-batches/batch-02-round217-slide40-review.csv).
+Output 300 / WIP page 182 matches exact Fall PDF page 38: editable discount-code example and prompt, with 9 pt notes. See the [review map](final-batches/batch-02-round217-slide40-review.csv).
 
 ## Round 216 — Input Space slide 38, output 299 (focused review passed)
 
-Output 299 / WIP page 181 matches exact Fall PDF page 37: title and all seven editable example bullets in order; 9 pt notes. The source/build map now records it as one static state with no animation builds. See the [review map](combined/final-batches/batch-02-round216-slide38-review.csv).
+Output 299 / WIP page 181 matches exact Fall PDF page 37: title and all seven editable example bullets in order; 9 pt notes. The source/build map now records it as one static state with no animation builds. See the [review map](final-batches/batch-02-round216-slide38-review.csv).
 
 ## Round 215 — Input Space Keynote slide 37, output 298 (best-available-source review)
 
-Output 298 is WIP page 180 / source Keynote slide 37 / Fall PDF page 36, one All-at-Once state. Native readback confirms editable source text, a native 3×5 table, four example values, two triangle pictures, a rule, and 9 pt notes. The current WIP is readable and follows the selected Keynote content. Fall PDF page 36 has the table without examples; page 37 has a separate seven-item list. These pages do not provide an exact same-slide reference for the combined Keynote layout. Keep the complete-deck manual export request in [MANUALLYCONVERT.md](MANUALLYCONVERT.md); this documented source exception remains open for final acceptance. See the [one-row review map](combined/final-batches/batch-02-round215-slide37-review.csv).
+Output 298 is WIP page 180 / source Keynote slide 37 / Fall PDF page 36, one All-at-Once state. Native readback confirms editable source text, a native 3×5 table, four example values, two triangle pictures, a rule, and 9 pt notes. The current WIP is readable and follows the selected Keynote content. Fall PDF page 36 has the table without examples; page 37 has a separate seven-item list. These pages do not provide an exact same-slide reference for the combined Keynote layout. Keep the complete-deck manual export request in [MANUALLYCONVERT.md](../MANUALLYCONVERT.md); this documented source exception remains open for final acceptance. See the [one-row review map](final-batches/batch-02-round215-slide37-review.csv).
 
 ## Round 214 — Input Space Keynote slide 36, outputs 295–297 (focused review passed)
 
-The three cumulative states occupy WIP pages 177–179 / Fall PDF page 35. At revision `RgXSo9Y7ZzvrZQ`, native IDs `p75`, `b2r148s2_slide`, and `b2r148s3_slide` are ordered and editable; all have 2×5 tables and 9 pt notes. Pages were rendered at 150 dpi and reviewed against the exact PDF. No slide-specific exception remains. See the [three-row review map](combined/final-batches/batch-02-round214-slide35-review.csv). Continue to output 298.
+The three cumulative states occupy WIP pages 177–179 / Fall PDF page 35. At revision `RgXSo9Y7ZzvrZQ`, native IDs `p75`, `b2r148s2_slide`, and `b2r148s3_slide` are ordered and editable; all have 2×5 tables and 9 pt notes. Pages were rendered at 150 dpi and reviewed against the exact PDF. No slide-specific exception remains. See the [three-row review map](final-batches/batch-02-round214-slide35-review.csv). Continue to output 298.
 
 ## Round 213 — Input Space slide 34, outputs 285–294 (focused review passed)
 
-Outputs 285–294 occupy WIP pages 167–176 and represent seven cumulative paragraph states followed by the header, first-row, and second-row table states for Keynote slide 34 / Fall PDF page 34. The ten-slide group was already in the native WIP; no rebuild or re-import was needed. Readback at revision `RgXSo9Y7ZzvrZQ` confirms all ten ordered IDs, editable Source Sans Pro text and native tables, and 9 pt notes. A current Google PDF export was rendered at 150 dpi and compared with the exact Fall page. The final table values and progression match; no slide-specific exception remains. See the [ten-row review map](combined/final-batches/batch-02-round213-slide34-review.csv). This was the next group at Round 213; Round 214 reviewed outputs 295–297, then Round 215 reviewed output 298. These were the next rows at Round 215; R216–R220 have since reviewed outputs 299–309. Continue at output 310 / WIP page 192 / Keynote slide 48 / Fall PDF page 43.
+Outputs 285–294 occupy WIP pages 167–176 and represent seven cumulative paragraph states followed by the header, first-row, and second-row table states for Keynote slide 34 / Fall PDF page 34. The ten-slide group was already in the native WIP; no rebuild or re-import was needed. Readback at revision `RgXSo9Y7ZzvrZQ` confirms all ten ordered IDs, editable Source Sans Pro text and native tables, and 9 pt notes. A current Google PDF export was rendered at 150 dpi and compared with the exact Fall page. The final table values and progression match; no slide-specific exception remains. See the [ten-row review map](final-batches/batch-02-round213-slide34-review.csv). This was the next group at Round 213; Round 214 reviewed outputs 295–297, then Round 215 reviewed output 298. These were the next rows at Round 215; R216–R220 have since reviewed outputs 299–309. Continue at output 310 / WIP page 192 / Keynote slide 48 / Fall PDF page 43.
 
 ## Round 212 — Input Space slide 33, outputs 276–284 (focused review passed)
 
-Outputs 276–284 occupy WIP pages 158–166 and represent all nine ordered cumulative paragraph states from Keynote slide 33 / Fall PDF page 33. The tracked [native repair generator](combined/repair_batch02_inputspace_slide33_native.py) restores bold Step 1, source list indents, line spacing, and the final sentence width on the existing slides. A fresh 238-page Google PDF at revision `RgXSo9Y7ZzvrZQ` was visually checked at 150 dpi against the exact Fall PDF. The final export is 7,451,997 bytes, SHA256 `8267700b7fa876834ea72d9a2f6dc6634dc8ec3d6e8ab87a92ceb3ddcfc1d3e9`. Native readback confirmed order, editable Source Sans Pro text, title/icons/rule, and 9 pt notes. No slide-specific exception remains. Continue at output 285 / WIP page 167 / source slide 34. See the [nine-row review map](combined/final-batches/batch-02-round212-slide33-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv).
+Outputs 276–284 occupy WIP pages 158–166 and represent all nine ordered cumulative paragraph states from Keynote slide 33 / Fall PDF page 33. The tracked [native repair generator](repair_batch02_inputspace_slide33_native.py) restores bold Step 1, source list indents, line spacing, and the final sentence width on the existing slides. A fresh 238-page Google PDF at revision `RgXSo9Y7ZzvrZQ` was visually checked at 150 dpi against the exact Fall PDF. The final export is 7,451,997 bytes, SHA256 `8267700b7fa876834ea72d9a2f6dc6634dc8ec3d6e8ab87a92ceb3ddcfc1d3e9`. Native readback confirmed order, editable Source Sans Pro text, title/icons/rule, and 9 pt notes. No slide-specific exception remains. Continue at output 285 / WIP page 167 / source slide 34. See the [nine-row review map](final-batches/batch-02-round212-slide33-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv).
 
 ## Round 209 — Input Space slide 32, output 275 (focused review passed)
 
-Output 275 is WIP page 157 / existing native slide `p72`, representing one complete static state for source Keynote slide 32 / exact Fall PDF page 32. The tracked [native repair generator](combined/repair_batch02_inputspace_slide32_native.py) restores Source Sans Pro title/body styles and keeps the code editable in the project-verified Source Code Pro 21 pt. Google accepted the native `Menlo` family in readback but exported it as Times New Roman, visibly compressing the code; inspect the Google PDF's embedded font list, not native family metadata alone. Source Code Pro embeds and reproduces the Menlo line widths.
+Output 275 is WIP page 157 / existing native slide `p72`, representing one complete static state for source Keynote slide 32 / exact Fall PDF page 32. The tracked [native repair generator](repair_batch02_inputspace_slide32_native.py) restores Source Sans Pro title/body styles and keeps the code editable in the project-verified Source Code Pro 21 pt. Google accepted the native `Menlo` family in readback but exported it as Times New Roman, visibly compressing the code; inspect the Google PDF's embedded font list, not native family metadata alone. Source Code Pro embeds and reproduces the Menlo line widths.
 
 The imported code text-box outline was 27 px too wide and 53 px too tall. Its text remains in the original editable object; the repair hides only the defective outline and adds a separate editable dashed rectangle measured against the exact source page. Measure frame bounds on all four sides, as well as text baselines, before concluding geometry matches. The poster image, code, syntax colors, title, and body remain editable native objects. Native readback confirms eight page elements and 9 pt speaker-note runs.
 
-The fresh connected Google PDF is 238 pages, 7,451,870 bytes, SHA256 `12c8c5cb656be8d16e3899ab3c425097d945aca42a3441f4f6cc5c18864d3b5c`; deck revision `pn2_2cLrzsH4dA`. WIP page 157 was rendered at 150 dpi and compared with exact Fall PDF page 32 (source SHA256 `e910f209459127af4b79c1fe4378af48b9d8fa0e917c60c6`). Text baselines align within two PDF points and frame bounds within four pixels on the 2134×1600 render. The [review map](combined/final-batches/batch-02-round209-slide32-review.csv) records source chunks, native objects, notes, PDF evidence, and repairs. No slide-specific exception remains. This was the next group at the Round 209 checkpoint; Round 212 has since reviewed outputs 276–284. Continue at output 285 / WIP page 167 / source slide 34.
+The fresh connected Google PDF is 238 pages, 7,451,870 bytes, SHA256 `12c8c5cb656be8d16e3899ab3c425097d945aca42a3441f4f6cc5c18864d3b5c`; deck revision `pn2_2cLrzsH4dA`. WIP page 157 was rendered at 150 dpi and compared with exact Fall PDF page 32 (source SHA256 `e910f209459127af4b79c1fe4378af48b9d8fa0e917c60c6`). Text baselines align within two PDF points and frame bounds within four pixels on the 2134×1600 render. The [review map](final-batches/batch-02-round209-slide32-review.csv) records source chunks, native objects, notes, PDF evidence, and repairs. No slide-specific exception remains. This was the next group at the Round 209 checkpoint; Round 212 has since reviewed outputs 276–284. Continue at output 285 / WIP page 167 / source slide 34.
 
 ## Round 204 — Input Space slide 31, outputs 268–274 (focused review passed)
 
-The same project-root native WIP has 238 slides at revision `cv8OCIXYgVcfkg`. Outputs 268–274 occupy WIP pages 150–156 and represent the seven cumulative paragraph states for `04-408st-input-space-partitioning.key`, source Keynote slide 31 / exact Fall PDF page 31. The tracked [repair generator](combined/repair_batch02_inputspace_slide31_native.py) restores editable title/body/rule geometry, Source Sans Pro styling, emphasis, nesting, and spacing on the existing slides. A negative 85 pt `indentEnd` on the longest nested paragraph keeps its final “and” on the source line without resizing the font or stretching the text. Native readback confirms all seven text objects, zero image fallbacks, and 9 pt notes at revision `cv8OCIXYgVcfkg`.
+The same project-root native WIP has 238 slides at revision `cv8OCIXYgVcfkg`. Outputs 268–274 occupy WIP pages 150–156 and represent the seven cumulative paragraph states for `04-408st-input-space-partitioning.key`, source Keynote slide 31 / exact Fall PDF page 31. The tracked [repair generator](repair_batch02_inputspace_slide31_native.py) restores editable title/body/rule geometry, Source Sans Pro styling, emphasis, nesting, and spacing on the existing slides. A negative 85 pt `indentEnd` on the longest nested paragraph keeps its final “and” on the source line without resizing the font or stretching the text. Native readback confirms all seven text objects, zero image fallbacks, and 9 pt notes at revision `cv8OCIXYgVcfkg`.
 
-The fresh Google PDF has 238 pages, 7,451,218 bytes, SHA256 `9f24a98e25df43519d65cd99ccfd45f006537ded9154f246f3200f82cfc5f2b5`. Pages 150–156 were rendered at 150 dpi and reviewed against exact Fall PDF page 31 (source SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). The whole-deck renderer stopped after page 26, so the seven affected pages were rendered directly from the already complete Google PDF. The [seven-row review map](combined/final-batches/batch-02-round204-slide31-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv) record each state, native slide, page, notes, and evidence. No slide-specific exception remains. Batch 2 is unaccepted; continue at output 275 / WIP page 157 / source slide 32.
+The fresh Google PDF has 238 pages, 7,451,218 bytes, SHA256 `9f24a98e25df43519d65cd99ccfd45f006537ded9154f246f3200f82cfc5f2b5`. Pages 150–156 were rendered at 150 dpi and reviewed against exact Fall PDF page 31 (source SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). The whole-deck renderer stopped after page 26, so the seven affected pages were rendered directly from the already complete Google PDF. The [seven-row review map](final-batches/batch-02-round204-slide31-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) record each state, native slide, page, notes, and evidence. No slide-specific exception remains. Batch 2 is unaccepted; continue at output 275 / WIP page 157 / source slide 32.
 
 ## Round 203 — Input Space slide 30, outputs 261–267 (focused review passed)
 
 The same project-root native WIP now has 238 slides at revision `h5sD44oCvD4S7Q`. Outputs 261–267 are the seven cumulative paragraph states for `04-408st-input-space-partitioning.key`, source Keynote slide 30 / Fall PDF page 30, at WIP pages 143–149. Existing slides `r137s1`–`r137s7` were repaired in place; no duplicate final-batch deck or image fallback was created.
 
-The tracked [native repair generator](combined/repair_batch02_inputspace_slide30_native.py) restores the editable 67 pt Arial centered title, the missing blue underline as a native rectangle, and editable 36 pt Arial body text. It restores the source bold and blue runs, widens the text frame to keep “knowledge” on one line, and aligns first-line and text indents separately. Set paragraph `spacingMode` to `NEVER_COLLAPSE` before relying on `spaceAbove`; Google collapsed those values under `COLLAPSE_LISTS`. The final WIP’s 150 dpi page projections closely match the exact source, with paragraph rows within a few pixels. Native readback confirms three editable objects per state (title, body/list, rule), cumulative text in source order, zero image objects, and 9 pt speaker-note runs.
+The tracked [native repair generator](repair_batch02_inputspace_slide30_native.py) restores the editable 67 pt Arial centered title, the missing blue underline as a native rectangle, and editable 36 pt Arial body text. It restores the source bold and blue runs, widens the text frame to keep “knowledge” on one line, and aligns first-line and text indents separately. Set paragraph `spacingMode` to `NEVER_COLLAPSE` before relying on `spaceAbove`; Google collapsed those values under `COLLAPSE_LISTS`. The final WIP’s 150 dpi page projections closely match the exact source, with paragraph rows within a few pixels. Native readback confirms three editable objects per state (title, body/list, rule), cumulative text in source order, zero image objects, and 9 pt speaker-note runs.
 
-The fresh Google PDF has 238 pages, 7,450,220 bytes, SHA256 `186d5ad1336d19645eb89edd6b2fb11b3fc38ebfc1317d713be4585f579851f5`. It was exported through the connected no-curl helper. The helper saved the complete valid PDF but its whole-deck `pdftoppm` run failed after page 35; pages 143–149 were rendered directly at 150 dpi and all seven were inspected against the exact Fall PDF page 30 (source PDF SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). The [seven-row review map](combined/final-batches/batch-02-round203-slide30-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv) preserve source chunk IDs, build state, native readback, PDF evidence, and repair route. No slide-specific exception remains. Batch 2 is unaccepted; continue at output 268 / WIP page 150 / source slide 31.
+The fresh Google PDF has 238 pages, 7,450,220 bytes, SHA256 `186d5ad1336d19645eb89edd6b2fb11b3fc38ebfc1317d713be4585f579851f5`. It was exported through the connected no-curl helper. The helper saved the complete valid PDF but its whole-deck `pdftoppm` run failed after page 35; pages 143–149 were rendered directly at 150 dpi and all seven were inspected against the exact Fall PDF page 30 (source PDF SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). The [seven-row review map](final-batches/batch-02-round203-slide30-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) preserve source chunk IDs, build state, native readback, PDF evidence, and repair route. No slide-specific exception remains. Batch 2 is unaccepted; continue at output 268 / WIP page 150 / source slide 31.
 
 ## Round 195 — Input Space slide 29, output 260 (focused review passed)
 
 The existing native slide `p69` is output 260 / WIP page 142. It represents the one-chunk All-at-Once source build, so it remains one static output. The fresh 238-page Google PDF at revision `yhYuS-FtsR_2dQ` was rendered at 150 dpi and compared with exact Fall PDF page 29 (SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). The title, body text and wraps, blue emphasis, underlined labels, 4×5 editable table, cell values, borders, and overall layout match. Native readback confirms four editable top-level objects, zero images, and 9 pt notes. No repair was needed.
 
-The [Round 195 map](final-batches/batch-02-round195-slide29-review.csv) records source chunk `2250874`, the final build state, native readback, and PDF evidence. Batch 2 remains unaccepted. Continue at output 261 / WIP page 143 / source slide 30, which expands into seven ordered paragraph states. See the [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv).
+The [Round 195 map](final-batches/batch-02-round195-slide29-review.csv) records source chunk `2250874`, the final build state, native readback, and PDF evidence. Batch 2 remains unaccepted. Continue at output 261 / WIP page 143 / source slide 30, which expands into seven ordered paragraph states. See the [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv).
 
 ## Round 194 — Input Space slide 28, outputs 256–259 (focused review passed)
 
-The tracked [native generator](../repair_batch02_inputspace_slide28_native.py) duplicated the live final slide `p68` with unique slide and element IDs, ordered the clones before the retained final state, then removed the editable table from the first three and trimmed future body paragraphs. Outputs 256–258 show paragraph 1, paragraphs 1–2, and paragraphs 1–3; output 259 retains the populated 3×4 table. Native readback confirms 238 slides at revision `yhYuS-FtsR_2dQ`, pages 138–141 in source order, no image fallbacks, and 9 pt speaker-note runs.
+The tracked [native generator](repair_batch02_inputspace_slide28_native.py) duplicated the live final slide `p68` with unique slide and element IDs, ordered the clones before the retained final state, then removed the editable table from the first three and trimmed future body paragraphs. Outputs 256–258 show paragraph 1, paragraphs 1–2, and paragraphs 1–3; output 259 retains the populated 3×4 table. Native readback confirms 238 slides at revision `yhYuS-FtsR_2dQ`, pages 138–141 in source order, no image fallbacks, and 9 pt speaker-note runs.
 
 The fresh Google PDF has 238 pages, 7,450,137 bytes, SHA256 `df2221bb5888d3c416bc53ec3da3ece7d7fab0d1a18f433325bc4d8a8795a32d`. Pages 138–141 were rendered at 150 dpi; all four were reviewed against exact Fall PDF page 28 and the four-state source/build map. Progressive paragraph visibility, emphasis, final table contents, and geometry pass. The R133 pilot provided the prior state map; its exact-revision PDF remains a reference if a later visual question arises. No image fallback was needed.
 
-One ordering detail is now reproducible: chained `duplicateObject` requests preserve clone order, but the final clone must be moved before the retained source slide. After reading the resulting outline, moving clone `r194o258` to insertion index 139 produces `r194o256`, `r194o257`, `r194o258`, then `p68`. Verify the live outline after every structural write. Batch 2 remains unaccepted; continue at output 260 / WIP page 142 / source slide 29. See the [four-row review map](final-batches/batch-02-round194-slide28-review.csv) and [native request generator](../repair_batch02_inputspace_slide28_native.py).
+One ordering detail is now reproducible: chained `duplicateObject` requests preserve clone order, but the final clone must be moved before the retained source slide. After reading the resulting outline, moving clone `r194o258` to insertion index 139 produces `r194o256`, `r194o257`, `r194o258`, then `p68`. Verify the live outline after every structural write. Batch 2 remains unaccepted; continue at output 260 / WIP page 142 / source slide 29. See the [four-row review map](final-batches/batch-02-round194-slide28-review.csv) and [native request generator](repair_batch02_inputspace_slide28_native.py).
 
 ## Round 193 — Input Space slide 27, output 255 (focused review passed)
 
 The exact source sequence audit found that source slide 27 / Fall PDF page 27 was missing between source slide 26 and slide 28. The live 234-slide WIP had source slide 28 at page 137. Round 193 duplicated the repaired page 136 in place as `r193o255`, removed the 11 editable line segments and one editable triangle representing source26's clip57 lower-left connector, and retained the rest of the native diagram. The same project-root WIP now has 235 ordered slides at revision `onMexxUwqeFVtA`; output 255 is WIP page 137 and slide28 begins at page 138.
 
-Native readback confirms 215 page elements, including 183 editable lines and 18 editable triangles, zero images, and a blank notes body with its ordinary-space run at 9 pt. The fresh full Google PDF has 235 pages, 7,445,927 bytes, SHA256 `e9fe586f81e0a49226ab8cb00668be380afa9c997d04542f8c42f5bd55ef8311`. Output 255 passed focused review at 150 dpi against exact Fall PDF page 27. The next group is outputs 256–259 / WIP pages 138–141: four ordered states for source slide 28. See the [Round 193 map](final-batches/batch-02-round193-slide27-review.csv) and [native request generator](../repair_batch02_inputspace_slide27_native.py). Batch 2 remains unaccepted; full-deck review, map/order reconciliation, all-slide 9 pt note audit, exceptions, and acceptance remain open.
+Native readback confirms 215 page elements, including 183 editable lines and 18 editable triangles, zero images, and a blank notes body with its ordinary-space run at 9 pt. The fresh full Google PDF has 235 pages, 7,445,927 bytes, SHA256 `e9fe586f81e0a49226ab8cb00668be380afa9c997d04542f8c42f5bd55ef8311`. Output 255 passed focused review at 150 dpi against exact Fall PDF page 27. The next group is outputs 256–259 / WIP pages 138–141: four ordered states for source slide 28. See the [Round 193 map](final-batches/batch-02-round193-slide27-review.csv) and [native request generator](repair_batch02_inputspace_slide27_native.py). Batch 2 remains unaccepted; full-deck review, map/order reconciliation, all-slide 9 pt note audit, exceptions, and acceptance remain open.
 
 ## Round 192 — Input Space slide 26, output 254 (focused review passed)
 
-The tracked [native repair generator](combined/repair_batch02_inputspace_slide26_native.py) reads the exact Fall PDF page 26 vector SVG and repairs the existing `p67` in place. Google had imported 18 custom connector curves with malformed bounds and omitted one of the 19 source paths. The repair removes only those broken custom paths and recreates the 19 curves from PDF Béziers as 191 editable 2 pt straight-line segments, then adds all 19 source arrowheads as editable triangles. It widens and recenters the three `b1`–`b3` boxes to 72 pt so their subscript digits do not wrap, and applies the source-matched -13 degree transform to the callout text while keeping `not` bold. The R131 body width and dark-gray editable “one” remain. No slide was flattened; slide count/order remain 234, and the note reads at 9 pt. The source PDF checksum is `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`.
+The tracked [native repair generator](repair_batch02_inputspace_slide26_native.py) reads the exact Fall PDF page 26 vector SVG and repairs the existing `p67` in place. Google had imported 18 custom connector curves with malformed bounds and omitted one of the 19 source paths. The repair removes only those broken custom paths and recreates the 19 curves from PDF Béziers as 191 editable 2 pt straight-line segments, then adds all 19 source arrowheads as editable triangles. It widens and recenters the three `b1`–`b3` boxes to 72 pt so their subscript digits do not wrap, and applies the source-matched -13 degree transform to the callout text while keeping `not` bold. The R131 body width and dark-gray editable “one” remain. No slide was flattened; slide count/order remain 234, and the note reads at 9 pt. The source PDF checksum is `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`.
 
-The fresh full Google PDF has 234 pages, 7,432,466 bytes, SHA256 `e96771302e0092774839ac85baca7ddc5fadf795f4152198327414d363071084`. WIP page 136 was rendered at 120 dpi and compared with exact Fall PDF page 26. The callout, text wraps, labels, connector paths, arrow directions, input partitions, and diagram regions pass focused review; there is no image fallback. The source white-outline effects on “Black Box / SUT” and “one” remain documented readable editable approximations. See the [Round 192 review map](final-batches/batch-02-round192-slide26-review.csv) and the [356-row map](combined/final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 255 / WIP page 137 / Fall page 27 / Input Space slide 27.
+The fresh full Google PDF has 234 pages, 7,432,466 bytes, SHA256 `e96771302e0092774839ac85baca7ddc5fadf795f4152198327414d363071084`. WIP page 136 was rendered at 120 dpi and compared with exact Fall PDF page 26. The callout, text wraps, labels, connector paths, arrow directions, input partitions, and diagram regions pass focused review; there is no image fallback. The source white-outline effects on “Black Box / SUT” and “one” remain documented readable editable approximations. See the [Round 192 review map](final-batches/batch-02-round192-slide26-review.csv) and the [356-row map](final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 255 / WIP page 137 / Fall page 27 / Input Space slide 27.
 
 ## Round 191 — Input Space slide 25, output 253 (focused review passed)
 
-The [native repair generator](combined/repair_batch02_inputspace_slide25_native.py) integrates the R130 pilot repairs into existing slide `p66`, recreates the missing `b4` text box, and restores 19 black connector arrowheads as editable native triangles. The arrowhead vertices were measured from a PDF-to-SVG vector rendering; identify each tip from the adjacent connector direction before building triangles, then compare at full size. Native readback confirms slide position 135, 37 top-level page elements, zero images, editable Source Sans Pro text, four 28 pt bold subscript labels in 72 pt boxes, and a 9 pt note.
+The [native repair generator](repair_batch02_inputspace_slide25_native.py) integrates the R130 pilot repairs into existing slide `p66`, recreates the missing `b4` text box, and restores 19 black connector arrowheads as editable native triangles. The arrowhead vertices were measured from a PDF-to-SVG vector rendering; identify each tip from the adjacent connector direction before building triangles, then compare at full size. Native readback confirms slide position 135, 37 top-level page elements, zero images, editable Source Sans Pro text, four 28 pt bold subscript labels in 72 pt boxes, and a 9 pt note.
 
-The fresh Google PDF has 234 pages, 7,428,335 bytes, SHA256 `c733f987d6fada7a86093fe8a8926ebc70f708605b69da450995df56b65c9d61`. WIP page 135 was rendered at 150 dpi and reviewed against exact Fall PDF page 25 (source PDF SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). Focused review passes with no image fallback. Google import does not preserve the source white-outline effects around “Black Box / SUT” and “one”; readable editable dark-gray/black text remains the recorded approximation. The [Round 191 review map](combined/final-batches/batch-02-round191-slide25-review.csv) records native readback and PDF evidence. Continue at output 254 / WIP page 136 / Fall page 26.
+The fresh Google PDF has 234 pages, 7,428,335 bytes, SHA256 `c733f987d6fada7a86093fe8a8926ebc70f708605b69da450995df56b65c9d61`. WIP page 135 was rendered at 150 dpi and reviewed against exact Fall PDF page 25 (source PDF SHA256 `e910f209459127af4b79c1fe43778af48b9d8fa0e917c60c6`). Focused review passes with no image fallback. Google import does not preserve the source white-outline effects around “Black Box / SUT” and “one”; readable editable dark-gray/black text remains the recorded approximation. The [Round 191 review map](final-batches/batch-02-round191-slide25-review.csv) records native readback and PDF evidence. Continue at output 254 / WIP page 136 / Fall page 26.
 
 ## Round 190 — Input Space slide 24, outputs 251–252 (focused review passed)
 
@@ -223,65 +225,65 @@ The same project-root WIP now has 234 ordered slides at revision `WGLDQIp84JVf_A
 
 ## Round 189 — Input Space slide 23, output 250 (focused review passed)
 
-The tracked [native repair generator](combined/repair_batch02_inputspace_slide23_native.py) repaired the existing static source slide `p63` in place at WIP page 132; order and slide count did not change. The R128 pilot established Source Sans Pro 59 pt title, body sizes 36/34/34 pt, 72 pt label boxes, and 9 pt notes. Full WIP text and label readback confirms those styles, four bold/color ranges, subscript digits, 23 native page elements after repair (17 source elements plus six marker overlays), and 9 pt speaker notes. Google import enlarged native bullet glyphs when restoring body text. Three small editable white masks and black ellipse markers measured from source/WIP render centers restore source bullet scale without rasterizing text or diagram. The word “one” was set to editable black because the source’s outlined white effect imported invisible.
+The tracked [native repair generator](repair_batch02_inputspace_slide23_native.py) repaired the existing static source slide `p63` in place at WIP page 132; order and slide count did not change. The R128 pilot established Source Sans Pro 59 pt title, body sizes 36/34/34 pt, 72 pt label boxes, and 9 pt notes. Full WIP text and label readback confirms those styles, four bold/color ranges, subscript digits, 23 native page elements after repair (17 source elements plus six marker overlays), and 9 pt speaker notes. Google import enlarged native bullet glyphs when restoring body text. Three small editable white masks and black ellipse markers measured from source/WIP render centers restore source bullet scale without rasterizing text or diagram. The word “one” was set to editable black because the source’s outlined white effect imported invisible.
 
-The fresh full Google PDF has 234 pages, 7,427,624 bytes, SHA256 `19d460819d2a7e12eaf1044ab79ad20005c172794289ea49664a82fd3dd4ff3f`. WIP page 132 was rendered at 150 dpi and inspected against exact Fall PDF page 23 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Title, line wraps, body spacing, source emphasis, editable marker placement, labels, and diagram match. One difference remains: native black “one” replaces the source white outline effect that Google Slides does not retain. See the [Round 189 review map](combined/final-batches/batch-02-round189-slide23-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv). Continue at output 251 / WIP page 133 / Fall page 24 / Input Space slide 24.
+The fresh full Google PDF has 234 pages, 7,427,624 bytes, SHA256 `19d460819d2a7e12eaf1044ab79ad20005c172794289ea49664a82fd3dd4ff3f`. WIP page 132 was rendered at 150 dpi and inspected against exact Fall PDF page 23 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Title, line wraps, body spacing, source emphasis, editable marker placement, labels, and diagram match. One difference remains: native black “one” replaces the source white outline effect that Google Slides does not retain. See the [Round 189 review map](final-batches/batch-02-round189-slide23-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). Continue at output 251 / WIP page 133 / Fall page 24 / Input Space slide 24.
 
 ## Round 187 — Input Space slide 21, outputs 233–239 (focused review passed)
 
-The tracked [native request generator](combined/repair_batch02_inputspace_slide21_native.py) created six ordered copies of `p61`, retained `p61` as the seventh state, and restored Source Sans Pro title/body styling, bold emphasis, paragraph indents, and 9 pt notes. Native readback confirms outputs 233–239 at WIP pages 115–121, with 2/4/6/8/10/12/14 editable marker overlay objects respectively and all seven notes at 9 pt. The native outline confirms the seven content states remain in source order.
+The tracked [native request generator](repair_batch02_inputspace_slide21_native.py) created six ordered copies of `p61`, retained `p61` as the seventh state, and restored Source Sans Pro title/body styling, bold emphasis, paragraph indents, and 9 pt notes. Native readback confirms outputs 233–239 at WIP pages 115–121, with 2/4/6/8/10/12/14 editable marker overlay objects respectively and all seven notes at 9 pt. The native outline confirms the seven content states remain in source order.
 
 The first R186 marker pass used a 720 pt page width; it was visibly displaced because this deck's live page size is 1024×768 pt. R187 removed those misplaced shapes and added corrected editable white masks and ellipse markers measured from the 2134×1600 px Google/source renders using the actual page width. The underlying list paragraphs and all content remain editable; no page was rasterized. Reuse the live `pageSize` from `get_presentation` for future pixel-to-point conversions; do not assume a 720 pt widescreen page.
 
-The fresh Google PDF has 225 pages, 7,339,379 bytes, SHA256 `303037227ee0414eab5b9c3b4dfd6e38f541725b5843e8b7fcb64f0a546292d3`. All seven WIP pages were rendered at 150 dpi and inspected against exact Fall PDF page 21 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Cumulative text/build order, title and body typography, emphasis, bullet scale/position, and wraps pass focused review. See the [seven-row review map](combined/final-batches/batch-02-round187-slide21-review.csv) and updated [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 240 / WIP page 122 / Fall page 22 / Input Space Keynote slide 22.
+The fresh Google PDF has 225 pages, 7,339,379 bytes, SHA256 `303037227ee0414eab5b9c3b4dfd6e38f541725b5843e8b7fcb64f0a546292d3`. All seven WIP pages were rendered at 150 dpi and inspected against exact Fall PDF page 21 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Cumulative text/build order, title and body typography, emphasis, bullet scale/position, and wraps pass focused review. See the [seven-row review map](final-batches/batch-02-round187-slide21-review.csv) and updated [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 240 / WIP page 122 / Fall page 22 / Input Space Keynote slide 22.
 
 ## Round 185 — Input Space slide 20, output 232 (focused review passed)
 
-Round 185 repaired native slide `p60` in place at WIP page 114. The tracked [native request generator](combined/repair_batch02_inputspace_slide20_native.py) restores Source Sans Pro and bold emphasis, widens four tree labels while preserving their centers, and reconstructs all seven decision-tree branches as editable native lines. Google imported the source freeform strokes without arrowheads and changed the shallow rightmost curve into a straight line. Six branches use one native line each; the source Bézier uses 24 short editable line segments, with the arrowhead only on its first segment. The former preset curve was deleted, and all seven imported custom outlines were set `NOT_RENDERED` so they remain recoverable. Native readback confirms the 24 segment objects, their 2 pt black strokes, arrow placement, and the speaker-note text at 9 pt. A first replacement request batch was atomically rejected because it attempted to recreate six already existing line IDs; re-read the slide and revision after a rejected update, then target only the objects needing repair.
+Round 185 repaired native slide `p60` in place at WIP page 114. The tracked [native request generator](repair_batch02_inputspace_slide20_native.py) restores Source Sans Pro and bold emphasis, widens four tree labels while preserving their centers, and reconstructs all seven decision-tree branches as editable native lines. Google imported the source freeform strokes without arrowheads and changed the shallow rightmost curve into a straight line. Six branches use one native line each; the source Bézier uses 24 short editable line segments, with the arrowhead only on its first segment. The former preset curve was deleted, and all seven imported custom outlines were set `NOT_RENDERED` so they remain recoverable. Native readback confirms the 24 segment objects, their 2 pt black strokes, arrow placement, and the speaker-note text at 9 pt. A first replacement request batch was atomically rejected because it attempted to recreate six already existing line IDs; re-read the slide and revision after a rejected update, then target only the objects needing repair.
 
-The WIP remains 219 ordered slides at revision `-JAQkk34rJcs7w`. The fresh Google PDF is 7,325,431 bytes, SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`. Output page 114 was rendered at 150 dpi and inspected against exact Fall PDF page 20 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`); title, text, formulas, label geometry, arrows, and curve match. See the [one-row review map](combined/final-batches/batch-02-round185-slide20-review.csv) and [updated 356-row map](combined/final-batches/batch-02-expanded-slide-map.csv). Focused review passes; Batch 2 remains unaccepted.
+The WIP remains 219 ordered slides at revision `-JAQkk34rJcs7w`. The fresh Google PDF is 7,325,431 bytes, SHA256 `9dd2b311da8615aeb05a42383fa31422e875686b9143a6f4c46a963be8848bd1`. Output page 114 was rendered at 150 dpi and inspected against exact Fall PDF page 20 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`); title, text, formulas, label geometry, arrows, and curve match. See the [one-row review map](final-batches/batch-02-round185-slide20-review.csv) and [updated 356-row map](final-batches/batch-02-expanded-slide-map.csv). Focused review passes; Batch 2 remains unaccepted.
 
 ## Round 184 — Input Space slide 19, outputs 226–231 (focused review passed)
 
-The tracked [native repair generator](combined/repair_batch02_inputspace_slide19_native.py) duplicated the live `p59` slide five times, placed the retained `p59` last, and trimmed later paragraphs to make six ordered static states. Outputs 226–231 occupy WIP pages 108–113 as `r184o226`–`r184o230` and `p59`; the deck has 219 slides at final revision `hvyZ-ixAgCRxNg`. The [six-row review map](combined/final-batches/batch-02-round184-slide19-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv) map each output to its source build chunk, native slide, page position, editability, notes, and evidence.
+The tracked [native repair generator](repair_batch02_inputspace_slide19_native.py) duplicated the live `p59` slide five times, placed the retained `p59` last, and trimmed later paragraphs to make six ordered static states. Outputs 226–231 occupy WIP pages 108–113 as `r184o226`–`r184o230` and `p59`; the deck has 219 slides at final revision `hvyZ-ixAgCRxNg`. The [six-row review map](final-batches/batch-02-round184-slide19-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) map each output to its source build chunk, native slide, page position, editability, notes, and evidence.
 
 Native readback confirms the six cumulative states in source order; the title, narrative, code, formula, and 3×4 table remain editable, all 12 table values remain present, and every note reads back at 9 pt. Two import mismatches were repaired in place across all six states: `predicate` now keeps its purple color and bold emphasis, and table separators use the source PDF's vector stroke widths (6 pt blue frame, 3 pt header and first-column separators, 2 pt remaining inner verticals, 1 pt body-row separator). For Google Slides table borders, a `RIGHT` update over a multi-column range changed only the range's outside edge; each distinct inner edge needs its own one-column range request.
 
 The first delete-text request used end index 273 and was atomically rejected because Google Slides reserves the final paragraph newline and reported the editable text length as 272. The corrected range ends at 272. Trimming also left inherited bullets on blank terminal paragraphs in partial states; `deleteParagraphBullets` removed those markers, and all six readbacks now contain no empty bullet. Preserve the final newline, inspect every partial state after trimming, and remove inherited bullet formatting from any empty terminal paragraph.
 
-The fresh Google PDF has 219 pages, 7,324,246 bytes, SHA256 `03b70bb368dc5eda7530a97f9dbb4407451ac4916cc93278cdd61ccace27fdc2`. The helper saved the complete PDF but stopped its whole-deck raster at page 47; pages 108–113 were rendered directly at 150 dpi and inspected. Outputs 226–230 follow the decoded Keynote paragraph order; output 231 matches exact Fall PDF page 19 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The [review map](combined/final-batches/batch-02-round184-slide19-review.csv) records the evidence and no slide-specific exception remains. The complete Batch 2 visual review is still open. Continue at output 232 / WIP page 114 / Fall page 20 / Input Space Keynote slide 20.
+The fresh Google PDF has 219 pages, 7,324,246 bytes, SHA256 `03b70bb368dc5eda7530a97f9dbb4407451ac4916cc93278cdd61ccace27fdc2`. The helper saved the complete PDF but stopped its whole-deck raster at page 47; pages 108–113 were rendered directly at 150 dpi and inspected. Outputs 226–230 follow the decoded Keynote paragraph order; output 231 matches exact Fall PDF page 19 (source SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). The [review map](final-batches/batch-02-round184-slide19-review.csv) records the evidence and no slide-specific exception remains. The complete Batch 2 visual review is still open. Continue at output 232 / WIP page 114 / Fall page 20 / Input Space Keynote slide 20.
 
 ## Round 183 — Input Space slide 18, output 225 (focused review passed)
 
-The tracked [native repair generator](combined/repair_batch02_inputspace_slide18_native.py) applied 72 revision-guarded style/layout updates to existing source slide `p58`; this single All-at-Once state did not change slide count or order. Output 225 remains WIP page 107, followed by output 226 / `p59` at page 108. Native readback confirms the editable 4×5 table contains all 20 expected values, with Source Sans Pro styling, centered paragraphs, and MIDDLE cell alignment. The title and body use Source Sans Pro; the slanted banner is Source Sans Pro 30 pt bold white; code remains Source Code Pro 25 pt. The existing `p58_source_portrait` already matched the exact source crop and was preserved without image requests. The speaker-note text and newline runs remain 9 pt.
+The tracked [native repair generator](repair_batch02_inputspace_slide18_native.py) applied 72 revision-guarded style/layout updates to existing source slide `p58`; this single All-at-Once state did not change slide count or order. Output 225 remains WIP page 107, followed by output 226 / `p59` at page 108. Native readback confirms the editable 4×5 table contains all 20 expected values, with Source Sans Pro styling, centered paragraphs, and MIDDLE cell alignment. The title and body use Source Sans Pro; the slanted banner is Source Sans Pro 30 pt bold white; code remains Source Code Pro 25 pt. The existing `p58_source_portrait` already matched the exact source crop and was preserved without image requests. The speaker-note text and newline runs remain 9 pt.
 
-The fresh Google PDF has 214 pages, 7,313,211 bytes, SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. Page 107 was rendered at 150 dpi and visually compared with exact Fall PDF page 18 (source PDF SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`); line wraps, mixed emphasis, code bubble, slanted banner, table, and portrait match. The [one-row review map](combined/final-batches/batch-02-round183-slide18-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv) record the repair, readback, and evidence. Batch 2 remains active and unaccepted; continue at output 232 / WIP page 114 / Fall page 20 / Keynote slide 20.
+The fresh Google PDF has 214 pages, 7,313,211 bytes, SHA256 `02cc75a406f3760e07e66fdadf2589e74a09e963f0a8f14d31300a1c59c23926`. Page 107 was rendered at 150 dpi and visually compared with exact Fall PDF page 18 (source PDF SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`); line wraps, mixed emphasis, code bubble, slanted banner, table, and portrait match. The [one-row review map](final-batches/batch-02-round183-slide18-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) record the repair, readback, and evidence. Batch 2 remains active and unaccepted; continue at output 232 / WIP page 114 / Fall page 20 / Keynote slide 20.
 
 ## Historical Round 182 — Input Space slide 17, outputs 217–224 (focused review passed)
 
-The tracked [native request generator](combined/repair_batch02_round182_slide17_native.py) expanded source slide `p57` into eight states. Native readback confirms revision `Nn-MqqcCTm7mmA`, 214 ordered slides, outputs 217–224 at WIP pages 99–106, the portrait on all states, signature from state 2, table columns increasing from one through five in states 3–7, and Key Idea text only in state 8. All eight notes read back at 9 pt. Text, table, and picture objects remain native/editable. The pale-blue rectangle is a static source object and stays visible before the Key Idea text; its overlap with body text is a source-layering limitation, so do not turn it into an invented build. The fresh Google PDF is 7,313,279 bytes, SHA256 `e9eacb3573628556a998a3d126add3ead348ea4ef515c8be8ae7d4ae533cfe04`; pages 99–106 passed 150 dpi focused review and state 8 matches exact Fall PDF page 17. See the [Round 182 review map](combined/final-batches/batch-02-round182-slide17-review.csv), [source/build map](combined/final-batches/batch-02-expanded-slide-map.csv), and [generator](combined/repair_batch02_round182_slide17_native.py). At the Round 182 checkpoint, output 225 was next; Rounds 183–184 have since passed. The current pointer is output 232 / WIP page 114 / Fall page 20 / Keynote slide 20. Batch 2 remains unaccepted.
+The tracked [native request generator](repair_batch02_round182_slide17_native.py) expanded source slide `p57` into eight states. Native readback confirms revision `Nn-MqqcCTm7mmA`, 214 ordered slides, outputs 217–224 at WIP pages 99–106, the portrait on all states, signature from state 2, table columns increasing from one through five in states 3–7, and Key Idea text only in state 8. All eight notes read back at 9 pt. Text, table, and picture objects remain native/editable. The pale-blue rectangle is a static source object and stays visible before the Key Idea text; its overlap with body text is a source-layering limitation, so do not turn it into an invented build. The fresh Google PDF is 7,313,279 bytes, SHA256 `e9eacb3573628556a998a3d126add3ead348ea4ef515c8be8ae7d4ae533cfe04`; pages 99–106 passed 150 dpi focused review and state 8 matches exact Fall PDF page 17. See the [Round 182 review map](final-batches/batch-02-round182-slide17-review.csv), [source/build map](final-batches/batch-02-expanded-slide-map.csv), and [generator](repair_batch02_round182_slide17_native.py). At the Round 182 checkpoint, output 225 was next; Rounds 183–184 have since passed. The current pointer is output 232 / WIP page 114 / Fall page 20 / Keynote slide 20. Batch 2 remains unaccepted.
 
 ## Historical Round 181 — Input Space slide 16, outputs 212–216 (focused review passed)
 
 ## Historical Round 180 — Input Space slide 15, outputs 210–211 (focused review passed)
 
-Round 180 integrated the first-diagonal and completed-X states into the same root WIP. Native readback confirms 203 slides at revision `9LYIMh9mkhQ_LA`, with output 210 at WIP page 92 (`r179o210`) and output 211 at page 93 (`p55`). Text/table/diagram content remains native and editable; the source-matched photo crop is the only image-backed region. Labels are 22 pt, table widths and the null box were repaired. On output 211, replacing the image in place rendered it too small; recreating that image with explicit size/position and sending it behind other objects fixed the import. Both 9 pt speaker notes were previously read back and were not changed. The fresh Google PDF has 203 pages, 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Pages 92–93 passed 150 dpi visual review against exact Fall PDF page 15. See the [Round 180 review map](combined/final-batches/batch-02-round180-slide15-review.csv) and [updated 356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 212 / WIP page 94 / Fall PDF page 16 / Input Space Keynote slide 16.
+Round 180 integrated the first-diagonal and completed-X states into the same root WIP. Native readback confirms 203 slides at revision `9LYIMh9mkhQ_LA`, with output 210 at WIP page 92 (`r179o210`) and output 211 at page 93 (`p55`). Text/table/diagram content remains native and editable; the source-matched photo crop is the only image-backed region. Labels are 22 pt, table widths and the null box were repaired. On output 211, replacing the image in place rendered it too small; recreating that image with explicit size/position and sending it behind other objects fixed the import. Both 9 pt speaker notes were previously read back and were not changed. The fresh Google PDF has 203 pages, 7,286,508 bytes, SHA256 `841c1fde524ffa5e0a2e6d5a80aa7475008ef6db10d926c05ec7b5c789cb9ca1`. Pages 92–93 passed 150 dpi visual review against exact Fall PDF page 15. See the [Round 180 review map](final-batches/batch-02-round180-slide15-review.csv) and [updated 356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). Batch 2 remains unaccepted; continue at output 212 / WIP page 94 / Fall PDF page 16 / Input Space Keynote slide 16.
 
 ## Historical Round 179 — Input Space slide 14, output 209
 
-Round 179 applied the tracked Round 116 repair to output 209 / WIP page 91 / native slide `p54`, preserving the same full WIP. The [review map](combined/final-batches/batch-02-round179-slide14-review.csv) and [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv) record the static source state, native object, correction, readback, and source comparison. The fresh 202-page Google PDF is 7,414,824 bytes, SHA256 `238c15ebd85f67872c3043cd6f537ccf1eeaeaaf491bbc8567928e0852186620`.
+Round 179 applied the tracked Round 116 repair to output 209 / WIP page 91 / native slide `p54`, preserving the same full WIP. The [review map](final-batches/batch-02-round179-slide14-review.csv) and [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv) record the static source state, native object, correction, readback, and source comparison. The fresh 202-page Google PDF is 7,414,824 bytes, SHA256 `238c15ebd85f67872c3043cd6f537ccf1eeaeaaf491bbc8567928e0852186620`.
 
 At revision `pM0riyLU2eCeGg`, native readback confirms 21 page elements, an editable 3×5 table, twelve example/value and membership labels at 22 pt, widened null box geometry, and a 9 pt speaker note. Page 91 was inspected at 150 dpi against exact Fall PDF page 14 (SHA256 `e910f209459127af4b79c1fe4374ec7bca7ccbf87978af48b9d8fa0e917c60c6`). Focused review passed at that historical checkpoint. Rounds 183–184 have since passed focused review; the current pointer is output 232 / WIP page 114 / Fall PDF page 20 / Keynote slide 20. Output 298's exact-revision discrepancy, full-deck sweep, map/order validation, note audit, and acceptance remain open.
 
 ## Historical Round 178 — Input Space slide 13, outputs 203–208 (superseded by Round 179)
 
-Round 178 expanded live source slide `p53` into six ordered static states. Outputs 203–207 reveal the editable table columns from one to five; output 208 adds the final `∈b4` label. The [six-row review map](combined/final-batches/batch-02-round178-slide13-review.csv), [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv), and tracked [native repair generator](combined/repair_batch02_round178_slide13_native.py) record source/build identities, native IDs, order, repairs, readback, and review evidence. The same WIP is now 202 slides at revision `XqIo36AWp4tutw`; the fresh 202-page Google PDF is 7,414,808 bytes, SHA256 `1c21940465b40b02415ecdaef61bbddf73c5e9a11296df1d0580f211de60ff2b`.
+Round 178 expanded live source slide `p53` into six ordered static states. Outputs 203–207 reveal the editable table columns from one to five; output 208 adds the final `∈b4` label. The [six-row review map](final-batches/batch-02-round178-slide13-review.csv), [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv), and tracked [native repair generator](repair_batch02_round178_slide13_native.py) record source/build identities, native IDs, order, repairs, readback, and review evidence. The same WIP is now 202 slides at revision `XqIo36AWp4tutw`; the fresh 202-page Google PDF is 7,414,808 bytes, SHA256 `1c21940465b40b02415ecdaef61bbddf73c5e9a11296df1d0580f211de60ff2b`.
 
 All six pages (WIP 85–90) were inspected at 150 dpi against exact Fall PDF page 13. Native readback confirms five progressive table columns, the final label only in state six, 22 pt editable examples, and 9 pt speaker notes on every state. The six-state local package passes ZIP integrity and contains six slide and six notes parts. Focused review passes; Batch 2 remains unaccepted. Rounds 183–184 have since passed focused review; the current pointer is output 232 / WIP page 114 / Fall PDF page 20 / Keynote slide 20.
 
 ## Historical Round 177 — Input Space slide 12, outputs 198–202 (superseded by Round 178)
 
-Round 177 expanded the existing native source slide `p52` into five ordered static build states by duplicating it four times, then applying native content and typography repairs to the same full WIP. The [five-row review map](combined/final-batches/batch-02-round177-slide12-review.csv), [356-row source/build map](combined/final-batches/batch-02-expanded-slide-map.csv), and tracked [native repair generator](combined/repair_batch02_round177_slide12_native.py) preserve source/build IDs, output/WIP positions, repairs, native readback, and PDF evidence.
+Round 177 expanded the existing native source slide `p52` into five ordered static build states by duplicating it four times, then applying native content and typography repairs to the same full WIP. The [five-row review map](final-batches/batch-02-round177-slide12-review.csv), [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv), and tracked [native repair generator](repair_batch02_round177_slide12_native.py) preserve source/build IDs, output/WIP positions, repairs, native readback, and PDF evidence.
 
 Outputs 198–202 show Test Set 1, OR 1, Test Set 2, OR 2, then Test Set 3 in order. All five progressive states retain editable text, groups, table, diagram, separators, and example blocks. Import-specific typography repair restores Source Sans Pro, 34 pt body text, bold “Step 2:”, and the source-matched line break in the nested second bullet by setting its right indent to 24 pt. Native readback confirms all five speaker-note bodies are 9 pt.
 
@@ -316,7 +318,7 @@ alignment and emphasis, the slanted banner, and the portrait image order. Its
 one-page Google PDF is 51,653 bytes, SHA256
 `33517f5e5dde253c7bc5a881fe7af752f8105433b0d987374e427b90f97268d`; the
 source-matched page and native note readback are recorded in the
-[R120 review map](combined/final-batches/batch-02-round120-slide18-review.csv).
+[R120 review map](final-batches/batch-02-round120-slide18-review.csv).
 This is pilot evidence only. Continue the source review at output 226 / slide
 19, then reconcile all reviewed repairs into the same root WIP.
 
@@ -328,14 +330,14 @@ editable mixed runs; native readback confirms six ordered states, all 12 cell
 values, and 9 pt notes. Its six-page Google PDF is 83,674 bytes, SHA256
 `79a28c2fd8b68248ad84bf3d8c175568bac6a49ad2902dc23d44413b3df5a736`. All six
 pages match the source progression and final composition. Pilot evidence is
-recorded in the [R121 review map](combined/final-batches/batch-02-round121-slide19-review.csv).
+recorded in the [R121 review map](final-batches/batch-02-round121-slide19-review.csv).
 Round 122 reviews output 232 / Input Space slide 20 against exact Fall PDF
 page 20. Native Source Sans Pro / Source Code Pro, bold emphasis, and the
 single-line decision-tree labels now match the source; four editable text
 boxes were widened with their centers and 28 pt size preserved. Native
 readback confirms 9 pt notes. The one-page Google PDF is 68,743 bytes, SHA256
 `057121c3dd96a3f0f6bcfb471624d6960fb3d093fd5b7afb0d81c3d14cec6e7b`. See the
-[R122 review map](combined/final-batches/batch-02-round122-slide20-review.csv).
+[R122 review map](final-batches/batch-02-round122-slide20-review.csv).
 Outputs 233–239 / Input Space slide 21 are integrated and passed focused review
 in Round 189. Continue at output 251 / slide 24 in the same root WIP.
 
@@ -348,10 +350,10 @@ seven states. Its final seven-page Google PDF is 39,776 bytes, SHA256
 `703fb12a832851325ed763ef6defc992d14df9b59b1c7ff14529d50883bc57f2`. Native
 readback confirms 9 pt notes, 33.12 pt body, 33.12 pt Arial bullets, and bold
 runs. All seven pages match the source progression and line wraps. See the
-[R126 review map](combined/final-batches/batch-02-round126-slide21-review.csv).
+[R126 review map](final-batches/batch-02-round126-slide21-review.csv).
 Carry the local and native repairs into the same full WIP after source review;
 no full-WIP write has occurred.
-The tracked [`batch-02-expanded-slide-map.csv`](combined/final-batches/batch-02-expanded-slide-map.csv)
+The tracked [`batch-02-expanded-slide-map.csv`](final-batches/batch-02-expanded-slide-map.csv)
 now records all 356 source/build rows and links the latest pilot review record
 for each reviewed output while keeping full-WIP verification marked pending.
 
@@ -363,7 +365,7 @@ diagram. The source's white “one” emphasis became invisible after import, so
 is visible black text in the repair. The final ten-page PDF is 142,335 bytes,
 SHA256 `38f44bd6142a919648220dc731e888d089baa28f09f28de63189677fbea29007`;
 native readback confirms revision `f73lLy8CHYPOMw` and 9 pt notes. See the
-[R127 review map](combined/final-batches/batch-02-round127-slide22-review.csv).
+[R127 review map](final-batches/batch-02-round127-slide22-review.csv).
 Pilot evidence only; integrate outputs 240–249 into the same full WIP after
 source review. Continue at output 250 / Input Space slide 23.
 
@@ -374,7 +376,7 @@ their centers. All 17 native page elements remain editable; no image fallback
 is used. Its one-page Google PDF is 41,504 bytes, SHA256
 `ce969a7fd52b65b16bc23ec909a5be19f2d1b5ff5e08b685887d51c314aff09b`; native
 readback confirms 9 pt notes and revision `pS1DIjzyyyeChg`. See the [R128
-review map](combined/final-batches/batch-02-round128-slide23-review.csv).
+review map](final-batches/batch-02-round128-slide23-review.csv).
 Pilot evidence only; integrate the repairs into the same root WIP after source
 review. Continue at output 251 / Input Space slide 24.
 
@@ -385,7 +387,7 @@ restores title/body metrics; the first paragraph remains 36 pt and paragraphs
 PDF is 70,287 bytes, SHA256
 `300b05d2d608fb3f28b00af098df28fca147e0df3defbba67c6172f1285a1e0b`; native
 readback confirms revision `43cN0nvRGPnUAA`, 20/21 editable page elements, and
-no image elements. See the [R129 review map](combined/final-batches/batch-02-round129-slide24-review.csv). Pilot evidence
+no image elements. See the [R129 review map](final-batches/batch-02-round129-slide24-review.csv). Pilot evidence
 only; reconcile both repairs into the same root WIP after rechecking its live
 revision. Output 253 is reviewed in Round 130 below.
 
@@ -398,7 +400,7 @@ is 38,138 bytes, SHA256
 `482f52d03f2fecb6ec8af9af0009bb4fb67924163d7a5d2e4996a0545327374a`; native
 readback confirms revision `dAzwimti2_3Z7Q`. Google cannot preserve the
 source's outlined “Black Box / SUT” text as editable lettering, so dark-gray
-editable text is the documented approximation. See the [R130 review map](combined/final-batches/batch-02-round130-slide25-review.csv). Integrate the
+editable text is the documented approximation. See the [R130 review map](final-batches/batch-02-round130-slide25-review.csv). Integrate the
 repair into the same root WIP after rechecking its revision. Continue at output
 254 / Input Space slide 26.
 
@@ -413,7 +415,7 @@ source-aligned. Round 73 widened table-header columns on outputs 84 and 86,
 preserving each overall table width and the original 28 pt text. Round 74
 confirms `# Parameters` and `# Blocks` fit on one line, matching Fall PDF
 pages 44 and 46. The durable request generator is
-[`repair_batch02_round73_table_headers.py`](combined/repair_batch02_round73_table_headers.py).
+[`repair_batch02_round73_table_headers.py`](repair_batch02_round73_table_headers.py).
 
 Round 97 repaired Input Space slides 11 and 15 in the local expanded candidate.
 Its 21-slide Google pilot verified 19 editable tables with 216 populated cells
@@ -431,7 +433,7 @@ R102 repairs Test Anatomy source slide 11 outputs 37–41. Its six-slide Google 
 
 Round 103 repairs the repeated Test Anatomy import overlay across the expanded candidate. The exact Fall PDF has no “When to stop testing?” prompt on any of its 37 pages; the local candidate had 59 copied prompt objects. The tracked global repair removes all 59, fades the repeated anatomy illustration to 15% against white, and sends all 30 matching picture placements behind editable text. Package validation passes at 356 slides with no prompt remaining. The seven-slide Google pilot is in `Pilots`, ID `1NciKO_7lPvQobv8Dv5of7IL2XBKVmxzX6Hvfi0U7fmw`, revision `g8ZEv-MWfeslXg`; native readback and all seven rendered PDF pages confirm the divider, pale backgrounds, editable text and pictures, and removal of the prompt. Its Google PDF is 521,902 bytes, SHA256 `cec0081fd8a5c2002ecbf467eabbb5d78fbf9f640f0a5341ce3b1ba0db959f1c`. The exact source page 31 itself places the digital-infrastructure picture over part of its bullet text; the pilot preserves that source composition. This repair remains pilot-verified, not integrated into the full WIP. Full 356-slide source review and remaining page-fit repairs stay open.
 
-Round 105 verified the final state of Input Space source slide 3 in Google. Restoring Source Sans Pro 14 pt to seven editable labels corrected three import-induced wraps; apply those same updates across outputs 111–161 after full-WIP reconciliation. Round 106 removes four whitespace-only bullet paragraphs from output 162 / Input Space slide 4. Its six visible paragraphs remain editable, and the one-slide Google PDF was inspected against exact Fall page 4 (38,206 bytes; SHA256 `d2d32cbbab9fe5b221e2bdd48339df45f29f18327e29811c1d9fb42821337a67`). R106 is pilot-verified and must be carried into the full WIP. See the [R106 repair](combined/repair_batch02_inputspace_slide04_empty_bullets.py) and [review map](combined/final-batches/batch-02-round106-slide04-review.csv).
+Round 105 verified the final state of Input Space source slide 3 in Google. Restoring Source Sans Pro 14 pt to seven editable labels corrected three import-induced wraps; apply those same updates across outputs 111–161 after full-WIP reconciliation. Round 106 removes four whitespace-only bullet paragraphs from output 162 / Input Space slide 4. Its six visible paragraphs remain editable, and the one-slide Google PDF was inspected against exact Fall page 4 (38,206 bytes; SHA256 `d2d32cbbab9fe5b221e2bdd48339df45f29f18327e29811c1d9fb42821337a67`). R106 is pilot-verified and must be carried into the full WIP. See the [R106 repair](repair_batch02_inputspace_slide04_empty_bullets.py) and [review map](final-batches/batch-02-round106-slide04-review.csv).
 
 Round 108 repairs the cumulative Input Space slide 7 at outputs 165–166. The
 tracked PPTX repair merges the continuation into one editable text box; a
@@ -440,8 +442,8 @@ Pro 29 pt code stays editable. Both pages of the fixed two-slide Google pilot
 were visually compared with exact Fall PDF page 7 (240,106 bytes; SHA256
 `7979116182910a5a00d8a7f43f50340823f6e05be9755ba3e88d748dc3bd3683`). Apply
 the local repair and native font correction after full-WIP reconciliation; see
-[the R108 script](combined/repair_batch02_inputspace_slide07_build_text.py)
-and [review map](combined/final-batches/batch-02-round108-slide07-review.csv).
+[the R108 script](repair_batch02_inputspace_slide07_build_text.py)
+and [review map](final-batches/batch-02-round108-slide07-review.csv).
 
 Round 109 repairs Input Space slide 8's three cumulative states at outputs
 167–169. The tracked source repair replaces the rectangular poster in each
@@ -451,7 +453,7 @@ Sans Pro 36 pt natively on outputs 168–169; code stays editable in Source Code
 Pro. Its 459,132-byte Google PDF (SHA256
 `80edddc3d4fbe313f62ca13e123b268e9f87c1aed8b4778272248be5b8e9c5cd`) was
 inspected against exact Fall page 8, and native readback confirms 9 pt notes.
-Pilot evidence is recorded in the [R109 map](combined/final-batches/batch-02-round109-slide08-builds-review.csv).
+Pilot evidence is recorded in the [R109 map](final-batches/batch-02-round109-slide08-builds-review.csv).
 These fixes are not integrated into the full WIP.
 
 Round 112 verifies all nine Input Space slide 9 states at outputs 170–178.
@@ -461,7 +463,7 @@ arrow 443 points from the Blocks callout to “block,” matching Fall PDF page 
 Native readback confirms both arrows remain editable and every note is 9 pt.
 The fresh nine-page Google pilot PDF is 65,218 bytes, SHA256
 `3ac2ea2b8b60632d0cfba72de8e95a8fb28bb2f5779e7ef0c4c26e27d2f5b79f`.
-Pilot evidence is in the [R112 map](combined/final-batches/batch-02-round112-slide09-review.csv).
+Pilot evidence is in the [R112 map](final-batches/batch-02-round112-slide09-review.csv).
 This repair is not integrated into the full WIP.
 
 Round 113 verifies output 179 / Input Space slide 10 against exact Fall PDF
@@ -485,8 +487,8 @@ pages were visually checked in order; the five builds progress through Test Set
 1, OR 1, Test Set 2, OR 2, and Test Set 3. The table, diagram, text, and groups
 remain editable. Local notes XML retains 9 pt text. This remains pilot evidence;
 apply the repair to outputs 198–202 in the full WIP. See the [R114 request
-generator](combined/repair_batch02_inputspace_slide12_build_groups.py) and
-[review map](combined/final-batches/batch-02-round114-slide12-review.csv).
+generator](repair_batch02_inputspace_slide12_build_groups.py) and
+[review map](final-batches/batch-02-round114-slide12-review.csv).
 
 Round 115 verifies all six cumulative states of Input Space slide 13 at outputs
 203–208 against exact Fall PDF page 13. The states reveal the five table columns
@@ -500,8 +502,8 @@ to 22 pt, and widens the final `null` text box. The six-page Google PDF is
 pages were visually checked in order against the exact Fall source; the table,
 labels, examples, and callout remain editable. Local notes XML retains 9 pt text.
 This is pilot evidence only; apply the repair to outputs 203–208 in the full
-WIP and inspect the complete 356-slide deck. See the [R115 repair generator](combined/repair_batch02_inputspace_slide13_build_table_examples.py) and
-[review map](combined/final-batches/batch-02-round115-slide13-review.csv).
+WIP and inspect the complete 356-slide deck. See the [R115 repair generator](repair_batch02_inputspace_slide13_build_table_examples.py) and
+[review map](final-batches/batch-02-round115-slide13-review.csv).
 
 Round 116 reviews output 209 / Input Space source slide 14 against exact Fall
 PDF page 14. The native Google import wraps the editable `Characteristic` table
@@ -515,8 +517,8 @@ complete page was visually compared with exact Fall PDF page 14. Native
 readback confirms 21 editable elements, a 3-row by 5-column table, and 9 pt
 speaker notes. This is pilot evidence only; integrate the repair into the same
 root WIP after full-candidate reconciliation, then inspect the complete deck.
-See the [R116 repair generator](combined/repair_batch02_inputspace_slide14_table_examples.py) and [review
-map](combined/final-batches/batch-02-round116-slide14-review.csv).
+See the [R116 repair generator](repair_batch02_inputspace_slide14_table_examples.py) and [review
+map](final-batches/batch-02-round116-slide14-review.csv).
 
 Round 117 rechecks outputs 210–211 / Input Space slide 15 using the prior
 R97 native pilot. The pilot's PDF pages 20–21 show the first red diagonal, then
@@ -526,7 +528,7 @@ Google PDF is 234,645 bytes, SHA256
 `8bd4e2de776f8c7de8c65c42de883f854f0e8e5328bbe3ba049742e63a9c8775`. This
 reuses existing pilot evidence and does not create a new deck. The line objects
 and crossed table remain editable. Full-WIP integration and full-export review
-remain open. See the [R117 review map](combined/final-batches/batch-02-round117-slide15-review.csv).
+remain open. See the [R117 review map](final-batches/batch-02-round117-slide15-review.csv).
 
 
 
@@ -539,7 +541,7 @@ title and added picture. The fresh one-page Google PDF (462,850 bytes, SHA256
 `37c3b036b5f2f335bad711bdd66af21a0df0b341de201e9db854dab33c68e6dd`) was
 inspected against exact Fall PDF page 1. R104 remains pilot-verified and is not
 integrated into the 92-slide full WIP. See the
-[Round 104 diagnostic and output map](combined/final-batches/batch-02-diagnostic.md#round-104--input-space-cover-title-and-gradient-repair).
+[Round 104 diagnostic and output map](final-batches/batch-02-diagnostic.md#round-104--input-space-cover-title-and-gradient-repair).
 
 The R112 exact-source check of outputs 170–178 verifies the blue and purple
 editable arrows point from the callouts to “Choose” and “block,” matching Fall
@@ -578,7 +580,7 @@ visual repairs, full candidate review, native order/object readback, a fresh
 full Google PDF, page-by-page comparison, and acceptance remain open.
 
 The page 8 Input Space repair is reproducible in
-[`repair_batch02_inputspace_page8_portrait.py`](combined/repair_batch02_inputspace_page8_portrait.py).
+[`repair_batch02_inputspace_page8_portrait.py`](repair_batch02_inputspace_page8_portrait.py).
 It restores the exact Fall PDF portrait mask and keeps the headline, sentence,
 and code in editable text/image objects. The one-slide Google pilot is
 [`round 3`](https://docs.google.com/presentation/d/1s_B6Y57KTJDqoAamm9EdJap0gzzqEp3basdQ6x_PdR0/edit).
@@ -608,10 +610,10 @@ candidate described above. The 21 tables map to Input Space source slides 11–1
 28–29, 34–36, 39–41, 44, and 46; source slides 39 and 40 each contain two.
 Source/build-map reconciliation confirms a one-to-one match between the 21
 selected source PPTX frames and 21 native Google tables. The tracked
-[312-cell table map](combined/final-batches/batch-02-input-space-table-map.csv)
+[312-cell table map](final-batches/batch-02-input-space-table-map.csv)
 records exact text, styling, PDF-measured geometry, and editable row/column
 sizes. The generator is
-[`repair_batch02_inputspace_tables.py`](combined/repair_batch02_inputspace_tables.py).
+[`repair_batch02_inputspace_tables.py`](repair_batch02_inputspace_tables.py).
 
 Output pages 2–3 have been repaired in place: the Test Anatomy cover banner
 matches the exact Fall PDF and the Game Plan's empty bullet paragraphs are
@@ -642,7 +644,7 @@ the map with zero changed mappings and zero gaps. Its checked local package has
 and 405 explicitly 9 pt note-body runs; all 155 populated note bodies match
 the comparison package. The native notes audit records 689 runs at 9 pt,
 including 411 blank-note anchors. See the
-[conversion runbook](combined/SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
+[conversion runbook](SLIDE_CONVERSION.md#round-57--local-package-notes-and-live-order-reconciliation).
 
 All 52 Batch 1 build-bearing slides were classified: 37 expand into 198
 cumulative states and 15 remain static. The verified visible comment workflow
@@ -651,7 +653,7 @@ historical and are superseded by the acceptance record above.
 
 Round 44 refreshed the native WIP order at revision `9XZgOPRlL04Qkg` and
 confirmed 272 unique IDs match the expected candidate set. The tracked
-[live-order planner](combined/plan_batch01_wip_reorder.py) simulated 129 moves
+[live-order planner](plan_batch01_wip_reorder.py) simulated 129 moves
 and 143 same-position no-ops. It wrote
 `out/.build/batch-01/round44-reorder-plan.json` from native-readback SHA256
 `d4d1aaf02e0cef3f9d3a9896d1a6aad1653d3c44b896e32e912b4131ea48ac11`.
@@ -685,7 +687,7 @@ including whitespace anchors on the 66 formerly empty pages. Round 46's full
 native readback at `iFundVtnBZdjXg` verified all 272 notes pages, all notes
 objects, and 689 text runs; every run is explicitly 9 pt, with 411 blank-note
 anchors and no missing or differently sized runs. The per-slide metadata is
-in [the native notes audit](combined/final-batches/batch-01-round45-native-note-audit.csv).
+in [the native notes audit](final-batches/batch-01-round45-native-note-audit.csv).
 Never inspect notes visually. Round 45 applied 129 actual moves and 143
 same-position no-ops to the full WIP. Round 44 sent a same-position request for Pilot
 slide `p1` at index 0, and Google accepted it. Readback at revision
@@ -699,9 +701,9 @@ Fault/Error pages 65 and 73 build sequences; and a wrapped Modeling
 Computations title across outputs 166–192. Output 35's arrow direction needed
 high-resolution confirmation. Output 29 was the user-owned schedule slide
 `p26` and remained untouched. This historical queue is superseded by Rounds
-49–58 and the [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md);
+49–58 and the [Batch 1 acceptance record](final-batches/batch-01-acceptance.md);
 these findings do not reopen Batch 1. Batch 2 is now active as recorded in the
-current status above and its [diagnostic](combined/final-batches/batch-02-diagnostic.md).
+current status above and its [diagnostic](final-batches/batch-02-diagnostic.md).
 
 Round 39 adds a source repair for Fault/Error PDF page 24 (candidate output
 130), retaining the title as editable text and replacing only its image
@@ -710,21 +712,21 @@ Fault/Error page 61 (candidate output 202); LibreOffice's substituted font
 wraps the first bullet one line more than the reference, without overlapping
 the state cards. Fault/Error page 69's four-state layout is also repaired in
 the local candidate (outputs 224–225). The current map is
-[`batch-01-round39-expanded-map.csv`](combined/final-batches/batch-01-round39-expanded-map.csv).
+[`batch-01-round39-expanded-map.csv`](final-batches/batch-01-round39-expanded-map.csv).
 Before Round 43, the 142 original WIP slides mapped in order to 142 candidate
 rows. The tracked correspondence map preserves that pre-integration alignment;
 the companion insertion-gap map records 130 build-state rows at 31 anchors.
 Together the maps cover all 272 candidate rows, now all present in the WIP.
 A full native page-element readback, including recursively collected group
 text and object IDs, and the tracked
-[reconciler](combined/reconcile_batch01_wip_candidate.py) corrected 28
+[reconciler](reconcile_batch01_wip_candidate.py) corrected 28
 mappings relative to the initial Round 39 alignment; exact-source visual
 review corrected two image-mask ties, for 30 total. The current gap map has
 130 `source_build_state` rows at 31 insertion anchors. Every original source PDF page is represented in the current WIP. Before
 Round 43, Introduction page 26 was at state 8/9 and Fault/Error pages 65 and
 73 were at 7/7; Round 43 inserted the missing states, including the repaired
 page 26 diagram image. The overrides are recorded in
-[`batch-01-wip-visual-alignment-overrides.json`](combined/final-batches/batch-01-wip-visual-alignment-overrides.json).
+[`batch-01-wip-visual-alignment-overrides.json`](final-batches/batch-01-wip-visual-alignment-overrides.json).
 These mappings define structural integration, not visual repairs; the
 full-page repair count is still unknown.
 
@@ -733,7 +735,7 @@ Native readback confirmed 339 runs at 9 pt, including an ordinary-space run
 on each of the 66 previously empty notes pages. The notes-only write changed
 the revision to `81I4pqOtZCYd2A` without changing visible slide content or
 order; as of Round 40, the Round 34 PDF was the latest slide export. The tracked
-[`speaker_notes.py`](combined/speaker_notes.py) helper and both local builders
+[`speaker_notes.py`](speaker_notes.py) helper and both local builders
 now add a 9 pt notes page to every slide, including slides without authored
 notes. Do not inspect notes visually. The 272-slide package check confirmed
 272 notes pages and 117 whitespace anchors; the map and slide order remain
@@ -752,7 +754,7 @@ with a local image sidecar on small pilot slides. Round 41's 11-slide pilot is a
 Rounds 30–34 repaired and checked selected WIP pages in place, including
 pages 42–50, 64, 70, 87–90, 123–125, 132, and 139. The Round 28 eight-slide
 pilot's native readback and page-by-page Google PDF review remain valid for the
-page 2–3 and page 27 states. See the [Round 39 update](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
+page 2–3 and page 27 states. See the [Round 39 update](SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
 
 The user set the Google Drive plugin to “Allow all tools”; no approval is
 pending, and project Drive operations remain limited to the CS 408 folder.
@@ -775,7 +777,7 @@ WIP now uses the source font sizes, middle alignment, and source-matched row
 heights on page 24. A two-slide import pilot confirmed that the table font,
 size, alignment, and row heights survive a fresh PPTX import. The title face
 maps to Arial on that import, so the full WIP keeps a native Source Sans Pro
-repair. See [Round 25](combined/SLIDE_CONVERSION.md#round-25--batch-1-course-grading-table-typography).
+repair. See [Round 25](SLIDE_CONVERSION.md#round-25--batch-1-course-grading-table-typography).
 
 **Speaker notes:** set notes to 9 pt on every slide, including slides without
 authored notes. Preserve existing note wording and other properties. The
@@ -854,14 +856,14 @@ import-specific defects remain or Google-first evidence is stronger. Page 17
   same native WIP and use a local rebuild when content or structure changes.
   Do not repeat the closed
 57-deck content-selection analysis. See the
-[Round 16 record](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete),
-[Round 17 record](combined/SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot),
-[Round 18 record](combined/SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot),
-[Round 19 record](combined/SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
-[Round 20 record](combined/SLIDE_CONVERSION.md#round-20--batch-1-course-objectives-paragraph-build-pilot),
-[Round 21 record](combined/SLIDE_CONVERSION.md#round-21--batch-1-introduction-mixed-bannerquestion-build),
-[Round 22 record](combined/SLIDE_CONVERSION.md#round-22--batch-1-introduction-page-18-imageheadline-build),
-and [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md).
+[Round 16 record](SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete),
+[Round 17 record](SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot),
+[Round 18 record](SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot),
+[Round 19 record](SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
+[Round 20 record](SLIDE_CONVERSION.md#round-20--batch-1-course-objectives-paragraph-build-pilot),
+[Round 21 record](SLIDE_CONVERSION.md#round-21--batch-1-introduction-mixed-bannerquestion-build),
+[Round 22 record](SLIDE_CONVERSION.md#round-22--batch-1-introduction-page-18-imageheadline-build),
+and [Batch 1 diagnostic](final-batches/batch-01-diagnostic.md).
 
 Round 14 imported the complete 28-slide archived concurrency-
 testing lab introduction into native Google Slides. Google readback returned
@@ -907,7 +909,7 @@ Regression/Integration and Fall 2025 Review decks. Slide/build maps and
 conversion remain open. Before the Round 23 full-deck upload, the November 27
 read-only Drive root listing returned only `Pilots`. The current 142-slide
 WIP deck is now in the root; its placement is documented in the
-[Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#pilot-and-final-batch-folder-organization).
+[Drive guide](GOOGLE_DRIVE_ACCESS.md#pilot-and-final-batch-folder-organization).
 
 ## Required live status document
 
@@ -944,14 +946,14 @@ Drive project root.
 
 The root `PROMPT.md` and `out/BRANCH_AND_HANDOFF.md` were temporary machine
 handoff files. Their useful instructions were consolidated into
-[`README.md`](../README.md), this plan, the Drive guide, and the conversion
+[`README.md`](../../README.md), this plan, the Drive guide, and the conversion
 runbook; both were retired on 2026-11-29. Recreate handoff files only when the
 project is moving to another machine, using these maintained docs and the
 current STATUS as sources. `GOAL.md` is user-owned and must not be changed
 unless the user explicitly asks.
 
 The main project README was moved from `out/README.md` to the repository-root
-[`README.md`](../README.md) on 2026-11-29. The user has updated `GOAL.md` and
+[`README.md`](../../README.md) on 2026-11-29. The user has updated `GOAL.md` and
 removed the old `out/README.md` path; keep the root README as the maintained
 navigation hub. `GOAL.md` remains user-owned and must not be edited unless the
 user explicitly asks.
@@ -979,11 +981,11 @@ batch size, API behavior, and review effort become measurable.
   selected older-only units are the archived concurrency-testing lab
   introduction, Verified Distributed Systems, Semantic/Latent Concurrency Bug
   Detection, Record and Replay, Deterministic Execution, and Static Testing
-  Tools. Their decisions are in the [selection audit](combined/older-topic-selection-audit.csv).
+  Tools. Their decisions are in the [selection audit](older-topic-selection-audit.csv).
   Do not append isolated older examples or criteria to Fall-covered topics.
 - Use existing full-deck PDFs first and verify that they match the selected
   Keynote revision. Manual PDF export by the user is a last resort; the
-  [request list](MANUALLYCONVERT.md) currently has no entries.
+  [request list](../MANUALLYCONVERT.md) currently has no entries.
 - Preserve original order. **Never split an original source deck or a topic.**
   A block boundary is valid only after a complete source deck and a complete
   topic. Keep adjacent decks together when one topic spans them; keep an
@@ -1015,7 +1017,7 @@ batch size, API behavior, and review effort become measurable.
   order, or structural changes, or when a source-side repair is needed to
   preserve media through import. Paired page 2 and page 68 evidence and the
   full-batch workflow are in the
-  [conversion runbook](combined/SLIDE_CONVERSION.md#full-batch-working-deck-workflow).
+  [conversion runbook](SLIDE_CONVERSION.md#full-batch-working-deck-workflow).
 - Convert meaningful instructional animation or reveal builds into
   sequential static slides in the original build order. Map every generated
   slide to its source slide and build state. Keep the expanded sequence within
@@ -1035,7 +1037,7 @@ batch size, API behavior, and review effort become measurable.
   allow it. Do not split a source deck or topic for size. A larger PDF triggers
   the documented no-curl LRO/browser fallback only for that actual batch; a
   standalone >10 MB transfer test is not a project gate.
-- Keep this plan, the root [README](../README.md), and the runbook aligned with
+- Keep this plan, the root [README](../../README.md), and the runbook aligned with
   verified evidence. The root README must link to every relevant project
   Markdown file, script, and artifact folder.
 
@@ -1050,8 +1052,8 @@ batch size, API behavior, and review effort become measurable.
   local LibreOffice diagnostic rendering of the original PPTX. No layout or
   clipping issue requiring repair was found. This is an older complete
   concurrency-testing lab topic, not Fall's current fuzzing Lab 1. See the
-  [Round 14 runbook record](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction)
-  and [older-topic decisions](combined/older-topic-selection-audit.csv).
+  [Round 14 runbook record](SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction)
+  and [older-topic decisions](older-topic-selection-audit.csv).
 - Round 4 remains the full 260-slide Part 1 comparison baseline.
 - Rounds 5–11 tested image recovery, code and text fit, arrows, CFG diagrams,
   subset relations, and font-fit repairs with small Google imports.
@@ -1060,13 +1062,13 @@ batch size, API behavior, and review effort become measurable.
   `false` labels on slides 115–116. Google's export matches the Round 4
   control at 120 dpi; text and slide order checks passed. The final native
   deck, PDF, and page map are recorded in the
-  [Round 11 runbook entry](combined/SLIDE_CONVERSION.md#round-11--cfg-label-fit-with-original-fonts).
+  [Round 11 runbook entry](SLIDE_CONVERSION.md#round-11--cfg-label-fit-with-original-fonts).
 - The Round 11 repairs preserve the original label fonts. Removing
   unnecessary horizontal insets and disabling wrapping solved the split
   labels. A local LibreOffice check substituted a wider font because Bebas
   Neue was unavailable, so LibreOffice is an optional diagnostic renderer;
   Google's PDF is the visual acceptance render.
-- The local [pilot audit script](combined/google-slides-pilot/audit_conversion_pilot.py)
+- The local [pilot audit script](google-slides-pilot/audit_conversion_pilot.py)
   passed Round 11 without a Linux PDF. It checked PPTX structure, page map and
   order, unchanged control XML, Google PDF page count and text, and
   pixel-identical control rendering. The audit does not replace visual review.
@@ -1078,7 +1080,7 @@ batch size, API behavior, and review effort become measurable.
   with `INVALID_ARGUMENT` for that imported arrow. This establishes a tested
   position edit for that object and a failure for that style update, not
   general editability of all line objects. See the
-  [Google API evidence](combined/GOOGLE_DRIVE_ACCESS.md#verified-native-vector-object-edit).
+  [Google API evidence](GOOGLE_DRIVE_ACCESS.md#verified-native-vector-object-edit).
 - The Google API roundtrip used serial calls with at least 5.5 seconds between
   operations. Round 11 had no rate-limit response. Its final Google PDF is
   242,663 bytes and has three 1,024 × 768 pages.
@@ -1097,19 +1099,19 @@ batch size, API behavior, and review effort become measurable.
   and a native Google Slides import, but the Test Anatomy result is diagnostic
   only because of layout defects and one unmapped slide. Its 37-page Fall PDF
   is a useful visual baseline, but predates the latest Keynote member by a
-  month. See the [Round 15 record](combined/SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic).
+  month. See the [Round 15 record](SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic).
 - The nine local editable batch PowerPoints now sit directly in
   `out/combined/`, with ranges in `editable-parts-manifest.json`. All 17
   Google presentations formerly at the shared folder root were confirmed by
   metadata as pilots or disposable tests and moved into its `Pilots`
   subfolder. The shared folder root is reserved for final batches. The local
   and Drive locations are described in the
-  [pilot folder guide](combined/google-slides-pilot/README.md).
+  [pilot folder guide](google-slides-pilot/README.md).
 - All project Markdown files, every relevant conversion/repair/audit script,
   source map, manifest, and working folder are linked from the
-  [root README](../README.md).
+  [root README](../../README.md).
 - The initial source crosswalk is at
-  [source-version-crosswalk.csv](combined/source-version-crosswalk.csv). It
+  [source-version-crosswalk.csv](source-version-crosswalk.csv). It
   maps the 19 Fall lecture PDFs and the separate Integration Testing Bad PDF
   to candidate current sections. Use the source-deck and older-topic audits
   for the recorded use/exclude decisions; this crosswalk remains a page-level
@@ -1128,7 +1130,7 @@ batch size, API behavior, and review effort become measurable.
   `slides/f26-pdfs/`. They were extracted into `out/.build/fall-source/`
   without changing branches. All actual page counts matched the expected
   counts; the compact audit is
-  [fall-source-metadata.csv](combined/fall-source-metadata.csv). All 57
+  [fall-source-metadata.csv](fall-source-metadata.csv). All 57
   candidate rows now have recorded use/exclude outcomes; exact source/build
   mapping and conversion remain open.
 
@@ -1158,17 +1160,17 @@ behavior and for full-deck visual review.
 
 | Order | Work | Estimate | Exit condition |
 | ---: | --- | --- | --- |
-| 1 | **Complete 2026-11-25.** Record content-selection outcomes for all 57 source-deck candidates and the older-only topics. | 2–4 hours · medium | Every candidate has a use/exclude decision. Six complete older-only units are selected: archived Concurrency Testing Lab Introduction, Verified Distributed Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay, Deterministic Execution, and Static Testing Tools. The mixed Regression/Integration and stale Fall 2025 Review decks are excluded whole. Do not repeat selection; exact source/build mapping is a batch conversion task. See the [source-deck audit](combined/source-deck-topic-audit.csv) and [older-topic audit](combined/older-topic-selection-audit.csv). |
-| 2 | **Complete 2026-11-25.** Resolve the concurrency build around combined slides 205–206 using the latest Keynote export and the existing Round 4 Google PDF. | 45–90 min · medium | Confirmed: Keynote export pages 19–20 and Google PDF pages 205–206 show the first comic panel followed by the complete comic. Two distinct picture/crop objects preserve the ordered build; no new import is needed. See the [build audit](combined/SLIDE_CONVERSION.md#animationbuild-audit-combined-slides-205206). |
+| 1 | **Complete 2026-11-25.** Record content-selection outcomes for all 57 source-deck candidates and the older-only topics. | 2–4 hours · medium | Every candidate has a use/exclude decision. Six complete older-only units are selected: archived Concurrency Testing Lab Introduction, Verified Distributed Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay, Deterministic Execution, and Static Testing Tools. The mixed Regression/Integration and stale Fall 2025 Review decks are excluded whole. Do not repeat selection; exact source/build mapping is a batch conversion task. See the [source-deck audit](source-deck-topic-audit.csv) and [older-topic audit](older-topic-selection-audit.csv). |
+| 2 | **Complete 2026-11-25.** Resolve the concurrency build around combined slides 205–206 using the latest Keynote export and the existing Round 4 Google PDF. | 45–90 min · medium | Confirmed: Keynote export pages 19–20 and Google PDF pages 205–206 show the first comic panel followed by the complete comic. Two distinct picture/crop objects preserve the ordered build; no new import is needed. See the [build audit](SLIDE_CONVERSION.md#animationbuild-audit-combined-slides-205206). |
 | 3 | **Complete 2026-11-25 (technical pilot only).** Reconstruct four older Test Case Minimization pages to test editable math and Google font rendering. | 45–90 min active · medium | Rev2 readback confirmed four ordered editable slides with no images; all four Google PDF pages were inspected. Round 12 is a conversion-method sample, not final content; Fall is the selected complete TCM source. |
-| 4 | **Complete 2026-11-25 (diagnostic only).** Test the explicit Linux LibreOffice `.key`-to-PPTX route using Fall Test Anatomy, then import into Google Slides. | 1–3 hours active · medium | Round 15 identified the repeated question, slide 9 overlay, and valid newer quote/build page; Round 16 applies targeted repairs. See [Round 15](combined/SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic). |
+| 4 | **Complete 2026-11-25 (diagnostic only).** Test the explicit Linux LibreOffice `.key`-to-PPTX route using Fall Test Anatomy, then import into Google Slides. | 1–3 hours active · medium | Round 15 identified the repeated question, slide 9 overlay, and valid newer quote/build page; Round 16 applies targeted repairs. See [Round 15](SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic). |
 | 5 | **Removed as a separate gate.** Do not build and measure an integrated legacy Part 1 before the final batch sequence. Use existing scale evidence and measure the actual Batch 1 workflow instead. | 0 min | No standalone Part 1 import is required to begin Batch 1. |
-| 6 | **Complete 2026-11-25.** Verify Part 2 rev3: 232-slide native readback, Google PDF, and full-page regression comparison against rev2. | 30–90 min · low | 232 slides/pages confirmed. Only the intentional fixes on slides 214 and 216 changed; both rendered panels and editable text were reviewed. Evidence is linked from the [Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#part-2-scale-import-and-pdf-transfer). |
-| 7 | **Complete 2026-11-25 (source/conversion pilot).** Import the complete Fall Lab 1 tutorial, expand and map its builds, verify native order/notes, and inspect the Google PDF. | 45–90 min active · medium | Complete: 40 source slides became 62 ordered slides; paragraph states 8/6/11 and the AFL screenshot zoom pair are mapped. All 62 Google PDF pages were inspected. Spring Lab 2 tutorial is comparison-only. The Oct 30 handout vs Nov 3 syllabus deadline conflict remains open. See [Round 13](combined/SLIDE_CONVERSION.md#round-13--fall-lab-1-fuzzing-source-and-build-mapping). |
-| 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
-| 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete). |
-| 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](combined/BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
-| 11 | **Complete 2026-11-29.** Accept Batch 1 and update the in-place native deck title and records. | Complete · 0 min remaining | The 272-slide native deck is accepted in the project root. The user confirmed output 29 / `p26` is fine; no correction was needed. See the [acceptance record](combined/final-batches/batch-01-acceptance.md). |
+| 6 | **Complete 2026-11-25.** Verify Part 2 rev3: 232-slide native readback, Google PDF, and full-page regression comparison against rev2. | 30–90 min · low | 232 slides/pages confirmed. Only the intentional fixes on slides 214 and 216 changed; both rendered panels and editable text were reviewed. Evidence is linked from the [Drive guide](GOOGLE_DRIVE_ACCESS.md#part-2-scale-import-and-pdf-transfer). |
+| 7 | **Complete 2026-11-25 (source/conversion pilot).** Import the complete Fall Lab 1 tutorial, expand and map its builds, verify native order/notes, and inspect the Google PDF. | 45–90 min active · medium | Complete: 40 source slides became 62 ordered slides; paragraph states 8/6/11 and the AFL screenshot zoom pair are mapped. All 62 Google PDF pages were inspected. Spring Lab 2 tutorial is comparison-only. The Oct 30 handout vs Nov 3 syllabus deadline conflict remains open. See [Round 13](SLIDE_CONVERSION.md#round-13--fall-lab-1-fuzzing-source-and-build-mapping). |
+| 8 | **Complete 2026-11-25 (older-topic import pilot).** Import the complete archived concurrency-testing lab introduction, map it, and compare every Google-rendered page with the PPTX source. | 45–90 min active · medium | Complete: 28 ordered slides and 28 Google PDF pages; all pages visually reviewed against the source's local diagnostic PDF. No layout repair needed. The source has no notes or timed animation. See [Round 14](SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction). |
+| 9 | **Complete 2026-11-26.** Review all 38 pages of the Round 16 Google export against the current Keynote-derived deck and September PDF where applicable; repair verified defects. | Complete · 0 min remaining | All 38 map rows have close review. Repairs cover slide 1's banner, slide 2's empty bullets and line fit, diagram regions on slides 4–5, agenda bullets on 7 and 38, and the blank code row on 25. Google shows `3.` on the restored blank row; source PDF leaves it unnumbered. The audit passes page order/count, requested text, and slide 6's unchanged XML/pixel control. See [Round 16](SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete). |
+| 10 | **Complete 2026-11-26.** Set the 16 conceptual boundaries from the closed selection audit and Fall syllabus. | Complete · 0 min remaining | [BATCH_BOUNDARIES.md](BATCH_BOUNDARIES.md) records the ordered groups, complete source topics, Week 12 Midterm 2 review and Week 15 Floyd/Dafny source gaps, and six older-only units. Confirm those source gaps before the affected batches; do not substitute an unrelated topic. Every final batch gets a full-slide, solid pale-yellow (`#FFF2CC`) editable divider before each original deck. Center the exact filename in 24 pt bold Arial and the following topic in 28 pt regular Arial; map each divider separately. |
+| 11 | **Complete 2026-11-29.** Accept Batch 1 and update the in-place native deck title and records. | Complete · 0 min remaining | The 272-slide native deck is accepted in the project root. The user confirmed output 29 / `p26` is fine; no correction was needed. See the [acceptance record](final-batches/batch-01-acceptance.md). |
 | 12 | **In progress.** Convert, repair, upload, and accept Batches 2–16 in order; Batch 2 is active. | Batch 2: 14–28 active hours · low confidence; recalibrate after its acceptance | Every batch must have its complete source/build map, local package checks, one full native deck in the project root, native order/object readback, full Google PDF review, documented repairs/exceptions, and acceptance before the next batch begins. Finish all 16; a plan, pilot, partial batch, or successful import is not completion. |
 | 13 | Use the no-curl large-PDF fallback only if a real batch export exceeds the direct response limit. | Conditional: 30–90 min if needed | Try the documented `files.download` LRO or authenticated browser route for that batch. Do not run a standalone size test and do not split a whole deck/topic just to fit the limit. |
 
