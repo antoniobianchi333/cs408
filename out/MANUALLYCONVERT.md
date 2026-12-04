@@ -1,8 +1,8 @@
 # Manual Keynote PDF exports
 
-**Last checked:** 2026-12-03 22:04 EST Indianapolis time; R339 repaired outputs 31–35 and R340 verified the two source-deck dividers. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual source-export request.
+**Last checked:** 2026-12-03 22:44 EST Indianapolis time; R342 repaired/reviewed Test Anatomy outputs 37–51 and R343 reviewed outputs 52–56. Output 298 / Input Space source slide 37 / Fall PDF page 36 remains the only manual Keynote-app PDF request. A current-source LibreOffice PDF was produced, but its page 37 does not render the four values in the decoded All-at-Once Keynote build chunk.
 
-**Current slide status:** Batch 1 is accepted. Batch 2 remains active and unaccepted at revision `MptFiGWgiGsHbQ` with 356 slides. Its fresh Google PDF has 356 pages, 8,876,470 bytes, SHA256 `686cf4d94c3976fea95fa108982ce867a4862bd7f21cd5919aaa4d7e68a4ecbb`. R339 repaired outputs 31–35 and reviewed outputs 31–36; editable dictionary text now matches exact Fall page 9 closely. R340 verified both dividers, outputs 1 and 108, including exact filename/topic text and the required centered editable Arial styles and `#FFF2CC` background. Black Google line-number markers versus gray source markers remain a small noted difference. Output 298's exact-source comparison, full-page follow-up, map reconciliation, and acceptance checks remain open. The only currently listed manual source-export request is output 298. Batch 3 remains on hold. Drive and LibreOffice permissions are active; usage percentages are unavailable after the helper timed out. `GOAL.md` is unchanged.
+**Current slide status:** Batch 1 is accepted. Batch 2 remains active and unaccepted at revision `NNErz4ev_xrAwg` with 356 slides. Its fresh Google PDF has 356 pages, 8,876,430 bytes, SHA256 `657cb3df2c8578d91159f4461136a23595520f4b283f53be6e7de7b8abeb58b6`. R342 restored Source Sans Pro title/body and Source Code Pro code on outputs 37–41 and reviewed outputs 37–51; R343 reviewed outputs 52–56. The exact current Input Space Keynote was converted through LibreOffice to a 57-page PDF (SHA256 `2819aef426c9fffb0773b9363211396e10cd86f88157bfa0694b093461646900`), but its page 37 omits the four examples represented by decoded source chunk `2021847` and the editable WIP. It cannot serve as the exact visual reference; the sole manual Keynote-app PDF request remains output 298. Full-page follow-up, map reconciliation, and acceptance checks remain open. Batch 3 remains on hold. Google Slides editing works; Drive rename/add-child capabilities are not exposed by metadata readback. Usage percentages are unavailable after the helper timed out. `GOAL.md` is unchanged.
 
 ### Historical status snapshot — 2026-12-03 20:37 EST, superseded by R340
 
@@ -16,8 +16,14 @@ Authorized LibreOffice conversion of the exact current `.key` produced a
 build rendering differs on other pages, so use the exact Fall PDF for pages it
 covers and the current-Keynote LibreOffice page 6 only for this source delta.
 No manual Test Anatomy export is needed. The Input Space slide 37 discrepancy
-still meets the manual-export condition: available PDF and local rendering
-methods were tried, but no exact-revision PDF was produced.
+still meets the manual-export condition. Round 341 converted the exact current
+`.key` through authorized LibreOffice to a 57-page PDF (5,444,570 bytes;
+SHA256 `2819aef426c9fffb0773b9363211396e10cd86f88157bfa0694b093461646900`).
+Page 37 contains the 3×5 table but omits the four example values in Keynote
+build chunk `2021847`. The editable WIP contains the table and examples, and
+the source-object crosswalk confirms the chunk's text. The LibreOffice PDF
+does not supply a visual reference for the combined state. Keep the complete
+Keynote-app PDF request open; do not request a partial deck or split the topic.
 
 **Keep-going rule:** a missing manual export is a reference task, not a reason
 to stop the project. No reason is a good reason to stop before all 16 batches
@@ -32,7 +38,7 @@ The active Batch 2 sources have local PDFs. Test Anatomy has both the 37-page Fa
 
 ## Keynote files to export
 
-- **Batch 2 — `slides/04-408st-input-space-partitioning.key`, complete deck, preserve original order.** Round 215 reviewed candidate output 298 / Keynote slide 37 against the best available Fall reference. The live map associates output 298 with WIP page 298 after Round 271 shifted the later positions by 50; its source alignment and exact-revision reference remain unresolved. The editable WIP has a 3×5 table and four examples from Keynote build chunk `2021847`; Fall PDF page 36 has the table without examples, and page 37 has a different seven-item standalone list. The prior complete-deck `libreoffice --headless --convert-to pdf` attempt produced no PDF. Export the complete `.key` deck to PDF to identify the exact-revision layout/content; do not export selected pages. Until then, retain the editable Keynote content and record this source limitation in Batch 2 acceptance evidence.
+- **Batch 2 — `slides/04-408st-input-space-partitioning.key`, complete deck, preserve original order.** Round 215 reviewed candidate output 298 / Keynote slide 37 against the best available Fall reference. The live map associates output 298 with WIP page 298; its source alignment and exact visual reference remain unresolved. The editable WIP has a 3×5 table and four examples from Keynote build chunk `2021847`; Fall PDF page 36 has the table without examples, and page 37 has a different seven-item standalone list. Round 341's authorized LibreOffice conversion of the exact current `.key` produced a 57-page PDF, but its page 37 again shows the table without the four examples. The decoded source object/build crosswalk confirms the four values belong to the one All-at-Once state, but this PDF cannot establish the combined layout. Export the complete `.key` deck with Keynote to PDF; do not export selected pages. Until then, retain the editable values and record this visual-reference limitation in Batch 2 acceptance evidence.
 
 ## Persistent project continuity rule
 
