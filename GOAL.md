@@ -4,6 +4,11 @@
 ARE CONVERTED, UPLOADED, AND TESTED. DO NOT STOP AT PLANNING, DOCUMENTATION,
 PILOTS, A PARTIAL BATCH, OR A SUCCESSFUL IMPORT.**
 
+**NEVER PAUSE OR STOP THIS ACTIVE GOAL. Keep it active and continue working
+through all 16 batches until every batch is uploaded, visually verified, and
+accepted. A delay or blocker means continue independent work and return to the
+dependent task when possible; it is never a reason to pause or stop the goal.**
+
 Convert every slide in the final reconciled course set to editable native Google
 Slides wherever practical, then verify the uploaded result. The project is
 complete only when all 16 conceptual batches are accepted under the checks

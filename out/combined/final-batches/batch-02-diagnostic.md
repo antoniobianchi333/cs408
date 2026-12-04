@@ -1,10 +1,143 @@
 # Batch 2 diagnostic — active, not accepted
 **Drive 404 rule:** if any Drive/Slides request returns 404, double-check the exact ID against fresh metadata from the CS 408 project root or the canonical saved link, correct any copied-ID error, and retry a read before diagnosing access or connector failure. Keep making independent local progress while resolving it.
-**Updated:** 2026-12-04 12:30 EST Indianapolis time. Batch 2 WIP revision `OzU2qvBfCzj2DA`; fresh Google PDF has 356 pages, 8,876,889 bytes, SHA256 `af30b2e0c7d23d88fa25b2908d7c16ad2dd853783ade616a425579e732a61fff`.
+**Updated:** 2026-12-04 17:35 EST Indianapolis time. Batch 2 WIP revision `m4JU0YhtAmpk2g`; latest complete Google PDF has 356 pages, 8,878,659 bytes, SHA256 `0dbf39f82cf3272e0b9e0110887d0d61c57a73377fa4ae4b035620d95bf66dee`.
 
-## Current checkpoint — 2026-12-04 12:30 EST Indianapolis time
+## Current checkpoint — 2026-12-04 17:35 EST Indianapolis time
 
-Batch 1 is accepted. Batch 2 remains active and unaccepted. The native WIP is `CS408 Batch 2 - WIP - needs fixes`, 356 slides, ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision `OzU2qvBfCzj2DA`. R346 reviewed outputs 77–90, R347 reviewed outputs 82–94, R348 reviewed outputs 95–101, R349 reviewed outputs 102–107, R350–351 rechecked outputs 109–110, R352 screened 111–161, R353–358 screened 162–239, R359 screened 240–267, R360 screened 268–294, R361 screened 295–320, and R362 screened 321–356. Output 334 contains the source-Keynote test-count formula from build chunk 1681622. The local `.key` package also contains `Data/equation-7555.pdf` with that formula, confirming that the older Fall PDF page 48 is incomplete for this source revision; retain the editable formula. R362 supersedes the earlier visual-match claim with this source-version finding. Existing table-proportion, source-matched callout overlap, and typography/baseline differences remain documented. The latest complete Google PDF has 356 pages, 8,876,889 bytes, SHA256 `af30b2e0c7d23d88fa25b2908d7c16ad2dd853783ade616a425579e732a61fff`. Its whole-deck raster stage failed after saving; affected pages were rendered locally from that complete PDF. Output 298 remains an exact-visual-reference exception because the current Input Space Keynote LibreOffice PDF omits four build values present in the decoded source and editable WIP. See the [R359 map](batch-02-round359-inputspace-outputs240-267-current-export-review.csv), [R360 map](batch-02-round360-inputspace-outputs268-294-current-export-review.csv), [R361 map](batch-02-round361-inputspace-outputs295-320-current-export-review.csv), and [R362 map](batch-02-round362-inputspace-outputs321-356-current-export-review.csv). The current-export screen now covers all 356 outputs; continue with source/build reconciliation, detailed follow-up on outstanding visual exceptions, package/order validation, and acceptance.
+Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide root WIP is live in Google Drive at revision `m4JU0YhtAmpk2g`. R419 moved output 107’s editable title and body upward; a fresh Google PDF has 356 pages, 8,878,659 bytes, SHA256 `0dbf39f82cf3272e0b9e0110887d0d61c57a73377fa4ae4b035620d95bf66dee`. Full-deck rendering produced 356/356 pages; output 107 was checked at 120 dpi against exact Fall page 37, reducing measured text offsets from 11–18 pt to about 1.8–8.1 pt without clipping. R418 rechecked output 208 against exact Fall page 13; repaired table boundaries match within 2 pixels, superseding the earlier 30 pt discrepancy. R417 confirms output 298’s four editable example values match source build chunk 2021847, but the combined table-plus-examples visual reference remains unavailable. R416 confirms all 356 native slide IDs match map order and all 1,441 note runs are 9 pt. R415 screened outputs 321–356 and compared output 356 with exact Fall page 52. R414–R411 screened outputs 295–320, 268–294, 240–267, and 225–239; outputs 320, 294, 267, and 239 match exact Fall pages 46, 34, 30, and 21. The expanded source/build map has 356 unique contiguous WIP rows, complete source IDs/review references, and 47 contiguous multistate sequences. Remaining work is residual exception disposition, local package validation, and Batch 2 acceptance. Batch 3 remains on hold.
+
+See the [Batch 2 acceptance checklist](batch-02-acceptance.md) for the gate-by-gate evidence and remaining work.
+
+### Round 419 — output 107 title/body position repair
+
+At native revision `m4JU0YhtAmpk2g`, the editable Recap title on p39 moved up 11.16 pt and its cumulative body/list object moved up 9.5 pt. Fresh text-bbox comparison against exact Fall page 37 reduced measured top offsets from about 11–18 pt to about 1.8–8.1 pt. The fresh Google PDF has 356 pages; all were rendered at 60 dpi, and output 107 was compared at 120 dpi with no clipping or overlap. The title, list text, emphasis, and notes remain editable. Small glyph-baseline differences remain documented. See the [R419 review map](batch-02-round419-output107-position-repair-review.csv) and the [updated source/build map](batch-02-expanded-slide-map.csv).
+
+### Round 418 — output 208 current table-width recheck
+
+Output 208 / source slide 13 / exact Fall PDF page 13 was rechecked at 120 dpi from the current Google export at revision `4BPq5gGtEkWb9w`. The repaired table column boundaries match the source within 2 pixels (about 1.2 pt), superseding the earlier R407 note that the first column remained about 30 pt too wide. The [R418 focused review map](batch-02-round418-output208-table-width-recheck.csv) records both sets of pixel boundaries and the current export fingerprint. The column width mismatch is cleared; small grid-line weight differences remain. Continue with final residual-exception disposition and package validation.
+
+### Round 417 — output 298 source-build content reconciliation
+
+At revision `4BPq5gGtEkWb9w`, native readback of output 298 / p76 finds six editable page elements and 25 text runs. Its four examples — scalene (3, 4, 5), isosceles, not equilateral (3,3,4), equilateral (3,3,3), and impossible (-1, 0, 12) — match source All-at-Once build chunk 2021847 exactly. The available Fall and LibreOffice PDFs omit those examples, so exact visual comparison of the combined table-plus-examples layout remains an acceptance exception. See the [Round 417 map](batch-02-round417-output298-source-content-review.csv) and the [expanded source/build map](batch-02-expanded-slide-map.csv).
+
+### Round 416 — current native order and speaker-notes audit
+
+At revision `4BPq5gGtEkWb9w`, native readback confirms all 356 slide object IDs match the 356-row source/build map in order. Every slide has a speaker-notes text object; all 1,441 speaker-notes text runs have explicit 9 pt font size. See the [356-row audit](batch-02-round416-native-order-notes-audit.csv) and [expanded source/build map](batch-02-expanded-slide-map.csv).
+
+### Round 415 — Input Space outputs 321–356 current-export review
+
+Outputs 321–356 were screened in cumulative source order. Output 356 was compared at 120 dpi with exact Fall PDF page 52; text, emphasis, line breaks, and hierarchy match closely, with no clipping or overlap. This completes the current-export sequence screen of all 356 WIP pages. The 356-row source/build map has unique contiguous output/WIP positions and 47 complete cumulative sequences; see [356-row source/build map](batch-02-expanded-slide-map.csv). See the [Round 415 map](batch-02-round415-inputspace-outputs321-356-current-export-review.csv) and [fresh renders](../../.build/batch-02/round415-output321-356-review/).
+
+### Round 414 — Input Space outputs 295–320 current-export review
+
+Outputs 295–320 were screened in cumulative source order. Output 320 was compared at 120 dpi with exact Fall PDF page 46; text and values match, with the previously documented minor table-column proportion difference and no clipping. See the [Round 414 map](batch-02-round414-inputspace-outputs295-320-current-export-review.csv) and [fresh renders](../../.build/batch-02/round414-output295-320-review/).
+
+### Round 413 — Input Space outputs 268–294 current-export review
+
+Outputs 268–294 were screened in cumulative source order. Output 294 was compared at 120 dpi with exact Fall PDF page 34; the title, editable text, triangle diagram, and completed four-column table match closely, with no clipping or overlap. See the [Round 413 map](batch-02-round413-inputspace-outputs268-294-current-export-review.csv) and [fresh renders](../../.build/batch-02/round413-output268-294-review/).
+
+### Round 412 — Input Space outputs 240–267 current-export review
+
+Outputs 240–267 were rendered from the fresh 356-page Google PDF at revision `4BPq5gGtEkWb9w` and screened in cumulative source order across Input Space source slides 22–30. Output 267 was compared at 120 dpi with exact Fall PDF page 30; title, text hierarchy, emphasis, and line breaks match closely, with no clipping or overlap. See the [Round 412 map](batch-02-round412-inputspace-outputs240-267-current-export-review.csv) and [fresh renders](../../.build/batch-02/round412-output240-267-review/).
+
+### Round 411 — Input Space outputs 225–239 current-export review
+
+Outputs 225–239 were screened in cumulative order across source slides 18–21. Output 239 was compared at 120 dpi with exact Fall PDF page 21; content, emphasis, layout, and line breaks match without clipping or overlap. See the [Round 411 map](batch-02-round411-inputspace-outputs225-239-current-export-review.csv) and [fresh renders](../../.build/batch-02/round411-output225-239-review/).
+
+### Round 402 — Test Anatomy outputs 102–107 current-export screen
+
+Outputs 102–107 / source slide 38 / exact Fall page 37 were rendered from the fresh 356-page Google export at revision `4BPq5gGtEkWb9w` and screened in cumulative build order. The six states and editable hierarchy match. Output 107 retains a documented 11–18 pt lower placement across parts of the title/body layout; no clipping or overlap. See the [Round 402 map](combined/final-batches/batch-02-round402-test-anatomy-outputs102-107-current-review.csv). The next slide is output 108, the Input Space Partitioning divider.
+
+### Round 401 — Test Anatomy outputs 99–101 wrap repair and review
+
+Outputs 99–101 / source slide 37 / exact Fall page 36 were reviewed from the fresh PDF. Output 101’s editable second-paragraph indent now keeps “checkable” on the source line; its 36 pt Source Sans Pro text, position, and paragraph content remain intact. Output 100’s body frame was restored and checked. All three cumulative states match their source build state, with no clipping or overlap. See the [Round 401 map](combined/final-batches/batch-02-round401-test-anatomy-outputs099-101-wrap-review.csv) and [indent repair record](combined/repair_batch02_test_anatomy_slide36_round401_paragraph_indent.py).
+
+### Round 405 — Input Space source slide 3, outputs 111–161 current-export review
+
+The fresh 356-page Google PDF at revision `4BPq5gGtEkWb9w` was rendered at 60 dpi and screened across all 51 cumulative states. The reveal sequence remains in order. Output 161 was rendered at 120 dpi and compared with exact Fall page 3; the final diagram, legend, text and hierarchy match with no clipping or overlap. See the [Round 405 map](combined/final-batches/batch-02-round405-inputspace-slide03-current-export-review.csv). Next is output 162.
+
+### Round 410 — Input Space outputs 217–224 current-export review
+
+Outputs 217–224 / source slide 17 were screened in cumulative order from the fresh export. The repaired editable portrait is present from the first state. Output 224 matches exact Fall page 17; the Key Idea callout covers the same lower content region as in the source. See the [Round 410 map](combined/final-batches/batch-02-round410-inputspace-outputs217-224-current-export-review.csv). Next is output 225.
+
+### Round 409 — Input Space outputs 212–216 current-export review
+
+Outputs 212–216 / source slide 16 were screened in cumulative order. Output 216 matches exact Fall page 16; the final Key Idea callout intentionally overlaps the same table/image region in the source. See the [Round 409 map](combined/final-batches/batch-02-round409-inputspace-outputs212-216-current-review.csv).
+
+### Round 408 — Input Space outputs 209–211 current-export review
+
+Output 209 matches the static source page; outputs 210–211 preserve the two-step red X sequence in the order shown by the decoded source build. Full-size review of output 211 against exact Fall page 15 shows no clipping or overlap. See the [Round 408 map](combined/final-batches/batch-02-round408-inputspace-outputs209-211-current-review.csv).
+
+### Round 407 — Input Space outputs 198–208 current-export review
+
+Outputs 198–208 / source slides 12–13 were screened from the fresh Google export in cumulative order. Outputs 202 and 208 were rendered at 120 dpi and compared with exact Fall pages 12–13. Output 208 retains the previously measured table-column proportion difference; the final sequence and content are intact without clipping. See the [Round 407 map](combined/final-batches/batch-02-round407-inputspace-outputs198-208-current-export-review.csv). Next is output 209.
+
+### Round 406 — Input Space outputs 162–197 current-export review
+
+Outputs 162–197 / source slides 4–11 were screened from the fresh Google export at 60 dpi. Output 162 and the final state output 197 were rendered at 120 dpi and compared with exact Fall pages 4 and 11. The cumulative states remain ordered; those full-size comparisons show no clipping or overlap. See the [Round 406 map](combined/final-batches/batch-02-round406-inputspace-outputs162-197-current-export-review.csv). Next is output 198.
+
+### Round 404 — Input Space output 110 current-export review
+
+Output 110 / source slide 2 / exact Fall page 2 was rendered from the fresh Google export and compared at 120 dpi. The text, inline emphasis, bullet hierarchy and composition match. This row repeated the earlier baseline difference, but Round 420 rechecked output 110 in the latest R419 PDF against exact Fall page 2 and confirmed the Round 366 baseline repair. Treat this mismatch note as superseded; no clipping or overlap was found. See the [Round 404 map](combined/final-batches/batch-02-round404-inputspace-slide02-current-review.csv). Next is output 111 / Input Space source slide 3.
+
+### Round 403 — Input Space divider and output 109 review
+
+Output 108’s native divider has the required exact deck filename/topic, centered Arial text and pale-yellow background. Output 109 was compared at 120 dpi with exact Fall page 1; the title card, heron crop and three body lines match closely, with body baselines within about 1.5 pt. A small title-glyph font-metric difference remains documented. See the [Round 403 map](combined/final-batches/batch-02-round403-inputspace-divider-and-slide01-review.csv).
+
+### Round 391 — Test Anatomy outputs 67–68 current-export review
+
+Outputs 67–68 / Test Anatomy source slides 23–24 / exact Fall PDF pages 22–23 were rendered from the latest complete Google PDF at revision `z5DgTNEYUwyz1Q` and compared full-size with their sources. Output 67’s three-line takeaway, blue emphasis and poster placement match without clipping. Output 68’s editable title, bullets, diagram and citation fit in source order with no clipping or overlap; arrow direction and dashed-line styling match, while arrowheads are slightly larger than the source. Native Drive metadata verifies the WIP and current revision. See the [Round 391 review map](batch-02-round391-test-anatomy-outputs067-068-current-review.csv). Next is output 69 / source slide 25 / Fall page 24.
+
+### Round 390 — Test Anatomy outputs 57–66 current-export review
+
+Outputs 57–66 / Test Anatomy source slides 19–22 / exact Fall PDF pages 18–21 were checked against the fresh complete Google PDF at revision `z5DgTNEYUwyz1Q`. The text extraction confirms source/build order, including the seven cumulative states across outputs 60–66. Outputs 57 and 66 were rendered full-size against exact Fall pages 18 and 21; outputs 58–65 were screened in the current export and retain their Round 344 exact-source visual reviews. Text, code, diagram and poster placement pass without clipping or overlap. Source gray line numbers render darker/black in Google. See the [Round 390 review map](batch-02-round390-test-anatomy-outputs057-066-current-review.csv). Next is output 67 / Test Anatomy source slide 23 / Fall page 22.
+
+### Round 388 — Test Anatomy outputs 52–56 body and code alignment
+
+Outputs 52–56 / Test Anatomy source slide 18 / exact Fall PDF page 17 form five cumulative states. A revision-guarded repair corrected the editable body objects’ heading, first-level and deeper bullet indents; lineSpacing is 115.74 and the body transform ends at 1722325 EMU. The editable code objects now use Source Code Pro 16 pt and a source-matched continuation indent. Native readback at `z5DgTNEYUwyz1Q` confirms the styles and 9 pt speaker notes. The fresh complete Google PDF has 356 pages, 8,878,903 bytes, SHA256 `6398111e3ffe66f6b107b0a9e43b5a729bf928a7a84601359dc11c0b92a17d61`. PDF text confirms the build order; output 56 was rendered full-size and compared with exact Fall page 17. Body positions match within 0.05 pt, line spacing matches 45 pt, and code continuation starts are within 5 pt. Source gray code line numbers remain darker/black. No clipping or overlap. See the [Round 388 review map](batch-02-round388-test-anatomy-outputs052-056-alignment-review.csv) and [repair generator](repair_batch02_test_anatomy_slide18_reveals.py). Next is output 57 / source slide 19 / Fall page 18.
+
+### Round 386 — Test Anatomy outputs 47–51 body alignment and code font
+
+Outputs 47–51 / Test Anatomy source slide 17 / exact Fall PDF page 16 are the five cumulative states: heading only; Set up; Run; Check; Cleanup. A fresh native repair set the editable code objects to Source Code Pro 18 pt and aligned the shared body objects with heading indent 21.24 pt, nested indent 37.24 pt, lineSpacing 113.2, and translateY 5080045 EMU. Readback at revision `cVyUw-O-jH7tdQ` confirms the styles. The fresh complete Google PDF has 356 pages, 8,880,135 bytes, SHA256 `9e951ba08fd4ff95c098e64bf1471c113810cab7c7c14d129dbf506a17b4a554`. PDF text confirms cumulative reveal order; the final render matches Fall page 16, with x/y starts within 0.001 pt and line-spacing drift under 0.02 pt per row. Source gray code line numbers remain darker/black, and Source Code Pro is a close substitute for Menlo. No clipping or overlap. See the [Round 386 review map](batch-02-round386-test-anatomy-outputs047-051-body-alignment-review.csv) and [repair generator](repair_batch02_test_anatomy_slide17_reveals.py). Next is output 52 / source slide 18 / Fall page 17.
+
+### Round 385 — Test Anatomy outputs 43–46 current-export review
+
+Outputs 43–46 / Test Anatomy source slides 13–16 / exact Fall PDF pages 12–15 were rendered from the fresh 356-page Google export at revision `qkPyBFnm_AJyhQ` and inspected in source order. Output 45 retains the single All-at-Once brainstorm callout state. Titles, code panels, body text, citations, background, wraps and state order visually match the source; no clipping or overlap was seen. Existing native readback confirms editable text and 9 pt speaker notes. See the [Round 385 review map](batch-02-round385-test-anatomy-outputs043-046-current-review.csv). Next is output 47 / source slide 17 / Fall page 16, the first of five cumulative build states.
+
+### Round 384 — Test Anatomy output 42 code font and indentation
+
+Output 42 / Test Anatomy source slide 12 / exact Fall PDF page 11 remains one complete static state. A fresh full-size comparison found that its editable code object had Arial text and continuation lines about 37 pt left of source. A revision-guarded native repair changed the code text to Source Code Pro 23 pt and adjusted continuation indentation, preserving colors and the first line. Readback at revision `qkPyBFnm_AJyhQ` confirms the font and 50.2 pt continuation indent on paragraphs 2–7; speaker notes remain 9 pt. The final 356-page Google PDF is 8,880,302 bytes, SHA256 `9ff19fb259e9b47719f6ac412c7b66ee6420adcb27eeb6230b8fffa0ca602971`; output 42 was rendered at 144 dpi and compared with exact Fall page 11. Code continuation starts are within about 8 pt, first-line/baseline offsets are 5–8 pt, line numbers remain black/darker than source, and no clipping is visible. See the [Round 384 review map](batch-02-round384-test-anatomy-output042-code-review.csv) and [repair generator](../repair_batch02_test_anatomy_slide12_code_indent.py).
+
+### Round 383 — Test Anatomy outputs 37–41 body alignment
+
+Outputs 37–41 / Test Anatomy source slide 11 / exact Fall PDF page 10 preserve five cumulative paragraph states. Their editable body text was shifted to the measured source x-coordinates, the block moved up, and lineSpacing was raised to 104.2. A revision-guarded batch updated all five native text objects. Readback at revision `7i9yOGEWTL4lJg` confirms heading and nested-bullet indents, body transform translateY 5080045 EMU, and 9 pt notes. The fresh complete Google PDF has 356 pages, 8,880,315 bytes, SHA256 `bf4f17ca19bd572a13ed5586e052c6791ff1126c457a0e5d5f3055c8c5b992d5`. Pages 37–41 were checked in order; page 37 shows only the heading and pages 38–41 reveal the four bullets cumulatively. The final state’s xMin/yMin values match source within 0.001 pt; 45 pt baselines drift by about 0.014 pt per line. No clipping or overlap. Source gray code line numbers still render black; Source Code Pro remains a close visual substitute for Menlo. See the [Round 383 review map](final-batches/batch-02-round383-test-anatomy-outputs037-041-body-alignment-review.csv) and [repair generator](../repair_batch02_test_anatomy_slide11_bullet_indent.py).
+
+### Round 377 — Test Anatomy output 36 code spacing and body wrap
+
+Output 36 / Test Anatomy source slide 10 / exact Fall PDF page 9 retained editable code and text, but the seven code baselines drifted down by about 9 pt and one long body line wrapped the final word `its` early. A guarded native repair set the code paragraphs to 94.2 line spacing and adjusted the long paragraph's font size and indent; the remaining body paragraphs were restored to their original styles. Readback at revision `-GvEdDQl43yNZg` confirms editable Source Code Pro 23 pt code, editable Times New Roman body text, and 9 pt speaker notes. The fresh Google PDF has 356 pages, 8,880,306 bytes, SHA256 `bdacf99245707516ddc6f25aa20eaacfef0f4fc6276ed70a8860d8bb2fc85c45`. Page 36 was compared at 120 dpi with exact Fall page 9: code line spacing matches the 26 pt source baselines; the long paragraph now wraps `its` on the same line; no clipping or overlap. The first line of that paragraph remains about 9.7 pt left of source, and the source's gray markers render black. See the [Round 377 review map](final-batches/batch-02-round377-test-anatomy-output036-spacing-review.csv) and [repair generator](../repair_batch02_test_anatomy_slide10_spacing.py).
+
+### Round 376 — Test Anatomy output 30 vertical alignment
+
+Output 30 / Test Anatomy source slide 9 / exact Fall PDF page 8 had an editable code overlay and translucent panel sitting low. A guarded native repair at revision `Z2OtXGRN7_-mzQ` shifted both editable objects upward while preserving their scale and -9.3 degree tilt. Readback at revision `lijTrNfVBz8hKw` confirms the code and panel remain separate native objects and speaker notes remain 9 pt. The fresh Google PDF has 356 pages, 8,886,548 bytes, SHA256 `40169f7c04fc4ff67733afea56f9aac6f030882fb1ce9acf5f1d46b4f6e2e658`. Page 30 was compared at 150 dpi with exact Fall PDF page 8: first code word yMin is 91.775233 pt vs 91.775224 pt in source; panel and tilt visually align with no clipping. The Google text uses Arial instead of Menlo, leaving a 3.21 pt left offset and tighter line spacing. See the [Round 376 review map](final-batches/batch-02-round376-test-anatomy-output030-vertical-review.csv) and [repair generator](../repair_batch02_test_anatomy_slide9_vertical.py).
+
+
+Output 29 / Test Anatomy source slide 8 / exact Fall PDF page 7 had six code rows indented three spaces instead of four, and Google line spacing accumulated about 1.6 pt of downward drift per row. A revision-guarded native repair added the missing editable space on each row and set code paragraph lineSpacing to 94.2. Native readback at revision `7O2RdLqyHwnlpA` confirms an editable Source Sans Pro 60 pt title, Source Code Pro 23 pt code, six four-space indents, 94.2 line spacing, and 9 pt notes. The latest full Google PDF has 356 pages, 8,886,547 bytes, SHA256 `39bd59c83f28d158bc417a89e2d8ee20159666d180c9c91e0e47e7046f1921ee`; page 29 was compared at 150 dpi with exact Fall page 7. Line starts and 26 pt baselines align closely; the code remains about 2.5 pt right and 2 pt high, and Source Code Pro is a close visual substitute for source Menlo. No clipping or overlap. See [R375 review map](final-batches/batch-02-round375-test-anatomy-output029-indentation-review.csv) and [repair generator](repair_batch02_test_anatomy_slide8_indentation.py).
+
+### Round 374 — output 8 line numbering, indentation, and source fonts
+
+Output 8 / Test Anatomy source slide 3 / exact Fall PDF page 3 had eleven visible line numbers; the source has twelve, with marker 5 on a blank code line. Native readback initially showed the blank paragraph was omitted from its numbered list. A revision-guarded repair rebuilt numbering across all twelve paragraphs, restored marker 5 with a zero-width character, aligned the blank-line paragraph leading, restored Source Sans Pro 60 pt title and Source Code Pro 18 pt code, and added one indentation space to each indented line. Fresh readback at revision `BAX0oVmHZCeKYA` confirms all markers 1–12, editable code/title, and 9 pt speaker-note runs. A fresh full Google PDF has 356 pages, 8,886,385 bytes, SHA256 `c0decef24c811b2e2a2db31da538c976ce94987bd75a6dacf81278c28c209dfc`. Page 8 was rendered at 150 dpi and compared with exact Fall page 3: title, font metrics, indentation, panel, blank row and code content align closely with no clipping; marker 5 sits a few points above the source marker. See the [Round 374 map](batch-02-round374-test-anatomy-output008-numbering-font-review.csv) and [repair generator](../repair_batch02_test_anatomy_slide3_blank_number.py).
+
+### Round 364 — outputs 208–211 editable table-proportion repair
+
+The source table's first column was about 30 pt too wide, with the width redistributed from the four value columns. A revision-guarded update corrected all four native 3×5 tables. The fresh Google PDF at revision `8BBH0q4d9VJ6Xg` has 356 pages, 8,876,837 bytes, SHA256 `504f83901f7e1547c5a6101b979dc126ffbf41b1fc7a4d8c16fbd250127a97f5`. Focused 150 dpi comparison shows the column boundaries now align closely with source; output 210 remains the first red-diagonal state and output 211 the completed X. See the [four-row review map](batch-02-round364-inputspace-outputs208-211-table-repair-review.csv) and [native repair generator](../repair_batch02_inputspace_slide13_15_table_proportions.py). Continue with output 298 and other open visual exceptions; Batch 2 remains unaccepted.
+
+### Round 366 — output 110 announcement baseline repair
+
+Output 110 / native slide `p42` was about 12 pt too high at the “Announcements” heading and about 4 pt too high on later lines relative to exact Fall PDF page 2. The native text box was moved down 12 pt and the first announcement paragraph’s `spaceAbove` changed from about 10 pt to 1 pt. Fresh export at revision `SG3G_fuIpiEUOg` is 356 pages, 8,876,846 bytes, SHA256 `6b72a9a6f5e996e300eda840afad66d12500a0d3a35b858a74fec3c57fb77ff0`. Focused 150 dpi comparison shows the heading aligned and the later lines within a few points. The text remains editable. See the [Round 366 review map](batch-02-round366-inputspace-output110-baseline-review.csv) and [repair generator](../repair_batch02_inputspace_slide02_vertical_alignment.py).
+
+### Round 365 — output 249 editable label color
+
+Output 249 / WIP page 249 / native slide `p62` had editable white “Black Box / SUT” text on the gray diagram panel. Exact Fall PDF page 22 uses white-outline lettering with a dark-gray interior. Because Slides does not represent the source outline effect as native text styling, a revision-guarded update changed only the text foreground to the documented dark-gray approximation. The fresh 356-page Google PDF at revision `yxYv83kUuzdScQ` is 8,876,847 bytes (SHA256 `3874aa4946816347ffca5c1dee7592f2857d2aa9198d5bc8e4efe8ae6c64b620`). Page 249 was rendered at 150 dpi and compared with the exact source; the editable text contrast is closer and the rest of the diagram remains as reviewed. See the [Round 365 map](batch-02-round365-inputspace-output249-blackbox-label-review.csv) and [repair generator](../repair_batch02_inputspace_slide22_blackbox_label.py).
 
 ### Round 362 — current-export screen for outputs 321–356; output 334 source discrepancy
 
@@ -2416,4 +2549,4 @@ then inspect a fresh full-deck PDF. Continue at output 254 / slide 26.
 
 ## Persistent project continuity rule
 
-**I WILL NEVER STOP:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.
+**I WILL NEVER PAUSE OR STOP THE ACTIVE GOAL:** Continue working toward all 16 batches until every acceptance gate passes. A delayed permission, tool, or source does not end the work; continue independent progress and resume dependent actions when available. If Google Drive rate-limits calls, slow the Drive request pace, keep the required spacing, and continue local work while waiting.
