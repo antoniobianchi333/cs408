@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Restore exact-source typography on Batch 2 outputs 9–18.
+"""Historical phased native repair for Batch 2 outputs 9–18.
 
 These ten states expand Test Anatomy source slide 4. The Google PPTX import
 substituted Arial for the Source Sans Pro title/labels and Menlo code, which
 caused visible width and line-wrap drift. It also omitted the numbered marker
 on the intentional blank code paragraph, shifting later line numbers. The
-generator restores the numbered list, source font families, and 18 pt code /
-13.3 pt line-number hierarchy without changing text, syntax colors, or build
-order. It makes no Drive calls; apply the generated requests with the fresh
-revision guard, then read back and compare a fresh Google PDF to exact Fall
-PDF page 4.
+generator produced the numbered list and source typography, followed by a
+visual phase for marker color, code indentation, and caption geometry, then a
+blank-line paragraph alignment phase. It makes no Drive calls. These requests
+were applied to the live WIP and reviewed at revision _KHhXxmOJbquQQ; this
+script is retained as provenance, not as a command to rerun against the
+already repaired deck. In particular, the visual phase inserts code spaces
+and is not idempotent. Rebuild a clean candidate before replaying a phase, and
+use the matching pre-repair revision guard for that phase.
 """
 from __future__ import annotations
 
@@ -17,12 +20,16 @@ import argparse
 import json
 
 PRESENTATION_ID = "1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs"
-EXPECTED_REVISION = "Y4opWVl74j2Eyg"
+EXPECTED_REVISION = "642DFrH8u3gzpw"
+
+# This is the precondition for the original font/list phase only. Later visual
+# and blank-line phases were applied at subsequent revisions; the final WIP
+# was read back and exported at `_KHhXxmOJbquQQ` after all three phases.
 
 # Output 9 is the first state; outputs 10–18 are its nine later cumulative
-# Keynote states. The final state's blank code paragraph was already tested
-# and numbered at revision 7Td8uNqiBb8Ffg; repeat the idempotent list request
-# on the other states only.
+# Keynote states. This is historical request data. Do not apply it to the
+# repaired WIP: paragraph-list styling and visual insertions are not a safe
+# replay operation.
 STATES = (
     ("p4", 9, "p4_i242", "p4_i244", ()),
     ("r233o10", 10, "r233o10_i246", "r233o10_i249", ("r233o10_i310",)),
@@ -49,6 +56,7 @@ LABEL_TRANSFORMS = {
     "i314": (0.80, 0.23892, 749880, 7032240),
     "i316": (0.82, 0.16932, 11201760, 5719320),
 }
+ALIGNED_BLANK_LINE_RANGE = (153, 155)
 
 
 def build_requests(states=STATES) -> list[dict]:
@@ -172,9 +180,22 @@ def build_visual_requests(code_colors: list[dict], states=STATES) -> list[dict]:
     return requests
 
 
+def build_blank_line_requests(states=STATES) -> list[dict]:
+    """Align restored line 5 with the surrounding numbered code paragraphs."""
+    return [{"updateParagraphStyle": {
+        "objectId": code_id,
+        "textRange": {"type": "FIXED_RANGE", "startIndex": ALIGNED_BLANK_LINE_RANGE[0], "endIndex": ALIGNED_BLANK_LINE_RANGE[1]},
+        "style": {
+            "indentStart": {"magnitude": 19.38897705078125, "unit": "PT"},
+            "indentFirstLine": {"magnitude": 4.05, "unit": "PT"},
+        },
+        "fields": "indentStart,indentFirstLine",
+    }} for _slide, _output, _title, code_id, _labels in states]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--phase", choices=("font", "visual"), default="font")
+    parser.add_argument("--phase", choices=("font", "visual", "blank-line"), default="font")
     parser.add_argument("--outputs", nargs="+", type=int)
     parser.add_argument("--code-color-map")
     args = parser.parse_args()
@@ -185,6 +206,8 @@ def main() -> None:
         with open(args.code_color_map, encoding="utf-8") as source:
             code_colors = json.load(source)
         requests = build_visual_requests(code_colors, states)
+    elif args.phase == "blank-line":
+        requests = build_blank_line_requests(states)
     else:
         requests = build_requests(states)
     print(json.dumps({
