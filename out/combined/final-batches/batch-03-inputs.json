@@ -1,0 +1,20 @@
+{
+  "batch": 3,
+  "status": "Local static assembly candidate only. Fall PDFs are the authoritative full sources. Older available Keynote conversions provide editable candidate objects and provisional build clues, subject to Fall-to-Keynote reconciliation, content repair, build classification, native import, and full QA.",
+  "decks": [
+    {
+      "source_filename": "05-408st-cfg.pdf",
+      "topic": "Control-Flow Graphs and Program Paths",
+      "candidate_pptx": "out/.build/batch-03/source/05-408st-cfg-converted.pptx",
+      "page_map": "out/combined/final-batches/batch-03-cfg-candidate-page-map.csv",
+      "build_sequence_audit": "out/combined/final-batches/batch-03-cfg-available-keynote-build-audit.csv"
+    },
+    {
+      "source_filename": "06-408st-structural-coverage.pdf",
+      "topic": "Graph-Based Coverage Criteria",
+      "candidate_pptx": "out/.build/batch-03/source/06-408st-structural-coverage-converted.pptx",
+      "page_map": "out/combined/final-batches/batch-03-coverage-candidate-page-map.csv",
+      "build_sequence_audit": "out/combined/final-batches/batch-03-graph-coverage-available-keynote-build-audit.csv"
+    }
+  ]
+}
