@@ -19,13 +19,13 @@ SLIDE = "ppt/slides/slide20.xml"
 FONT_SIZES = {
     **{str(i): "3000" for i in (1936, 1938, 1939, 1941, 1951)},
     **{str(i): "2600" for i in (1987, 1990)},
-    **{str(i): "2800" for i in (1997, 1998, 2000)},
+    **{str(i): "3490" for i in (1997, 1998, 2000)},
 }
 EXPECTED_TEXT = {
     "1936": "Every execution trace corresponds to a test path:",
     "1938": "The test path is simply the sequence of basic blocks",
     "1939": "executed during test",
-    "1941": 'If so"ware is deterministic, then each test case gives',
+    "1941": "If software is deterministic, then each test case gives",
     "1951": "exactly one test path",
     "1987": "Test case: [x ↦ 5] ↦ test path: [C2, BB5, BB7]",
     "1990": "Test case: [x ↦ 2] ↦ test path: [C2, BB3, BB7]",
@@ -58,6 +58,44 @@ def repair(input_path: Path, output_path: Path) -> None:
             for style in shape.findall(".//a:rPr", NS) + shape.findall(".//a:endParaRPr", NS):
                 if style.get("sz") is not None:
                     style.set("sz", FONT_SIZES[object_id])
+            if object_id == "1997":
+                # Google Slides imports the source's separate short line as a
+                # strike-through at this rotation. Preserve the source meaning
+                # as native text underline on the editable "Key Idea" run.
+                first_run = shape.find(".//a:r", NS)
+                first_style = first_run.find("a:rPr", NS) if first_run is not None else None
+                if first_style is not None:
+                    first_style.set("u", "sng")
+
+        # Refit both stacked callout backing shapes and their three editable
+        # text lines to the source's lower-left annotation footprint.
+        callout_boxes = {
+            "1994": (1033560, 6549840, 11511720, 2458800),
+            "1995": (1033560, 6549840, 11511720, 2458800),
+        }
+        callout_lines = {
+            "1997": (1231560, 6917040, 12549240, 516960),
+            "1998": (1259640, 7453080, 13407480, 516960),
+            "2000": (1290240, 8108280, 9577440, 516960),
+        }
+        for object_id, (x, y, cx, cy) in {**callout_boxes, **callout_lines}.items():
+            shape = shapes.get(object_id)
+            xfrm = shape.find("p:spPr/a:xfrm", NS) if shape is not None else None
+            off = xfrm.find("a:off", NS) if xfrm is not None else None
+            ext = xfrm.find("a:ext", NS) if xfrm is not None else None
+            if off is None or ext is None:
+                raise ValueError(f"Page-20 callout element {object_id} has no explicit geometry")
+            off.set("x", str(x))
+            off.set("y", str(y))
+            ext.set("cx", str(cx))
+            ext.set("cy", str(cy))
+
+        # The underline is now part of the editable "Key Idea" text run.
+        # Remove the original separate line, which Google renders through text.
+        sp_tree = root.find(".//p:spTree", NS)
+        line_shape = shapes.get("1999")
+        if sp_tree is not None and line_shape is not None:
+            sp_tree.remove(line_shape)
 
         replacement = ET.tostring(root, encoding="utf-8", xml_declaration=True)
         output_path.parent.mkdir(parents=True, exist_ok=True)
