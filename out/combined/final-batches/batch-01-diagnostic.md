@@ -14,9 +14,10 @@ historical checkpoints from before Round 58. They are superseded by the
 passed [Batch 1 acceptance record](batch-01-acceptance.md); Batch 1 has no open
 acceptance exception. The 2026-12-03 live recheck confirms the accepted Drive
 deck remains at the exact accepted revision and 272-slide count; see the
-[acceptance record](batch-01-acceptance.md). Per the user's instruction,
-Batch 3 must wait until Batch 2 also receives an explicit visual double-check
-and passes its acceptance gate. Current project work is Batch 2.
+[acceptance record](batch-01-acceptance.md). Under the user's later direction,
+Batch 3 local source/build preparation and pilot review may continue while
+Batch 2 is open. Full-batch acceptance remains in numerical order; the active
+production batch is Batch 2.
 
 ## Accepted native deck and visual review
 

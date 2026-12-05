@@ -13,8 +13,9 @@ confirms 272 slides at revision `LKa7qE7SnaYQHQ`, exactly the revision recorded
 at acceptance. The deck has not changed since the 272-page Google PDF and
 Round 56b full-page visual review recorded below, so that acceptance evidence
 still describes the current deck. No new visual discrepancy or acceptance
-exception was found; Batch 1 remains accepted. Batch 3 remains on hold until
-Batch 2 also passes its current-WIP visual double-check and acceptance gate.
+exception was found; Batch 1 remains accepted. The user’s later direction allows
+Batch 3 local source/build preparation and pilot review while Batch 2 remains
+open; full-batch acceptance stays in numerical order.
 
 ## Native deck and evidence
 
@@ -44,7 +45,7 @@ The ignored local PDF/render scratch used during acceptance was purged on 2026-1
 
 ## Acceptance decision
 
-The user confirmed the only remaining page-level disposition: output 29 / `p26` is fine as it stands. No edit or correction was needed. Every acceptance check passes, so Batch 1 is accepted as of 2026-11-29. Batch 2 is active; do not start Batch 3 until Batch 1 and Batch 2 are both double-checked and Batch 2 passes acceptance. Continue in order through all 16 batches and do not end the project at a plan, pilot, partial batch, or successful import.
+The user confirmed the only remaining page-level disposition: output 29 / `p26` is fine as it stands. No edit or correction was needed. Every acceptance check passes, so Batch 1 is accepted as of 2026-11-29. Batch 2 is active. The original sequencing note is superseded by the user’s later direction: Batch 3 local source/build preparation and pilot review may proceed while Batch 2 is open, while full-batch acceptance remains in numerical order. Continue through all 16 batches; a plan, pilot, partial batch, or successful import is not completion.
 
 No reason is a good reason to stop before all 16 batches pass their acceptance
 gates. Keep progressing after this Batch 1 acceptance and through every later

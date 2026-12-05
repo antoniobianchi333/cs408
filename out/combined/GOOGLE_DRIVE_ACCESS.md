@@ -4,7 +4,7 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-**Current access checkpoint — 2026-12-05 17:22 EST Indianapolis time:** use connected Google Drive and Slides APIs for slide reads, edits, thumbnails, and exports. Never use curl or another shell/network downloader. The documented Slides export helper plus framed receiver materialized the fresh 62-page Batch 3 GBC pilot PDF for local page rendering. Pages 15, 26, and 27 were visually checked at 170 dpi; page 27 retains its documented reduced-size EPC list exception. Keep the live STATUS document current about hourly. Batch 2 remains active; Batch 3 local work continues under the user’s direction, with acceptance order unchanged.
+**Current access checkpoint — 2026-12-05 17:37 EST Indianapolis time:** use connected Google Drive and Slides APIs for slide reads, edits, thumbnails, and exports. Never use curl or another shell/network downloader. The documented Slides export helper plus framed receiver materialized the fresh 62-page Batch 3 GBC pilot PDF for local page rendering. Pages 15, 26, 27, and 28 were visually checked at 170 dpi; page 27 retains its documented reduced-size EPC list exception, and page 28 has a minor title-width font-metric residual with no clipping or overlap. Keep the live STATUS document current about hourly. Batch 2 remains active; Batch 3 local work continues under the user’s direction, with acceptance order unchanged.
 
 The dated Round 417 and later evidence below records Batch 2 review history. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc. Historical revisions and observations remain as recorded in their round entries.
 

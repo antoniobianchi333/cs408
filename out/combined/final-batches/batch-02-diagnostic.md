@@ -2,7 +2,7 @@
 **Drive 404 rule:** if any Drive/Slides request returns 404, double-check the exact ID against fresh metadata from the CS 408 project root or the canonical saved link, correct any copied-ID error, and retry a read before diagnosing access or connector failure. Keep making independent local progress while resolving it.
 
 **Current sequencing:** Batch 2 remains active and unaccepted. At the user’s direction, Batch 3 local source/build and pilot work continues without waiting for Keynote; full-batch acceptance and canonical naming remain in numerical order. Older round entries that say Batch 3 is on hold record earlier sequencing instructions and are historical.
-**Updated:** 2026-12-05 17:22 EST Indianapolis time. Batch 2 WIP is at revision `Uw2Gm_M8NFm6Yw`; latest complete Google PDF has 356 pages, 8,878,781 bytes, SHA256 `dd8ac165a4d0d04f4b88daf7fe19b0d89f8043eae078f546a05bcae6a18c0514`.
+**Updated:** 2026-12-05 17:31 EST Indianapolis time. Batch 2 WIP is at revision `Uw2Gm_M8NFm6Yw`; latest complete Google PDF has 356 pages, 8,878,781 bytes, SHA256 `dd8ac165a4d0d04f4b88daf7fe19b0d89f8043eae078f546a05bcae6a18c0514`.
 
 ## Historical checkpoint — 2026-12-04 20:05 EST Indianapolis time
 
