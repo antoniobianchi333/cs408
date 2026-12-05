@@ -9,6 +9,9 @@ through all 16 batches until every batch is uploaded, visually verified, and
 accepted. A delay or blocker means continue independent work and return to the
 dependent task when possible; it is never a reason to pause or stop the goal.**
 
+**I WILL NOT VOLUNTARILY PAUSE OR ABANDON THIS GOAL. Continue Batch 2 from its
+current checkpoint, then complete all remaining batches in order.**
+
 Convert every slide in the final reconciled course set to editable native Google
 Slides wherever practical, then verify the uploaded result. The project is
 complete only when all 16 conceptual batches are accepted under the checks
