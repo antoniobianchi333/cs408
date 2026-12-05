@@ -1,6 +1,6 @@
 # Final 16-batch boundaries
 
-**Boundary status — 2026-12-03 18:01 EST Indianapolis time:** source selection and all 16 conceptual boundaries are complete and unchanged. Batch 1 is accepted. Batch 2 is active and unaccepted; the 356-slide native WIP is revision `BM-jAnGLduUrXg` with a fresh 356-page Google PDF, 8,874,342 bytes, SHA256 `f5605e104595ca036bc50e896c8d0db995317301a33a712d59f7c39a8f5cb743`. Round 323 restored Source Sans Pro and full-size reviewed outputs 3–7; Round 322 full-size reviewed output 21 and screened outputs 1–41. Detailed full-size follow-up, output 298 source comparison, complete source/build reconciliation, and acceptance remain open. Do not start Batch 3 until Batch 1 and Batch 2 are both double-checked and Batch 2 passes acceptance. See the [current plan](../PLAN.md), [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md), and [Round 322 review map](final-batches/batch-02-round322-test-anatomy-outputs001-041-current-review.csv) and [Round 323 review map](final-batches/batch-02-round323-test-anatomy-outputs003-007-current-review.csv).
+**Boundary status — 2026-12-04 20:12 EST Indianapolis time:** source selection and all 16 conceptual boundaries are complete and unchanged. Batch 1 is accepted. Batch 2 is active and unaccepted; its 356-slide native WIP remains at revision `Uw2Gm_M8NFm6Yw`, with a fresh 356-page Google PDF. R437 reviewed output 298; its exact combined-layout Keynote reference remains open. R438 confirmed the live WIP and found no locally materialized PPTX package. The user cannot use Keynote now and explicitly directed continued work on Batch 2 and later batches without waiting for the manual PDF. Keep the complete Input Space export request in [MANUALLYCONVERT.md](../MANUALLYCONVERT.md), proceed with local source/build preparation for later batches, and keep the numbered acceptance sequence intact. See the [current plan](../PLAN.md), [Batch 2 acceptance](final-batches/batch-02-acceptance.md), and [Batch 2 diagnostic](final-batches/batch-02-diagnostic.md).
 
 ## Fixed rules
 
@@ -47,6 +47,10 @@
 - Continue through all 16 batches in order until every batch passes its full
   acceptance gate. A delayed source, approval, or operation is a follow-up
   task; keep advancing independent work and resume that dependency when ready.
+  Per the user's 2026-12-04 direction, later-batch local preparation may
+  proceed while Batch 2's exact Keynote-app PDF remains unavailable; do not
+  mark the missing source comparison as passed, and retain numbered acceptance
+  order.
 
 ## Ordered outline
 
