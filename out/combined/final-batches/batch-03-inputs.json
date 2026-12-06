@@ -1,6 +1,6 @@
 {
   "batch": 3,
-  "status": "Exact Fall PDF content converted to editable Draw-derived PPTX candidates. This is a local static baseline; older Keynote build metadata is provisional and does not override Fall page content. Build classification, expansion, Google import, native readback, and full visual review are pending.",
+  "status": "A native Google Slides WIP is created from the selected-Fall editable static candidate. It contains 91 ordered positions: CFG divider + 27 CFG PDF pages, then Graph-Based Coverage divider + 62 PDF pages. API readback at revision efpxYSb99maHRw confirms all 91 positions and nonempty slide text. This is a static baseline only; source/build classification, animation expansion, integration of focused repair pilots, full visual review, and batch acceptance remain pending.",
   "decks": [
     {
       "source_filename": "05-408st-cfg.pdf",
@@ -16,5 +16,12 @@
       "page_map": "out/combined/final-batches/batch-03-fall-editable-coverage-page-map.csv",
       "build_sequence_audit": "out/combined/final-batches/batch-03-graph-coverage-available-keynote-build-audit.csv"
     }
-  ]
+  ],
+  "google_wip": {
+    "title": "CS408 Batch 3 - WIP - Fall static baseline - builds pending",
+    "presentation_id": "1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc",
+    "revision_id": "efpxYSb99maHRw",
+    "url": "https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit?usp=drivesdk",
+    "slide_map": "out/combined/final-batches/batch-03-round34-wip-slide-map.csv"
+  }
 }
