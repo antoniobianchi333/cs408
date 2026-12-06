@@ -4,7 +4,7 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-**Current access checkpoint — 2026-12-05 20:45 EST Indianapolis time:** Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide native order and all 1,441 speaker-note runs at 9 pt pass. The streamed Drive API returns a 28.2 MB PPTX file reference without a local workspace path; direct and inline PPTX exports return 403, so package validation remains open. The next retrieval method is to create contiguous temporary validation copies through Slides API, export each part through Drive API, and reconcile all parts against the 356-row map without changing the canonical WIP. The scale-validation API deck has output 298’s examples but not the populated table on the same slide, so the exact combined layout remains unverified. Its WIP render has no clipping or overlap; keep the root WIP unrenamed. Later-batch work continues without waiting for Keynote while acceptance stays in numerical order. The assembled 91-slide candidate remains a pilot with widespread clipping/overlap. GBC pilot v13 is at native revision xQWuTOYVy6QoZA; the latest API PDF is 62 pages, 621,323 bytes, SHA256 926a3de3b4f091f8df3fd04f185e852acc2d6fc434d0b9bfbedfbfa5a2744fb4. Pages 39–48 use 80 pt Source Sans Pro titles; native readback and paired 100 dpi review confirm the source title/card overlap, without clipping. Page 38 received the same source-font repair and review. CFG pilot v29 is a separate 27-slide test deck at revision zz3xbmRTYvSXcA; its page 2 labels now match source PDF text-box widths within 0.8 pt or less, but the source hollow-outline effect remains an approximation and the pilot is not integrated. Batch 3 source/build reconciliation, repair integration, remaining-page review, and acceptance remain open. Slide reads, edits, thumbnails, exports, and downloads use connected APIs only; never use curl or a shell/network client for Drive content. GOAL.md remains unchanged.
+**Current access checkpoint - 2026-12-05 21:28 EST Indianapolis time:** Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide order and all 1,441 note runs at 9 pt pass. The API-only split method has locally validated contiguous PPTX ranges through slide 300; ranges 301-356 and aggregate reconciliation remain open. A 40-slide copy of 081-120 exceeded 10 MB and was split into two 20-slide copies. The canonical WIP is unchanged. Output 298 still lacks an exact combined populated-table-plus-examples source reference. Batch 3 remains pilot work. See the Round 443 split-export record for the procedure and hashes. Slide reads, edits, exports, and downloads use connected APIs only. Never use curl or a shell/network client for Drive content. GOAL.md remains unchanged.
 
 The dated Round 417 and later evidence below records Batch 2 review history. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc. Historical revisions and observations remain as recorded in their round entries.
 
@@ -641,6 +641,41 @@ The streamed Drive fetch can return a user-scoped `file_uri` without a local
 authorize downloading the signed reference with a shell client. For oversized
 artifacts, continue through API-created slide-range parts small enough for the
 connected export path.
+
+### Verified API-only large-PPTX procedure — Batch 2 Round 443
+
+1. Read the canonical presentation's current revision and ordered slide IDs
+   through `google_drive_get_presentation`.
+2. Create a temporary copy with `google_drive_copy_file` in the designated
+   `Pilots` folder. Never trim the canonical WIP.
+3. On the copy, use `google_drive_batch_update_presentation` with
+   revision-guarded `deleteObject` requests for every slide outside one
+   contiguous source range. Read the copy again and confirm its slide IDs and
+   count match the intended range.
+4. Fetch a range under 10 MB through `google_drive_fetch` with
+   `download_raw_file: true`, PPTX `raw_export_mime_type`, and
+   `include_base64: true`. Keep `b64_string` in memory; do not print it or
+   copy a signed `download_url` into a shell command.
+5. Materialize the API response using the Google Slides skill's
+   `slides-stdin-receiver.pl` TTY protocol: sequenced `D` records of at most
+   480,000 base64 characters, then `C`; require its committed byte count and
+   SHA256. Verify ZIP CRC, slide and notes parts, internal relationships, and
+   order against the saved live map.
+6. If one range exceeds the limit, split that range into smaller contiguous
+   copies and repeat. Keep range files and hashes as evidence. After aggregate
+   reconciliation, move temporary Drive copies to Trash through Drive API.
+
+Round 443 verified local packages for contiguous slides 001–300 in twelve
+parts: 001–040 (6,623,336 bytes), 041–080 (4,566,892), 081–100
+(5,283,075), 101–120 (8,574,474), 121–140 (627,463), 141–160 (637,759),
+161–180 (4,593,913), 181–200 (1,164,552), 201–220 (4,082,463), 221–240
+(1,090,863), 241–260 (904,140), 261–280 (962,802), and 281–300
+(941,065). The
+081–120 40-slide intermediate measured 11,849,400 bytes and exceeded the
+inline export limit, so it was split in half through the APIs. Each part
+has the expected slide/notes count, no missing internal relationship
+targets, and passing ZIP CRC. Ranges 301–356 remain to export. See the [Round 443
+evidence](final-batches/batch-02-round443-api-split-export-and-package-validation.csv).
 
 ### Root cause, separated from size limits
 
