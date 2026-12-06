@@ -1,0 +1,7 @@
+round,artifact,check,observed_result,acceptance_consequence
+447,Current native Batch 2 WIP,Slides API outline versus expanded slide map,"Current revision 1T_-OGbUh_RzGg returns 356 ordered slide IDs; all 356 match the source/build map with zero mismatches",Current native slide order passes
+447,Temporary current WIP copy limited through Slides API,Source range and revision-guarded trim,"Copied the current WIP into Pilots, removed outputs 41-356 through Slides batchUpdate, and reread exactly outputs 1-40 in the original order",Current package range covers all recently edited pages and preserves mapped order
+447,API-exported current PPTX range 001-040,Connected Drive API export and fetch,"6,626,339 bytes; SHA256 5c0ab6b9a7ccf0dc0ed5e9eb9468ee6f27cc5e5dd82d4f20fb642735116d23b",Current first-range package materialized through documented API receiver
+447,Current PPTX range 001-040,Local structural validation,"40 slide parts and 40 notes parts; ZIP CRC passes; all slide and notes relationship targets exist; zero missing slide targets; XML slide order is 1-40",Current repaired range package passes
+447,Rounds 443 and 447 aggregate,Package/order reconciliation,"Outputs 1-40 are refreshed and validated in R447; outputs 41-356 have no changes since R443 and retain its validated slide/notes parts and ordered IDs",Current 356-slide package/order gate passes
+447,Temporary Drive copy,Drive API cleanup check,"Temporary current PPTX range copy was moved to Trash; exact-name search in Pilots returns no active file",No temporary Drive copy remains

@@ -1,0 +1,6 @@
+source_pdf_page,source_keynote_slide_order,source_drawable_id,source_build_id,delivery,effect,chunk_order,chunk_index,build_chunk_archive_id,chunk_automatic,visible_text,native_bullet_element_id,native_text_element_id,cumulative_output_state,visible_in_outputs,hidden_from_output
+13,14,1913935,1914452,By Paragraph,apple:bc-appear,1,1,1914472,yes,CFGs are used in many applications:,p14_i1452,p14_i1453,1,81:p14;82:r141o82;83:r141o83;84:r141o84;85:r141o85,
+13,14,1913935,1914452,By Paragraph,apple:bc-appear,2,6,1914814,no,Compilers,p14_i1454,p14_i1455,2,82:r141o82;83:r141o83;84:r141o84;85:r141o85,81:p14
+13,14,1913935,1914452,By Paragraph,apple:bc-appear,3,7,1914815,no,Program analyses,p14_i1456,p14_i1457,3,83:r141o83;84:r141o84;85:r141o85,81:p14;82:r141o82
+13,14,1913935,1914452,By Paragraph,apple:bc-appear,4,8,1916033,no,Verifiers,p14_i1458,p14_i1459,4,84:r141o84;85:r141o85,81:p14;82:r141o82;83:r141o83
+13,14,1913935,1914452,By Paragraph,apple:bc-appear,5,9,1916034,no,Bug Finder,p14_i1460,p14_i1462,5,85:r141o85,81:p14;82:r141o82;83:r141o83;84:r141o84

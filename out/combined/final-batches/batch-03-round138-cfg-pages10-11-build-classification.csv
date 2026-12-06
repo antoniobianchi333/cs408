@@ -1,0 +1,3 @@
+wip_position,wip_slide_id,source_pdf_page,source_keynote_slide_order,candidate_converted_page,candidate_text_similarity,candidate_review_flags,build_order,build_chunk_order,build_chunk_archive_id,delivery,effect,build_chunk_count,round137_status,slides_api_revision,classification
+75,p11,10,11,11,0.9338,none from automated checks; visual verification still required,1,1,1705023,All at Once,apple:appear,1,PASS,HRPbWY-v5jYjbA,single cumulative final state; no expansion required
+76,p12,11,12,12,0.8417,none from automated checks; visual verification still required,1,1,1705022,All at Once,apple:appear,1,PASS,HRPbWY-v5jYjbA,single cumulative final state; no expansion required

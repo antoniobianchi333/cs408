@@ -1,0 +1,5 @@
+round,artifact,check,observed_result,acceptance_consequence
+446,Connected Google Drive API,Exact filename metadata query for 04-408st-input-space-partitioning.key across all accessible Drive locations,No matching file found,No original Keynote or exported exact combined-layout source file is available through the connected Drive account
+446,Connected Google Drive API,Triangle IDM search scoped to CS 408 project root,No direct-root match returned,No exact combined-layout source artifact is available in the canonical project root
+446,Connected Google Drive API,Partitioning search scoped to CS 408 project root,Only the Batch 3 WIP and STATUS were returned,No Batch 2 source export or Keynote reference is available in the project root
+446,Connected Google Drive API,Triangle IDM examples search across accessible Drive locations,Only Batch 2 scale-validation pilot presentations were returned,No exact combined-layout source render was located; preserve output 298 as the remaining source-reference exception

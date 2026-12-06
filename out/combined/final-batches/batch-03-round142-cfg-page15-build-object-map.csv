@@ -1,0 +1,7 @@
+source_pdf_page,source_keynote_slide_order,source_drawable_id,source_build_id,delivery,effect,chunk_order,chunk_index,build_chunk_archive_id,chunk_automatic,visible_text,native_bullet_element_id,native_text_element_id,cumulative_output_state,visible_in_outputs,hidden_from_output
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,1,1,1898530,1,A path is a sequence of nodes whose adjacent pairs are connected by an edge,p16_i1497,p16_i1498;p16_i1499,1/6,87:p16;88:r142o87;89:r142o88;90:r142o89;91:r142o90;92:r142o91,
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,2,2,1898499,0,Examples:,r142o87_i1500,r142o87_i1501;r142o87_i1509,2/6,88:r142o87;89:r142o88;90:r142o89;91:r142o90;92:r142o91,87:p16
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,3,3,1898616,1,"Path X: [BB2, BB4, C2]",r142o88_i1502,r142o88_i1503,3/6,89:r142o88;90:r142o89;91:r142o90;92:r142o91,87:p16;88:r142o87
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,4,4,1898554,0,"Path Y: [BB1, C1, BB3, BB4, C2, BB5]",r142o89_i1504,r142o89_i1505,4/6,90:r142o89;91:r142o90;92:r142o91,87:p16;88:r142o87;89:r142o88
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,5,5,1898527,0,"Not a path: [BB1, C2, BB5]",r142o90_i1506,r142o90_i1507,5/6,91:r142o90;92:r142o91,87:p16;88:r142o87;89:r142o88;90:r142o89
+15,16,1898552,1898483,By Paragraph,apple:bc-appear,6,6,1898538,0,Path length: Number of pairs of adjacent nodes in the path,r142o91_i1508,r142o91_i1511,6/6,92:r142o91,87:p16;88:r142o87;89:r142o88;90:r142o89;91:r142o90
