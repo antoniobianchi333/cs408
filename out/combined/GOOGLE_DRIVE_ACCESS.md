@@ -4,7 +4,7 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-**Current access checkpoint — 2026-12-05 19:29 EST Indianapolis time:** Use connected Google Drive and Slides APIs for slide reads, edits, thumbnails, and exports. Never use `curl` or another shell/network downloader. Batch 2 remains active and unaccepted: its 356-slide native order and 9 pt notes checks pass; local package validation and the exact combined-layout source reference for output 298 remain open. R439 reconfirmed output 298 at WIP position 298 / native slide p76; its source has one final static state and one All at Once chunk, but available PDFs still do not show the populated table together with the examples. PPTX export returned 403 again. Batch 3 local source/build and pilot work continues at the user’s direction while acceptance remains in numerical order. The assembled 91-slide candidate is still a pilot; its LibreOffice render has widespread clipping and overlap. GBC pilot v13 is at native revision `mMeCdYtDA9OXrQ`; its latest connected-API export is 62 pages, 614,331 bytes, SHA256 `e1caa536aaa4860d037f7406ed1446bc094a5b446042c8f7447a05b8a1f1c9cc`. Pages 21–62 were compared at 120 dpi against exact Fall pages at the immediately prior revision; current edits affect pages 13, 35, and 38–48. Page 13’s missing space between TC₂ and if was restored with a 7 pt editable text-frame adjustment and verified in the fresh render. Page 35’s title was reduced from 80 to 73 pt; its rendered right edge now matches the source within 0.96 pt. The “Need to Cover” values on pages 23–25 were shifted right by 18 pt to clear label collisions; missing spaces after two Test Paths colons were restored while preserving node-color runs. Pages 54–55 Complete Path Coverage labels and page 60 round-trip labels were reduced to 28 pt and now fit. Reduced the page 38–48 titles from 73 to 72.5 pt; the fresh API export shows their slight overlap with the Marked Paths card now closely follows the Fall source. This is pilot review only; Batch 3 source/build reconciliation, repair integration, remaining-page reconciliation, and acceptance remain open. Slide reads, edits, thumbnails, and exports use connected APIs only; never use `curl` or another shell/network downloader. Refresh the live Drive STATUS about hourly during sustained work and after milestones. `GOAL.md` remains unchanged.
+**Current access checkpoint — 2026-12-05 20:45 EST Indianapolis time:** Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide native order and all 1,441 speaker-note runs at 9 pt pass. The streamed Drive API returns a 28.2 MB PPTX file reference without a local workspace path; direct and inline PPTX exports return 403, so package validation remains open. The next retrieval method is to create contiguous temporary validation copies through Slides API, export each part through Drive API, and reconcile all parts against the 356-row map without changing the canonical WIP. The scale-validation API deck has output 298’s examples but not the populated table on the same slide, so the exact combined layout remains unverified. Its WIP render has no clipping or overlap; keep the root WIP unrenamed. Later-batch work continues without waiting for Keynote while acceptance stays in numerical order. The assembled 91-slide candidate remains a pilot with widespread clipping/overlap. GBC pilot v13 is at native revision xQWuTOYVy6QoZA; the latest API PDF is 62 pages, 621,323 bytes, SHA256 926a3de3b4f091f8df3fd04f185e852acc2d6fc434d0b9bfbedfbfa5a2744fb4. Pages 39–48 use 80 pt Source Sans Pro titles; native readback and paired 100 dpi review confirm the source title/card overlap, without clipping. Page 38 received the same source-font repair and review. CFG pilot v29 is a separate 27-slide test deck at revision zz3xbmRTYvSXcA; its page 2 labels now match source PDF text-box widths within 0.8 pt or less, but the source hollow-outline effect remains an approximation and the pilot is not integrated. Batch 3 source/build reconciliation, repair integration, remaining-page review, and acceptance remain open. Slide reads, edits, thumbnails, exports, and downloads use connected APIs only; never use curl or a shell/network client for Drive content. GOAL.md remains unchanged.
 
 The dated Round 417 and later evidence below records Batch 2 review history. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc. Historical revisions and observations remain as recorded in their round entries.
 
@@ -624,14 +624,23 @@ The Slides helper's streamed `include_base64: false` result can contain a `file_
 If wrapping the helper's `tools.exec_command`, pass `tty: true` receiver sessions straight back to the helper. The Perl stdin receiver intentionally stays open while the helper sends framed base64; waiting for that TTY process to exit before sending frames deadlocks the transfer. Poll only ordinary non-TTY commands such as a PDF rasterization session.
 
 
-**No-curl rule: never use `curl` or another shell/network client to retrieve
-Google file references or signed download URLs.** The root cause of the old
-fallback was a handoff mismatch: Google/Drive successfully exported the PDF,
-but the connector returned a user-scoped `file_uri` (including a short-lived
-download reference) rather than a local `workspace_path`. That reference was
-mistakenly treated as something the shell had to download. The new streaming
-fetch avoids the `files.export` 10 MB response cap; it does not itself promise
-that the returned reference is mounted into the local workspace.
+**API-only download rule:** retrieve all slide content, thumbnails, exports,
+and file bytes through the connected Google Slides/Drive APIs. Never use
+`curl` or another shell/network client to retrieve Drive files or signed file
+references. If an artifact is too large for one API export/transfer, split it
+into contiguous temporary presentation copies through the Slides API and
+download each part through the Drive API. Record every part's source slide
+range, order, byte count, and hash; validate the parts and reconcile their
+combined sequence against the live source map. Keep the canonical WIP and its
+conversion batch boundaries unchanged. Remove temporary Drive copies through
+the Drive API after validation. Use shell tools only for local parsing or
+rendering after API transfer has materialized the bytes.
+
+The streamed Drive fetch can return a user-scoped `file_uri` without a local
+`workspace_path`. That is a connector-to-workspace handoff gap; it does not
+authorize downloading the signed reference with a shell client. For oversized
+artifacts, continue through API-created slide-range parts small enough for the
+connected export path.
 
 ### Root cause, separated from size limits
 
@@ -696,17 +705,17 @@ Use this no-curl recovery order, with one export/fetch per deck revision:
    This uses the authenticated connector response and local chunk receiver;
    it makes no shell/network request. Never print or persist the base64. The
    verified small-PDF use cases are recorded below.
-2. For a PDF over 10 MB, use the documented `files.download` long-running
-   operation route with `include_base64: false`, polling only a returned
-   operation with backoff. The connector may return a `file_uri` without a
-   local `workspace_path`; this session has no separate materializer for that
-   URI. The over-10-MB local transfer is still unverified. If it cannot be
-   materialized through the supported helper, use the authenticated browser
-   **File → Download → PDF** path or paced native thumbnails and record the
-   limitation. Never use a shell downloader.
-3. Do not split a source deck or topic to fit the 10 MB direct-export cap.
-   Choose batch boundaries from complete source decks and topics, and measure
-   import/review needs separately.
+2. If a full deck's API transfer cannot be materialized locally, create
+   temporary contiguous slide-range copies with the Slides API. Export each
+   copy through Drive API at a size the connected API path can return. Verify
+   each exported package, then reconcile slide IDs, notes, and order across
+   all parts against the live full-deck map. Keep temporary validation splits
+   separate from delivered batch boundaries and do not change the canonical
+   deck. Remove the temporary copies through Drive API when validation is
+   complete.
+3. Do not retrieve a Drive or signed file reference with a shell/network
+   client. API-level size limits are handled by splitting temporary
+   verification copies, not by changing conversion batch boundaries.
 
 The streamed handoff was rechecked on November 24, 2026 against Part 2 rev2.
 A fetch with `include_base64: false` returned a 9,898,674-byte PDF as a

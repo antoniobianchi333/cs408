@@ -1,0 +1,2 @@
+round,artifact,check,observed_result,acceptance_consequence
+442,Connected Google Drive fetch,Native WIP raw PPTX export with download_raw_file=true and include_base64=true,HTTP 403 Forbidden from the Google Drive files.export endpoint; no inline package bytes returned,Keep local PPTX package integrity validation open
