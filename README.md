@@ -2,15 +2,15 @@ THE MOST IMPORTANT THING IS THAT I NEVER STOP UNTIL ALL THE SLIDES ARE CONVERTED
 
 If a Drive/Slides call returns 404, double-check and correct the exact ID against fresh CS 408 project-root metadata or the canonical link, then retry a read before diagnosing access. Keep working on independent tasks while resolving it. See [Google Drive access](out/combined/GOOGLE_DRIVE_ACCESS.md).
 
-## Current project status - 2026-12-05 20:57 EST Indianapolis time
+## Current project status - 2026-12-05 21:44 EST Indianapolis time
 
-Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide order and all 1,441 note runs at 9 pt pass. The API-only split method has locally validated contiguous PPTX ranges covering slides 001-300; ranges 301-356 and aggregate reconciliation remain open. A 40-slide copy of 081-120 exceeded 10 MB and was split into two 20-slide copies. The canonical WIP is unchanged. Output 298 still lacks an exact combined populated-table-plus-examples source reference. Batch 3 remains pilot work. See the Round 443 split-export record for the procedure and hashes. For the successful API transfer method, see [Round 443 evidence](out/combined/final-batches/batch-02-round443-api-split-export-and-package-validation.csv). Read, edit, export, and download slides through connected APIs; never use curl or a shell/network client for Drive content. GOAL.md remains unchanged.
+Batch 1 is accepted. Batch 2 remains active and unaccepted: its 356-slide native order and all 1,441 speaker-note runs at 9 pt pass. The documented API-only split route produced 16 local PPTX parts covering all 356 slide positions. Aggregate checks pass: all 356 slide and notes parts are present, ZIP CRC and internal relationships pass, and fresh Slides API reads confirm each temporary copy exactly matches its ordered source WIP ID range. The first 001–040 export was re-fetched through Drive API after its local file was missing; the current API package has a different size/hash, recorded in Round 443, and passes the same checks. The canonical WIP remains unchanged. Output 298 still lacks an exact combined populated-table-plus-examples source reference. Batch 3 remains pilot work. See the Round 443 API split-export record. All Drive slide reads, edits, exports, and downloads use connected APIs; never use curl or a shell/network downloader. GOAL.md remains unchanged.
 
 ## Historical slide status — 2026-12-04 20:34 EST Indianapolis time, superseded by the current project status below
 
 Batch 1 is accepted. Batch 2 remains active and unaccepted. The root Google Slides WIP has 356 slides at revision Uw2Gm_M8NFm6Yw. The latest Google PDF has 356 pages, 8,878,781 bytes, SHA256 dd8ac165a4d0d04f4b88daf7fe19b0d89f8043eae078f546a05bcae6a18c0514; all 356 pages were rendered at 60 dpi after R431. Output 42’s marker-gray and code-geometry repairs were checked at 150 dpi against exact Fall page 11 after R429. Output 320 was checked at 120 dpi against exact Fall page 46 after R434: its header remains on one line, outer bounds align within 1 px, and internal divider residuals are minor at up to 11/14 px with no clipping or overlap. Output 298 was inspected at 150 dpi in the current Google PDF; its populated table and four editable examples fit without clipping or overlap. The Fall reference shows the table without examples; the current-Keynote LibreOffice PDF shows examples with an empty table frame, so neither proves the combined source layout. R417 confirms all example text matches source build chunk 2021847. Per the user's direction, continue Batch 2 and later-batch work without waiting for the unavailable Keynote-app PDF; keep the complete export request and source-reference limitation in [MANUALLYCONVERT.md](out/MANUALLYCONVERT.md). R436 confirms all 356 slide IDs match the map in order, all slides have notes objects, and all 1,441 note runs are 9 pt. Outputs 29, 107, and 320 retain documented minor font/baseline/table residuals; output334’s formula matches current source. R438 confirms the native WIP is still revision Uw2Gm_M8NFm6Yw; direct PPTX export returns 403, and the streamed fetch provides a 28,202,045-byte user-scoped reference without local bytes/path. No local Batch 2 PPTX is available, so package validation remains open. Batch 2 remains unaccepted.
 
-R432 reconfirmed output 107's alternating body-baseline residuals within 3.96 pt; no paragraph-level edit was applied. R433's row-height trial on output 320 did not alter rendered dividers and R434 restored the original settings. The WIP remains at revision Uw2Gm_M8NFm6Yw with the 356-page PDF SHA256 dd8ac165a4d0d04f4b88daf7fe19b0d89f8043eae078f546a05bcae6a18c0514. R443 has locally validated API-exported PPTX ranges covering slides 001-300; ranges 301-356 and aggregate reconciliation remain open. See the [R434 review](out/combined/final-batches/batch-02-round434-output320-row-rollback-review.csv), [R443 split-export record](out/combined/final-batches/batch-02-round443-api-split-export-and-package-validation.csv), and [diagnostic](out/combined/final-batches/batch-02-diagnostic.md#round-434--output-320-row-height-trial-rollback).
+R432 reconfirmed output 107's alternating body-baseline residuals within 3.96 pt; no paragraph-level edit was applied. R433's row-height trial on output 320 did not alter rendered dividers and R434 restored the original settings. The WIP remains at revision Uw2Gm_M8NFm6Yw with the 356-page PDF SHA256 dd8ac165a4d0d04f4b88daf7fe19b0d89f8043eae078f546a05bcae6a18c0514. R443 has locally validated all 356 slide positions in 16 API-exported PPTX packages; range IDs match the native WIP order, and all package/notes/relationship checks pass. See the R434 review, R443 split-export evidence, and diagnostic.
 
 R435 records the output 29, 107, 320, 298, 334, and package dispositions; the output298 reference and local package checks are still open.
 
@@ -94,12 +94,16 @@ full-batch deck; rename that same file only after acceptance, using
 `CS408 Batch <n> - accepted - <descriptor>`. Use `Pilots` only for small
 isolated test decks.
 
-**Google file-transfer rule:** Never use `curl` or another shell/network
-downloader for Drive files or signed references. Use the connected Drive
-stream, authenticated browser download, or paced native thumbnails. Keep Drive
-requests paced and cut batches only between complete source decks and topics.
-The exact cause and recovery steps are in
-[the Drive access guide](out/combined/GOOGLE_DRIVE_ACCESS.md#download-the-google-rendered-pdf).
+**Google slide access and file-transfer rule:** Read and edit slides, and
+export and download artifacts, only through the connected Google Drive/Slides
+APIs. Never use `curl` or another shell/network downloader for Drive files or
+signed references. If a returned file reference is not mounted locally, use
+Drive API fetch with inline base64 and the Slides skill receiver. If an export
+exceeds the API limit, split temporary copies into contiguous slide ranges,
+verify their IDs against the source map, and reconcile every part. Keep the
+canonical WIP and conceptual batch boundaries unchanged. Follow the [verified
+API-first workflow](out/combined/GOOGLE_DRIVE_ACCESS.md#verified-api-first-slide-access-and-download-workflow)
+and [large PPTX retrieval steps](out/MANUALLYCONVERT.md#verified-api-only-method-for-large-pptx-retrieval).
 
 **Required separator-slide style:** Put one editable separator before every
 original source deck in a final batch. Give it a full-slide, solid pale-yellow

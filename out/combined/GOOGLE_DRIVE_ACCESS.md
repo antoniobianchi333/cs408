@@ -4,7 +4,17 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-**Current access checkpoint - 2026-12-05 21:28 EST Indianapolis time:** Batch 1 is accepted. Batch 2 remains active and unaccepted: the 356-slide order and all 1,441 note runs at 9 pt pass. The API-only split method has locally validated contiguous PPTX ranges through slide 300; ranges 301-356 and aggregate reconciliation remain open. A 40-slide copy of 081-120 exceeded 10 MB and was split into two 20-slide copies. The canonical WIP is unchanged. Output 298 still lacks an exact combined populated-table-plus-examples source reference. Batch 3 remains pilot work. See the Round 443 split-export record for the procedure and hashes. Slide reads, edits, exports, and downloads use connected APIs only. Never use curl or a shell/network client for Drive content. GOAL.md remains unchanged.
+**Current access checkpoint - 2026-12-05 21:44 EST Indianapolis time:** Batch 1 is accepted. Batch 2 remains active and unaccepted: its 356-slide native order and all 1,441 speaker-note runs at 9 pt pass. The API-only split route exported all 356 slides into 16 local PPTX packages. Aggregate checks pass: 356 slide parts and 356 notes parts, passing ZIP CRC and internal relationships, and exact ordered ID matches for every source range. All 17 temporary Drive copies (the 16 export ranges plus the oversized 081–120 intermediate) were moved to Trash through Drive API; a fresh Pilots-folder listing confirms none remain. Local PPTX parts and their hashes remain in the Round 443 record. The canonical WIP is unchanged. Output 298 still lacks an exact combined populated-table-plus-examples source reference, so Batch 2 is not yet accepted. All slide reads, edits, exports, and downloads use connected APIs; never use curl or a shell/network downloader. GOAL.md remains unchanged.
+
+## Verified API-first slide access and download workflow
+
+Use the connected Google Drive and Slides tools for every slide read, native edit, export, and download. First locate the exact deck using Drive search/list results or the canonical project link; confirm its file ID, title, and parent folder from fresh Drive metadata. Read its ordered slide IDs and content through the Slides API. Before an edit, retain the current revision and apply a revision-guarded Slides `batchUpdate`; read the deck back and confirm the changed objects and revision. Keep requests serial and at least 5.5 seconds apart.
+
+For a PDF or other export, use the connected Slides/Drive export and fetch tools. If a helper returns `file_uri` or `download_url` without a mounted `workspace_path` or inline bytes, do not try to open that reference with a shell client. Repeat the connected Drive `fetch` with `download_raw_file: true`, the requested `raw_export_mime_type`, and `include_base64: true`. Materialize the returned base64 through the Google Slides skill's `slides-stdin-receiver.pl`: send sequenced `D<TAB>sequence<TAB>base64<ETX>` frames (up to 480,000 base64 characters per frame), then `C<ETX>`. Require the receiver's committed byte count and SHA256, and verify the artifact locally (for PDFs, check page count; for PPTX, check ZIP CRC, slide/notes parts, relationship targets, and order). Render only the needed PDF pages locally after the API transfer succeeds.
+
+If an export exceeds the API limit, split only a temporary API copy into contiguous slide-ID ranges; this is a transport workaround and does not change the conceptual batch or canonical WIP. Copy through Drive API into `Pilots`, retain one contiguous range per copy, remove other slides with a revision-guarded Slides `batchUpdate`, then read back and compare the exact ordered IDs before export. Keep each part under the limit; split an oversized range into smaller contiguous copies. Fetch each part via Drive API with inline base64 and materialize it with the receiver protocol above. Validate each part and reconcile the ordered aggregate against the original slide map so every expected ID appears exactly once. Record the ranges, byte counts, and hashes. After successful reconciliation, trash temporary Drive copies through Drive API and confirm they are absent from the Pilots listing. Never use `curl` or another shell/network downloader.
+
+The method is proven on Batch 2's 356-slide WIP: sixteen local PPTX packages cover all slide positions, with all 356 slide and notes parts present, passing ZIP CRC and internal relationship checks, and exact ordered ID matches from fresh Slides API reads. A 40-slide temporary copy of positions 081–120 measured 11,849,400 bytes, so it was replaced by two 20-slide contiguous copies. All 17 temporary copies were moved to Trash through Drive API after validation; the canonical WIP was unchanged. See the [Round 443 evidence](final-batches/batch-02-round443-api-split-export-and-package-validation.csv) and the detailed [large PPTX retrieval steps](../MANUALLYCONVERT.md#verified-api-only-method-for-large-pptx-retrieval).
 
 The dated Round 417 and later evidence below records Batch 2 review history. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc. Historical revisions and observations remain as recorded in their round entries.
 
@@ -665,17 +675,7 @@ connected export path.
    copies and repeat. Keep range files and hashes as evidence. After aggregate
    reconciliation, move temporary Drive copies to Trash through Drive API.
 
-Round 443 verified local packages for contiguous slides 001–300 in twelve
-parts: 001–040 (6,623,336 bytes), 041–080 (4,566,892), 081–100
-(5,283,075), 101–120 (8,574,474), 121–140 (627,463), 141–160 (637,759),
-161–180 (4,593,913), 181–200 (1,164,552), 201–220 (4,082,463), 221–240
-(1,090,863), 241–260 (904,140), 261–280 (962,802), and 281–300
-(941,065). The
-081–120 40-slide intermediate measured 11,849,400 bytes and exceeded the
-inline export limit, so it was split in half through the APIs. Each part
-has the expected slide/notes count, no missing internal relationship
-targets, and passing ZIP CRC. Ranges 301–356 remain to export. See the [Round 443
-evidence](final-batches/batch-02-round443-api-split-export-and-package-validation.csv).
+Round 443 verified all 356 slides in sixteen API-exported parts: 001–040 (6,623,833 bytes on the current API re-fetch), 041–080 (4,566,892), 081–100 (5,283,075), 101–120 (8,574,474), 121–140 (627,463), 141–160 (637,759), 161–180 (4,593,913), 181–200 (1,164,552), 201–220 (4,082,463), 221–240 (1,090,863), 241–260 (904,140), 261–280 (962,802), 281–300 (941,065), 301–320 (705,658), 321–340 (1,555,249), and 341–356 (1,060,583). All sixteen parts pass expected slide/notes counts, ZIP CRC, and internal relationship checks. Fresh Slides API reads confirm all sixteen copies exactly match their original contiguous slide-ID ranges; their ordered aggregate covers every WIP position once. The 081–120 40-slide intermediate measured 11,849,400 bytes, thus required two 20-slide API copies. See the Round 443 split-export record.
 
 ### Root cause, separated from size limits
 
