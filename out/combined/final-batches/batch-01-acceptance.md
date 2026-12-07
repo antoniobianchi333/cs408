@@ -3,7 +3,9 @@
 **Status:** Accepted on 2026-11-29.
 **Acceptance review:** Round 58, following the Round 57 structural validation.
 
-## Live visual-status double-check — 2026-12-03
+**Project status sync — 2026-12-06 21:43 EST (America/Indiana/Indianapolis):** The fresh Drive root listing still shows Batch 1's accepted title and confirms all 16 batch decks are present. Batches 1–2 are accepted; Batches 3–16 are WIP. Batch 3 is next at 239 slides / revision bSdDZH0dXwL8qw, with output 204 / source PDF page 27 / Keynote order 30 pending review. This is an inventory/status sync, not a new visual acceptance review. See the [current Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+
+## Historical live visual-status double-check — 2026-12-03
 
 The accepted deck was rechecked before proceeding to Batch 3, as the user
 directed. Fresh Drive metadata confirms the same native presentation ID, the
@@ -13,9 +15,7 @@ confirms 272 slides at revision `LKa7qE7SnaYQHQ`, exactly the revision recorded
 at acceptance. The deck has not changed since the 272-page Google PDF and
 Round 56b full-page visual review recorded below, so that acceptance evidence
 still describes the current deck. No new visual discrepancy or acceptance
-exception was found; Batch 1 remains accepted. The user’s later direction allows
-Batch 3 local source/build preparation and pilot review while Batch 2 remains
-open; full-batch acceptance stays in numerical order.
+No new visual discrepancy or acceptance exception was found; Batch 1 remains accepted. At the time of this 2026-12-03 check, Batch 2 was still open. Batch 2 was subsequently accepted in Round 447, so Batch 3 is now the next active acceptance target. The current Drive inventory is in the [project access guide](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 ## Native deck and evidence
 

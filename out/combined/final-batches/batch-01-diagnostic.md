@@ -1,24 +1,10 @@
 # Batch 1 diagnostic: Week 1
 
-**Updated:** 2026-12-03 17:08 EST Indianapolis time; the accepted live deck was rechecked earlier today against its recorded revision and acceptance PDF. Batch 2 remains the active unaccepted batch; see its diagnostic and the root plan for current work.
-**Status:** Batch 1 is accepted. The source/build order is decoded and all 52
-build-bearing source slides are classified: 37 expand into 198 cumulative
-states and 15 remain static. The 272-row source/build map matches the 272-slide
-final candidate order in the accepted native Google Slides deck. Batch 2 is
-now active; continue through all 16 batches in order. No reason is a good
-reason to stop before all 16 batches pass acceptance; keep advancing
-independent work whenever a dependency is delayed.
+**Current project sync — 2026-12-06 21:43 EST (America/Indiana/Indianapolis):** Batch 1 remains accepted. Batch 2 was accepted in Round 447. The fresh Drive inventory shows all 16 batch decks present, with Batches 3–16 WIP. Batch 3 is the active review target at 239 slides / revision `bSdDZH0dXwL8qw`; output 204 / source PDF page 27 / Keynote order 30 is next. See the [current plan](../../PLAN.md) and [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
-The repair queues and “not accepted” statements in older sections below are
-historical checkpoints from before Round 58. They are superseded by the
-passed [Batch 1 acceptance record](batch-01-acceptance.md); Batch 1 has no open
-acceptance exception. The 2026-12-03 live recheck confirms the accepted Drive
-deck remains at the exact accepted revision and 272-slide count; see the
-[acceptance record](batch-01-acceptance.md). Under the user's later direction,
-Batch 3 local source/build preparation and pilot review may continue while
-Batch 2 is open. Full-batch acceptance remains in numerical order; the active
-production batch is Batch 2.
+**Batch 1 status:** The source/build order is decoded and all 52 build-bearing source slides are classified: 37 expand into 198 cumulative states and 15 remain static. The 272-row source/build map matches the 272-slide accepted native deck. Batch 1 has no open acceptance exception.
 
+Statements below that Batch 2 was active, or that Batch 1 was not yet accepted, are dated historical notes from before R447/R58 and are superseded by the acceptance records.
 ## Accepted native deck and visual review
 
 The accepted deck is in the project Drive root, ID
