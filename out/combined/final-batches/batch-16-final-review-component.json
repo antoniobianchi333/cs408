@@ -1,0 +1,13 @@
+{
+  "batch": 16,
+  "status": "Source-only WIP component; merge into the official batch after component checks",
+  "decks": [
+    {
+      "source_filename": "23-408st-final-review.key",
+      "topic": "Final Exam Review",
+      "candidate_pptx": "out/.build/wip-batch-16/local/source-pptx/23-408st-final-review.pptx",
+      "page_map": "out/combined/final-batches/batch-16-final-review-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "batch": 16,
+  "status": "Add the source-deck divider to the single Final Review component",
+  "decks": [
+    {
+      "source_filename": "23-408st-final-review.key",
+      "topic": "Final Exam Review",
+      "candidate_pptx": "out/.build/wip-batch-16/components/final-review-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-16-final-review-assembly-map.csv"
+    }
+  ]
+}
