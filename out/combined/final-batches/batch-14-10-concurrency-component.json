@@ -1,0 +1,13 @@
+{
+  "batch": 14,
+  "status": "Source-only WIP component; merge into the official batch after component checks",
+  "decks": [
+    {
+      "source_filename": "10-408st-concurrency.key",
+      "topic": "Concurrency Testing II",
+      "candidate_pptx": "out/.build/wip-batch-14/local/source-pptx/10-408st-concurrency.pptx",
+      "page_map": "out/combined/final-batches/batch-14-10-concurrency-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}

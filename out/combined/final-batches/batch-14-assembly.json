@@ -1,0 +1,24 @@
+{
+  "batch": 14,
+  "status": "Merge the three source-only WIP components in boundary order",
+  "decks": [
+    {
+      "source_filename": "10-408st-concurrency.key",
+      "topic": "Concurrency Testing II",
+      "candidate_pptx": "out/.build/wip-batch-14/components/10-concurrency-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-14-10-concurrency-assembly-map.csv"
+    },
+    {
+      "source_filename": "37-408st-rr.key",
+      "topic": "Record and Replay",
+      "candidate_pptx": "out/.build/wip-batch-14/components/37-record-and-replay-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-14-37-record-and-replay-assembly-map.csv"
+    },
+    {
+      "source_filename": "38-408st-deterministic-execution.key",
+      "topic": "Deterministic Execution",
+      "candidate_pptx": "out/.build/wip-batch-14/components/38-deterministic-execution-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-14-38-deterministic-execution-assembly-map.csv"
+    }
+  ]
+}

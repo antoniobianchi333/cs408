@@ -1,0 +1,40 @@
+{
+  "batch": 13,
+  "status": "Merge the five source components in the approved order",
+  "decks": [
+    {
+      "source_filename": "06-408st-concurrency.key",
+      "topic": "Concurrency Testing I",
+      "candidate_pptx": "out/.build/wip-batch-13/components/06-concurrency-i-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-13-06-concurrency-i-assembly-map.csv",
+      "build_sequence_audit": "out/.build/wip-batch-13/local/source-audits/06-408st-concurrency.csv"
+    },
+    {
+      "source_filename": "07-408st-concurrency.key",
+      "topic": "Concurrency Testing II",
+      "candidate_pptx": "out/.build/wip-batch-13/components/07-concurrency-ii-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-13-07-concurrency-ii-assembly-map.csv",
+      "build_sequence_audit": "out/.build/wip-batch-13/local/source-audits/07-408st-concurrency.csv"
+    },
+    {
+      "source_filename": "lab1_intro.pptx",
+      "topic": "Concurrency Testing Lab Introduction",
+      "candidate_pptx": "out/.build/wip-batch-13/components/lab1-introduction-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-13-lab1-introduction-assembly-map.csv"
+    },
+    {
+      "source_filename": "35-408st-semantic-checker.key",
+      "topic": "Semantic/Latent Concurrency-Bug Detection",
+      "candidate_pptx": "out/.build/wip-batch-13/components/35-semantic-checker-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-13-35-semantic-checker-assembly-map.csv",
+      "build_sequence_audit": "out/.build/wip-batch-13/local/source-audits/35-408st-semantic-checker.csv"
+    },
+    {
+      "source_filename": "34-408st-verification.key",
+      "topic": "Verified Distributed Systems",
+      "candidate_pptx": "out/.build/wip-batch-13/components/34-verification-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-13-34-verification-assembly-map.csv",
+      "build_sequence_audit": "out/.build/wip-batch-13/local/source-audits/34-408st-verification.csv"
+    }
+  ]
+}

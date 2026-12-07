@@ -1,0 +1,14 @@
+{
+  "batch": 13,
+  "status": "Source-only component; merge into official Batch 13 after all components are checked",
+  "decks": [
+    {
+      "source_filename": "35-408st-semantic-checker.key",
+      "topic": "Semantic/Latent Concurrency-Bug Detection",
+      "candidate_pptx": "out/.build/wip-batch-13/local/source-pptx/35-408st-semantic-checker-current-notes-scaffold.pptx",
+      "page_map": "out/combined/final-batches/batch-13-35-semantic-checker-source-map.csv",
+      "include_divider": false,
+      "build_sequence_audit": "out/.build/wip-batch-13/local/source-audits/35-408st-semantic-checker.csv"
+    }
+  ]
+}

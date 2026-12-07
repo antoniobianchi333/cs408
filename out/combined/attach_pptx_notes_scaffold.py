@@ -53,9 +53,9 @@ def attach(target_path: Path, template_path: Path, output_path: Path) -> None:
     note_pages = [n for n in template if re.fullmatch(r"ppt/notesSlides/notesSlide\d+\.xml", n)]
     if len(masters) != 1 or not note_pages:
         raise ValueError("template PPTX must have one notes master and at least one notes slide")
-    target_themes = [n for n in target if re.fullmatch(r"ppt/theme/theme\d+\.xml", n)]
-    if len(target_themes) != 1:
-        raise ValueError(f"destination PPTX must have one theme, found {len(target_themes)}")
+    target_themes = sorted(n for n in target if re.fullmatch(r"ppt/theme/theme\d+\.xml", n))
+    if not target_themes:
+        raise ValueError("destination PPTX must have at least one theme")
 
     master_source = masters[0]
     master_name = "ppt/notesMasters/notesMaster1.xml"
@@ -67,6 +67,8 @@ def attach(target_path: Path, template_path: Path, output_path: Path) -> None:
                       if x.get("Type", "").endswith("/theme")), None)
     if theme_rel is None:
         raise ValueError("notes master template has no theme relationship")
+    # Some Keynote-to-PPTX exports duplicate the same theme under multiple
+    # names. The notes master can safely reference the first declared theme.
     theme_rel.set("Target", "../theme/" + Path(target_themes[0]).name)
     target[master_rels_name] = xml_bytes(master_rels)
 

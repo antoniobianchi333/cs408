@@ -1,0 +1,13 @@
+{
+  "batch": 13,
+  "status": "Source-only component; merge into official Batch 13 after all components are checked",
+  "decks": [
+    {
+      "source_filename": "lab1_intro.pptx",
+      "topic": "Concurrency Testing Lab Introduction",
+      "candidate_pptx": "out/.build/wip-batch-13/local/source-pptx/lab1_intro-current-notes-scaffold.pptx",
+      "page_map": "out/combined/final-batches/batch-13-lab1-introduction-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}

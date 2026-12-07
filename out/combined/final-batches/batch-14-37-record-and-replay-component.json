@@ -1,0 +1,13 @@
+{
+  "batch": 14,
+  "status": "Source-only WIP component; merge into the official batch after component checks",
+  "decks": [
+    {
+      "source_filename": "37-408st-rr.key",
+      "topic": "Record and Replay",
+      "candidate_pptx": "out/.build/wip-batch-14/local/source-pptx/37-408st-rr-notes-scaffold.pptx",
+      "page_map": "out/combined/final-batches/batch-14-37-record-and-replay-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}

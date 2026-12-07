@@ -1,0 +1,13 @@
+{
+  "batch": 15,
+  "status": "Source-only WIP component; merge after component checks",
+  "decks": [
+    {
+      "source_filename": "22-408st-static-analysis.key",
+      "topic": "Static Analysis I and II",
+      "candidate_pptx": "out/.build/wip-batch-15/local/source-pptx/22-408st-static-analysis.pptx",
+      "page_map": "out/combined/final-batches/batch-15-22-static-analysis-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}

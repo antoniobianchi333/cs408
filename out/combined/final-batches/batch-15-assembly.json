@@ -1,0 +1,18 @@
+{
+  "batch": 15,
+  "status": "Merge the two source-only WIP components in boundary order",
+  "decks": [
+    {
+      "source_filename": "22-408st-static-analysis.key",
+      "topic": "Static Analysis I and II",
+      "candidate_pptx": "out/.build/wip-batch-15/components/22-static-analysis-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-15-22-static-analysis-assembly-map.csv"
+    },
+    {
+      "source_filename": "31-408st-static-testing.key",
+      "topic": "Static Testing Tools",
+      "candidate_pptx": "out/.build/wip-batch-15/components/31-static-testing-tools-source-component.pptx",
+      "page_map": "out/combined/final-batches/batch-15-31-static-testing-tools-assembly-map.csv"
+    }
+  ]
+}

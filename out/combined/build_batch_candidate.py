@@ -16,6 +16,10 @@ retains an explicit 9 pt run after import. It
 deliberately does not expand Keynote animation builds or repair imported
 layouts; the output map labels those items as pending.
 
+Set `include_divider` to `false` for a manifest deck to create a source-only
+component. A later assembly manifest can use that component as input and keep
+the default divider behavior, allowing components to be merged into one batch.
+
 This package-level copier supports LibreOffice PPTX inputs whose slide
 relationships point only to slide layouts, images, and speaker notes. It
 requires the source decks to share identical slide master and theme parts.
@@ -95,6 +99,106 @@ def rel_root(parts: dict[str, bytes], part: str) -> etree._Element:
     if name not in parts:
         raise ValueError(f"missing relationship part {name}")
     return etree.fromstring(parts[name])
+
+
+def source_part_for_rels(rels_part: str) -> str | None:
+    if rels_part == "_rels/.rels":
+        return ""
+    folder, name = posixpath.split(rels_part)
+    parent, rels_dir = posixpath.split(folder)
+    if rels_dir != "_rels" or not name.endswith(".rels"):
+        return None
+    return posixpath.join(parent, name[:-5])
+
+
+def notes_part_for_slide(parts: dict[str, bytes], slide_part: str) -> str | None:
+    relationships = rel_root(parts, slide_part)
+    matches = [rel for rel in relationships.findall("rel:Relationship", NS)
+               if rel.get("Type") == NOTES_REL]
+    if len(matches) > 1:
+        raise ValueError(f"slide {slide_part} has multiple notes relationships")
+    return resolve_target(slide_part, matches[0].get("Target")) if matches else None
+
+
+def deduplicate_images(parts: dict[str, bytes]) -> int:
+    groups: dict[tuple[str, bytes], list[str]] = {}
+    for name, data in parts.items():
+        if not name.startswith("ppt/media/"):
+            continue
+        extension = posixpath.splitext(name)[1].lower()
+        groups.setdefault((extension, hashlib.sha256(data).digest()), []).append(name)
+
+    replacements: dict[str, str] = {}
+    for names in groups.values():
+        if len(names) > 1:
+            canonical = min(names)
+            replacements.update({name: canonical for name in names if name != canonical})
+    if not replacements:
+        return 0
+
+    for rels_part, data in list(parts.items()):
+        source_part = source_part_for_rels(rels_part)
+        if source_part is None:
+            continue
+        root = etree.fromstring(data)
+        changed = False
+        for rel in root.findall("rel:Relationship", NS):
+            if rel.get("Type") != IMAGE_REL or rel.get("TargetMode") == "External":
+                continue
+            target = resolve_target(source_part, rel.get("Target"))
+            canonical = replacements.get(target)
+            if canonical:
+                rel.set("Target", relative_target(source_part, canonical))
+                changed = True
+        if changed:
+            parts[rels_part] = xml_bytes(root)
+
+    for name in replacements:
+        parts.pop(name, None)
+    content_types = etree.fromstring(parts["[Content_Types].xml"])
+    removed_names = {"/" + name for name in replacements}
+    for node in list(content_types.findall("ct:Override", NS)):
+        if node.get("PartName") in removed_names:
+            content_types.remove(node)
+    parts["[Content_Types].xml"] = xml_bytes(content_types)
+    return len(replacements)
+
+
+def prune_unreachable_parts(parts: dict[str, bytes]) -> int:
+    """Remove package parts that are no longer reachable from root relationships."""
+    keep = {"[Content_Types].xml"}
+    pending = ["_rels/.rels"]
+    while pending:
+        rels_part = pending.pop()
+        if rels_part not in parts or rels_part in keep:
+            continue
+        source_part = source_part_for_rels(rels_part)
+        if source_part is None:
+            continue
+        keep.add(rels_part)
+        root = etree.fromstring(parts[rels_part])
+        for rel in root.findall("rel:Relationship", NS):
+            if rel.get("TargetMode") == "External":
+                continue
+            target = resolve_target(source_part, rel.get("Target"))
+            if target in parts and target not in keep:
+                keep.add(target)
+                next_rels = rels_path(target)
+                if next_rels in parts:
+                    pending.append(next_rels)
+
+    removed = set(parts) - keep
+    if not removed:
+        return 0
+    content_types = etree.fromstring(parts["[Content_Types].xml"])
+    removed_names = {"/" + name for name in removed}
+    for node in list(content_types.findall("ct:Override", NS)):
+        if node.get("PartName") in removed_names:
+            content_types.remove(node)
+    parts["[Content_Types].xml"] = xml_bytes(content_types)
+    for name in removed:
+        parts.pop(name, None)
+    return len(removed)
 
 
 def presentation_slides(parts: dict[str, bytes]) -> tuple[etree._Element, etree._Element, list[tuple[int, etree._Element, str]]]:
@@ -513,11 +617,24 @@ def main() -> int:
         parts = load_zip(pptx_path)
         _, _, slides = presentation_slides(parts)
         rows = map_rows(page_map_path, len(slides))
+        notes_parts = None
+        notes_slide_by_position: dict[int, str] = {}
+        if item.get("notes_source_pptx"):
+            notes_parts = load_zip(Path(item["notes_source_pptx"]))
+            _, _, notes_slides = presentation_slides(notes_parts)
+            if len(notes_slides) != len(slides):
+                raise ValueError(
+                    f"{item['notes_source_pptx']}: {len(notes_slides)} slides cannot map "
+                    f"by position to {pptx_path}: {len(slides)} slides"
+                )
+            notes_slide_by_position = {position: part for position, _, part in notes_slides}
         hints_path = Path(item["build_marker_audit"]) if item.get("build_marker_audit") else None
         sequence_path = Path(item["build_sequence_audit"]) if item.get("build_sequence_audit") else None
         loaded.append({**item, "parts": parts, "slides": slides, "rows": rows,
                        "build_hints": build_hints(hints_path),
                        "sequence_build_hints": sequence_build_hints(sequence_path),
+                       "notes_parts": notes_parts,
+                       "notes_slide_by_position": notes_slide_by_position,
                        "pptx_path": pptx_path})
 
     output = dict(loaded[0]["parts"])
@@ -564,7 +681,10 @@ def main() -> int:
     notes_cache: dict[str, str] = {}
     image_cache: dict[str, str] = {}
     map_records: list[dict[str, str]] = []
-    final_slide_count = sum(len(item["rows"]) + 1 for item in loaded)
+    final_slide_count = sum(
+        len(item["rows"]) + (1 if item.get("include_divider", True) else 0)
+        for item in loaded
+    )
     sldid_serial = [max(existing_sldid_ids or [255])]
     master_list = pres_root.find("p:sldMasterIdLst", NS)
     master_ids = [
@@ -593,50 +713,73 @@ def main() -> int:
         parts = item["parts"]
         _, _, source_slides = presentation_slides(parts)
         slide_by_position = {position: (node, part) for position, node, part in source_slides}
-        # Add a plain editable divider before every original source deck.
-        slide_serial[0] += 1
-        divider_part = f"ppt/slides/slide{slide_serial[0]}.xml"
-        pres_size = pres_root.find("p:sldSz", NS)
-        width, height = int(pres_size.get("cx")), int(pres_size.get("cy"))
-        output[divider_part] = divider_xml(source_filename, topic, width, height)
-        divider_rels = etree.Element(f"{{{REL}}}Relationships", nsmap={None: REL})
-        layout_target = "ppt/slideLayouts/slideLayout1.xml"
-        etree.SubElement(divider_rels, f"{{{REL}}}Relationship", Id="rId1", Type=LAYOUT_REL,
-                         Target=relative_target(divider_part, layout_target))
-        output[rels_path(divider_part)] = xml_bytes(divider_rels)
-        ct_root = etree.fromstring(output["[Content_Types].xml"])
-        add_override(ct_root, divider_part, SLIDE_CT)
-        output["[Content_Types].xml"] = xml_bytes(ct_root)
-        append_slide(f"slides/{Path(divider_part).name}")
-        map_records.append({
-            "output_slide": str(len(map_records) + 1),
-            "row_type": "source_deck_divider",
-            "source_filename": source_filename,
-            "topic": topic,
-            "source_pdf_page": "",
-            "source_pdf_page_ordinal": "",
-            "converted_pptx_slide": "",
-            "source_keynote_slide_order": "",
-            "source_slide_id": "",
-            "source_slide_node_id": "",
-            "speaker_notes_in_source": "no",
-            "keynote_effect_markers": "",
-            "keynote_grouping_hints": "",
-            "keynote_build_event_count": "",
-            "keynote_build_chunk_count": "",
-            "source_build_chunk_ids": "",
-            "build_status": "divider; no source page",
-            "review_status": "verify exact filename/topic text and plain editable layout",
-        })
+        if item.get("include_divider", True):
+            # Add a plain editable divider before every source component.
+            slide_serial[0] += 1
+            divider_part = f"ppt/slides/slide{slide_serial[0]}.xml"
+            pres_size = pres_root.find("p:sldSz", NS)
+            width, height = int(pres_size.get("cx")), int(pres_size.get("cy"))
+            output[divider_part] = divider_xml(source_filename, topic, width, height)
+            divider_rels = etree.Element(f"{{{REL}}}Relationships", nsmap={None: REL})
+            layout_target = "ppt/slideLayouts/slideLayout1.xml"
+            etree.SubElement(divider_rels, f"{{{REL}}}Relationship", Id="rId1", Type=LAYOUT_REL,
+                             Target=relative_target(divider_part, layout_target))
+            output[rels_path(divider_part)] = xml_bytes(divider_rels)
+            ct_root = etree.fromstring(output["[Content_Types].xml"])
+            add_override(ct_root, divider_part, SLIDE_CT)
+            output["[Content_Types].xml"] = xml_bytes(ct_root)
+            append_slide(f"slides/{Path(divider_part).name}")
+            map_records.append({
+                "output_slide": str(len(map_records) + 1),
+                "row_type": "source_deck_divider",
+                "source_filename": source_filename,
+                "topic": topic,
+                "source_pdf_page": "",
+                "source_pdf_page_ordinal": "",
+                "converted_pptx_slide": "",
+                "source_keynote_slide_order": "",
+                "source_slide_id": "",
+                "source_slide_node_id": "",
+                "speaker_notes_in_source": "no",
+                "keynote_effect_markers": "",
+                "keynote_grouping_hints": "",
+                "keynote_build_event_count": "",
+                "keynote_build_chunk_count": "",
+                "source_build_chunk_ids": "",
+                "build_status": "divider; no source page",
+                "review_status": "verify exact filename/topic text and plain editable layout",
+            })
 
         for row in item["rows"]:
             position = int(row["converted_pptx_slide"])
             if deck_index == 1:
                 node, part = base_by_position[position]
                 append_slide("", etree.fromstring(etree.tostring(node)))
-                slide_rel_id = node.get(f"{{{R}}}id")
                 slide_part = part
-                source_note = any(r.get("Type") == NOTES_REL for r in rel_root(output, slide_part).findall("rel:Relationship", NS))
+                source_note_part = notes_part_for_slide(output, slide_part)
+                if source_note_part is None and item["notes_parts"] is not None:
+                    note_source_slide = item["notes_slide_by_position"].get(position)
+                    if note_source_slide:
+                        source_note_part = notes_part_for_slide(item["notes_parts"], note_source_slide)
+                        if source_note_part:
+                            note_part = copy_notes(
+                                item["notes_parts"], output, source_note_part, slide_part,
+                                notes_cache, notes_serial, image_cache, image_serial,
+                                deck_index + len(loaded), base_notes_master,
+                            )
+                            slide_rels = rel_root(output, slide_part)
+                            existing_ids = [
+                                int(m.group(1)) for rel in slide_rels.findall("rel:Relationship", NS)
+                                if (m := re.fullmatch(r"rId(\d+)", rel.get("Id", "")))
+                            ]
+                            etree.SubElement(
+                                slide_rels, f"{{{REL}}}Relationship",
+                                Id=f"rId{max(existing_ids or [0]) + 1}",
+                                Type=NOTES_REL,
+                                Target=relative_target(slide_part, note_part),
+                            )
+                            output[rels_path(slide_part)] = xml_bytes(slide_rels)
+                source_note = notes_part_for_slide(output, slide_part) is not None
             else:
                 _, source_slide_part = slide_by_position[position]
                 source_slide_rels = rel_root(parts, source_slide_part)
@@ -665,9 +808,33 @@ def main() -> int:
                                                notes_serial, image_cache, image_serial, deck_index,
                                                base_notes_master)
                         copied.set("Target", relative_target(slide_part, note_part))
+                    elif copied.get("TargetMode") == "External":
+                        # Preserve external hyperlinks and other explicit
+                        # external targets without rewriting their destinations.
+                        pass
                     else:
                         raise ValueError(f"unsupported slide relationship {rel_type} in {source_slide_part}")
                     target_rels.append(copied)
+                if source_note_part is None and item["notes_parts"] is not None:
+                    note_source_slide = item["notes_slide_by_position"].get(position)
+                    if note_source_slide:
+                        source_note_part = notes_part_for_slide(item["notes_parts"], note_source_slide)
+                        if source_note_part:
+                            note_part = copy_notes(
+                                item["notes_parts"], output, source_note_part, slide_part,
+                                notes_cache, notes_serial, image_cache, image_serial,
+                                deck_index + len(loaded), base_notes_master,
+                            )
+                            existing_ids = [
+                                int(m.group(1)) for rel in target_rels.findall("rel:Relationship", NS)
+                                if (m := re.fullmatch(r"rId(\d+)", rel.get("Id", "")))
+                            ]
+                            etree.SubElement(
+                                target_rels, f"{{{REL}}}Relationship",
+                                Id=f"rId{max(existing_ids or [0]) + 1}",
+                                Type=NOTES_REL,
+                                Target=relative_target(slide_part, note_part),
+                            )
                 output[rels_path(slide_part)] = xml_bytes(target_rels)
                 ct_root = etree.fromstring(output["[Content_Types].xml"])
                 add_override(ct_root, slide_part, SLIDE_CT)
@@ -731,6 +898,8 @@ def main() -> int:
     if len(map_records) != final_slide_count:
         raise ValueError(f"map has {len(map_records)} rows but expected {final_slide_count}")
     blank_notes_added = ensure_speaker_notes(output, size=900)
+    deduplicated_images = deduplicate_images(output)
+    pruned_parts = prune_unreachable_parts(output)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(args.output, "w", ZIP_DEFLATED) as archive:
         for name, data in output.items():
@@ -761,6 +930,7 @@ def main() -> int:
         writer.writerows(map_records)
     print(f"Built {args.output} with {final_slide_count} ordered candidate slides.")
     print(f"Ensured 9 pt speaker notes on every slide; added {blank_notes_added} blank notes page(s).")
+    print(f"Deduplicated {deduplicated_images} repeated image parts; pruned {pruned_parts} unreachable package parts.")
     print(f"Output map: {args.map_output}")
     print("Candidate only: animation expansion and visual repair are still pending.")
     return 0

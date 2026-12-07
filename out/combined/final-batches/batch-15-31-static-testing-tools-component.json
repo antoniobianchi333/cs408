@@ -1,0 +1,13 @@
+{
+  "batch": 15,
+  "status": "Source-only WIP component; merge after component checks",
+  "decks": [
+    {
+      "source_filename": "31-408st-static-testing.key",
+      "topic": "Static Testing Tools",
+      "candidate_pptx": "out/.build/wip-batch-15/local/source-pptx/31-408st-static-testing.pptx",
+      "page_map": "out/combined/final-batches/batch-15-31-static-testing-tools-source-map.csv",
+      "include_divider": false
+    }
+  ]
+}
