@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-08 15:07 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-08 15:24 EST (America/Indiana/Indianapolis)
 
 No manual Keynote export is currently required. Batch 2 output 298's unavailable combined source render was dispositioned in Round 446 using the Fall table, decoded All-at-Once build evidence, current-Keynote conversion evidence, and a fresh WIP review; Batch 2 was accepted in Round 447. The user currently cannot use Keynote, so continue with the available Fall PDFs, connected APIs, and decoded source/build evidence.
 
-Batch 3 remains the active WIP: 248 slides at live revision `RwoODzPibcnVzQ`. Outputs 204–205 / source pages 27–28 and outputs 206–215 / source page 29 passed individual slide review. Round 183 expanded the seven-event, ten-chunk sequence and verified each notes run at 9 pt. Continue with output 216 / source PDF page 30 / Keynote order 34. The page 28 review records residual vertical font-metric differences for later batch-wide disposition. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+Batch 3 remains the active WIP: 253 slides at live revision `Hy3Oqeikb3_jAg`. Outputs 204–205 / source pages 27–28, outputs 206–215 / page 29, and outputs 216–221 / page 30 passed individual slide review. Round 184 expanded the two-event, six-chunk sequence and verified each notes run at 9 pt. Continue with output 222 / source PDF page 31 / Keynote order 35. The page 28 review records residual vertical font-metric differences for later batch-wide disposition. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 Request a complete source-deck PDF only if exact-revision local PDFs, source/build evidence, and documented rendering options cannot resolve a specific blocker. Never request a partial topic export. The complete-deck export request recorded below for 2026-12-03 is historical and was closed by the Round 446 disposition.
 
@@ -14,6 +14,10 @@ Request a complete source-deck PDF only if exact-revision local PDFs, source/bui
 **Access requirement:** Read, inspect, edit, export, and download slide material through connected Drive/Slides APIs. Never use curl or shell/network downloaders. Split oversized API exports into contiguous temporary copies, reconcile all parts to the map, and remove temporary Drive copies through the API.
 
 ## Historical conversion and review records (dated evidence; manual-export queue is above)
+
+### Batch 3 Round 184 — Coverage Criteria page 30 six-state build review
+
+Outputs 216–220 are the five cumulative intermediate states from Fall source page 30 / Keynote order 34; output 221 / native `p59` is the complete final state. The source audit maps slide 1805895 / node 1805898 to two events and six ordered chunks. The API clones reveal the Key assumption callout first, followed by five ordered definitions. The fresh 253-page API export was rendered at 120 dpi and all six states were checked against source/build order and exact Fall page 30. The callout overlaps the top box as in the source; no added clipping or overlap remains. All six note runs are 9 pt. See the [Round 184 review](combined/final-batches/batch-03-round184-coverage-criteria-page30-build-review.csv) and [253-row live map](combined/final-batches/batch-03-round34-wip-slide-map.csv). Batch 3 remains WIP; next is output 222 / source page 31 / Keynote order 35.
 
 ### Batch 3 Round 183 — Coverage Criteria page 29 ten-state build review
 

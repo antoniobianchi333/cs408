@@ -4,9 +4,9 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-## Current access checkpoint — 2026-12-08 15:07 EST (America/Indiana/Indianapolis)
+## Current access checkpoint — 2026-12-08 15:24 EST (America/Indiana/Indianapolis)
 
-A connected Drive inventory previously confirmed all 16 batch presentations plus STATUS and Pilots in the project root. Batches 1–2 are accepted; Batches 3–16 are WIP. The current Slides API readback confirms Batch 3 has 248 slides at revision `RwoODzPibcnVzQ`. Round 183 reviewed outputs 206–215 / source PDF page 29 / Keynote order 33 as ten static build states, including 9 pt notes on every state. The next source page is output 216 / page 30 / Keynote order 34. See the [Round 183 review](final-batches/batch-03-round183-coverage-criteria-page29-build-review.csv) and [current 248-row WIP map](final-batches/batch-03-round34-wip-slide-map.csv).
+A connected Drive inventory previously confirmed all 16 batch presentations plus STATUS and Pilots in the project root. Batches 1–2 are accepted; Batches 3–16 are WIP. The current Slides API readback confirms Batch 3 has 253 slides at revision `Hy3Oqeikb3_jAg`. Round 184 reviewed outputs 216–221 / source PDF page 30 / Keynote order 34 as six static build states, including 9 pt notes on every state. The next source page is output 222 / page 31 / Keynote order 35. See the [Round 184 review](final-batches/batch-03-round184-coverage-criteria-page30-build-review.csv) and [current 253-row WIP map](final-batches/batch-03-round34-wip-slide-map.csv).
 
 The user-approved cleanup is complete: all 1,844 manifest paths are absent, no unlisted files were removed, and the `.build` tree is 4.9 GiB. No source assets or Drive decks were removed. See [cleanup file manifest](final-batches/cleanup-candidate-file-paths-2026-12-06.txt) and [cleanup ledger](final-batches/cleanup-candidate-ledger-2026-12-06.csv).
 
