@@ -1,9 +1,9 @@
 # Final 16-batch boundaries
 
 
-## Current boundary and work status — 2026-12-06 21:43 EST (America/Indiana/Indianapolis)
+## Current boundary and work status — 2026-12-08 15:45 EST (America/Indiana/Indianapolis)
 
-All 16 batch decks are present in Drive: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 has 239 slides at live revision `bSdDZH0dXwL8qw`; output 204 / source PDF page 27 / Keynote order 30 is next for source/build reconciliation and visual review. See the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+All 16 batch decks are present in Drive: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 has 258 slides at live revision `o9BReVvpuX9iUg`; outputs 222–227 / source PDF page 31 / Keynote order 35 have passed individual review. Next is output 228 / source PDF page 32 / Keynote order 36. See the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory) and [Round 185 review](final-batches/batch-03-round185-coverage-criteria-page31-build-review.csv).
 
 Cleanup is complete: all 1,844 user-approved paths were removed and verified absent, with no unlisted files removed. No source assets or Drive decks were removed. See [manifest](final-batches/cleanup-candidate-file-paths-2026-12-06.txt) and [ledger](final-batches/cleanup-candidate-ledger-2026-12-06.csv).
 

@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-08 15:24 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-08 15:45 EST (America/Indiana/Indianapolis)
 
 No manual Keynote export is currently required. Batch 2 output 298's unavailable combined source render was dispositioned in Round 446 using the Fall table, decoded All-at-Once build evidence, current-Keynote conversion evidence, and a fresh WIP review; Batch 2 was accepted in Round 447. The user currently cannot use Keynote, so continue with the available Fall PDFs, connected APIs, and decoded source/build evidence.
 
-Batch 3 remains the active WIP: 253 slides at live revision `Hy3Oqeikb3_jAg`. Outputs 204–205 / source pages 27–28, outputs 206–215 / page 29, and outputs 216–221 / page 30 passed individual slide review. Round 184 expanded the two-event, six-chunk sequence and verified each notes run at 9 pt. Continue with output 222 / source PDF page 31 / Keynote order 35. The page 28 review records residual vertical font-metric differences for later batch-wide disposition. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+Batch 3 remains the active WIP: 258 slides at live revision `o9BReVvpuX9iUg`. Outputs 204–205 / source pages 27–28, outputs 206–215 / page 29, outputs 216–221 / page 30, and outputs 222–227 / page 31 passed individual slide review. Round 185 expanded the two-event, six-chunk sequence into three arrow/label pairs and verified each notes run at 9 pt. The source comparison records existing text-rendering metric differences; layout and boxes align, with no added clipping or overlap. Continue with output 228 / source PDF page 32 / Keynote order 36. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 Request a complete source-deck PDF only if exact-revision local PDFs, source/build evidence, and documented rendering options cannot resolve a specific blocker. Never request a partial topic export. The complete-deck export request recorded below for 2026-12-03 is historical and was closed by the Round 446 disposition.
 
@@ -14,6 +14,10 @@ Request a complete source-deck PDF only if exact-revision local PDFs, source/bui
 **Access requirement:** Read, inspect, edit, export, and download slide material through connected Drive/Slides APIs. Never use curl or shell/network downloaders. Split oversized API exports into contiguous temporary copies, reconcile all parts to the map, and remove temporary Drive copies through the API.
 
 ## Historical conversion and review records (dated evidence; manual-export queue is above)
+
+### Batch 3 Round 185 — Coverage Criteria 2.0 page 31 six-state build review
+
+Outputs 222–226 are the five cumulative intermediate states from Fall source page 31 / Keynote order 35; output 227 / native `p60` is the complete final state. The decoded source audit maps Keynote slide 1714303 / node 1714305 to two build events and six chunks. Playback order is three containment-arrow/coverage-label pairs: Prime Path, Complete Round Trip, then Simple Round Trip Coverage. Native objects remain editable. The fresh 258-page API PDF is 2,824,701 bytes, SHA256 `5206bb8471098471d1d34686ebf2c10eb38e1adf45941f6440ac65ac9cc121d1`, at revision `o9BReVvpuX9iUg`. All six states were individually inspected at 120 dpi in source/build order against exact Fall page 31; native readback confirms element counts 25, 26, 27, 28, 29, 30 and one explicit 9 pt notes run per state. Existing text-rendering metric differences remain visible; layout and boxes align, with no added clipping or overlap. See the [Round 185 review](combined/final-batches/batch-03-round185-coverage-criteria-page31-build-review.csv), [revision-guarded request generator](combined/repair_batch03_round185_page31_builds.py), [map recorder](combined/record_batch03_round185_page31_build_review.py), and [258-row live map](combined/final-batches/batch-03-round34-wip-slide-map.csv). Continue with output 228 / source page 32 / Keynote order 36.
 
 ### Batch 3 Round 184 — Coverage Criteria page 30 six-state build review
 

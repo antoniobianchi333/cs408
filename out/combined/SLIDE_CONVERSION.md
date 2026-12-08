@@ -1,8 +1,8 @@
-## Current checkpoint — 2026-12-08 15:24 EST (America/Indiana/Indianapolis)
+## Current checkpoint — 2026-12-08 15:45 EST (America/Indiana/Indianapolis)
 
-Drive root API listing confirms all 16 batch decks are present: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 is live at 253 slides, revision `Hy3Oqeikb3_jAg`. Rounds 181–182 individually reviewed outputs 204–205 (source pages 27–28). Round 183 reviewed outputs 206–215 / source page 29. Round 184 expanded source page 30 / Keynote order 34 into six ordered states at outputs 216–221. The six renders were inspected against build order and exact Fall page; output 221 matches the complete page, with no added clipping or overlap. Each state has one 9 pt notes run. Output 205's small vertical font-metric differences remain for final batch-wide disposition.
+Drive root API listing confirms all 16 batch decks are present: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 is live at 258 slides, revision `o9BReVvpuX9iUg`. Rounds 181–182 individually reviewed outputs 204–205 (source pages 27–28). Round 183 reviewed outputs 206–215 / page 29; Round 184 reviewed outputs 216–221 / page 30. Round 185 expanded page 31 / Keynote order 35 into six ordered arrow/label states at outputs 222–227. Each was inspected at 120 dpi against source/build order; notes are one explicit 9 pt run each. Text-rendering metric differences remain for batch-wide disposition, with aligned boxes and layout and no added clipping or overlap.
 
-Next: continue with output 222 / source PDF page 31 / Keynote order 35. Individual-slide passes do not accept the batch.
+Next: continue with output 228 / source PDF page 32 / Keynote order 36. Individual-slide passes do not accept the batch.
 
 After Batch 3 repairs and source/build work are complete, inspect every slide in a fresh connected-API export and perform a separate independent full-batch double-check. Accept and rename only after all gates pass; then repair batches 4–16 in numerical order with the same per-slide review and second check.
 
@@ -11,6 +11,10 @@ Cleanup completed at 2026-12-06 21:30 EST: the 1,844 approved manifest paths are
 See the [verified Drive inventory](GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory). All slide reads, edits, exports, downloads, and metadata changes use connected APIs; never use curl or shell/network downloaders. If API exports exceed limits, split them into contiguous temporary presentation copies and reconcile every part to the source map. GOAL.md is read-only.
 
 ## Most recent completed Batch 3 review
+
+### Batch 3 Round 185 — Coverage Criteria 2.0 page 31 six-state build review
+
+Outputs 222–226 / native slides `r185o222`–`r185o226`, followed by output 227 / native `p60`, represent Fall source PDF page 31 / Keynote order 35. The source audit maps slide 1714303 / node 1714305 to two events and six ordered chunks: three containment-arrow/coverage-label pairs for Prime Path, Complete Round Trip, and Simple Round Trip Coverage. Each state was individually inspected at 120 dpi in source/build order against the exact Fall page. The source comparison shows existing text-rendering metric differences; layout and boxes align, with no added clipping or overlap. Native readback confirms element counts 25–30 and one 9 pt notes run on each slide. The fresh connected-API PDF has 258 pages, 2,824,701 bytes, SHA256 `5206bb8471098471d1d34686ebf2c10eb38e1adf45941f6440ac65ac9cc121d1`, revision `o9BReVvpuX9iUg`; API order matches the 258-row live map. See the [six-state review](final-batches/batch-03-round185-coverage-criteria-page31-build-review.csv), [revision-guarded request generator](../repair_batch03_round185_page31_builds.py), [map recorder](../record_batch03_round185_page31_build_review.py), and [live map](final-batches/batch-03-round34-wip-slide-map.csv). Next is output 228 / source page 32 / Keynote order 36. Batch 3 remains WIP.
 
 ### Batch 3 Round 184 — Coverage Criteria page 30 six-state build review
 
