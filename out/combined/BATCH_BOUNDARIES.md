@@ -1,9 +1,9 @@
 # Final 16-batch boundaries
 
 
-## Current boundary and work status — 2026-12-08 15:45 EST (America/Indiana/Indianapolis)
+## Current boundary and work status — 2026-12-08 18:43 EST (America/Indiana/Indianapolis)
 
-All 16 batch decks are present in Drive: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 has 258 slides at live revision `o9BReVvpuX9iUg`; outputs 222–227 / source PDF page 31 / Keynote order 35 have passed individual review. Next is output 228 / source PDF page 32 / Keynote order 36. See the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory) and [Round 185 review](final-batches/batch-03-round185-coverage-criteria-page31-build-review.csv).
+All 16 batch decks are present in Drive: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 is live in Drive at 304 slides, revision `syRkau0IguGHFw`. Round 214 expanded source page 61 / Keynote order 65 into outputs 300–303: baseline and three cumulative bullet groups for one decoded By Bullet Group event (chunks `1717985;1720839;1718992`). Fresh API readback confirms 3, 6, 10, and 13 editable elements, each with one 9 pt notes run. A fresh 304-page API PDF is 2,943,621 bytes, SHA256 `67f33f6feb519df907436d76bc308c213a3e928206b8554ebc47d57acd2cba8e`; all four states were inspected at 120 dpi against exact Fall page 61, and the complete state matches the prior reviewed render pixel-for-pixel with no added clipping or overlap. Cached Keynote event counts on pages 56–59 remain recorded for batch-level reconciliation. Output 264 / page 48 still has unresolved Magic Move parity. See [Round 214](final-batches/batch-03-round214-round-trip-page61-build-review.csv), [Round 213](final-batches/batch-03-round213-coverage-criteria-page59-build-review.csv), and [304-row live map](final-batches/batch-03-round34-wip-slide-map.csv). Continue at output 304 / source page 62 / Keynote order 66. Batch 3 remains WIP pending individual review of every slide, source/build reconciliation, and an independent full-batch double-check.
 
 Cleanup is complete: all 1,844 user-approved paths were removed and verified absent, with no unlisted files removed. No source assets or Drive decks were removed. See [manifest](final-batches/cleanup-candidate-file-paths-2026-12-06.txt) and [ledger](final-batches/cleanup-candidate-ledger-2026-12-06.csv).
 
