@@ -1,8 +1,8 @@
-## Current checkpoint — 2026-12-06 21:43 EST (America/Indiana/Indianapolis)
+## Current checkpoint — 2026-12-08 15:07 EST (America/Indiana/Indianapolis)
 
-Drive root API listing confirms all 16 batch decks are present: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 is live at 239 slides, revision bSdDZH0dXwL8qw. Round 180 remains the latest completed review record; its output 203 is source PDF page 26 / Keynote order 29.
+Drive root API listing confirms all 16 batch decks are present: Batches 1–2 accepted; Batches 3–16 WIP. Batch 3 is live at 248 slides, revision `RwoODzPibcnVzQ`. Rounds 181–182 individually reviewed outputs 204–205 (source pages 27–28, Keynote orders 30–31). Round 183 expanded source page 29 / Keynote order 33 into ten ordered states at outputs 206–215. The ten renders were inspected against the decoded build sequence and exact Fall page; output 215 matches the complete page, with no added clipping or overlap. Each state has one 9 pt notes run. Output 205's small vertical font-metric differences remain for final batch-wide disposition.
 
-Next is output 204 / source PDF page 27 / Keynote order 30. Reconcile the source/build audit and current rendered page, then update the live map and per-slide review record. Do not mark the item complete until the mapping, content, clipping, overlap, and native readback are verified.
+Next: continue with output 216 / source PDF page 30 / Keynote order 34. Individual-slide passes do not accept the batch.
 
 After Batch 3 repairs and source/build work are complete, inspect every slide in a fresh connected-API export and perform a separate independent full-batch double-check. Accept and rename only after all gates pass; then repair batches 4–16 in numerical order with the same per-slide review and second check.
 
@@ -11,6 +11,18 @@ Cleanup completed at 2026-12-06 21:30 EST: the 1,844 approved manifest paths are
 See the [verified Drive inventory](GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory). All slide reads, edits, exports, downloads, and metadata changes use connected APIs; never use curl or shell/network downloaders. If API exports exceed limits, split them into contiguous temporary presentation copies and reconcile every part to the source map. GOAL.md is read-only.
 
 ## Most recent completed Batch 3 review
+
+### Batch 3 Round 183 — Coverage Criteria page 29 ten-state build review
+
+Outputs 206–214 / native slides `r183o206`–`r183o214`, followed by output 215 / native `p58`, represent Fall source PDF page 29 / Keynote order 33. The source audit maps slide 1712473 / node 1712474 to seven ordered events and ten chunks. The ten cumulative states alternate four definition paragraphs with three subset symbols and three boxed coverage labels; the Node Coverage label and box remain visible in the initial state. Each output was inspected in order at 120 dpi, and output 215 was compared with the exact Fall page. No added clipping or overlap remains. Fresh native readback confirms the ten new state object counts (8, 9, 12, 15, 16, 19, 22, 23, 26) plus 29 objects on the final slide; all ten notes runs are explicitly 9 pt. The API PDF has 248 pages, 2,802,088 bytes, SHA256 `8e46a29a913d93e949ac2f9bc30a1bc3f045b2f43a84e7aac64b1511ec6aa15c`, revision `RwoODzPibcnVzQ`. The complete 248-row map matches native order. See the [ten-state review](final-batches/batch-03-round183-coverage-criteria-page29-build-review.csv), [revision-guarded request generator](../repair_batch03_round183_coverage_criteria_page29_builds.py), [map recorder](../record_batch03_round183_page29_review.py), and [248-row live map](final-batches/batch-03-round34-wip-slide-map.csv). Batch 3 remains WIP.
+
+### Batch 3 Round 182 — Additional Coverages page 28 static review
+
+Output 205 / native slide `p57` is Fall source page 28 / Keynote order 31. Source slide 1575899 / node 1575900 is static, with zero build events and chunks. Source Sans Pro was restored on the title and bold labels; the title was set to 80 pt to match source width and the editable asterisk was aligned to the end of Coverage. Fresh native readback confirms 22 page elements and one 9 pt note run. A fresh 239-page API PDF (2,786,084 bytes, SHA256 `21f7bf647b0ed82144c36c0be31a0841c31bcc99a76026e2718d57ca3f138a85`, revision `1koAeHep9PcNEg`) was rendered at 120 dpi and compared with exact Fall page 28. No clipping or added overlap remains; vertical glyph metrics differ slightly for the title and subset symbols and are recorded for final disposition. This is an individual-slide review only. See the [Round 182 review](final-batches/batch-03-round182-additional-coverages-page28-static-review.csv) and [239-row map](final-batches/batch-03-round34-wip-slide-map.csv).
+
+### Batch 3 Round 181 — Edge-Pair Coverage page 27 static review
+
+Output 204 / native slide `p56` is Fall source PDF page 27 / Keynote order 30. The source audit identifies slide 1645700 / node 1645701 as static, with no build events or chunks. A revision-guarded Slides API update reduced the editable test-path line from 31 pt to 28.8 pt. Fresh API readback confirms the full text including its trailing comma, 52 page elements, and one 9 pt notes run. The fresh 239-page API PDF (2,785,453 bytes, SHA256 `4a3bee1db0a502d87b7c8f12a1ab8b2b2efa91a885ed7f2787657d5115aedb9c`, revision `oEroRdbYiT4lTg`) was rendered at 120 dpi and compared with exact Fall source page 27. The line now fits and matches the source continuation; the neighboring Edge Coverage line's edge reach is source-present and unchanged. Individual-slide PASS only. See the [Round 181 review](final-batches/batch-03-round181-edge-pair-page27-static-review.csv) and [239-row live map](final-batches/batch-03-round34-wip-slide-map.csv).
 
 ### Batch 3 Round 180 — Edge-Pair Coverage page 26 static repair review
 

@@ -4,11 +4,11 @@ If a Drive/Slides call returns 404, double-check and correct the exact ID agains
 
 **Approval command rule:** Keep each approval request to one privileged command/action. Run routine setup such as `mkdir -p` separately in the normal sandbox; request approval only for the command that needs it, such as `libreoffice --headless`. Do not put setup or other commands in the same escalated command string or chain them with `&&`. Where supported, request reusable approval only for that one operation. See the [escalated-command sequence](out/combined/GOOGLE_DRIVE_ACCESS.md#escalated-command-sequencing).
 
-## Current project status — 2026-12-06 21:43 EST (America/Indiana/Indianapolis)
+## Current project status — 2026-12-08 15:07 EST (America/Indiana/Indianapolis)
 
 **Drive inventory:** The connected Drive API confirms all 16 batch decks are present in the shared project root. Batches 1–2 are accepted; Batches 3–16 are WIP. The full title-and-link list is in the [verified 16-deck Drive inventory](out/combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
-**Batch 3:** The live Slides API readback has 239 slides at revision `bSdDZH0dXwL8qw`. Round 180 is the latest completed review record (output 203 / source PDF page 26 / Keynote order 29). Continue with output 204 / source PDF page 27 / Keynote order 30; reconcile its source/build mapping, inspect the current render, and update the review row before marking it complete. Batch 3 stays WIP until every slide passes the acceptance gates.
+**Batch 3:** Fresh Slides API readback confirms 248 slides at revision `RwoODzPibcnVzQ`. Round 183 expanded source PDF page 29 / Keynote order 33 (seven events, ten chunks) into outputs 206–215. All ten states were checked in order against the decoded build and exact Fall source page; output 215 matches the complete page, with no added clipping or overlap. All ten speaker-note runs read back at 9 pt. See the [Round 183 review](out/combined/final-batches/batch-03-round183-coverage-criteria-page29-build-review.csv) and [248-row live map](out/combined/final-batches/batch-03-round34-wip-slide-map.csv). Continue with output 216 / source page 30 / Keynote order 34. Batch 3 stays WIP until every slide passes the acceptance gates.
 
 **Sequence:** Finish Batch 3 and complete a separate slide-by-slide full-batch double-check before acceptance and renaming. Then repair batches in numerical order starting with Batch 4. Before accepting any batch, inspect every slide individually in a fresh full-deck export at 120 dpi or higher against its source/build state, record each result, disposition differences, and perform an independent second full-batch check.
 

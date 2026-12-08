@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-06 21:43 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-08 15:07 EST (America/Indiana/Indianapolis)
 
 No manual Keynote export is currently required. Batch 2 output 298's unavailable combined source render was dispositioned in Round 446 using the Fall table, decoded All-at-Once build evidence, current-Keynote conversion evidence, and a fresh WIP review; Batch 2 was accepted in Round 447. The user currently cannot use Keynote, so continue with the available Fall PDFs, connected APIs, and decoded source/build evidence.
 
-Batch 3 remains the active WIP: 239 slides at live revision `bSdDZH0dXwL8qw`. Next is output 204 / source PDF page 27 / Keynote order 30; source/build mapping and visual disposition remain open. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+Batch 3 remains the active WIP: 248 slides at live revision `RwoODzPibcnVzQ`. Outputs 204–205 / source pages 27–28 and outputs 206–215 / source page 29 passed individual slide review. Round 183 expanded the seven-event, ten-chunk sequence and verified each notes run at 9 pt. Continue with output 216 / source PDF page 30 / Keynote order 34. The page 28 review records residual vertical font-metric differences for later batch-wide disposition. All 16 batch decks are present in Drive; see the [verified 16-deck Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 Request a complete source-deck PDF only if exact-revision local PDFs, source/build evidence, and documented rendering options cannot resolve a specific blocker. Never request a partial topic export. The complete-deck export request recorded below for 2026-12-03 is historical and was closed by the Round 446 disposition.
 
@@ -14,6 +14,18 @@ Request a complete source-deck PDF only if exact-revision local PDFs, source/bui
 **Access requirement:** Read, inspect, edit, export, and download slide material through connected Drive/Slides APIs. Never use curl or shell/network downloaders. Split oversized API exports into contiguous temporary copies, reconcile all parts to the map, and remove temporary Drive copies through the API.
 
 ## Historical conversion and review records (dated evidence; manual-export queue is above)
+
+### Batch 3 Round 183 — Coverage Criteria page 29 ten-state build review
+
+Outputs 206–214 are the nine cumulative intermediate states from Fall source page 29 / Keynote order 33; output 215 / native `p58` is the complete final state. The source build audit maps slide 1712473 / node 1712474 to seven events and ten chunks. Native API clones preserve chunk order, the fresh 248-page API export was rendered at 120 dpi, and all ten states were checked against the ordered build and exact Fall page. No added clipping or overlap remains. All ten notes runs are 9 pt. See the [Round 183 review](combined/final-batches/batch-03-round183-coverage-criteria-page29-build-review.csv) and [248-row live map](combined/final-batches/batch-03-round34-wip-slide-map.csv). Batch 3 remains WIP; next is output 216 / source page 30 / Keynote order 34.
+
+### Batch 3 Round 182 — Additional Coverages page 28 static review
+
+Output 205 / native slide `p57` is Fall source PDF page 28 / Keynote order 31. The source audit identifies slide 1575899 / node 1575900 as static, with zero build events or chunks. Restored Source Sans Pro on the title and bold labels, increased the title to 80 pt to match its source width, and repositioned the editable asterisk. Fresh API readback confirms 22 page elements and one 9 pt notes run. The fresh 239-page Google PDF (2,786,084 bytes, SHA256 `21f7bf647b0ed82144c36c0be31a0841c31bcc99a76026e2718d57ca3f138a85`, revision `1koAeHep9PcNEg`) was rendered at 120 dpi and compared with exact Fall page 28. No clipping or added overlap remains. The subset glyphs and title retain small vertical font-metric differences; log these for final batch-wide disposition. See the [Round 182 review](combined/final-batches/batch-03-round182-additional-coverages-page28-static-review.csv) and [239-row live map](combined/final-batches/batch-03-round34-wip-slide-map.csv).
+
+### Batch 3 Round 181 — Edge-Pair Coverage page 27 static review
+
+Output 204 / native slide `p56` is Fall source PDF page 27 / Keynote order 30. The source audit identifies slide 1645700 / node 1645701 as static, with zero build events or chunks. The editable test-path line was reduced from 31 pt to 28.8 pt using a revision-guarded Slides API update. Fresh API readback confirms the full text and trailing comma, 52 page elements, and one 9 pt notes run. A fresh 239-page Google PDF (2,785,453 bytes, SHA256 `4a3bee1db0a502d87b7c8f12a1ab8b2b2efa91a885ed7f2787657d5115aedb9c`, revision `oEroRdbYiT4lTg`) and matched 120 dpi source/WIP renders confirm the line fits without added clipping or overlap. The neighboring Edge Coverage line also reaches the right edge in the source and remains unchanged. This is an individual-slide PASS; Batch 3 acceptance remains open. See the [Round 181 review](combined/final-batches/batch-03-round181-edge-pair-page27-static-review.csv) and [239-row live map](combined/final-batches/batch-03-round34-wip-slide-map.csv).
 
 ### Batch 3 Round 180 — Edge-Pair Coverage page 26 static repair review
 
