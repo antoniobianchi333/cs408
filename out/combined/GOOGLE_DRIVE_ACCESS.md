@@ -4,11 +4,11 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-## Current access checkpoint — 2026-12-09 14:55 EST (America/Indiana/Indianapolis)
+## Current access checkpoint — 2026-12-09 15:39 EST (America/Indiana/Indianapolis)
 
-All 16 batch presentations plus STATUS and Pilots remain in the project root. Batches 1–3 are accepted; Batch 4 is active; Batches 5–16 remain WIP. Batch 3 is accepted in place as [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit); its Drive ID and parent are verified, and post-rename Slides API readback confirms 313 slides at revision `Uj1tNuKFRvF0og`. Its 313-page API PDF, source/build map, native order, 9 pt notes, full visual second pass, and native PPTX package integrity pass; see the [acceptance record](final-batches/batch-03-acceptance.md) and [Round 312 ledgers](final-batches/batch-03-round312-independent-second-pass.csv). Batch 4 is [CS408 Batch 4 - WIP - needs fixes](https://docs.google.com/presentation/d/100HzfcYswlw208vUyzIezyGOA0bfEleFd0XCrIUH3lw/edit), with 44 slides at revision `llcyN_p3OTNtmw`; its post-repair 44-page API PDF is 1,915,679 bytes, SHA256 `835bc045b98c6827c60dd098ef360f8555f5792e56ef3355e04847f46faa1828`. The local Keynote audit has 47 nodes / 45 visible slides / 163 build chunks against 43 Fall PDF pages. Stale repeated image overlays were removed through a revision-guarded API update on outputs 28–30; focused visual sign-off remains open. Output 31’s suspected text overlap is still under investigation, with no edit made. See the [Batch 4 map](final-batches/batch-04-wip-source-map.csv); render and audit scratch remains in ignored `out/.build/wip-batch-04/`.
+All 16 batch presentations plus STATUS and Pilots remain in the project root. Batches 1–3 are accepted; Batch 4 is active; Batches 5–16 remain WIP. Batch 3 is accepted in place as [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit); its Drive ID and parent are verified, and post-rename Slides API readback confirms 313 slides at revision `Uj1tNuKFRvF0og`; all acceptance gates pass. Batch 4 has 44 slides at revision `FTYpRb4iwVcl6w`; its latest image edits still need a fresh API PDF and visual review. See the [Batch 4 source map](final-batches/batch-04-wip-source-map.csv) and the [verified inventory](#verified-16-batch-drive-inventory).
 
-The user-approved cleanup is complete: all 1,844 manifest paths are absent, no unlisted files were removed, and the `.build` tree is 4.9 GiB. No source assets or Drive decks were removed. See [cleanup file manifest](final-batches/cleanup-candidate-file-paths-2026-12-06.txt) and [cleanup ledger](final-batches/cleanup-candidate-ledger-2026-12-06.csv).
+The user-approved cleanup is complete: all 14,042 exact manifest paths (3,460,301,256 bytes) were deleted and verified absent; no unlisted files were removed. The manifest and ledger remain preserved, and `du -sh out/.build` reports 2.4G. No source assets or Drive decks were removed. See the [cleanup file manifest](final-batches/cleanup-candidate-file-paths-2026-12-09.txt) and [cleanup ledger](final-batches/cleanup-candidate-ledger-2026-12-09.csv).
 
 ## Verified 16-batch Drive inventory
 
@@ -1168,11 +1168,7 @@ temporary full-batch PPTX candidates, PDFs, and renders in ignored
 manifest in Git under `combined/`. The current native full-batch WIP belongs
 in the shared Google Drive project root, above `Pilots`.
 
-Never create temporary or other files in `/tmp`. Keep local API downloads and
-render scratch files inside the project workspace, preferably under
-`out/.build/`. Retain them until the user explicitly starts cleanup; then
-inventory and present exact paths before removing only authorized files. See
-the [temporary artifact rule](../MANUALLYCONVERT.md#temporary-render-and-export-files).
+All local project files must be created only inside `/home/antoniob/git/cs408` or its descendants. Never generate project files outside this workspace, including in `/tmp`, `/var/tmp`, or home directories. This includes temporary files, API downloads, exports, logs, caches, and application profiles. Store scratch under ignored `out/.build/`; configure tool output/temp paths there when required. Keep files until cleanup is requested, prepare and present an exact-path manifest first, and delete only after the user explicitly authorizes the listed paths. See the [temporary artifact rule](../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 In Google Drive, use the shared CS408 folder
 [`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`](https://drive.google.com/drive/folders/16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn)

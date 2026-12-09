@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Current project sync — 2026-12-09 14:55 EST (America/Indiana/Indianapolis):** Batch 1 remains accepted. Batches 2 and 3 are accepted. All 16 decks are present; Batch 4 is the active review target and Batches 5–16 remain WIP. See the [current plan](../../PLAN.md) and [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+**Current project sync — 2026-12-09 15:39 EST (America/Indiana/Indianapolis):** Batch 1 remains accepted, as do Batches 2 and 3. Batch 4 is active; Batches 5–16 remain WIP. See the [current plan](../../PLAN.md), [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 **Batch 1 status:** The source/build order is decoded and all 52 build-bearing source slides are classified: 37 expand into 198 cumulative states and 15 remain static. The 272-row source/build map matches the 272-slide accepted native deck. Batch 1 has no open acceptance exception.
 

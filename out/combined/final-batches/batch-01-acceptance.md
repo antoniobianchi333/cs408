@@ -3,7 +3,7 @@
 **Status:** Accepted on 2026-11-29.
 **Acceptance review:** Round 58, following the Round 57 structural validation.
 
-**Project status sync — 2026-12-09 14:55 EST (America/Indiana/Indianapolis):** All 16 batch decks remain in the project root. Batches 1–3 are accepted; Batch 4 is active and Batches 5–16 remain WIP. This update changes no Batch 1 acceptance evidence. See the [current Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+**Project status sync — 2026-12-09 15:39 EST (America/Indiana/Indianapolis):** Batches 1–3 are accepted; Batch 4 is active; Batches 5–16 remain WIP. This update changes no Batch 1 acceptance evidence. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 ## Historical live visual-status double-check — 2026-12-03
 
@@ -45,7 +45,7 @@ The ignored local PDF/render scratch used during acceptance was purged on 2026-1
 
 ## Acceptance decision
 
-The user confirmed the only remaining page-level disposition: output 29 / `p26` is fine as it stands. No edit or correction was needed. Every acceptance check passes, so Batch 1 is accepted as of 2026-11-29. Batch 2 is active. The original sequencing note is superseded by the user’s later direction: Batch 3 local source/build preparation and pilot review may proceed while Batch 2 is open, while full-batch acceptance remains in numerical order. Continue through all 16 batches; a plan, pilot, partial batch, or successful import is not completion.
+The user confirmed the only remaining page-level disposition: output 29 / `p26` is fine as it stands. No edit or correction was needed. Every acceptance check passes, so Batch 1 is accepted as of 2026-11-29. Batch 2 was active at that time. The original sequencing note was later superseded by the user’s direction that Batch 3 local source/build preparation and pilot review could proceed while Batch 2 was open; full-batch acceptance remained in numerical order. The current sequence is linked in the status sync above. Continue through all 16 batches; a plan, pilot, partial batch, or successful import is not completion.
 
 No reason is a good reason to stop before all 16 batches pass their acceptance
 gates. Keep progressing after this Batch 1 acceptance and through every later

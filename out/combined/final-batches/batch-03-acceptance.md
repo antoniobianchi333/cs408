@@ -2,6 +2,8 @@
 
 **Accepted:** 2026-12-09. The same native Drive file was renamed to [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit).
 
+**Current project context — 2026-12-09 15:39 EST:** Batches 1–3 are accepted; Batch 4 is active; Batches 5–16 remain WIP. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
+
 ## Final artifact
 
 - Drive presentation ID: `1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc` (same ID retained in place).
