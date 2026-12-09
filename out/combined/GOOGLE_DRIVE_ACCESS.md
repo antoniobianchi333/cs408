@@ -4,9 +4,9 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-## Current access checkpoint — 2026-12-08 19:08 EST (America/Indiana/Indianapolis)
+## Current access checkpoint — 2026-12-09 14:47 EST (America/Indiana/Indianapolis)
 
-A connected Drive inventory confirms all 16 batch presentations plus STATUS and Pilots in the project root. Batches 1–2 are accepted; Batches 3–16 are WIP. Batch 3 is live in Drive at 313 slides, revision `4Ii55_oVEy9dMw`. Round 215 completed source page 62 / Keynote order 66 at outputs 304–313 as ten cumulative states; all passed 120 dpi source review, with the completed slide pixel-identical to its previous reviewed render. Round 216 passed static output 299 / page 60; source order 64 has zero decoded builds, API readback confirms 30 editable elements and 9 pt notes, and no added clipping or overlap was observed. The `06` source ends at page 62 / order 66, so Batch 3 has no output 314. Output 264 / page 48 Magic Move parity and page 28 / page 31 text-metric differences remain open. The source-cache ledger records 22 cached-versus-decoded event-count differences; all 20 non-skipped source slides are mapped to live WIP output ranges and source PDF pages, and two skipped source slides are marked as having no expected output. The cache discrepancies still require source-level disposition. See [Round 216](final-batches/batch-03-round216-page60-static-review.csv), [Round 215](final-batches/batch-03-round215-recap-page62-build-review.csv), [Round 214](final-batches/batch-03-round214-round-trip-page61-build-review.csv), [cache-count audit](final-batches/batch-03-round217-source-cache-count-audit.csv), and [313-row live map](final-batches/batch-03-round34-wip-slide-map.csv). Next: reconcile source/cache differences and visual exceptions, then complete individual and independent full-batch review. Batch 4 follows only after Batch 3 acceptance.
+All 16 batch presentations plus STATUS and Pilots remain in the project root. Batches 1–3 are accepted; Batch 4 is active; Batches 5–16 remain WIP. Batch 3 is accepted in place as [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit); its Drive ID and parent are verified, and post-rename Slides API readback confirms 313 slides at revision `Uj1tNuKFRvF0og`. Its 313-page API PDF, source/build map, native order, 9 pt notes, full visual second pass, and native PPTX package integrity pass; see the [acceptance record](final-batches/batch-03-acceptance.md) and [Round 312 ledgers](final-batches/batch-03-round312-independent-second-pass.csv). Batch 4 is [CS408 Batch 4 - WIP - needs fixes](https://docs.google.com/presentation/d/100HzfcYswlw208vUyzIezyGOA0bfEleFd0XCrIUH3lw/edit), 44 slides at revision `DucXFQog1UeyhA`; fresh 44-page API PDF SHA256 is `13ac1862c9352828adadca70e9babdc1797e15f03c1f0880d0532e4e8ef74817`. The local Keynote audit has 47 nodes / 45 visible slides / 163 build chunks against 43 Fall PDF pages. Outputs 28–31 are under initial source/build discrepancy review; no repairs have been made. See the [Batch 4 map](final-batches/batch-04-wip-source-map.csv); render and audit scratch remains in ignored `out/.build/wip-batch-04/`.
 
 The user-approved cleanup is complete: all 1,844 manifest paths are absent, no unlisted files were removed, and the `.build` tree is 4.9 GiB. No source assets or Drive decks were removed. See [cleanup file manifest](final-batches/cleanup-candidate-file-paths-2026-12-06.txt) and [cleanup ledger](final-batches/cleanup-candidate-ledger-2026-12-06.csv).
 
@@ -16,7 +16,7 @@ The user-approved cleanup is complete: all 1,844 manifest paths are absent, no u
 | --- | --- | --- |
 | 1 | Accepted | [CS408 Batch 1 - accepted - 272 slides (Round 57)](https://docs.google.com/presentation/d/1EYXO-ZvBcLhUg9-JdA0t6C78sSx6Ki-4OGnIeYM9IME/edit) |
 | 2 | Accepted | [CS408 Batch 2 - accepted - 356 slides (Round 447)](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit) |
-| 3 | WIP | [CS408 Batch 3 - WIP - Fall static baseline - builds pending](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit) |
+| 3 | Accepted | [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit) |
 | 4 | WIP | [CS408 Batch 4 - WIP - needs fixes](https://docs.google.com/presentation/d/100HzfcYswlw208vUyzIezyGOA0bfEleFd0XCrIUH3lw/edit) |
 | 5 | WIP | [CS408 Batch 5 - WIP - needs fixes](https://docs.google.com/presentation/d/1rsgMWEyjd2T4JSuV7554e8Uqjm1AyiqUzpo8zO0Zkjo/edit) |
 | 6 | WIP | [CS408 Batch 6 - WIP - needs fixes](https://docs.google.com/presentation/d/1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg/edit) |
@@ -132,7 +132,7 @@ A fresh Slides API read of the native Batch 3 WIP confirms 158 slides at revisio
 1. Find the deck with connected Drive search/list or use its known canonical link. Confirm the result is a native Google Slides file (`application/vnd.google-apps.presentation`) and read its current file ID, title, and parents with `google_drive_get_file_metadata`.
 2. Read slide structure and content with `google_drive_get_presentation` using that raw presentation ID (or its Slides URL). For a compact ordered index, use `google_drive_get_presentation_outline`; for one slide, pass its `objectId` from that read to `google_drive_get_slide`. Use `google_drive_get_presentation_text` when only text is needed. Do not pass a PowerPoint ID to these tools; `.ppt` and `.pptx` files use Drive `fetch` instead.
 3. For a native edit, record the `revisionId` from the read and use `google_drive_batch_update_presentation` with a revision guard. Read the presentation back through the Slides API and confirm the changed slide IDs, objects, and revision.
-4. For a visual artifact, export through `google_drive_export_file` and materialize it through connected Drive `fetch`; a returned `file_uri` or `download_url` is a connector reference, not a shell-download URL. For an oversized PPTX, create contiguous temporary copies through Drive/Slides APIs, export and fetch each part through those APIs, then reconcile the ordered slide IDs. Never use `curl` or another shell/network client for Drive content.
+4. For a visual artifact, export through `google_drive_export_file` and materialize it through connected Drive `fetch`; a returned `file_uri` or `download_url` is a connector reference, not a shell-download URL. For an oversized PPTX, create contiguous temporary copies through Drive/Slides APIs, export and fetch each part through those APIs, then reconcile the ordered slide IDs. Never use `curl` or another shell/network client for Drive content. For transitions and builds, follow the user-directed static-slide rule in [MANUALLYCONVERT.md](../MANUALLYCONVERT.md#build-and-transition-handling): omit transitions by default and expand meaningful step-by-step content into ordered duplicates within reason.
 
 ### Escalated-command sequencing
 
@@ -1167,6 +1167,12 @@ temporary full-batch PPTX candidates, PDFs, and renders in ignored
 `out/.build/batch-NN/`; keep the scripts, compact maps, and editable batch
 manifest in Git under `combined/`. The current native full-batch WIP belongs
 in the shared Google Drive project root, above `Pilots`.
+
+Never create temporary or other files in `/tmp`. Keep local API downloads and
+render scratch files inside the project workspace, preferably under
+`out/.build/`. Retain them until the user explicitly starts cleanup; then
+inventory and present exact paths before removing only authorized files. See
+the [temporary artifact rule](../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 In Google Drive, use the shared CS408 folder
 [`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`](https://drive.google.com/drive/folders/16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn)

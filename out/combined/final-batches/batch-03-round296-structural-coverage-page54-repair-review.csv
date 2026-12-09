@@ -1,0 +1,5 @@
+round,output_slide,native_slide_id,source_pdf,source_page,api_revision,api_pdf_pages,api_pdf_bytes,api_pdf_sha256,render_dpi,visual_result
+296,270,r208o270,06-408st-structural-coverage.pdf,54,X3j6_SCnfpW_pQ,313,2959248,990b5e254bc14c195a711f76f375bc364570e28846613a99c0698525e8e72efa,120,"PASS focused repair: static baseline has no question, answer, or explanation; title, coverage hierarchy, arrows, and graph remain"
+296,271,r208o271,06-408st-structural-coverage.pdf,54,X3j6_SCnfpW_pQ,313,2959248,990b5e254bc14c195a711f76f375bc364570e28846613a99c0698525e8e72efa,120,"PASS sequence: question appears after baseline"
+296,272,r208o272,06-408st-structural-coverage.pdf,54,X3j6_SCnfpW_pQ,313,2959248,990b5e254bc14c195a711f76f375bc364570e28846613a99c0698525e8e72efa,120,"PASS sequence: answer appears after question"
+296,273,r208o273,06-408st-structural-coverage.pdf,54,X3j6_SCnfpW_pQ,313,2959248,990b5e254bc14c195a711f76f375bc364570e28846613a99c0698525e8e72efa,120,"PASS sequence: full explanation appears; source order preserved"

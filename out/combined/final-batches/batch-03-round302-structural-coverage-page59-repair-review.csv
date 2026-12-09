@@ -1,0 +1,6 @@
+round,output_slide,native_slide_id,source_pdf,source_page,api_revision,api_pdf_pages,api_pdf_bytes,api_pdf_sha256,render_dpi,api_element_count,visual_result
+302,294,r213o294,06-408st-structural-coverage.pdf,59,zXgB5EQVwnVDrg,313,2959204,cd36d677d6321c691d15e02c3ded9ec1957c0181b8072f6afe8532c27c0ff493,120,3,"PASS repaired baseline: both headings and their black underlines are absent; title and blue rule remain"
+302,295,r213o295,06-408st-structural-coverage.pdf,59,zXgB5EQVwnVDrg,313,2959204,cd36d677d6321c691d15e02c3ded9ec1957c0181b8072f6afe8532c27c0ff493,120,9,"PASS: Problem heading/body appears; A Solution underline remains in place for its not-yet-revealed heading"
+302,296,r213o296,06-408st-structural-coverage.pdf,59,zXgB5EQVwnVDrg,313,2959204,cd36d677d6321c691d15e02c3ded9ec1957c0181b8072f6afe8532c27c0ff493,120,11,"PASS: A Solution heading appears in order"
+302,297,r213o297,06-408st-structural-coverage.pdf,59,zXgB5EQVwnVDrg,313,2959204,cd36d677d6321c691d15e02c3ded9ec1957c0181b8072f6afe8532c27c0ff493,120,14,"PASS: first best-effort touring subpoint appears"
+302,298,p88,06-408st-structural-coverage.pdf,59,zXgB5EQVwnVDrg,313,2959204,cd36d677d6321c691d15e02c3ded9ec1957c0181b8072f6afe8532c27c0ff493,120,17,"PASS: final requirement-weakening subpoint appears in order; final state matches source content"
