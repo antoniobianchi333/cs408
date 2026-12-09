@@ -1,0 +1,3 @@
+round,output_slide,native_slide_id,source_pdf_page,source_keynote_order,build_state,api_revision,api_elements,notes_audit,render_dpi,render_sha256,second_pass_status
+223,59,SLIDES_API740253863_0,8,9,1/12,4Ii55_oVEy9dMw,36,PASS; one 9 pt notes run,120,71985d1f431e32285eab26198511d418287d086dd294fe83ba01e4c31699bc4c,PASS; independently rechecked expected cumulative reveal against Round 132 source order; no clipping or unintended overlap
+223,60,SLIDES_API740253863_111,8,9,2/12,4Ii55_oVEy9dMw,39,PASS; one 9 pt notes run,120,29a95bd09fdf4fe9f5251929e6f3ef1dae9467cdf2f5b97440bfc7a696799875,PASS; independently rechecked expected cumulative reveal against Round 132 source order; no clipping or unintended overlap
