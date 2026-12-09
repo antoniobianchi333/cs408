@@ -71,8 +71,8 @@ def main():
         "keynote_build_event_count": "1", "keynote_build_chunk_count": "3",
         "source_build_chunk_ids": "1717985;1720839;1718992",
         "keynote_effect_markers": "By Bullet Group: apple:bc-appear; chunks 1717985;1720839;1718992",
-        "build_status": "PASS; four cumulative states reproduce one decoded By Bullet Group event with three chunks",
-        "review_status": "Round 214 individual visual review passed for all four states against exact Fall page 61 and decoded chunk order; final slide matches prior reviewed output",
+        "build_status": "PASS; four cumulative states reproduce one decoded By Bullet Group event with three chunks; cached node event count 3 versus one decoded event is documented for batch-level reconciliation",
+        "review_status": "Round 214 individual visual review passed for all four states against exact Fall page 61 and decoded chunk order; cached event-count discrepancy is documented for batch-level source review",
     })
     clones = []
     for i in range(3):
@@ -87,7 +87,7 @@ def main():
     rows.sort(key=lambda row: int(row["output_slide"]))
     pdf_sha = sha(PDF)
     source_sha = sha(SOURCE)
-    finding = "PASS; one decoded By Bullet Group event accumulates three bullet groups in exact order; final state matches the previously reviewed complete slide pixel-for-pixel; no added clipping or overlap."
+    finding = "PASS; one decoded By Bullet Group event accumulates three bullet groups in exact order; final state matches the previously reviewed complete slide pixel-for-pixel; no added clipping or overlap. The cached node event count 3 versus one decoded event is recorded for batch-level source reconciliation."
     for row in rows:
         out = int(row["output_slide"])
         if out in OUTPUTS:
