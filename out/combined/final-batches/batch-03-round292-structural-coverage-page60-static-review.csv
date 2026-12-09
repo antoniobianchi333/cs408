@@ -1,0 +1,2 @@
+round,output_slide,native_slide_object_id,source_pdf_page,source_keynote_order,api_revision,api_element_count,notes_audit,source_png_sha256,render_png_sha256,review_finding
+292,299,p89,60,64,AiDkR1HjR66BwA,30,PASS; current notes template remains 9 pt,f3e1598842e02813c584f03600ef642988ebc9a3bdb08bbedeb0f1599f35e3c4,a6fbc4c1606b1d130697f06ca74e8e7f2ecd72ac060fc59a015d2cf128fb92a0,PASS; 120 dpi source visual comparison and fresh Slides API text readback confirm coverage hierarchy and all labels.
