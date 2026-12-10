@@ -1,0 +1,6 @@
+batch,wip_output_slide,native_slide_id,source_filename,source_pdf_page,api_revision,review_resolution,review_result,findings,disposition
+05,1,p1,generated divider,,ZPJdtk-sMNKQSQ,1200x900,visual_match,Title and topic are legible and centered; compared with the locally generated divider PDF.,Keep as WIP; include in full review.
+05,2,p2,8-408st-logic-coverage.pdf,1,ZPJdtk-sMNKQSQ,1200x900,visual_match,"Page composition, image, title, text, and panel placement visually match the exact Fall PDF page.",Keep as WIP; include in full review.
+05,67,p67,generated divider,,ZPJdtk-sMNKQSQ,1200x900,visual_match,Title and topic are legible and centered; compared with the locally generated divider PDF.,Keep as WIP; include in full review.
+05,68,p68,09-408st-active-logic-coverage.pdf,1,ZPJdtk-sMNKQSQ,1200x900,visual_match,"Photo, title panel, text, and overall line layout visually match the exact Fall PDF page.",Keep as WIP; include in full review.
+05,116,p116,09-408st-active-logic-coverage.pdf,49,ZPJdtk-sMNKQSQ,1200x900,repair_required,Clause symbols/subscript formatting are damaged or overprinted in the imported rendering; text spacing and line wrapping differ materially from source.,"Repair editable native text/styles, export through Slides API, and compare again against source page 49."
