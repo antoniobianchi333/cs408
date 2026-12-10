@@ -1,0 +1,11 @@
+output_slide,native_slide_id,build_state,slide_build_order,delivery,build_chunk_order,content_revealed,page_element_object_ids
+125,b5p87s1,1/10 By Row chunk 2: table header only,1,By Row,2,truth-table header,p87_i5112;p87_i5113;p87_i5114;p87_i5115
+126,b5p87s2,2/10 By Row chunk 3: adds table row C1,1,By Row,3,truth-table row C1,p87_i5116;p87_i5117;p87_i5118;p87_i5119;p87_i5120
+127,b5p87s3,3/10 By Row chunk 4: adds table row C2,1,By Row,4,truth-table row C2,p87_i5121;p87_i5122;p87_i5123;p87_i5124;p87_i5125
+128,b5p87s4,4/10 By Row chunk 5: adds table row C3,1,By Row,5,truth-table row C3,p87_i5126;p87_i5127;p87_i5128;p87_i5129;p87_i5130
+129,b5p87s5,5/10 By Row chunk 6: adds table row C4,1,By Row,6,truth-table row C4,p87_i5131;p87_i5132;p87_i5133;p87_i5134;p87_i5135
+130,b5p87s6,6/10 By Row chunk 7: adds table row C5,1,By Row,7,truth-table row C5,p87_i5136;p87_i5137;p87_i5138;p87_i5139;p87_i5140
+131,b5p87s7,7/10 By Row chunk 8: adds table row C6,1,By Row,8,truth-table row C6,p87_i5141;p87_i5142;p87_i5143;p87_i5144;p87_i5145
+132,b5p87s8,8/10 By Row chunk 9: adds table row C7,1,By Row,9,truth-table row C7,p87_i5146;p87_i5147;p87_i5148;p87_i5149;p87_i5150
+133,b5p87s9,9/10 By Row chunk 10: adds table row C8,1,By Row,10,truth-table row C8,p87_i5151;p87_i5152;p87_i5153;p87_i5154;p87_i5195
+134,p87,10/10 By Bullet Group chunk 1: adds criteria A–C; complete source state,2,By Bullet Group,1,criteria A–C group,p87_i5094;p87_i5095;p87_i5096;p87_i5097;p87_i5098;p87_i5099;p87_i5100;p87_i5101;p87_i5102;p87_i5103;p87_i5104;p87_i5105;p87_i5106;p87_i5107;p87_i5108;p87_i5111

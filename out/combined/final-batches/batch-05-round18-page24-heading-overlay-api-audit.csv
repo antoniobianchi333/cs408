@@ -1,0 +1,2 @@
+api_revision,presentation_slide_count,output_slide,native_slide_id,heading_text,mask_object_id,mask_y_pt,mask_width_pt,mask_height_pt,z_order_tail,api_review,visual_review
+kuecf28l05jXiA,175,138,b5p91m1,Strategy 2: symbolically calculate when c determines p:,b5p91m1_headmask,196,1024.0157,64.0157,b5p91m1_mask|b5p91m1_headmask|b5p91m1_headbullet|b5p91m1_headtext,"PASS; live current-revision readback confirms near-full-width white band, native p heading, and top z-order",PENDING; current-revision export did not materialize to the workspace

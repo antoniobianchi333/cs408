@@ -1,0 +1,2 @@
+source_pdf_page,keynote_order,output_slide,native_slide_id,source_width,source_height,mean_absolute_rgb_difference,luma_pixels_over_24_pct,sha256_source_png,sha256_output_png,visual_review
+18,19,114,p85,1707,1280,27.379,13.297,abf2674e0a48fa546670ce6cd23b29cf05b4d86d54e247dbee124b0abb48476b,df06f7cad7fba0513ff024b24c7da49ebf2065aee19927bc70049c8187a07574,"PASS; source wording, order, colors, and layout align; differences are rasterization/font metrics"

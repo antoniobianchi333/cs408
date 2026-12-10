@@ -1,0 +1,7 @@
+output_slide,native_slide_id,source_pdf_page,keynote_order,build_state,page_element_count,source_chunk_count,visible_source_elements,native_readback,visual_review
+109,b5p85s1,18,19,1/6 predicate prompt,5,1,5,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap
+110,b5p85s2,18,19,2/6 adds the test-set question,8,2,8,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap
+111,b5p85s3,18,19,3/6 adds the example test set,9,3,9,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap
+112,b5p85s4,18,19,4/6 adds criterion A (GACC),12,4,12,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap
+113,b5p85s5,18,19,5/6 adds criterion B (CACC),16,5,16,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap
+114,p85,18,19,6/6 complete state adds criterion C (RACC),20,6,20,"PASS; API order, native IDs, and cumulative six-chunk visibility verified",PASS; full-size 120 dpi API render checked against source page 18; no added clipping or overlap

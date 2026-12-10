@@ -1,0 +1,2 @@
+source_pdf_page,keynote_order,current_output,native_slide_id,source_image,api_render,width,height,mean_absolute_rgb_difference,visual_review
+24,25,145,p91,out/.build/wip-batch-05/round58-source/active/page-24.png,out/.build/wip-batch-05/round68-page24-mask-states/api-render-final/slide-145.png,1707,1280,12.714866,"PASS; final state includes every ordered build chunk; complete source page matches with minor font/rasterization differences, no added clipping or overlap."

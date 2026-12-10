@@ -1,0 +1,7 @@
+object_id,text,start,end,bold,underline,result
+p87_i5094,Generalized ACC (GACC):,3,26,True,True,PASS
+p87_i5097,determine,1,10,True,False,PASS
+p87_i5098,Correlated ACC (CACC):,3,25,True,True,PASS
+p87_i5101,determine,1,10,True,False,PASS
+p87_i5102,Restricted ACC (RACC):,3,25,True,True,PASS
+p87_i5105,sole factor determining,9,32,True,False,PASS

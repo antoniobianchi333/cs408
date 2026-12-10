@@ -1,0 +1,2 @@
+source_pdf_page,keynote_order,current_output,native_slide_id,source_image,api_render,width,height,mean_absolute_rgb_difference,visual_review
+21,22,135,p88,out/.build/wip-batch-05/round58-source/active/page-21.png,out/.build/wip-batch-05/round65-page20/api-render-page21-final/slide-135.png,1707,1280,11.076366,"PASS; both horizontal lattice relations face the source direction as ⊇; title, boxes, labels, connectors and spacing match with minor font/rasterization differences; no added clipping or overlap"

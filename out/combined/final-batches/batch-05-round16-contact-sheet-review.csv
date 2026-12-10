@@ -1,0 +1,22 @@
+contact_sheet,covered_outputs,pre_style_vs_final_sha256_equal,visual_review
+batch05-round16-01.jpg,1-8,YES,PASS; unchanged sheet previously scanned
+batch05-round16-02.jpg,9-16,YES,PASS; unchanged sheet previously scanned
+batch05-round16-03.jpg,17-24,YES,PASS; unchanged sheet previously scanned
+batch05-round16-04.jpg,25-32,YES,PASS; unchanged sheet previously scanned
+batch05-round16-05.jpg,33-40,YES,PASS; unchanged sheet previously scanned
+batch05-round16-06.jpg,41-48,YES,PASS; unchanged sheet previously scanned
+batch05-round16-07.jpg,49-56,YES,PASS; unchanged sheet previously scanned
+batch05-round16-08.jpg,57-64,YES,PASS; unchanged sheet previously scanned
+batch05-round16-09.jpg,65-72,YES,PASS; unchanged sheet previously scanned
+batch05-round16-10.jpg,73-80,YES,PASS; unchanged sheet previously scanned
+batch05-round16-11.jpg,81-88,YES,PASS; unchanged sheet previously scanned
+batch05-round16-12.jpg,89-96,YES,PASS; unchanged sheet previously scanned
+batch05-round16-13.jpg,97-104,YES,PASS; unchanged sheet previously scanned
+batch05-round16-14.jpg,105-112,YES,PASS; unchanged sheet previously scanned
+batch05-round16-15.jpg,113-120,YES,PASS; unchanged sheet previously scanned
+batch05-round16-16.jpg,121-128,YES,PASS; unchanged sheet previously scanned
+batch05-round16-17.jpg,129-136,NO; outputs134–135 source corrections,PASS; outputs129–136 rechecked after page20 emphasis and page21 relation repairs
+batch05-round16-18.jpg,137-144,YES,PASS; unchanged sheet previously scanned
+batch05-round16-19.jpg,145-152,YES,PASS; unchanged sheet previously scanned
+batch05-round16-20.jpg,153-160,YES,PASS; unchanged sheet previously scanned
+batch05-round16-21.jpg,161-163,YES,PASS; unchanged sheet previously scanned

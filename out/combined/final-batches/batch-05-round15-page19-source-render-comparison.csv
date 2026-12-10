@@ -1,0 +1,2 @@
+source_pdf_page,keynote_order,current_output,native_slide_id,source_image,api_render,width,height,mean_absolute_rgb_difference,visual_review
+19,20,124,p86,out/.build/wip-batch-05/round58-source/active/page-19.png,out/.build/wip-batch-05/round64-page19/api-render/slide-124.png,1707,1280,12.903001,"PASS; full-size source/API comparison, minor font/rasterization differences, no added clipping or overlap"

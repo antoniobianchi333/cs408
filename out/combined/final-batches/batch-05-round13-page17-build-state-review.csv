@@ -1,0 +1,5 @@
+output_slide,native_slide_id,source_pdf_page,keynote_order,build_state,page_element_count,criterion_a_present,criterion_b_present,criterion_c_present,native_readback,visual_review
+105,b5p84s1,17,18,1/4 introductory statement only,12,FALSE,FALSE,FALSE,PASS; ordered API readback and expected page elements confirmed,PASS; full-size 120 dpi review against source page 17; no added clipping or overlap
+106,b5p84s2,17,18,2/4 adds criterion A,14,TRUE,FALSE,FALSE,PASS; ordered API readback and expected page elements confirmed,PASS; full-size 120 dpi review against source page 17; no added clipping or overlap
+107,b5p84s3,17,18,3/4 adds criterion B,17,TRUE,TRUE,FALSE,PASS; ordered API readback and expected page elements confirmed,PASS; full-size 120 dpi review against source page 17; no added clipping or overlap
+108,p84,17,18,4/4 adds criterion C; complete source state,20,TRUE,TRUE,TRUE,PASS; ordered API readback and expected page elements confirmed,PASS; full-size 120 dpi review against source page 17; no added clipping or overlap
