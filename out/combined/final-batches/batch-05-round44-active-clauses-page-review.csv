@@ -1,0 +1,6 @@
+source_keynote_order,source_pdf_page,current_output_positions,decoded_build_event_count,decoded_build_chunk_count,disposition,evidence_and_open_question
+10,9,82–84,2,3,PASS; three cumulative source states expanded and reviewed,"Existing Round 13 evidence covers the basic idea, example formula, and truth table. See the Round 46 focused build review."
+11,10,85,0,0,"PASS; static source frame, no decoded builds",Source Keynote order 11 has zero build events/chunks; output 85 is the static page 10 composition. See the Round 46 focused build review.
+12,11,86–87,1,1,PASS; two states now represented,The All-at-Once apple:appear targets Table 1H. Output 86 hides the editable table; output 87 shows the complete table and matches the source final frame. See the Round 46 focused build review.
+13,12,88–90,2,2,PASS; three cumulative states now represented,"The table apple:appear precedes the automatic formal-definition apple:bc-pop. Output 88 has neither object, output 89 has the table without the banner, and output 90 has both; the final frame matches source. See the Round 46 focused build review."
+14,13,91–92,1,1,PASS; two states now represented,"The All-at-Once apple:bc-pop targets the under-what callout. Output 91 omits its editable panel, border, and three text lines; output 92 shows the final callout. See the Round 46 focused build review."
