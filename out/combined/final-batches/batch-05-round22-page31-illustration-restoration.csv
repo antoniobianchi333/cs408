@@ -1,0 +1,4 @@
+source_pdf_page,keynote_source_order,wip_output,native_slide_id,source_render_pixel_bounds,asset_path,slides_api_element_id,review
+31,32,194,p98,"0,937,263,1280",out/.build/wip-batch-05/page31-art-candidates/gnome-left.png,b5p98_left_gnome,Restored from source page render as a transparent cutout; text remains editable
+31,32,194,p98,"764,1036,948,1280",out/.build/wip-batch-05/page31-art-candidates/gnome-center.png,b5p98_center_gnome,Restored from source page render as a transparent cutout; text remains editable
+31,32,194,p98,"1438,942,1707,1280",out/.build/wip-batch-05/page31-art-candidates/gnome-right.png,b5p98_right_gnome,Restored from source page render as a transparent cutout; text remains editable

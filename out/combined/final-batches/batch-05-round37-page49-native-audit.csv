@@ -1,0 +1,8 @@
+output_slide,native_slide_id,api_revision,native_page_elements,editable_native_copy,speaker_notes_object_id,notes_text,notes_font_pt,order_check,result
+239,b5p116s1,Dcxkgj1zAOrSuw,7,yes,SLIDES_API2130343341_0,whitespace speaker note retained,9,ordered source chunk 1/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+240,b5p116s2,Dcxkgj1zAOrSuw,11,yes,SLIDES_API2130343341_2,whitespace speaker note retained,9,ordered source chunk 2/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+241,b5p116s3,Dcxkgj1zAOrSuw,18,yes,SLIDES_API2130343341_4,whitespace speaker note retained,9,ordered source chunk 3/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+242,b5p116s4,Dcxkgj1zAOrSuw,29,yes,SLIDES_API2130343341_6,whitespace speaker note retained,9,ordered source chunk 4/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+243,b5p116s5,Dcxkgj1zAOrSuw,37,yes,SLIDES_API2130343341_8,whitespace speaker note retained,9,ordered source chunk 5/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+244,b5p116s6,Dcxkgj1zAOrSuw,40,yes,SLIDES_API2130343341_10,whitespace speaker note retained,9,ordered source chunk 6/7,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw
+245,p116,Dcxkgj1zAOrSuw,42,original editable source,p116_g232,whitespace speaker note retained,9,final state/source order,PASS; confirmed at live Slides API revision Dcxkgj1zAOrSuw

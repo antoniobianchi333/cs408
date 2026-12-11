@@ -1,0 +1,3 @@
+slide_id,output_slide,object_id,issue_code,severity,source_comparison,disposition
+p37,37,p37_i2413,LITERAL_BULLET_CHARACTER,warning,exact source page 36 displays “• Does PC subsume CC?”,intentional source-preserved visual bullet; no change
+p37,37,p37_i2414,LITERAL_BULLET_CHARACTER,warning,exact source page 36 displays “• Does CC subsume PC?”,intentional source-preserved visual bullet; no change
