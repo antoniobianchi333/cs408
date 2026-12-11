@@ -36,8 +36,10 @@ status = (
     "Output 93 / page 14 is static with no decoded build. Focused API renders for outputs 86–93 were "
     "visually reviewed, and the page 12 final frame matches the previously reviewed final render. "
     "Fresh native readback confirms 249 ordered IDs and one explicit 9 pt notes run on each slide. "
-    "The remaining source/build review queue is 6 positions (2–7); these are "
-    "review targets, not confirmed defects or required new slides. Complete the remaining source/build "
+    "The remaining source/build review queue is 67 positions: Logic Coverage outputs 2–66 (65 source "
+    "pages), plus Active Logic Coverage outputs 78–79 (source orders 5–6). Orders 5 and 6 have "
+    "11 and 7 ordered reveal chunks; the two source pages likely need 18 added cumulative states. "
+    "These counts distinguish review targets from confirmed defects. Complete the remaining source/build "
     "reconciliation, full-deck visual and independent second pass, and package/order audits before acceptance."
 )
 
@@ -62,6 +64,12 @@ overrides = {
     "p79": "Final state 3/3: page 12 truth table and formal-definition banner after apple:appear then automatic apple:bc-pop (source Keynote order 13)",
     "p80": "Final state 2/2: page 13 complete under-what callout after its All-at-Once apple:bc-pop (source Keynote order 14)",
     "p81": "static page; source Keynote order 15 has zero decoded build events and chunks",
+    "p70": "static source page 3; source Keynote order 3 has zero decoded build chunks or transition; exact-source render comparison PASS",
+    "p71": "static final source page 4; source Keynote order 4 has one All-at-Once dissolve, with no intermediate reveal state; transition omitted",
+    "p72": "final source page 5; source Keynote order 5 has 10 By Row table chunks followed by one All-at-Once callout pop; 11 cumulative states remain to be represented before this final state",
+    "p73": "final source page 6; source Keynote order 6 has 7 By Paragraph chunks; 7 cumulative states remain to be represented before this final state",
+    "p74": "static source page 7; source Keynote order 8 is skipped in the source audit and has no decoded builds; exact-source render comparison PASS",
+    "p75": "static source page 8; source Keynote order 9 has only a transition, omitted per project rule; exact-source render comparison PASS",
     "p89": "Static source page 22; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 23",
     "p90": "Static source page 23; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 24",
 }

@@ -27,7 +27,7 @@ assert len(current) == 249
 assert len(prior) == 245
 assert len(focused) == 8
 
-pending = {str(n) for n in range(2, 8)}
+pending = {str(n) for n in range(2, 67)} | {"78", "79"}
 rows = []
 unchanged = 0
 different = []
