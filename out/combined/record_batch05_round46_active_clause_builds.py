@@ -64,13 +64,6 @@ overrides = {
     "p81": "static page; source Keynote order 15 has zero decoded build events and chunks",
     "p89": "Static source page 22; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 23",
     "p90": "Static source page 23; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 24",
-    "p68": "Static source page 1; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 1",
-    "p70": "Static source page 3; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 4",
-    "p71": "Static source page 4 final state; source Keynote order 5 has 11 cumulative build chunks; page-by-page visible states remain represented in adjacent outputs",
-    "p72": "Static source page 5 final state; source Keynote order 6 has 7 cumulative build chunks; page-by-page visible states remain represented in adjacent outputs",
-    "p73": "Static source page 6; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 7",
-    "p74": "Static source page 7; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 8",
-    "p75": "Static source page 8; zero decoded build chunks or transition; exact-source render comparison PASS; Keynote order 9",
 }
 
 rows: list[dict[str, str]] = []
