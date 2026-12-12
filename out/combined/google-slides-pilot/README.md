@@ -2,7 +2,7 @@
 
 This folder holds durable pilot documentation, source/build maps, rebuild scripts, and compact review reports. Older round logs may name local PPTX/PDF files that are absent from a fresh checkout. Keep rebuildable PPTX/PDF/render outputs and transfer scratch inside the project workspace, under ignored `out/.build/` where practical. For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`; see the [workspace-only artifact policy](../../MANUALLYCONVERT.md#temporary-render-and-export-files). The Google Drive `Pilots` folder is narrower and holds only small isolated native test decks.
 
-**Current project status:** All 16 batch decks are present in Drive. Batches 1–5 are accepted; Batches 6–16 remain WIP. Batch 6 is active at Slides API revision `JqRC3C52HV6E4Q`, with 69 ordered slides in its current map. Its fresh API PDF has 69 pages and SHA256 `a77bb369f13d5e4733162ac745272cbc75de2f68ce94f0001ffb8ed31108b05c`. The map covers dividers plus 42 Mutation Testing and 25 Randomized Testing source PDF pages; source audits identify 37 build-bearing slides in each source deck, whose cumulative states remain to be reconciled. Batch 6 has not passed full-size review or acceptance. See the [current project status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md#ordered-next-work--2026-12-11-2105-est), and [conversion audit](../SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
+**Current project status — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** All 16 batch decks are present in Drive. Batches 1–5 are accepted; Batches 6–16 remain WIP. Batch 6 is active at Slides API revision `JqRC3C52HV6E4Q`, with 69 ordered slides in its current map. Its fresh API PDF has 69 pages and SHA256 `a77bb369f13d5e4733162ac745272cbc75de2f68ce94f0001ffb8ed31108b05c`. The map covers dividers plus 42 Mutation Testing and 25 Randomized Testing source PDF pages; source audits identify 37 build-bearing slides in each source deck, but their identities have not been reconciled to the selected PDFs. Targeted API readback confirms p5/output 5 contains source page 4 and is not blank. The audit's separate seven-chunk By Paragraph record for Keynote slide order 5 is not yet aligned to a PDF page, so reconcile source identities before assigning builds or editing. Batch 6 has not passed full-size review or acceptance. See the [current project status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md), and [conversion audit](../SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
 The 2026-12-11 cleanup is complete: all 7,157 explicitly approved paths were deleted and verified absent. The manifest and ledger remain at [the manifest](../final-batches/cleanup-candidate-file-paths-2026-12-11.txt) and [ledger](../final-batches/cleanup-candidate-ledger-2026-12-11.csv).
 
@@ -15,9 +15,9 @@ The batch manifest is
 [`../editable-parts-manifest.json`](../editable-parts-manifest.json). Do not
 put a full batch deck in this pilot folder.
 
-Pilots are methods work, not project completion. No reason is a good reason to
-stop before all 16 final batches pass acceptance; continue the batch sequence
-while any later batch remains.
+Pilots are methods work, not project completion. The current batch work and
+ordered continuation are recorded in the [project plan](../../PLAN.md). Complete
+all 16 batch acceptance gates before marking the project complete.
 
 ## Historical project checkpoint — Round 184 (2026-12-01 20:15 Indianapolis; superseded)
 

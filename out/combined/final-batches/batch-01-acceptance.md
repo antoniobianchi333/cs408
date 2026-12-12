@@ -3,7 +3,7 @@
 **Status:** Accepted on 2026-11-29.
 **Acceptance review:** Round 58, following the Round 57 structural validation.
 
-**Project status sync — 2026-12-11 21:05 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. This sync changes no Batch 1 acceptance evidence. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
+**Project status sync — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. This sync changes no Batch 1 acceptance evidence. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 ## Historical live visual-status double-check — 2026-12-03
 

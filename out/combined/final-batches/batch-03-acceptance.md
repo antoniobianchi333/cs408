@@ -2,7 +2,9 @@
 
 **Accepted:** 2026-12-09. The same native Drive file was renamed to [CS408 Batch 3 - accepted - 313 slides (Round 312)](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit).
 
-**Current project context — 2026-12-11 21:05 EST:** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
+**Current project context — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. See the [current project status](../../../README.md#current-project-status), [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
+
+The round entries below are dated acceptance evidence, not live sequencing instructions. Batch 3 was accepted on 2026-12-09; Batches 4 and 5 have also since been accepted. Batch 6 is the active WIP.
 
 ## Final artifact
 
@@ -29,4 +31,4 @@
 
 ## Decision
 
-All required content, source/build, visual, native order, notes, package, and Drive checks pass. Batch 3 is accepted as of 2026-12-09. Continue with Batch 4 in numerical order, applying the same full review and acceptance requirements.
+All required content, source/build, visual, native order, notes, package, and Drive checks pass. Batch 3 is accepted as of 2026-12-09. The old instruction to continue with Batch 4 records the acceptance-time sequence; Batches 4 and 5 are also accepted. Batch 6 is now active, as reflected in the current project status.

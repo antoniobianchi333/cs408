@@ -4,7 +4,7 @@
 
 [Output index](../../README.md) · [Slide conversion runbook](SLIDE_CONVERSION.md)
 
-## Current access checkpoint — 2026-12-11 21:05 EST (America/Indiana/Indianapolis)
+## Current access checkpoint — 2026-12-11 22:33 EST (America/Indiana/Indianapolis)
 
 All 16 batch decks are present in Google Drive. Batches 1–5 are accepted; Batches 6–16 remain WIP. Batch 5 [CS408 Batch 5 - accepted - 265 slides (Round 67)](https://docs.google.com/presentation/d/1rsgMWEyjd2T4JSuV7554e8Uqjm1AyiqUzpo8zO0Zkjo/edit) retains its native file ID and project-root parent at revision `qXGxanXmPiZ0Sw`. Fresh post-rename Slides API readback confirms 265 unique native slides in exact [source-map](final-batches/batch-05-wip-source-map.csv) order. The 265-page API PDF is 4,151,192 bytes, SHA256 `05e9812facd870c6d59ef1432c29f6177daf9bccb7e969e018b08958cd6449e4`; all current renders match the reviewed Round 49 images. All slides have one explicit 9 pt note run and pass the 14-part API export package checks.
 
@@ -17,6 +17,8 @@ The current usage percentages are unavailable; the approved usage reader timed o
 **Historical access snapshot (superseded by the current checkpoint above):** The older Round 40 audit left five footer regions unresolved. Round 43 later replaced those regions with transparent source-derived artwork and recorded individual source comparisons as passing; the current deck remains pixel-identical to the Round 46 render for all five slides. The Round 40 and Round 41 ledgers are historical records, not current open defects.
 
 The 2026-12-11 user-approved cleanup is complete: all 7,157 exact manifest paths (2,070,643,401 bytes) were deleted and verified absent. Counts and bytes for survivors under the three approved roots are 11,525 files / 3,993,653,571 bytes; the sorted workspace-relative survivor path hash matches the recorded pre-delete SHA256 `fb33175e460b7f4a4a19281e03b820591f60dcb871bf8d4b6d23bbcebea47758`. Deletion actions were restricted to manifest paths. The [manifest](final-batches/cleanup-candidate-file-paths-2026-12-11.txt) and [ledger](final-batches/cleanup-candidate-ledger-2026-12-11.csv) remain preserved. No source assets or Drive decks were removed. Workspace-local scratch and temporary files stay under `/home/antoniob/git/cs408`; do not create files in `/tmp`.
+
+`GOAL.md` remains unchanged as instructed; its “Current starting point” is the original baseline. This access checkpoint, the [project plan](../PLAN.md), the top-level [README status](../../README.md#current-project-status), and live STATUS Doc carry the current batch state. Keep them synchronized after milestones and about hourly during sustained work.
 
 **Historical Batch 5 API edit record (Rounds 41–43; superseded):** The Round 41 opaque strips were replaced in Round 43 with transparent source-derived footer art. The focused Round 43 ledger records all five source comparisons passing; Round 49 confirms their renders are unchanged since the prior full-deck export.
 
@@ -52,6 +54,8 @@ All presentation reads, edits, exports, downloads, thumbnails, and metadata chan
 **Historical sequencing note — 2026-12-06 20:45 EST (current sequence is summarized above):** Batch14 is staged as [CS408 Batch 14 - WIP - needs fixes](https://docs.google.com/presentation/d/1npHk2O4XeqxtWTQQrV5vgfFA3wRT2Cts0peRoGroh0I/edit): 119 positions (116 source slides + 3 dividers), Slides API revision QI9dMYTMWAlLLQ, and 9 pt notes on all 119 slides. The fresh 119-page API PDF is 4,160,393 bytes (SHA256 ab23467cb9a17fbdb71c58f72027a8ab8032b60f9cdd50fd99925acbe749ddbd). All 119 pages were screened across six 80 dpi contact sheets; 28 visible findings are recorded in [the Batch 14 visual review](final-batches/batch-14-wip-visual-review.csv). Build expansion, source comparisons, repairs, and detailed acceptance review remain open. Staging all 16 WIPs is complete; resume Batch3 acceptance review next. Keep every unaccepted deck labeled WIP. After Batch3 acceptance, repair batches numerically from Batch4 and double-check every slide before acceptance and rename. Batch11 output43 has a documented right-edge clipping issue.
 
 ## Historical upload and operation records (dated evidence; current inventory is above)
+
+The entries below document their original staging or repair checkpoints. Their WIP labels, sample coverage, next-batch directions, revision IDs, and local scratch paths are historical snapshots; use the current inventory and acceptance records above for present status. Batch 5, for example, was staged under the same Drive ID and later accepted in place.
 
 ### Batch 11 WIP staging — initial API-verified draft
 
@@ -131,7 +135,7 @@ The connected Slides API WIP now has 167 ordered slides at revision `XluHVS7xwS1
 
 The native WIP was expanded from 158 to 162 slides at Slides API revision VeqxZcA_Mg7vzg. Outputs 81–85 are the five cumulative states from CFG source page 13 and source Keynote slide order 14: lead bullet, Compilers, Program analyses, Verifiers, and Bug Finder. The fresh connected-API Google PDF has 162 pages, 2,425,769 bytes, SHA256 bc521dd16a24d76f007b7375e6c4bf1123d731e8fa24da1d66ce6118c8126c50. Each new state was individually inspected at 120 dpi against the exact Fall source page and ordered build audit. The other 157 rendered slides match the prior individually reviewed images pixel-for-pixel by native slide ID. Fresh Slides API order readback matches the full 162-row live map exactly. The lower CFG touches the source canvas edge as it does in the source, with no additional clipping or overlap. See the [five-row Round 141 page13 state review](final-batches/batch-03-round141-cfg-page13-build-states-review.csv), [Round 141 full-batch verification](final-batches/batch-03-round141-final-full-batch-verification.csv), and [162-row WIP map](final-batches/batch-03-round34-wip-slide-map.csv). The visual gate is complete for this revision; Batch 3 remains WIP while source/build reconciliation and remaining acceptance gates are open.
 
-### Round 140 — current Batch 3 export and page12 states
+### Historical Batch 3 Round 140 — export and page 12 states
 
 A fresh Slides API read of the native Batch 3 WIP confirms 158 slides at revision GppUvyqj4pI35Q. The connected Drive API export and fetch produced a 158-page PDF (2,416,503 bytes; SHA256 02153c8daafdb5630a6d4d083b9551ca944e9a8d761ac5a8f555a8c557c388b6), then local rendering produced 158 review images. The 158-row map follows the API order, including outputs 77–80 (p13, SLIDES_API521532491_138, SLIDES_API521532491_69, and SLIDES_API521532491_0) before p14. All four page12 states were individually inspected at 120 dpi; 154 other images are pixel-identical to previously reviewed renders matched by native slide ID. The source final page includes a code/hint overlap, preserved in output 80 without new conversion drift. Review evidence: [Round 140 state review](final-batches/batch-03-round140-cfg-page12-build-states-review.csv), [full-batch verification](final-batches/batch-03-round140-final-full-batch-verification.csv), and [158-row map](final-batches/batch-03-round34-wip-slide-map.csv).
 
@@ -156,65 +160,65 @@ If an export exceeds the API limit, split only a temporary API copy into contigu
 
 The method is proven on Batch 2's 356-slide WIP: sixteen local PPTX packages cover all slide positions, with all 356 slide and notes parts present, passing ZIP CRC and internal relationship checks, and exact ordered ID matches from fresh Slides API reads. A 40-slide temporary copy of positions 081–120 measured 11,849,400 bytes, so it was replaced by two 20-slide contiguous copies. All 17 temporary copies were moved to Trash through Drive API after validation; the canonical WIP was unchanged. See the [Round 443 evidence](final-batches/batch-02-round443-api-split-export-and-package-validation.csv) and the detailed [large PPTX retrieval steps](../MANUALLYCONVERT.md#verified-api-only-method-for-large-pptx-retrieval).
 
-The Round 140 entry above records current Batch 3 API verification; the dated Round 417 and later evidence below records Batch 2 review history. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc. Historical revisions and observations remain as recorded in their round entries.
+The dated Round 140 entry above records an earlier Batch 3 API verification; the dated Round 417 and later evidence below records Batch 2 review history. All dated records preserve their then-current revision and findings. For current batch states, permissions, remaining gates, and sequencing, use the current access checkpoint above and the live STATUS Doc.
 
-### Round 417 — output 298 source-build content reconciliation
+### Historical Round 417 — output 298 source-build content reconciliation
 
 At revision `4BPq5gGtEkWb9w`, native readback of output 298 / p76 finds six editable page elements and 25 text runs. Its four examples — scalene (3, 4, 5), isosceles, not equilateral (3,3,4), equilateral (3,3,3), and impossible (-1, 0, 12) — match source All-at-Once build chunk 2021847 exactly. The available Fall and LibreOffice PDFs omit those examples, so exact visual comparison of the combined table-plus-examples layout remains an acceptance exception. See the [Round 417 map](final-batches/batch-02-round417-output298-source-content-review.csv) and the [expanded source/build map](final-batches/batch-02-expanded-slide-map.csv).
 
-### Round 416 — current native order and speaker-notes audit
+### Historical Round 416 — native order and speaker-notes audit
 
 At revision `4BPq5gGtEkWb9w`, native readback confirms all 356 slide object IDs match the 356-row source/build map in order. Every slide has a speaker-notes text object; all 1,441 speaker-notes text runs have explicit 9 pt font size. See the [356-row audit](final-batches/batch-02-round416-native-order-notes-audit.csv) and [expanded source/build map](final-batches/batch-02-expanded-slide-map.csv).
 
-### Round 415 — Input Space outputs 321–356 current-export review
+### Historical Round 415 — Input Space outputs 321–356 current-export review
 
 Outputs 321–356 were screened in cumulative source order. Output 356 was compared at 120 dpi with exact Fall PDF page 52; text, emphasis, line breaks, and hierarchy match closely, with no clipping or overlap. This completes the current-export sequence screen of all 356 WIP pages. The 356-row source/build map has unique contiguous output/WIP positions and 47 complete cumulative sequences; see [356-row source/build map](final-batches/batch-02-expanded-slide-map.csv). See the [Round 415 map](final-batches/batch-02-round415-inputspace-outputs321-356-current-export-review.csv) and [fresh renders](../.build/batch-02/round415-output321-356-review/).
 
-### Round 414 — Input Space outputs 295–320 current-export review
+### Historical Round 414 — Input Space outputs 295–320 current-export review
 
 Outputs 295–320 were screened in cumulative source order. Output 320 was compared at 120 dpi with exact Fall PDF page 46; text and values match, with the previously documented minor table-column proportion difference and no clipping. See the [Round 414 map](final-batches/batch-02-round414-inputspace-outputs295-320-current-export-review.csv) and [fresh renders](../.build/batch-02/round414-output295-320-review/).
 
-### Round 413 — Input Space outputs 268–294 current-export review
+### Historical Round 413 — Input Space outputs 268–294 current-export review
 
 Outputs 268–294 were screened in cumulative source order. Output 294 was compared at 120 dpi with exact Fall PDF page 34; the title, editable text, triangle diagram, and completed four-column table match closely, with no clipping or overlap. See the [Round 413 map](final-batches/batch-02-round413-inputspace-outputs268-294-current-export-review.csv) and [fresh renders](../.build/batch-02/round413-output268-294-review/).
 
-### Round 412 — Input Space outputs 240–267 current-export review
+### Historical Round 412 — Input Space outputs 240–267 current-export review
 
 Outputs 240–267 were rendered from the fresh 356-page Google PDF at revision `4BPq5gGtEkWb9w` and screened in cumulative source order across Input Space source slides 22–30. Output 267 was compared at 120 dpi with exact Fall PDF page 30; title, text hierarchy, emphasis, and line breaks match closely, with no clipping or overlap. See the [Round 412 map](final-batches/batch-02-round412-inputspace-outputs240-267-current-export-review.csv) and [fresh renders](../.build/batch-02/round412-output240-267-review/).
 
-### Round 411 — Input Space outputs 225–239 current-export review
+### Historical Round 411 — Input Space outputs 225–239 current-export review
 
 Outputs 225–239 were screened in cumulative order across source slides 18–21. Output 239 was compared at 120 dpi with exact Fall PDF page 21; content, emphasis, layout, and line breaks match without clipping or overlap. See the [Round 411 map](final-batches/batch-02-round411-inputspace-outputs225-239-current-export-review.csv) and [fresh renders](../.build/batch-02/round411-output225-239-review/).
 
-### Round 402 — Test Anatomy outputs 102–107 current-export screen
+### Historical Round 402 — Test Anatomy outputs 102–107 export screen
 
 Outputs 102–107 / source slide 38 / exact Fall page 37 were rendered from the fresh 356-page Google export at revision `4BPq5gGtEkWb9w` and screened in cumulative build order. The six states and editable hierarchy match. Output 107 retains a documented 11–18 pt lower placement across parts of the title/body layout; no clipping or overlap. See the [Round 402 map](final-batches/batch-02-round402-test-anatomy-outputs102-107-current-review.csv). The next slide is output 108, the Input Space Partitioning divider.
 
-### Round 401 — Test Anatomy outputs 99–101 wrap repair and review
+### Historical Round 401 — Test Anatomy outputs 99–101 wrap repair and review
 
 Outputs 99–101 / source slide 37 / exact Fall page 36 were reviewed from the fresh PDF. Output 101’s editable second-paragraph indent now keeps “checkable” on the source line; its 36 pt Source Sans Pro text, position, and paragraph content remain intact. Output 100’s body frame was restored and checked. All three cumulative states match their source build state, with no clipping or overlap. See the [Round 401 map](final-batches/batch-02-round401-test-anatomy-outputs099-101-wrap-review.csv) and [indent repair record](repair_batch02_test_anatomy_slide36_round401_paragraph_indent.py).
 
-### Round 405 — Input Space source slide 3, outputs 111–161 current-export review
+### Historical Round 405 — Input Space source slide 3, outputs 111–161 export review
 
 The fresh 356-page Google PDF at revision `4BPq5gGtEkWb9w` was rendered at 60 dpi and screened across all 51 cumulative states. The reveal sequence remains in order. Output 161 was rendered at 120 dpi and compared with exact Fall page 3; the final diagram, legend, text and hierarchy match with no clipping or overlap. See the [Round 405 map](final-batches/batch-02-round405-inputspace-slide03-current-export-review.csv). Next is output 162.
 
-### Round 410 — Input Space outputs 217–224 current-export review
+### Historical Round 410 — Input Space outputs 217–224 export review
 
 Outputs 217–224 / source slide 17 were screened in cumulative order from the fresh export. The repaired editable portrait is present from the first state. Output 224 matches exact Fall page 17; the Key Idea callout covers the same lower content region as in the source. See the [Round 410 map](final-batches/batch-02-round410-inputspace-outputs217-224-current-export-review.csv). Next is output 225.
 
-### Round 409 — Input Space outputs 212–216 current-export review
+### Historical Round 409 — Input Space outputs 212–216 export review
 
 Outputs 212–216 / source slide 16 were screened in cumulative order. Output 216 matches exact Fall page 16; the final Key Idea callout intentionally overlaps the same table/image region in the source. See the [Round 409 map](final-batches/batch-02-round409-inputspace-outputs212-216-current-review.csv).
 
-### Round 408 — Input Space outputs 209–211 current-export review
+### Historical Round 408 — Input Space outputs 209–211 export review
 
 Output 209 matches the static source page; outputs 210–211 preserve the two-step red X sequence in the order shown by the decoded source build. Full-size review of output 211 against exact Fall page 15 shows no clipping or overlap. See the [Round 408 map](final-batches/batch-02-round408-inputspace-outputs209-211-current-review.csv).
 
-### Round 407 — Input Space outputs 198–208 current-export review
+### Historical Round 407 — Input Space outputs 198–208 export review
 
 Outputs 198–208 / source slides 12–13 were screened from the fresh Google export in cumulative order. Outputs 202 and 208 were rendered at 120 dpi and compared with exact Fall pages 12–13. Output 208 retains the previously measured table-column proportion difference; the final sequence and content are intact without clipping. See the [Round 407 map](final-batches/batch-02-round407-inputspace-outputs198-208-current-export-review.csv). Next is output 209.
 
-### Round 406 — Input Space outputs 162–197 current-export review
+### Historical Round 406 — Input Space outputs 162–197 export review
 
 Outputs 162–197 / source slides 4–11 were screened from the fresh Google export at 60 dpi. Output 162 and the final state output 197 were rendered at 120 dpi and compared with exact Fall pages 4 and 11. The cumulative states remain ordered; those full-size comparisons show no clipping or overlap. See the [Round 406 map](final-batches/batch-02-round406-inputspace-outputs162-197-current-export-review.csv). Next is output 198.
 
