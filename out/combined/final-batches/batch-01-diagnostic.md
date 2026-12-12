@@ -1,8 +1,10 @@
 # Batch 1 diagnostic: Week 1
 
-**Current project sync — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** Batch 1 remains accepted, as do Batches 2–5. Batches 6–16 remain WIP; Batch 6 is active. See the [current plan](../../PLAN.md), [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [workspace-only file rule](../../MANUALLYCONVERT.md#temporary-render-and-export-files).
+**Current project sync — 2026-12-12 13:28 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted in the conversion pipeline. Batch 1 Pass 2 is complete on the same native deck; Batch 2 Pass 2 is next. Batches 6–16 remain WIP, with Batch 6 conversion source/build reconciliation to resume after Batch 2 Pass 2. See the [current plan](../../PLAN.md), [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [speaker-note soundtrack standard](../../MANUALLYCONVERT.md#speaker-note-soundtracks).
 
 **Batch 1 status:** The source/build order is decoded and all 52 build-bearing source slides are classified: 37 expand into 198 cumulative states and 15 remain static. The 272-row source/build map matches the 272-slide accepted native deck. Batch 1 has no open acceptance exception.
+
+**Pass 2 follow-up:** The same Drive deck is titled `CS408 Batch 1 - accepted - 272 slides (Round 57) - Pass 2`, Slides API revision `YDEkCIYxF9ajtQ`. All 238 instructional slides have expanded spoken soundtracks; original note text is preserved after the separator and every note run is 9 pt. API readback and fresh 272-page PDF render verification passed; all current slide renders match the previously reviewed images pixel-for-pixel. The page-level Pass 2 check records source-layout cutoff at outputs 199–203, and confirms output 204's prompt/code adjacency is present in the source. See the [acceptance follow-up](batch-01-acceptance.md#batch-1-pass-2-follow-up--2026-12-12-americaindianaindianapolis), [current full note ledger](batch-01-pass2-speaker-notes.csv), and the project-level [narration standard](../../MANUALLYCONVERT.md#speaker-note-soundtracks).
 
 Statements below about older active batches or pre-acceptance work are historical round notes. Current sequencing is summarized above.
 ## Accepted native deck and visual review

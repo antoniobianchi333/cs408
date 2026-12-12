@@ -1,0 +1,630 @@
+position,slide_object_id,title,soundtrack,original_notes
+"2","p2","CS 408:","Welcome to CS 408: Software Testing. Software is everywhere, and a basic question keeps coming up: what does this thing do? Think of a navigation app: we want to know whether it will choose a sensible route, and we test different trips to find out. In this course, we’ll learn principled ways to check software behavior and build confidence in the systems we use."," 
+"
+"35","p32","Acknowledgments","Before we get into the course, I want to acknowledge the people whose work made these materials possible. Pedro Fonseca and Lin Tan developed much of the content, building on work by Suresh Jagannathan and the textbook. We’ve also drawn on teaching materials from Paul Ammann and Jeff Offutt at George Mason. If something in the course works especially well, these people deserve much of the credit; and since this is my first time teaching it, we may discover a few bugs together.","Before I get into what we’ll be covering in this course, I need to note a couple of things. 
+The material for this course was largely developed by Pedro and Lin, based on stuff from Suresh and the textbook. 
+This is the first time I’m teaching the course, so there will be hiccups / bugs, but that’s how we go. 
+"
+"36","p33","What","Let me give you a sense of what you’ll be able to do by the end of CS 408. We’ll learn practical ways to build more reliable software, think carefully about whether our tests are actually good, and use tools to help us test. The goal is not just to memorize a list of testing techniques; it’s to make you a more thoughtful developer."," 
+"
+"37","p34","What","The first thing I want you to take from this course overview is that testing helps us build more reliable software. We cannot prove that every program is perfect, but we can find problems earlier and gather evidence that important behavior works. As we go through the semester, we’ll learn techniques you can use in your own projects, not just terms to memorize for an exam."," 
+"
+"38","p35","What","Reliability starts with principled testing. Instead of choosing inputs at random and hoping for the best, we’ll learn how to choose them for a reason, based on the behavior we want and the risks we care about. A good developer can explain why a test is useful and what it does—or does not—tell us."," 
+"
+"39","p36","What","We’ll also ask how much of a program our tests actually exercise. Coverage measures help answer that question, but a high coverage number is not the same as correctness. For example, a test could execute every line and still assert the wrong answer. We’ll learn what different coverage criteria measure, how they compare, and where their blind spots are."," 
+"
+"40","p37","What","And we’ll study tools that automate parts of testing. Some tools generate inputs, some inspect program behavior, and some analyze code for potential problems. A generator might try hundreds of input combinations that would be tedious to write by hand. Automation expands what we can check, but we still need to understand what a tool tells us, what assumptions it makes, and when its result needs human judgment."," 
+"
+"41","p38","What","Let me also be clear about what this course is not. Software testing is a broad subject, and we are not going to follow one prescribed sequence of development phases or treat testing as a final inspection at the end. We’ll consider testing as something that supports development throughout the process."," 
+"
+"42","p39","What","So, this is not a waterfall course. We will not spend the semester marching through a single linear process where all coding happens first and testing comes last. In practice, we may test an idea while it is still being designed, test a small function as we implement it, and test the integrated system later. We’ll look at different ways to reason about software and when each approach is useful."," 
+"
+"43","p40","What","This is not simply a survey of quality assurance roles or organizational checklists. We’ll focus on the technical ideas that help us design tests, understand evidence, and find defects in software. For example, we will ask how to choose an input that distinguishes a correct program from one with a plausible fault. Those ideas are useful whether you work on a large QA team or test code you wrote yourself."," 
+"
+"44","p41","What","And this course is not a manual for one particular testing tool. Tools change, and each one has limits. A test written for one framework may look different in another language, but the central questions remain: what behavior do we expect, and what evidence will check it? We’ll use tools where they help while building principles you can apply across languages, systems, and toolchains."," 
+"
+"45","p42","Who (you’ll be after CS 408)","Turn to someone sitting near you and introduce yourself. Then take a minute to compare answers to the pineapple-on-pizza question: yes or no? You may already have strong evidence for your answer, or you may be willing to run another experiment at lunch. This is a low-stakes way to get to know the people around you before we start tackling software testing together."," 
+"
+"46","p43","Who (are you today)","Before we go further, let’s find out what testing experience you already have. I’ll name a kind of tool; if you’ve used it, hum when I pause. There are no right answers and this is not a test of your background. The point is to see which examples we can build on together."," 
+"
+"47","p44","Who (are you today)","First, have you used unit-testing frameworks such as JUnit? These let us write small, repeatable checks around individual functions or components. For example, if a function adds two integers, we can check that add(2, 3) returns 5 and that adding zero leaves a value unchanged. Hum if you have used a unit-testing tool."," 
+"
+"48","p45","Who (are you today)","Have you tried property-based testing tools such as Hypothesis or QuickCheck? Instead of writing a separate test for every example, we describe a property that should hold and let the tool generate many inputs. That can reveal edge cases we might not think to write ourselves. Hum if you’ve tried it."," 
+"
+"49","p46","Who (are you today)","Have you used dynamic analysis tools such as Valgrind? These observe a program while it runs and can identify issues such as invalid memory accesses or memory leaks. The tool can only report what it sees in those executions, so the inputs still matter. Hum if you have used one."," 
+"
+"50","p47","Who (are you today)","What about automated program analysis tools such as Coverity, FindBugs, or KLEE? They examine code or executions to identify potential defects, often beyond the cases a developer has manually tested. A static analyzer might warn about a value that could be null; a symbolic tool might explore multiple paths through a function. Their results need interpretation, but they can help us find problems earlier. Hum if you’ve used one."," 
+"
+"51","p48","Who (are you today)","And finally, have you used a coding agent to help write tests? As these tools become more common, we still need the same discipline: check whether the test captures intended behavior, whether its expected result is sound, and whether it covers a useful case. Hum if you’ve tried an agent for testing."," 
+"
+"52","p49","Why test?","Why should we spend time testing? A useful way to answer is to look at what can happen when software behaves incorrectly. In the next example, we’ll see that the cost is not just a failed test or a few minutes of debugging; in some systems, a defect can have a very large real-world consequence.","This is the old story
+Software failures are costly!
+Software failures costed $1.7 trillion dollars in a year! [Tricentis: Software Fail Watch 2018]
+One hour downtime costs > $6M on average [Gartner’98]
+Bugs account for 30% of system failures [Marcus’00]
+Contribute to 55% of most severe vulnerabilities
+$22.2B annual potential costs reduction from feasible infrastructure improvements  [NIST’02]
+Testing is an effective way to avoid software failures!
+"
+"53","p50","Why test?","The slide gives a striking historical example: an integer overflow during the Ariane 5 launch caused the rocket to fail, with losses reported at about 370 million dollars. The technical lesson is that a value that was safe in one context may exceed the assumptions in another. Testing across realistic input ranges and checking those assumptions can help catch this class of defect before deployment.","This is the old story
+Software failures are costly!
+Software failures costed $1.7 trillion dollars in a year! [Tricentis: Software Fail Watch 2018]
+One hour downtime costs > $6M on average [Gartner’98]
+Bugs account for 30% of system failures [Marcus’00]
+Contribute to 55% of most severe vulnerabilities
+$22.2B annual potential costs reduction from feasible infrastructure improvements  [NIST’02]
+Testing is an effective way to avoid software failures!
+"
+"54","p51","What if I don’t care about rockets?","You might be thinking, “I’m not building a rocket, so why should I care about testing?” That’s exactly the right question. Let’s broaden the examples. The same kinds of reliability problems can affect systems much closer to everyday life, including transportation, communications, power, and the online services we rely on."," 
+"
+"55","p52","","Look at this image of a satellite view of a large electrical grid. Think about how many communities and services depend on a network like this. When a problem starts in one place, the effects can travel through connected parts of the system. The next example shows how quickly that can happen.","What’s wrong with this picture?
+"
+"56","p53","Ooops…","On August 14, 2003, a sequence of transmission-line and generator outages led to a major blackout across parts of the United States and Canada. The events cascaded across the connected power system in only seconds. This example reminds us that complex failures often involve interactions between components; a local problem can have consequences far from where it began."," 
+"
+"57","p54","What if I don’t care about the power grid?","If the power grid feels like a special case, consider the online services you use every day. Many websites depend on shared cloud infrastructure. When a provider has a disruption, services that seem unrelated can become unavailable at the same time. Testing helps teams reason about those dependencies and how their software responds when they fail."," 
+"
+"58","p55","","This example points to a cloud-service outage. When a widely used provider has a disruption, websites and services built on top of it can become unavailable together. As software developers, we need to think about those dependencies and what happens when a component is slow, unreachable, or returns an unexpected result."," 
+"
+"59","p56","Why test?","So, why test? Because sooner or later each of us will be responsible for code that someone depends on. Testing gives us evidence about whether the program does what we intend, and helps us catch mistakes before they reach users. It does not remove all risk, but it makes our reasoning about behavior more concrete.","The role of testing is more important than ever. Why?
+At some point, you are responsible for your code. How can you be sure it does what it should?
+"
+"60","b1o060_slide","Testing allows us to build confidence that a program behaves as intended.","Testing can increase our confidence that a program behaves as intended. When we run tests, we check selected inputs and observe whether the outcomes match what we expect. For a password checker, we might test a valid password, an empty one, and one just below a length limit. Passing those cases is useful evidence, but it only covers the behaviors and properties we actually checked.","The role of testing is more important than ever. Why?
+At some point, you are responsible for your code. How can you be sure it does what it should?
+"
+"61","b1o061_slide","Testing allows us to build confidence that a program behaves as intended.","Testing is not perfect, and it cannot tell us that no defect exists just because the tests we ran passed. A test suite may miss important inputs, or our expectations may be wrong. So we should treat passing tests as evidence that raises confidence, not as a mathematical guarantee that the program is flawless.","The role of testing is more important than ever. Why?
+At some point, you are responsible for your code. How can you be sure it does what it should?
+"
+"62","b1o062_slide","Testing allows us to build confidence that a program behaves as intended.","To test a program, we need a hypothesis about what it should do. For a shopping cart, for example, we might expect that adding an item increases the total by that item’s price. A test then checks whether the program’s actual result agrees with that expectation. Without a clear expected behavior, we cannot tell whether an output is correct.","The role of testing is more important than ever. Why?
+At some point, you are responsible for your code. How can you be sure it does what it should?
+"
+"63","p57","Testing allows us to build confidence that a program behaves as intended.","We’ll call the program or component we are testing the system under test, or SUT. The SUT might be a whole application, a service, or a single function. If we test a payment service through its request-and-response interface, the service is our SUT; if we test just its tax calculation function, that function is the SUT. Being clear about the boundary tells us what inputs we can provide and what results or side effects to observe.","The role of testing is more important than ever. Why?
+At some point, you are responsible for your code. How can you be sure it does what it should?
+"
+"64","b1o064_slide","Testing allows us to build confidence that a program behaves as intended.","There are different amounts of information we can have about a system under test. In a black-box view, we know how to supply inputs and observe results, but we do not rely on the implementation details. That is useful when testing through a public interface, as a user or another component would.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"65","b1o065_slide","Testing allows us to build confidence that a program behaves as intended.","For black-box testing, we choose inputs at the system’s interface and observe what comes back. We do not need to know which lines of code run internally. For example, a client can send a request to a service and check the response code and returned data. We might check that a request for a missing account returns a not-found response, without knowing how the service stores its accounts.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"66","b1o066_slide","Testing allows us to build confidence that a program behaves as intended.","A test oracle tells us what result we expect for a given test. Sometimes the answer is easy to compute; for example, adding two small integers has a clear expected sum. In other cases, the correct result may be difficult to know, so constructing a good oracle is itself part of the testing problem.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"67","b1o067_slide","Testing allows us to build confidence that a program behaves as intended.","With a gray-box view, we know something about the system’s design or internal structure, even if we do not inspect every implementation detail. That extra information can help us choose tests that exercise important boundaries. For example, if we know requests pass through a cache before reaching a database, we can test a cache hit, a cache miss, and a stale entry. We use internal knowledge to select inputs while judging behavior through the system’s interface.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"68","b1o068_slide","Testing allows us to build confidence that a program behaves as intended.","A white-box view uses information about the program’s implementation. We can use control flow, data flow, or code structure to choose tests and measure which parts are exercised. For example, if a function has one branch for an empty list and another for a nonempty list, we can select inputs that take both branches. Even executing every line does not guarantee correct expectations or coverage of every important behavior.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"69","b1o069_slide","Testing allows us to build confidence that a program behaves as intended.","An oracle matters in every testing perspective. For a black-box test, we need to know which externally visible result is correct. With more internal knowledge, we may also check intermediate states or invariants. But seeing that code ran is not enough; we still need a reasoned expectation for its behavior.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"70","b1o070_slide","Testing allows us to build confidence that a program behaves as intended.","Black-box, gray-box, and white-box describe how much information guides our testing. They are not mutually exclusive: a practical test strategy can combine them. We may begin with expected user behavior, then inspect the code to find a boundary case worth testing. For a file-upload feature, we can check the public result while using implementation knowledge to include an empty file or a file just over the size limit.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"71","p58","Testing allows us to build confidence that a program behaves as intended.","The central question remains the same across these perspectives: what behavior do we expect, and what evidence would show that the program violates it? Choosing inputs and a suitable oracle is the heart of test design. If a list is supposed to be sorted, we need both interesting inputs and a way to decide whether the output is actually in order. We’ll return to this pairing of test data and expected behavior throughout the course.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"72","b1o072_slide","Testing allows us to build confidence that a program behaves as intended.","We have introduced the system under test, the inputs we provide, and the oracle that tells us what result to expect. These pieces form a simple picture of testing: choose a case, run the system, and compare what happened with what should happen. The course objectives build on that foundation, from designing individual tests to applying broader testing and analysis techniques.","At some point, you are responsible for your code. How can you be sure it does what it should?
+A key theme of this class is how to write tests, and how we can leverage knowledge to generate meaningful tests.
+"
+"73","b1o073_slide","Who (you’ll be after CS 408)","Our first objective is to help you write better tests. That means starting from intended behavior and choosing inputs that distinguish correct behavior from plausible defects. Suppose a function returns the maximum value in a list: the empty list, a one-item list, and a list whose maximum is first are meaningfully different cases. A useful test has a clear reason for existing and a clear expected result."," 
+"
+"74","b1o074_slide","Who (you’ll be after CS 408)","We also want you to evaluate a test suite rather than judge it only by how many tests it contains. Coverage criteria and mutation testing provide different kinds of evidence about a suite. Each measure has limitations, so part of the skill is explaining what the results mean and what they cannot establish."," 
+"
+"75","p59","Who (you’ll be after CS 408)","For this first objective, we also want you to reason about how software behavior is specified. A few examples can tell us what should happen in particular cases, while a contract can state a rule that applies to a whole range of inputs. Stronger specifications can provide more precise assurance, but they take time to write and maintain. You should be able to compare those costs and benefits rather than assume one style fits every situation."," 
+"
+"76","b1o076_slide","Who (you’ll be after CS 408)","The second objective is to test more systematically. We will learn ways to generate and execute tests with automation, so that we can examine more cases than we could reasonably create by hand. Automation makes testing repeatable and broadens our reach, but we still need to select useful properties and interpret the results."," 
+"
+"77","p60","Who (you’ll be after CS 408)","Systematic testing also includes dynamic and static analysis. Dynamic techniques examine executions; static techniques analyze code without running it. A dynamic memory checker can catch an invalid access when a test exercises it, while a static analyzer may flag the risky operation before that input is known. Both can reveal potential defects and both can produce warnings that require judgment, so we’ll compare their evidence and limits."," 
+"
+"78","b1o078_slide","Who (you’ll be after CS 408)","Our third objective is to test more effectively by comparing techniques in context. A technique may provide strong assurance but require detailed specifications, or it may be easy to apply while missing some kinds of defects. We’ll consider the information each method needs, the effort it takes, and the confidence it gives us.","Another theme running through the class: there are trade-offs here.
+"
+"79","p61","Who (you’ll be after CS 408)","Testing also includes communicating what went wrong. A small, reproducible failure-inducing input is often much more useful than a large failing scenario. If a program fails on a thousand-item file, we can try to reduce it to the few entries needed to trigger the problem. A good defect report then records those inputs, the actual result, and the expected behavior so another person can reproduce and investigate it.","Another theme running through the class: there are trade-offs here.
+"
+"80","b1o080_slide","Recap","Let’s wrap up this introduction. We’ve covered the course logistics and the broad goals: design meaningful tests, evaluate what they tell us, and use systematic techniques and tools. Next time we’ll start with a distinction that makes the rest of testing easier to discuss: faults, errors, and failures."," 
+"
+"81","b1o081_slide","Recap","First, remember the practical course logistics we discussed: how the class will run, where to find materials, and how to stay in touch. Those details make it easier to focus on the technical work. If you are unsure where an announcement or assignment will appear, check the course site and ask."," 
+"
+"82","b1o082_slide","Recap","We also introduced the course overview: we’ll learn to design useful tests, evaluate the evidence they provide, and apply systematic testing and analysis techniques. For example, later we may compare a hand-written unit test with generated tests and ask what each one can reveal. The goal is not simply to collect tools; it is to make defensible choices about how to test a program."," 
+"
+"83","b1o083_slide","Recap","Next time, on August 25, we’ll begin the technical material. We’ll look at what it means for software to contain a fault, how that fault can lead to an incorrect internal state, and when the state becomes an externally visible failure. For instance, a wrong loop bound can leave a counter too small, but we need a suitable input before that mistake changes the returned result."," 
+"
+"84","p62","Recap","Our next topic is “Beyond Bugs: Faults, Errors, and Failures.” These words describe different points in a causal chain, and keeping them separate helps us explain why a test exposes a problem—or why it does not. Bring that distinction to mind as we start the next lecture."," 
+"
+"86","p64","Beyond Bugs:","We often say that bugs are everywhere, but a bug is hidden in the code. We usually cannot point to it just by looking at the program from the outside. What we can observe is a failure: a result that does not meet the behavior we expected. Today we will use those visible failures as evidence and work backward to the underlying fault, while keeping the ideas of fault, error, and failure separate.","Learning Objectives:
+- Distinguish between faults, errors, and failures
+"
+"87","b1o087_slide","Game Plan","Last time we got oriented to the course: we covered the logistics and introduced what software testing is for. Today we will build on that foundation. We are going to give precise names to different kinds of things that people casually call bugs, and those names will help us reason more carefully about a test result.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"88","b1o088_slide","Game Plan","We have already covered the course logistics and the course introduction. There are no additional announcements to take up here, so we can turn to the technical material. The point of this short recap is simply to place today’s lecture in the course: we are moving from why testing matters to a more precise model of what can go wrong during execution.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"89","b1o089_slide","Game Plan","The course logistics and introduction are behind us, so we can focus on the lecture itself. We will distinguish three things: a defect in the program, an incorrect internal computation, and a result that is visibly wrong. In a counting function, a loop that skips the first element is the fault; a count that is too small is the error; and returning the wrong total is the failure.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"90","b1o090_slide","Game Plan","There is no new announcement for today. That leaves us with three connected topics: the difference among faults, errors, and failures; a model of program executions as test runs; and the relationship between testing and debugging. As we go, we will use small examples so that each distinction has a concrete meaning.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"91","b1o091_slide","Game Plan","There are no new announcements to add today. The substance of the lecture is ahead of us: first the terms fault, error, and failure, then a model of program executions during a test, and finally the relationship between testing and debugging. We will use a small counting example throughout, which should make it easier to see how a hidden code defect can turn into an observable wrong answer.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"92","b1o092_slide","Game Plan","For today, we will look at faults, failures, and errors. These words are often used interchangeably in everyday conversation, but in software testing they name different events or conditions. If we can tell them apart, we can describe a bug report more precisely and reason about what a test did or did not demonstrate.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"93","b1o093_slide","Game Plan","The first topic is the distinction among faults, failures, and errors. A fault is a defect in the software, an error is an incorrect internal state during execution, and a failure is behavior that violates what we expected to observe. We will test these definitions against examples rather than relying on the words alone.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"94","b1o094_slide","Game Plan","Next we will model program executions as test runs. A test gives the program an input, the program passes through internal states, and we observe some result. Thinking in those steps lets us ask where a fault was exercised, whether it changed the computation, and whether that change became visible.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"95","p65","Game Plan","We will also separate testing from debugging. Testing helps us observe whether behavior is wrong and provides evidence about when it happens. Debugging uses that evidence to locate and repair the cause. They are closely related, but finding a failure is not yet the same as finding the fault that produced it.","The name of the game is to make testing a more rigorous scientific process. The first question we need to ask is why test? 
+"
+"96","p66","An Analogy","Think about what happens when you visit a doctor. You begin with a symptom, explain what you are experiencing, and the doctor uses a mental model of the body to form possible explanations and gather evidence. The doctor does not infer the exact cause from the symptom alone. We will take a similar approach with software: describe what we observe, build a model, and use tests to investigate possible causes.","Sometimes when we’re not feeling well, we say “I’ve got a bug”.
+When we go to the doctor, however, we need to be more precise. The doctor asks us what’s wrong, they formulate a hypothesis, they test, poke, and prod, and then they suggest a remedy. 
+"
+"97","p67","An Analogy","A doctor can reason about symptoms because medical training provides a model of how the body works. In this lecture we are going to build a simpler model for how programs work. We do not need to model every physical detail of the computer; we need a model that lets us explain how code and input produce behavior, and how a defect might affect that behavior.","Importantly, this is all framed in terms of a mental model of how the human body works, which they’ve acquired from years of medical school.
+Today, we’re going build up a mental model of how programs work, so that we can talk about a different kind of bugs. 
+"
+"98","p68","An Analogy","Why do we test? The humorous answer on the next slide is that we enjoy torturing computer science students. The serious answer is that testing helps us discover software bugs by finding behavior that is wrong. Once we have an observed failure, we can investigate what caused it and decide how to fix the program.","Importantly, this is all framed in terms of a mental model of how the human body works, which they’ve acquired from years of medical school.
+Today, we’re going build up a mental model of how programs work, so that we can talk about a different kind of bugs. 
+"
+"99","b1o099_slide","Why do we test?","The joke is that we test to torture computer science students. That is not a very satisfying engineering goal, of course. We test because software can behave incorrectly in ways that are hard to predict just by reading the source, and a carefully chosen input can make the problem visible.","We are trying to be more scientific here.
+"
+"100","b1o100_slide","Why do we test?","The joke about torturing computer science students is crossed out because it is not the real purpose of testing. We are not trying to make the work unpleasant; we are trying to find software defects before they cause harm. A good test is an experiment: it gives us evidence about whether the program meets its intended behavior.","We are trying to be more scientific here.
+"
+"101","p69","Why do we test?","The real answer is that we test to find software bugs. More precisely, we look for failures: observable behavior that disagrees with what the program is supposed to do. We cannot always see the fault directly, but a well-chosen test can expose its effects and give us a concrete case to investigate.","We are trying to be more scientific here.
+"
+"102","b1o102_slide","What is a bug?","What is a bug? The word has an everyday meaning, but in software we use it for a defect or flaw that can make a program behave incorrectly. The word’s history is older and more complicated than the familiar story about an insect in a computer, so let’s look at both the ordinary definition and the historical examples.","I feel a bit attacked. Bugs appear in more than just software— 
+ 
+
+
+"
+"103","b1o103_slide","What is a bug?","The first dictionary meaning shown here is an insect. That is the sense most of us picture when we hear the word “bug.” In this lecture, though, the word is a metaphor: software does not contain little insects, but it can contain defects that interfere with the behavior we intended.","I feel a bit attacked. Bugs appear in more than just software— 
+ 
+
+
+"
+"104","b1o104_slide","What is a bug?","The second meaning is the one we use in computing: an unexpected defect, fault, flaw, or imperfection. For example, if a method is supposed to count every zero in an array but skips the first element, that defect is a software bug. The word is informal; later we will use the more precise terms fault, error, and failure.","I feel a bit attacked. Bugs appear in more than just software— 
+ 
+
+
+"
+"105","p70","What is a bug?","Here is the dictionary’s software-related example: “The software was full of bugs.” That sentence is familiar, but it hides several different questions. Which defects are present? Which inputs expose them? Do they actually produce incorrect internal states, and do those states change what a user sees? The rest of the lecture gives us vocabulary for answering those questions.","I feel a bit attacked. Bugs appear in more than just software— 
+ 
+
+
+"
+"106","p71","What is a bug?","This quotation from Thomas Edison shows that the word “bug” was already being used for technical difficulties in the nineteenth century. Edison describes small faults and difficulties appearing after an invention is built, and the work required to understand them. So the word did not originate with computers; the quotation gives us an earlier example of the same metaphor.","Words have different roots— bugge in middle english was used for words for monsters — bugaboo, for example.
+"
+"107","p72","What is a bug?","There is also the famous moth story. In 1947, the Mark II team at Harvard found a moth caught in a relay and recorded it as an actual bug. Grace Hopper later helped popularize the story. It is a memorable example, but it is not the origin of the word: Edison’s quotation shows that engineers used “bug” for technical faults decades earlier.","Of course, sometimes they coincide: 
+U.S. Navy Rear Adm. Grace Hopper, a computer pioneer, popularized a story about a moth that caused a problem in an early electromechanical computer.[7] While Hopper was working on the Mark II and Mark III as Harvard faculty in about 1947, operators traced an error in the Mark II to a moth trapped in a relay. The moth was removed from the mechanism and taped in a log book with the note ""First actual case of bug being found."" [8] Reportedly, the operators, including William ""Bill"" Burke, later of the Naval Weapons Laboratory, Dahlgren, Virginia,[9] were familiar with the engineering term and probably making a pun by conflating the two meanings of bug (biological and technical).
+"
+"108","p73","Let’s find a bug","Let’s inspect the code instead of guessing. The method is called numZero, and its purpose is to count how many entries in an integer array are zero. The loop begins with i equal to 1. Arrays in Java start at index 0, so the first element is skipped. If the array is [0, 0, 0], the method checks only the second and third entries. Before we run it, notice that this gives us a concrete prediction to test.","Okay, so a bug is an unexpected defect 
+Is there a bug in this program?
+Let’s go to the editor!
+"
+"109","p74","We just found a bug","The program has a bug: its loop skips the first array element. A useful test is one that makes that mistake visible. If we pass [0, 0, 0], the intended answer is three, but the code counts only two. This is the first distinction to hold onto: the defect is in the code, while the failure is the incorrect result we observe for a particular test.","We are trying to be more scientific here.
+"
+"110","b1o110_slide","Bugs versus Failures","The IEEE glossary gives us a more precise way to talk about bugs. We are going to separate three concepts that are often blended together: failure, fault, and error. They describe different parts of a program’s behavior. Having a clear expectation is essential, because without knowing what the program should do, we cannot decide whether an observed result is wrong."," 
+"
+"111","b1o111_slide","Bugs versus Failures","A failure is observed behavior that is incorrect with respect to expected behavior. The phrase “with respect to” matters: we compare what the program did with what its specification or contract says it should do. A result can be surprising without being a failure if it is still allowed by the specification. We will make this concrete with the numZero example."," 
+"
+"112","p75","Bugs versus Failures","For numZero([0, 0, 0]), the observed result is 2, but counting the three zero entries gives an expected result of 3. That mismatch is a failure. Notice that the failure is something we can observe at the method boundary: we supplied an input and got the wrong output. We have not yet explained why the wrong output occurred; that investigation comes next."," 
+"
+"113","p76","We just found a bug","The two pictures distinguish a bug from a failure. The first picture is the defect sitting in the software; the second is the bad outcome that appears when it affects an execution. The labels are playful, but the distinction is serious: a defect can remain hidden for many inputs, and a visible failure is evidence that some execution produced behavior outside our expectations.","We are trying to be more scientific here.
+"
+"114","p77","Great Expectations","The definition of failure already contains an important requirement: we must know what behavior was expected. For numZero, the contract says that for a non-null array we return the number of occurrences of zero. That contract tells us that an array with three zeros should produce three. Only after we establish that expectation can we call the observed result of two a failure.","Consider a doctor: 
+- 
+"
+"115","p78","Let’s find a bug","Now consider a different input: what happens if we call numZero with null? The method’s contract says that null should cause a NullPointerException. So a crash in this case is not automatically a failure; we have to compare it with the specified behavior. Keep that question in mind as we distinguish a crash from a failure more generally.","If I call numZero on null, what will happen?
+"
+"116","p79","Question:","Is a crash always a failure? Not necessarily. A crash is an observation, and whether it is incorrect depends on what the program is supposed to do. If a small demonstration program is intentionally designed to trigger a segmentation fault so we can study it, then the crash is the expected result. What do you think the answer should be for an ordinary application?"," 
+"
+"117","p80","Question:","Here is the example: suppose I deliberately write a program to demonstrate what a segmentation fault looks like. In that context, the crash is the intended outcome, so calling it a failure would be wrong. We need to judge behavior against the goal of this particular program, not against a universal rule that every crash is bad."," 
+"
+"118","p81","Let’s find a bug","This version of numZero includes an explicit contract: null causes a NullPointerException; otherwise, the method returns the number of zeros. That means calling numZero(null) and getting the exception is expected behavior. But for a non-null array such as [0, 0, 0], the loop still starts at index 1, so it returns the wrong count. The contract helps us evaluate both cases accurately.","Okay, so a bug is an unexpected defect 
+Let’s go to the editor!
+"
+"119","b1o119_slide","failures versus X","Let’s use the class demonstration as a thought experiment. If the professor’s goal is to show what a segmentation fault looks like, then a crash is part of the planned behavior. The question “Is a crash always a failure?” forces us to state the expectation before judging what we observe."," 
+"
+"120","b1o120_slide","failures versus X","In this particular program, a crash is not a failure because the program is meant to demonstrate a segmentation fault. The same event could be wrong in a different program. For example, an editor that crashes while saving a document violates the behavior users rely on, whereas a crash in a deliberately crashing demonstration may be exactly what we intended."," 
+"
+"121","p82","failures versus X","For this course, unless we explicitly say otherwise, we will treat crashes and hangs as failures. That gives us a practical default for ordinary software tests. The example from the previous slide still matters: a specification can make a crash intentional, but absent such a specification, an application that crashes or stops responding has failed to provide its expected service."," 
+"
+"122","p83","Let’s fix our bug failure","The method returns 2 when the expected result is 3, so we have identified an observable failure. The code shows a likely cause: the loop starts at index 1 and never examines index 0. This is a useful debugging clue, but keep the concepts separate: the mismatch is the failure, and the incorrect loop bound is the suspected fault.","Let’s go to the editor!
+"
+"123","p84","Let’s fix our bug failure","Now the loop starts at index 0, so it checks every array entry. For [0, 0, 0], the expected count is three and the observed count is also three. This test no longer shows a failure. We have repaired the behavior for this example by correcting the loop’s starting index; more tests would help us check that the repair works for other inputs too.","Let’s go to the editor!
+"
+"124","p85","We just fixed a failure","We have fixed the failure for the test we ran: the method now returns the expected count. But debugging does not end with observing that one result changed. We should identify the root cause precisely, because that tells us what we repaired and suggests what other inputs might reveal related mistakes.","If we want to fix a failure, we need to find the root cause.
+We are trying to be more scientific here.
+"
+"125","b1o125_slide","Bugs versus Faults","People often use “bug” for any problem, but the IEEE vocabulary lets us be more exact. We have already defined a failure as incorrect observed behavior. Now we will add the fault: the static defect in the software that can lead to that behavior. With numZero, the method’s loop bound is wrong even before any test is run.","What’s the right way to think about a fault? It’s the point in a program that needs to be fixed to make the failure go away. 
+A human mistake in thinking or requirements understanding.
+A typo. 
+Misunderstanding what a program construct does: array indexing, for example.  
+"
+"126","b1o126_slide","Bugs versus Faults","The first term in our comparison is failure. It describes behavior we observe from a running program and judge against its expected behavior. We can run a test and see that numZero returns 2 instead of 3. That observation is about an execution; next we will name the defect in the code that makes this result possible.","What’s the right way to think about a fault? It’s the point in a program that needs to be fixed to make the failure go away. 
+A human mistake in thinking or requirements understanding.
+A typo. 
+Misunderstanding what a program construct does: array indexing, for example.  
+"
+"127","b1o127_slide","Bugs versus Faults","A failure is not simply an output we dislike. It is an observed behavior that violates the expected behavior. For the array [0, 0, 0], the contract gives us an expected value of 3, so returning 2 is a failure. This definition ties the observation to the specification and gives us a disciplined way to report test results.","What’s the right way to think about a fault? It’s the point in a program that needs to be fixed to make the failure go away. 
+A human mistake in thinking or requirements understanding.
+A typo. 
+Misunderstanding what a program construct does: array indexing, for example.  
+"
+"128","b1o128_slide","Bugs versus Faults","We have named the visible mismatch a failure. Now add the word “fault.” A fault is a defect in the software itself; it exists in the code whether or not a test has exposed it. In our example, the loop’s initial value is wrong because it begins at 1 instead of 0.","What’s the right way to think about a fault? It’s the point in a program that needs to be fixed to make the failure go away. 
+A human mistake in thinking or requirements understanding.
+A typo. 
+Misunderstanding what a program construct does: array indexing, for example.  
+"
+"129","p86","Bugs versus Faults","A fault is a static defect in software, such as incorrect code. “Static” means we can point to the faulty statement in the program; we do not need to be running it at this moment. A fault may produce a failure only when the right input and execution path expose it, which is why finding one test failure does not automatically reveal every defect.","What’s the right way to think about a fault? It’s the point in a program that needs to be fixed to make the failure go away. 
+A human mistake in thinking or requirements understanding.
+A typo. 
+Misunderstanding what a program construct does: array indexing, for example.  
+"
+"130","p87","We just fixed a failure","The doctor analogy helps us keep symptoms and causes apart. A patient reports a stomach ache; that symptom is what can be observed. The doctor investigates an underlying condition that may explain it. In software, a failure is like the symptom, while a fault is a defect in the code that may have caused it. We still need to explain the internal steps connecting them.","We are trying to be more scientific here.
+"
+"131","p88","We just repaired a fault","The analogy continues: once we identify the cause, we try to repair it, and the symptom may disappear. In software, fixing a fault can make a particular failure go away. But a repair should be checked with tests, because removing one visible symptom does not prove that every possible input now behaves correctly.","We are trying to be more scientific here.
+"
+"132","p89","Let’s fix our bug failure fault","Here the fault is specific: line 5 should initialize i to 0, not 1. That single-character change makes the loop include the first array element. The observed count changes from 2 to the expected 3 for this test. So we can describe the chain clearly: the incorrect loop bound is the fault, and its execution caused the wrong result we observed.","So: we used a test test to evince a failure, and then we identified the fault that caused it
+"
+"133","b1o133_slide","Why do we test?","Why do we test? The joke on the slide gives one answer, but it is clearly not a useful reason. The serious reason is that tests help us discover software faults by exposing behavior that does not meet expectations. Let’s refine that answer: when a test reveals a failure, why might that be useful?","We are trying to be more scientific here.
+"
+"134","b1o134_slide","Why do we test?","The first goal is to find software faults. We do not test just to collect outputs; we want evidence about whether the program contains defects that can affect its behavior. A test that passes gives us some evidence for the cases it exercised, while a failing test gives us a concrete example to investigate.","We are trying to be more scientific here.
+"
+"135","b1o135_slide","Why do we test?","We look for faults because we want to fix them. A failure can tell us where behavior went wrong, and analysis can help us find the underlying defect. The goal is not merely to label a program as broken; it is to use evidence from tests to improve the software.","We are trying to be more scientific here.
+"
+"136","p90","Why do we test?","So why do we find faults? Because we want to remove or reduce the defects that can cause failures. The sequence is important: testing helps us observe failures, and that evidence helps us debug and repair faults. The next diagram asks what information lies between seeing the wrong behavior and locating its cause.","We are trying to be more scientific here.
+"
+"137","p91","Observe Failures","This diagram shows the basic relationship between testing and debugging. In one phase we observe failures; later we fix faults. The missing middle is the reasoning that connects the two: we need to examine the execution and determine how the fault changed the program’s internal state. That is why a useful model of execution matters.","What missing from this picture?
+"
+"138","p92","Observe Failures","There are three phases in the picture: observe failures, understand how execution reached them, and fix faults. The question mark marks that middle phase. If a test produces a wrong result, we need to trace what happened internally before deciding which line of code to change. We will now build a model that makes that reasoning manageable."," 
+"
+"139","b1o139_slide","Bugs versus Faults","Here are the three terms together. A failure is behavior we observe that violates the expected behavior. A fault is a static defect in the software. Between them is an error: an incorrect internal state reached during execution. These are connected, but they are not interchangeable. A fault can be present without being exercised, and an internal error can sometimes be corrected before it reaches an observable output.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"140","b1o140_slide","Bugs versus Faults","The first definition is failure, which is about an observation. Imagine that a checkout system charges a customer $20 when the total should be $12. The incorrect charge is visible outside the program, so it is a failure relative to the pricing rules. We still need to look inside the execution to understand what led to that result.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"141","b1o141_slide","Bugs versus Faults","A failure is observed behavior that is incorrect relative to what we expected. The expectation may come from a specification, a contract, or a clearly stated requirement. If a weather app says it will rain and the forecast changes, that is not automatically a software failure; we first need to know the intended behavior and the evidence the app was supposed to use. We can report what happened without that comparison, but we cannot rigorously say it failed.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"142","b1o142_slide","Bugs versus Faults","The next term is fault. Unlike a failure, a fault is not an observation from one run. It is a defect in the software, such as the loop starting at the wrong index. The code can contain that fault even during executions where the loop never runs or the input happens not to expose the mistake.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"143","b1o143_slide","Bugs versus Faults","A fault is a static defect in the software: incorrect code or another defect in the program artifact. The bad loop bound is a fault even before we choose an input. Whether it leads to an error and then to a visible failure depends on the execution. That conditional relationship is central to understanding why some bugs remain hidden.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"144","b1o144_slide","Bugs versus Faults","The third term is error. In this terminology, an error is an incorrect internal state during execution. The fault is in the code, while the error is a state reached when that code runs. If the wrong state influences later computation, it may eventually produce a failure; if not, the user may never see it.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"145","p93","Bugs versus Faults","An error is an incorrect internal state that has not necessarily been observed from outside the program. For instance, a counter might become too large during execution, yet later code could overwrite it before producing the final output. Then the internal state was wrong, but no failure occurred. This distinction explains why an error does not always become visible to a user.","Here’s the idea: 
+a fault only occurs when we make an observation (usually at the end of a program), 
+but a fault will most likely cause the execution to go wrong earlier than that. 
+that notion of wrongness is called an error state. 
+Consider a doctor: 
+- 
+"
+"146","p94","An Analogy,","Let’s return to the doctor analogy. We usually do not describe the body by listing every cell and chemical reaction; we use a model at a level that helps explain the symptom. Program testing needs the same judgment. We want a representation detailed enough to follow important changes during execution, but simple enough that we can understand what the program is doing.","Consider this scenario:  You go to a doctor with a stomach ache, because your body has failed you.
+The failure: your stomach hurts, and you don’t think it should.
+The error state: you’ve been eating too many flaming hot Cheetos, causing your stomach to produce excess acid (maybe doctor listens to your stomach to hear it’s overactive)
+The fault: you’ve got an ulcer. 
+"
+"147","p95","Modeling Computations","Our question is: how should we represent the state of a program at one point in time? A useful state model must tell us enough to predict what happens next. It should include the values that affect the computation and where execution is currently positioned. We will compare a detailed machine-level description with a simpler model designed for reasoning about program behavior.","What is the right level of abstraction to model a program at?
+"
+"148","b1o148_slide","Modeling Computations in Hi-Fi","Let’s first ask what a very high-fidelity model would contain. A modern computer is not just the source code and a few variables. Its behavior depends on the instruction counter, registers, memory, caches, storage, and ultimately physical electrical activity. We can list those layers, but tracking every detail would make a testing explanation much harder.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"149","b1o149_slide","Modeling Computations in Hi-Fi","In reality, a processor is carrying out low-level instructions, not stepping through Java source lines one by one. To describe its exact state, we need to know which machine instruction is next and all the data that could affect it. That level of detail may be useful for hardware debugging, but it is more detail than we need for this program-level example.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"150","b1o150_slide","Modeling Computations in Hi-Fi","The instruction counter records which machine instruction the processor will execute next. It is the low-level counterpart of our simpler program counter, which points to the next source statement. For example, one Java statement may compile to several machine instructions, so the low-level counter moves through a much more detailed sequence. The counter is only one part of machine state; registers and memory matter too.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"151","b1o151_slide","Modeling Computations in Hi-Fi","Registers are small storage locations inside the processor. They hold values instructions are actively using, such as addresses, counters, or intermediate arithmetic results. When a loop increments i, the value may be loaded into a register, changed, and written back. Even that short source-level operation can involve several register changes, which is why a complete processor trace can become complicated.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"152","b1o152_slide","Modeling Computations in Hi-Fi","RAM holds program data while the program is running. For example, an array and the current value of a loop counter may be represented in memory, though an optimizing compiler may keep some values in registers. The key idea is that the execution state includes more than the source variables we choose to write on the board.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"153","b1o153_slide","Modeling Computations in Hi-Fi","A computer also has cache, which stores copies of data so the processor can access frequently used values faster than if it always went to main memory. This affects the machine’s physical state and performance, even when it does not change the program’s logical answer. For our testing model, we usually do not need to track those cache details.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"154","b1o154_slide","Modeling Computations in Hi-Fi","Disk or other persistent storage can also matter to a complete system state, especially for programs that read and write files. Add the instruction counter, registers, RAM, and cache, and we have a great deal to describe before we even consider electrical activity. That is far more detail than we need to trace a simple counting method.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"155","p96","Modeling Computations in Hi-Fi","At the physical level, all these operations ultimately involve electrical states in hardware. We could keep refining the description down to individual signals and components, but it would not help us explain why numZero skipped an array element. We need a lower-fidelity model that hides irrelevant hardware details and keeps the program’s logic visible.","We cannot realistically hope to observe this (nor do we want to).
+This is like thinking of the human body at the level of individual cells.
+"
+"156","p97","An Analogy","Here is another way to think about choosing a model. A doctor does not need to describe every cell to reason about a patient’s stomach ache; they use a level of detail suited to the question. Likewise, we want to abstract away hardware details and represent just enough of a computation to analyze how inputs affect program behavior.","Sometimes when we’re not feeling well, we say “I’ve got a bug”.
+When we go to the doctor, however, we need to be more precise. The doctor asks us what’s wrong, they formulate a hypothesis, they test, poke, and prod, and then they suggest a remedy. 
+"
+"157","b1o157_slide","Modeling Computations in Lo-Fi","A Turing-machine-style model gives us a deliberately simple picture of computation. It has a tape containing symbols, a head that reads or writes one position, a machine state, and rules describing what happens next. It is not a literal description of a modern computer; it is a compact theoretical model that makes the structure of computation easier to reason about.","This is thinking about the human body at the level of an operation game
+"
+"158","b1o158_slide","Modeling Computations in Lo-Fi","If we tried to model everything happening inside a real computer, we would have to include the complete machine state. That would bring back the instruction counter, registers, memory, caches, and many other details. For our purpose, we can use an abstract model that preserves the essential idea of state changing in response to an instruction.","This is thinking about the human body at the level of an operation game
+"
+"159","b1o159_slide","Modeling Computations in Lo-Fi","The phrase “complete machine state” means every piece of information needed to determine what the computer will do next. In practice that is a huge amount of information. The theoretical model on the slide replaces it with a few clear components, allowing us to study computation without copying the hardware.","This is thinking about the human body at the level of an operation game
+"
+"160","b1o160_slide","Modeling Computations in Lo-Fi","In theory, we can describe a machine using a tape, a head position, a current machine state, and a finite set of transition instructions. That is much easier to discuss than every transistor and cache line. The simplification is useful because it retains the rule that each step transforms one state into another.","This is thinking about the human body at the level of an operation game
+"
+"161","b1o161_slide","Modeling Computations in Lo-Fi","Imagine an endless row of cells, each holding a symbol such as 0, 1, or blank. This is a simplified Turing-machine view of storage: a head reads and writes one cell at a time, and the tape can extend as the computation needs more space. In an ordinary program, the corresponding information might be input data or values produced so far. The model is less realistic than a physical computer, but much easier to reason about.","This is thinking about the human body at the level of an operation game
+"
+"162","b1o162_slide","Modeling Computations in Lo-Fi","The head points to one cell on the tape. At each step, the machine can read the symbol there, possibly write a new symbol, and move the head. This gives us a simple way to represent where the computation is currently focused, similar to tracking the next instruction in a program.","This is thinking about the human body at the level of an operation game
+"
+"163","b1o163_slide","Modeling Computations in Lo-Fi","The machine also has a current state, such as q1 in the diagram. That state captures which mode of operation the machine is in. The same tape symbol could lead to different actions depending on the current state, just as a program’s next action depends on both its instruction and the values it has computed.","This is thinking about the human body at the level of an operation game
+"
+"164","p98","Modeling Computations in Lo-Fi","Finally, a finite set of instructions tells the machine how to transition: based on its current state and the symbol under the head, it chooses a new state, may change the symbol, and moves the head. This is a compact description of computation as a sequence of state changes. We will use the same idea when we model ordinary program executions.","This is thinking about the human body at the level of an operation game
+"
+"165","p99","An Analogy","The analogy helps us see why a model should match the question we are asking. An extremely detailed model may contain the truth but still be difficult to use. A simpler model can make the important causal chain visible, just as a medical model focuses on the parts relevant to a particular symptom.","Sometimes when we’re not feeling well, we say “I’ve got a bug”.
+When we go to the doctor, however, we need to be more precise. The doctor asks us what’s wrong, they formulate a hypothesis, they test, poke, and prod, and then they suggest a remedy. 
+"
+"166","b1o166_slide","Modeling Computations in CS 408-Fi","For this course, we will use a practical model of a program state. We keep the program text fixed, record the values of the variables that are in scope, note the next instruction to execute, and record the return value when there is one. Those pieces let us trace an execution without modeling the processor’s internal circuitry.","This is important, as we are going to use this to motivate other models later on
+"
+"167","b1o167_slide","Modeling Computations in CS 408-Fi","The program’s instructions are the code being executed. In this example, numZero takes an array, initializes a count, loops through elements, and returns the count. At each step, the next-instruction position tells us which line will run, while the current variable values tell us what that line will do. Keeping both the code and the state visible is what makes an execution trace understandable.","This is important, as we are going to use this to motivate other models later on
+"
+"168","b1o168_slide","Modeling Computations in CS 408-Fi","The current state also includes the values of the variables in scope. At the start of numZero, x is the input array, while i and count have not yet been initialized in the displayed state. As instructions execute, those values change. For a real run we would substitute a specific input array and track how each variable evolves.","This is important, as we are going to use this to motivate other models later on
+"
+"169","b1o169_slide","Modeling Computations in CS 408-Fi","We also record the position of the next instruction, often using a source line number. This is our program counter, or PC. Two moments can have the same variable values but require different next steps if execution is at a different line, so the control location is part of the state too.","This is important, as we are going to use this to motivate other models later on
+"
+"170","p100","Modeling Computations in CS 408-Fi","The third item is the return value. Before the method returns, there may be no return value yet; after the return instruction, this field records what the caller receives. For numZero, we can trace count internally and then check whether the returned number matches the number of zeros in the input. The variables, next instruction, and return value together give us a compact snapshot of execution.","This is important, as we are going to use this to motivate other models later on
+"
+"171","p101","Modeling Computations in CS 408-Fi","Let’s begin tracing numZero with an empty array. Initially, x refers to that array, count has not yet been assigned, and execution is about to initialize count. We can predict the next state from the code: once the initialization runs, count will be zero and control will move to the loop.","This is important, as we are going to use this to motivate other models later on
+"
+"172","p102","Modeling Computations in CS 408-Fi","After the initialization, count is zero and the next instruction is the loop initialization. Because the array is empty, the loop condition will eventually be false, but we still need to execute the initialization and condition in order. This trace shows why an empty input can take a different path from a nonempty one.","This is important, as we are going to use this to motivate other models later on
+"
+"173","p103","Modeling Computations in CS 408-Fi","The loop initializes i to 1. Now the state records i as 1, count as 0, and the next step is to check the loop condition. Since x has length zero, the condition i < x.length is false. The body is skipped entirely, and the method will move on to return count.","This is important, as we are going to use this to motivate other models later on
+"
+"174","p104","Modeling Computations in CS 408-Fi","For the empty array, the loop condition is false immediately, so execution jumps past the body to the return statement. No array element is accessed. That is why the bad starting index does not throw an exception on this input: the loop never runs. The method returns zero, which is also the correct number of zeros in an empty array, so this test passes even though the faulty loop is still present.","This is important, as we are going to use this to motivate other models later on
+"
+"175","p105","Modeling Computations in CS 408-Fi","The final state has the method returning zero. That is the correct count of zeros in an empty array, so this test passes. Notice, however, that a passing test does not prove the loop is correct. The execution never examined an element, so it did not reveal the defect of starting at index 1.","This is important, as we are going to use this to motivate other models later on
+"
+"176","p106","Modeling Computations in CS 408-Fi","Now use the input [1, 2]. The method begins with count uninitialized and is about to assign it zero. This array has two elements, neither of which is zero, so the correct answer is still zero. We will trace how the program reaches that answer and whether this run exercises the faulty loop.","This is important, as we are going to use this to motivate other models later on
+"
+"177","p107","Modeling Computations in CS 408-Fi","After initialization, count is zero and the next instruction is the loop. The input array is unchanged. The code then sets i to 1, which means this execution begins checking the second element instead of the first. On an input such as [0, 2], that choice would skip the zero entirely; here we are tracing [1, 2], so it will not affect the final count.","This is important, as we are going to use this to motivate other models later on
+"
+"178","p108","Modeling Computations in CS 408-Fi","The loop variable is now i = 1 and count remains zero. The condition is true because 1 is less than the array length of 2, so the next instruction reads x[1], the second element. That value is 2, not zero, and count stays unchanged. The only element we have inspected so far is the second one; index 0 remains skipped by this faulty loop.","What’s the third state look like?
+"
+"179","p109","Modeling Computations in CS 408-Fi","The condition x[i] == 0 is false for x[1], which is 2. Therefore the body’s increment is skipped, and execution returns to the loop update. This is an example where the faulty loop reaches the array but the omitted first element is not a zero, so the final answer may still be correct.","What’s the fourth State look like?
+"
+"180","p110","Modeling Computations in CS 408-Fi","The loop update advances i from 1 to 2. Count is still zero, and the next step checks the loop condition again. Because the array length is 2, the condition 2 < 2 is false, and the program finishes without ever examining index 0. For this particular array, that omission does not change the correct count, but the same path would fail if x[0] were zero.","This is important, as we are going to use this to motivate other models later on
+"
+"181","p111","Modeling Computations in CS 408-Fi","Now i is 2 and the loop condition is false. Execution exits the loop and moves to the return statement. We can see that index 1 was visited but index 0 was not. Because the input is [1, 2], skipping index 0 has no effect on the count; changing the first value to zero would give us a test that exposes the fault.","This is important, as we are going to use this to motivate other models later on
+"
+"182","p112","Modeling Computations in CS 408-Fi","The final return value is zero. That matches the expected count for [1, 2], so the test passes. Yet this test did execute the faulty loop, and it did not expose a failure because the skipped element was not a zero. A fault can be exercised without changing the result.","This is important, as we are going to use this to motivate other models later on
+"
+"183","p113","Modeling Computations in CS 408-Fi","This trace shows the final state for [1, 2]: the returned value is 0, which is correct. The run does not reveal the loop-bound fault because skipping the first element has no effect when that element is not zero. To expose the defect, we need an input where index 0 contains a zero.","This is important, as we are going to use this to motivate other models later on
+"
+"184","p114","Modeling Computations in CS 408-Fi","Now consider [0, 0]. The correct result is two, but the code begins its loop at index 1. We will track each state and find where the faulty execution first differs from the execution we would expect from a correct loop. The input is chosen so that skipping index 0 can affect the count.","This is important, as we are going to use this to motivate other models later on
+"
+"185","p115","Modeling Computations in CS 408-Fi","At the start of the run, x is [0, 0], count is about to be initialized, and the next instruction is the count assignment. This is still consistent with the correct program. A fault does not create an error merely by existing; the computation must reach it and its effect must matter for this input.","This is important, as we are going to use this to motivate other models later on
+"
+"186","p116","Modeling Computations in CS 408-Fi","After count is set to zero, the loop sets i to 1. The first array position, index 0, has already been skipped by this initialization. In a correct version, the loop would begin at 0. We have reached the faulty choice of starting index, and now we can see its impact on the path.","This is important, as we are going to use this to motivate other models later on
+"
+"187","p117","Modeling Computations in CS 408-Fi","The loop condition is true, so the program proceeds to inspect x[1]. The input is [0, 0], so the first element is also zero, but the loop has not examined it. Count is still zero. If we traced a correct loop that began at index 0, it would already have incremented the count once; comparing the two paths lets us see exactly when the faulty execution falls behind.","This is important, as we are going to use this to motivate other models later on
+"
+"188","p118","Modeling Computations in CS 408-Fi","The condition at index 1 is true because x[1] is zero. The method increments count to one. If the loop had started at index 0, count would have been incremented for the first zero as well. This difference is the incorrect internal state: the faulty run’s count is now one less than the correct run’s count.","This is important, as we are going to use this to motivate other models later on
+"
+"189","p119","Modeling Computations in CS 408-Fi","After counting the zero at index 1, count is 1 and the loop advances to the next index. The other zero, at index 0, remains uncounted. The error is now present in the internal state, and unless later computation corrects it, that difference will propagate to the method’s output.","This is important, as we are going to use this to motivate other models later on
+"
+"190","p120","Modeling Computations in CS 408-Fi","The loop variable has advanced to 2, equal to the array length, while count is still 1. The loop will terminate here. A correct execution has already counted both zeros, so its count would be 2 at this point. The single missing increment is now an internal error that will be carried into the returned value.","This is important, as we are going to use this to motivate other models later on
+"
+"191","p121","Modeling Computations in CS 408-Fi","The condition is false and execution moves to return count. Nothing in the remaining code repairs the missing increment. The faulty run will return 1, while a correct run returns 2. This is a useful moment in the trace: the internal error has not yet been observed by the caller, but we can already predict that it is about to propagate to the output.","This is important, as we are going to use this to motivate other models later on
+"
+"192","p122","Modeling Computations in CS 408-Fi","The method returns 1, but the expected number of zeros is 2. This is a failure. The trace shows why: the loop began at index 1, so it never counted x[0]. This path connects the source-level fault to an internal error state and then to an observable failure.","This is important, as we are going to use this to motivate other models later on
+"
+"193","b1o193_slide","Find the Error State","We can represent a program execution as a test path: a sequence of states beginning with the initial state and continuing until the method finishes. This makes it possible to ask not only what output we got, but exactly where the faulty and correct executions begin to differ.","This is important, as we are going to use this to motivate other models later on
+"
+"194","b1o194_slide","Find the Error State","The first state initializes count to zero. The input is [0, 0], and control is about to initialize the loop variable. The correct and faulty programs still agree on count at this moment; the difference appears when the faulty loop chooses to start at index 1 instead of 0.","This is important, as we are going to use this to motivate other models later on
+"
+"195","b1o195_slide","Find the Error State","The loop initialization sets i to 1. This is where the faulty execution diverges from the correct execution, which would set i to 0. The omitted first element is a zero, so this difference will matter. The value of count remains zero in both runs for now; the divergence becomes visible in the count as the loop proceeds.","This is important, as we are going to use this to motivate other models later on
+"
+"196","b1o196_slide","Find the Error State","The loop condition is true, so the method moves to the test of x[1]. At this point the faulty run’s index is 1, whereas the correct run would first examine index 0. Since both elements happen to be zero, the paths will eventually count different numbers of zeros.","This is important, as we are going to use this to motivate other models later on
+"
+"197","b1o197_slide","Find the Error State","The method evaluates x[1] == 0, which is true, so it is about to increment count. The correct execution would already have counted x[0] before reaching this point. After the increment, the faulty run will have count 1 while the correct run has count 2. The difference comes from the earlier loop initialization, not from this comparison.","This is important, as we are going to use this to motivate other models later on
+"
+"198","b1o198_slide","Find the Error State","The increment changes count from zero to one. The faulty program has counted the zero at index 1, but the zero at index 0 was never visited. If we compare this state with a correct execution, the correct count is already two. This is the first state where the internal count clearly differs, even though the caller has not received any result yet.","This is important, as we are going to use this to motivate other models later on
+"
+"199","b1o199_slide","Find the Error State","After the increment, the loop advances i to 2. Count remains 1 while a correct execution has count 2. The program returns to the loop condition, and because i equals the array length, the loop will stop. The missed zero cannot be recovered in any later iteration, so the error state is now fixed in the value that will be returned.","This is important, as we are going to use this to motivate other models later on
+"
+"200","b1o200_slide","Find the Error State","The condition 2 < 2 is false, so the body will not run again. There is no chance to count another element, and the incorrect count of one is carried forward to the return statement. This is the last control-flow decision in the trace: the loop ends normally, even though the result is already wrong.","This is important, as we are going to use this to motivate other models later on
+"
+"201","p123","Find the Error State","The method returns 1, but the expected number of zeros in [0, 0] is 2, so this execution produces a failure. The trace connects the cause to the observation: the loop started at index 1, the internal counter stayed one too small, and the caller received that value. A failure tells us what went wrong for this test; debugging uses the trace to find the faulty code.","This is important, as we are going to use this to motivate other models later on
+"
+"202","p124","Find the Error State","An error state is a state that could not occur in the corresponding fault-free program. For [0, 0], the faulty run has i set to 1 before examining the first element, whereas the correct run would have i set to 0. Later, the faulty count is also lower by one. Comparing the two paths lets us locate when the execution diverges.","Your model needs to be rich enough to distinguish where problem occured
+"
+"203","p125","Find the Error State","Here is the same input, [0, 0], traced through a corrected loop that starts at index 0. The first iteration now examines x[0] and raises count to one; the next iteration examines x[1] and raises it to two. The method then returns 2, as expected. Notice how this path differs from the faulty run: the starting index determines whether the first zero contributes to the result. Comparing the two paths helps locate the state where their behavior diverges.","This is important, as we are going to use this to motivate other models later on.
+Pause here to draw the set of program states. 
+"
+"204","p126","Your Turn:","Let’s apply the same reasoning to findLast. The method is supposed to return the last index where x equals y, or -1 if y does not appear. Its loop starts at x.length - 1 but stops while i > 0, so it never checks index 0. For the provided test x = [2, 3, 5] and y = 2, the expected answer is 0, but this method returns -1. Identify the fault, then think of inputs that reach it, inputs that expose it, and inputs where it remains hidden.","for loop terminates early
+Arguments.of(new int[]{}, 32, -1)
+Arguments.of(new int[]{0, 45, 0}, 45, 1),
+Cannot be done!
+i |-> 0, pc |-> 11, 
+
+// Arguments.of(new int[]{-1, 1}, 0),
+
+"
+"205","b1o205_slide","Finding Faults","A fault does not automatically produce a failure every time the program runs. For a test to expose it, the execution must reach the fault, the fault must create an incorrect internal state, that error must affect an output, and the wrong output must be observable. These conditions are reachability, infection, propagation, and revealability. For example, a wrong loop bound may be reached but harmless on an input whose skipped element does not affect the answer."," 
+"
+"206","b1o206_slide","Finding Faults","First is reachability: the test must execute the statement containing the fault. In findLast, an empty array does not execute the loop at all, so it cannot expose the loop’s stopping condition. For a nonempty array, the loop is reached, but that alone does not guarantee an incorrect result."," 
+"
+"207","b1o207_slide","Finding Faults","Second is infection: executing the faulty statement must create an incorrect internal state. In findLast, if y is located at index 2, the method can return the right answer before the omitted index 0 matters. But if y occurs only at index 0, the bad condition prevents us from checking it, and the computation heads toward the wrong result."," 
+"
+"208","b1o208_slide","Finding Faults","Third is propagation: the incorrect internal state must affect something observable. If a value is wrong temporarily but later overwritten or corrected, the error may never reach the output. In findLast, skipping index 0 can propagate to the return value because the method eventually returns -1 even though y is present there."," 
+"
+"209","p127","Finding Faults","Fourth is revealability: the tester must observe the incorrect output and recognize that it violates the expected behavior. For the test [2, 3, 5] with y = 2, we know the expected index is 0, so the returned -1 is visibly wrong. If nobody checks the result against an oracle or specification, the failure can go unnoticed."," 
+"
+"210","b1o210_slide","RIPR model","The RIPR model is a checklist for understanding how a fault becomes a failure. A test must reach the fault, infect the program state, allow the error to propagate, and make the incorrect behavior observable to the tester. If any one condition is missing, the test may pass even though the fault is still present."," 
+"
+"211","b1o211_slide","RIPR model","A test has to reach the faulty code and cause an incorrect internal state before it can lead to a failure. In the diagram, we can see those first two links: the test reaches the faulty location, and that execution infects the program state. At this point, however, we have not yet shown that anyone can observe an incorrect result."," 
+"
+"212","b1o212_slide","RIPR model","An incorrect internal state has to affect the program’s output before it can become a failure. The arrow labeled “propagates” represents that connection. For example, if a counter is too small and the method returns that counter, the internal error carries into the returned value."," 
+"
+"213","b1o213_slide","RIPR model","An incorrect output state has to overlap with the program’s observable output before a user or test can see a failure. Imagine a program that computes the wrong intermediate total but then recomputes it correctly before returning; the internal error happened, but the caller never sees it. In contrast, if the method returns that incorrect total, the error is observable. Visibility is the final link between a wrong internal state and a failure."," 
+"
+"214","b1o214_slide","RIPR model","When an erroneous output state is part of the observable output, it can reveal the failure to someone testing the program. The full path is now visible: the test reaches the fault, execution creates an error state, the error changes an output, and that incorrect output is observed."," 
+"
+"215","b1o215_slide","RIPR model","The small state snapshot ties the abstract diagram to numZero. With input [0, 0], the faulty loop has started at index 1 and has not counted either zero yet. As execution continues, it counts only the second element, leaving the internal count behind the value a correct loop would produce."," 
+"
+"216","p128","RIPR model","At the end of this run, numZero returns 1 even though the input contains two zeros. The returned value is observable and incorrect, so the test reveals a failure. We can trace the result back through the diagram: the test reached the faulty loop bound, that choice created an incorrect count, and the incorrect count propagated to the return value."," 
+"
+"217","p129","Observe Failures","This diagram adds the missing middle step between observing a failure and fixing a fault: use error states to localize the cause. A doctor does not stop at recording a symptom; they use evidence to understand what caused it. In software, tracing internal states helps us move from “the output is wrong” to “this part of the execution went wrong.”","Consider a doctor
+"
+"218","b1o218_slide","Why do we test?","The joke has now been crossed out. Finding software bugs is a more serious reason to test, but we can be more precise: tests let us observe what software does and detect failures when behavior differs from expectations. If a calendar says a meeting starts at 2:00 but stores 14:00, that may be correct in a 24-hour format; we need an expectation before judging the output as wrong.","We are trying to be more scientific here.
+"
+"219","b1o219_slide","Why do we test?","We want to find software bugs, but reading code alone may not tell us how it behaves on every input. Testing means exercising the program and observing what happens. A date parser, for instance, should be tried with a typical date, a leap day, an impossible date, and an empty string. Comparing those results with the intended behavior shows which cases need investigation.","We are trying to be more scientific here.
+"
+"220","p130","Why do we test?","A practical goal of testing is to expose failures so that we can identify and fix the faults behind them. A test result gives us evidence about an execution; debugging then uses that evidence to locate the defect. For example, the wrong count from numZero told us where to inspect the loop.","We are trying to be more scientific here.
+"
+"221","p131","TESTING","Testing and debugging are closely connected, but they answer different questions. Testing asks what the software does when it executes. Debugging starts from a failure and asks where the fault is. The picture jokes that these two tasks are indistinguishable, but our definitions help us keep their roles clear.","Note that title above: testing is a mechanism for finding faults, which we then debug
+"
+"222","b1o222_slide","testing versus debugging","Testing is evaluating software by observing its execution. We provide an input, run the program, and compare what happened with what we expected. Debugging begins after we have a failure and tries to find the fault responsible for it. In short, testing reveals behavior; debugging investigates its cause."," 
+"
+"223","b1o223_slide","testing versus debugging","Now we can state both definitions together. Testing evaluates software through observed executions, while debugging searches for a fault given a failure. A test can tell us that a result is wrong, but it may not tell us which line caused it. That is why the activities are related but distinct."," 
+"
+"224","b1o224_slide","testing versus debugging","Testing is difficult because programs can accept an enormous number of possible inputs, and we can usually test only a small subset. Imagine a method that accepts an arbitrary string: even five-character strings alone have an astronomical number of possibilities. We have to choose tests that are likely to exercise important behavior and expose defects."," 
+"
+"225","p132","testing versus debugging","Debugging is difficult for a different reason: a failure does not always point directly to its cause. The visible result may occur far downstream from the faulty statement, after the error has passed through many computations. The RIPR model and execution traces give us a way to reason about those links instead of guessing."," 
+"
+"226","b1o226_slide","Why do we test?","We have been using “find bugs” as shorthand, but let’s be more precise about testing. First, we observe what software does for selected inputs. For a search function, we might try a value that is present, one that is absent, and an empty collection. Those observations give us evidence about program behavior, though many possible executions remain untested.","We are trying to be more scientific here.
+"
+"227","b1o227_slide","Why do we test?","Testing lets us observe what software does. For example, we can run a method with an empty array, an array containing no zeros, and an array whose first element is zero. Each case follows a different path, and comparing the results helps us learn which behaviors the program handles correctly.","We are trying to be more scientific here.
+"
+"228","p133","Why do we test?","We observe executions so we can detect software failures. A failure appears when an observed result disagrees with the expected result, as when numZero returns 1 for an array containing two zeros. The mismatch gives us a concrete, reproducible input and output. That evidence is much more useful for debugging than a vague report that the program “sometimes gives a bad answer.”","We are trying to be more scientific here.
+"
+"229","b1o229_slide","Addressing Faults","Debugging is one way to address software faults, but there are broader strategies for reducing their impact. We can avoid introducing faults, detect them before they cause serious problems, or make systems tolerate faults that remain. For example, a backup replica can keep a service available when one machine fails, while testing may detect a logic defect before release. These strategies complement one another."," 
+"
+"230","b1o230_slide","Addressing Faults","Fault avoidance aims to prevent defects from being introduced in the first place. For example, a clear architecture can make responsibilities easier to understand, and a programming language can rule out some unsafe operations. Avoidance reduces risk, although no design method can guarantee that a large program contains no faults."," 
+"
+"231","b1o231_slide","Addressing Faults","Better architecture and programming languages are examples of fault avoidance. A well-defined interface can prevent two components from making conflicting assumptions, while a language with strong type checking can reject some invalid operations before the program runs. These choices make certain mistakes less likely, but they do not eliminate the need for testing."," 
+"
+"232","b1o232_slide","Addressing Faults","Fault detection tries to catch defects before they cause a serious problem. Testing is one way to detect them by running the program and observing failures. Static analysis is another approach: it inspects the code without executing it and can flag suspicious patterns or violations of rules."," 
+"
+"233","b1o233_slide","Addressing Faults","Debugging and static analysis help detect faults in different ways. Debugging starts from an observed failure and traces backward through the execution to find a likely cause. Static analysis examines code without running it; for example, it may flag a value that could be null or a path where a resource is not closed. One depends on a useful failure case, while the other can inspect paths tests never execute."," 
+"
+"234","b1o234_slide","Addressing Faults","Fault tolerance is about limiting the damage when a fault still occurs. A system may continue to provide useful service even if one component fails. This is different from avoidance and detection: instead of preventing or finding every fault, we design the system to handle some faults safely."," 
+"
+"235","p134","Addressing Faults","Redundancy and isolation are two ways to improve fault tolerance. Redundancy gives a system an alternate component or copy of information, while isolation prevents a problem in one part from spreading to others. For example, a service might isolate a failing worker process so it does not take down the entire application."," 
+"
+"236","b1o237_slide","Why do we test?","We now have three practical reasons to test. Tests let us observe what software actually does, detect failures when those results violate expectations, and use the evidence to find and repair faults. Testing can also help us learn how the software behaves in cases we did not fully understand beforehand.","We are trying to be more scientific here.
+"
+"237","b1o236_slide","Why do we test?","The joke about torturing students is gone; we can summarize the real purpose. We test to observe program behavior, detect failures, and use those failures to investigate software faults. Suppose a shopping cart shows the wrong total: the test records the items and total, debugging follows the calculation to the faulty discount rule, and a repair changes that rule. We then rerun the test to check the fix.","We are trying to be more scientific here.
+"
+"238","b1o238_slide","Why do we test?","First, we observe what the software does. A test is an experiment with a chosen input and an observed result. For example, with a sorting function we can record the input [3, 1, 2] and the returned list, then check whether it is ordered. Recording the case makes it repeatable and gives us evidence to use if the result is wrong.","We are trying to be more scientific here.
+"
+"239","p135","Why do we test?","We also want to detect and repair software faults. A failure identifies a case where behavior is wrong; debugging helps us find the source-level defect; and a repair changes the program so it behaves as intended. We then test again to see whether the repair worked.","We are trying to be more scientific here.
+"
+"240","b1o240_slide","Scientific Method","This picture connects software testing to the scientific method. We begin with a conjecture about how the program should behave, choose a test, observe the actual output, and compare the evidence with our expectation. If the result disagrees with the conjecture, we revise our understanding or fix the program."," 
+"
+"241","b1o241_slide","Scientific Method","The tester’s conjecture is a prediction about the program’s final state for a given input. For example, we might predict that numZero([0, 0]) returns 2. The prediction comes from the method’s purpose: both array elements are zero, so both should contribute to the count. A test checks that conjecture by running the program with that input and comparing the result."," 
+"
+"242","b1o242_slide","Scientific Method","Test 1 is one experiment. We choose an input, run the software, and obtain an output state. For example, if Test 1 supplies [0, 0] to numZero, our conjecture is that the result will be 2. The observed state tells us what happened for this execution, but it does not tell us what will happen for every possible input."," 
+"
+"243","b1o243_slide","Scientific Method","Now compare the output of Test 1 with the conjectured set of final states. If the observed state falls inside the set we expected, the test is consistent with our prediction. If it falls outside, the evidence challenges our conjecture and gives us a failure to investigate."," 
+"
+"244","b1o244_slide","Scientific Method","A second test gives us another observation. Different inputs can lead to different final states, so testing samples the space of possible behavior rather than examining every case. After checking [0, 0], we might try [], [1, 2], and [0, 2] because each exercises a different situation. A useful test suite chooses cases that challenge different assumptions."," 
+"
+"245","b1o245_slide","Scientific Method","The second test also produces an output state that we compare against the expected set. Even when the result is consistent with our conjecture, it is evidence for only that execution. Repeated experiments can increase our confidence, but passing tests cannot prove that every possible behavior is correct."," 
+"
+"246","p136","Scientific Method","Each test is another experiment: choose an input, observe the result, and compare it with what we predicted. If a result is outside the expected set, we have found a failure. If all selected results fit, we gain evidence, while remembering that many untested inputs may remain."," 
+"
+"247","p137","Scientific Method","The complete diagram shows testing as an iterative scientific process. We form expectations, choose tests, observe program outputs, and compare them with our expectations. A surprising result may reveal a failure and cause us to revise our model or repair the program; consistent results provide evidence, not a guarantee for every input."," 
+"
+"248","b1o248_slide","Bugs versus Faults","Let’s return to the precise vocabulary. A failure is incorrect behavior we observe, a fault is a defect in the software, and an error is an incorrect internal state during execution. These concepts describe different points in the path from code to behavior, much like a symptom, an underlying condition, and what happens inside the body.","Consider a doctor: 
+- 
+"
+"249","b1o249_slide","Bugs versus Faults","We start with failure because it is the part visible to a user or tester. It is an observation that we judge against expected behavior. A program may contain a fault for a long time without showing a failure, if our tests never exercise the situation where that fault matters.","Consider a doctor: 
+- 
+"
+"250","b1o250_slide","Bugs versus Faults","A failure is external behavior that is incorrect compared with what we expected. For example, a checkout system that displays $15 when the correct total is $12 has a visible failure. We need a specification or other clear expectation to justify that judgment; unusual behavior by itself is not enough.","Consider a doctor: 
+- 
+"
+"251","b1o251_slide","Bugs versus Faults","Now add the fault. A fault is a defect in the software, such as a wrong condition or loop bound. The failure is the result we observe; the fault is a possible cause embedded in the code. One fault may lead to different failures on different inputs, or no visible failure on many inputs.","Consider a doctor: 
+- 
+"
+"252","b1o252_slide","Bugs versus Faults","The incorrect loop bound in numZero is a fault: it starts at index 1 even though the method should count index 0 as well. That defect is present in the source code whether or not we have run a test. A test with [0, 0] makes the resulting wrong count visible.","Consider a doctor: 
+- 
+"
+"253","b1o253_slide","Bugs versus Faults","The final term is error: an incorrect internal state that occurs while the program is running. The loop fault can leave count too small. If later computation uses that value and returns it, the internal error can propagate to an incorrect output and become a failure.","Consider a doctor: 
+- 
+"
+"254","p138","Bugs versus Faults","An error is an incorrect internal state, and it may never be observed outside the program. A temporary value could be wrong and then be overwritten before the method returns. We would have an internal error but no visible failure, which is why tracing states can reveal problems that output-only testing cannot explain.","Consider a doctor: 
+- 
+"
+"255","p139","faults versus errors versus failures","Look at all eight combinations in the table and decide which ones can actually occur for a particular fault. For instance, can a failure happen if the fault was never executed? Can faulty code run without creating an error state? We will answer each question by following the causal chain from code to internal state to output."," 
+"
+"256","b1o256_slide","faults versus errors versus failures","Let’s use this table to separate three events we often blur together: reaching faulty code, putting the program into an incorrect internal state, and producing a visible failure. We’ll go through the combinations one at a time and ask which ones can happen. Keep one particular fault in mind as we do this. Start with the simplest case: the run never reaches it, the state stays correct, and the program behaves as expected. That combination is certainly possible."," 
+
+"
+"257","b1o257_slide","faults versus errors versus failures","Here is the case where none of the three events happens: the faulty code is never reached, the internal state stays correct, and the output is fine. Imagine a bug in the routine that handles an empty cart, while this test uses a cart with items and takes a different path. The bug can exist in the program and still have no effect on this run. So this first combination is possible."," 
+
+
+"
+"258","b1o258_slide","faults versus errors versus failures","Now consider a failure even though the fault was never executed and no error state arose from it. In the model we’re using, that combination is impossible. If this particular fault was not reached, it cannot have caused the failure we are tracing. Another unrelated problem could of course fail the same test, but that would be a different fault and a different causal chain."," 
+
+
+"
+"259","b1o259_slide","faults versus errors versus failures","This row says the fault was not executed, yet an error state appeared. That cannot be an effect of this fault: the program would need to execute the faulty code before it could corrupt state. Think of following a particular bad assignment through one run. If control flow skips that assignment, it cannot be the source of a wrong internal value."," 
+
+
+"
+"260","b1o260_slide","faults versus errors versus failures","The same reasoning rules out this row. It says the fault was skipped, but both an error state and a visible failure occurred because of it. Within this fault’s causal chain, that cannot happen: the fault must be reached before it can introduce an error, and the error must then affect behavior before we observe a failure. We’ll see that the reverse implication does not hold: reaching the fault alone is not enough."," 
+
+
+"
+"261","b1o261_slide","faults versus errors versus failures","Here the fault is executed, but the program’s internal state remains correct and no failure is observed. That is possible. For example, a faulty arithmetic expression might multiply a value by zero; on an input where the correct answer is also zero, the bad calculation happens to produce the right state. The bug ran, but this particular input did not expose it."," 
+
+
+"
+"262","b1o262_slide","faults versus errors versus failures","This combination is impossible in our model: it claims the fault ran, no error state appeared, yet a failure was observed because of that fault. A failure means the externally visible behavior is wrong; some incorrect state must have led to it. Notice the distinction: execution of faulty code may be harmless for one input, but an observable failure cannot appear without an error on the path we are tracing."," 
+
+
+"
+"263","b1o263_slide","","Here the faulty code executes and creates an incorrect internal state, but the user still sees no failure. That can happen when the bad value is overwritten before it affects the output, or when the program never uses it. For example, a counter may briefly be off by one, then be recomputed correctly before the result is returned. An error does not always propagate into a failure.","Microsoft report
+ 
+
+
+"
+"264","p140","faults versus errors versus failures","This is the full chain: the run reaches the fault, the program enters an incorrect state, and that error changes something observable. Imagine a faulty counter that is incremented one time too many and then returned to the caller; the caller receives the wrong count. All three events occur, so this combination is possible. The table helps us see why testing must expose the whole chain, not merely execute the faulty line."," 
+
+
+"
+"265","p141","Your Turn (Again)","Take a minute and inspect this function carefully. It is supposed to return the index of the nth even value, but pay special attention to what happens when n is zero. Try a few short arrays by hand, including one with no even values and one with an even value at the beginning. Can you find a fault, then choose an input that reaches it, one that produces a bad internal state, and one that actually returns the wrong result? Those are three different testing questions.","can fail to identify the correct index when n is 0. 
+x = []; len = 0; n = 0
+x = [2, 4, 6]; len = 3; n = 2
+x = [2, 4, 5]; len = 3; n = 0
+
+
+"
+"266","b1o266_slide","Recap","Today we distinguished faults, errors, and failures, and used program states to understand how an execution unfolds. We also used the RIPR model to explain the conditions a test needs in order to expose a fault. Finally, we separated testing, which evaluates behavior, from debugging, which searches for a cause. Let’s review each idea and connect it to what comes next."," 
+"
+"267","b1o267_slide","Recap","First, we separated faults, errors, and failures. The fault is a defect in the code, an error is an incorrect internal state during execution, and a failure is an externally observed result that violates expectations. The numZero example showed how one wrong loop bound can connect all three."," 
+"
+"268","b1o268_slide","Recap","We also modeled test executions as paths through program states. Each state records the values of variables and the next instruction, so we can trace where a faulty execution diverges from a correct one. This kind of trace explains why the output was wrong rather than merely reporting that it was wrong."," 
+"
+"269","b1o269_slide","Recap","The RIPR model gave us four conditions for exposing a fault: reach the faulty code, create an incorrect state, let that error propagate to an output, and make the failure observable. If any step is missing, a test may pass even when the fault remains in the program."," 
+"
+"270","b1o270_slide","Recap","We distinguished testing from debugging as well. Testing observes and evaluates executions; debugging uses a failure to locate a fault. If a test reports that a total is wrong, that does not yet tell us whether the cause is a tax rule, a rounding operation, or a stale value. Careful tracing and analysis help us connect the visible failure to its source."," 
+"
+"271","b1o271_slide","Recap","Next time we will study what to test and where to focus our tests. We cannot try every possible input, so we need principled ways to choose useful cases. For example, if a function accepts a number from 1 to 100, boundary values such as 1, 100, and values just outside the range may be more informative than three typical middle values."," 
+"
+"272","p142","Recap","The next topic is what and where to test. We have seen that a test reveals a fault only when the execution reaches it, the fault changes the state, and the resulting error becomes observable. Next we will use those ideas to choose tests deliberately rather than rely on random examples."," 
+"

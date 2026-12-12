@@ -1,0 +1,1144 @@
+position,slide_object_id,speaker_notes_object_id,soundtrack,original_notes
+2,p2,p2:notes_i608,"Welcome to “Anatomy of a Test.” We’ll start by breaking a test into its setup, action, and check, then use that structure to compare unit, integration, and system tests. One theme to watch for is that a test can only tell us what its assumptions allow: a stubbed payment service may make a unit test clear and repeatable, but an integration test is needed to see whether the real service agrees."," 
+"
+3,r232o3,SLIDES_API1062619074_1,"Let’s begin with today’s logistics. The first announcement is the homework release and deadline; the attendance-policy quiz is also open, and office-hour information is on Brightspace. We’ll start by recalling how we model a program’s behavior, then use that idea to take tests apart."," 
+"
+4,r232o4,SLIDES_API1062619074_3,"A quick reminder before we begin: Homework 1 will be published Friday and is due at 6 p.m. on September 11. The attendance-policy quiz is live and should be completed by Friday. Office-hour times are posted on Brightspace. After the announcements, we’ll connect our previous model of programs to the question of what a test is."," 
+"
+5,r232o5,SLIDES_API1062619074_5,Please note the Homework 1 release and deadline: it will be published Friday and is due at 6 p.m. on September 11. The attendance-policy quiz is live through Friday. Office hours are listed on Brightspace. We’ll now build on our earlier view of programs as sets of possible executions.," 
+"
+6,r232o6,SLIDES_API1062619074_7,"Homework 1 will be published Friday and is due at 6 p.m. on September 11; the attendance-policy quiz is open through Friday; and office hours are posted on Brightspace. With those logistics covered, let’s recall the earlier idea that a program can be understood through the executions it permits."," 
+"
+7,p3,p3:notes_i608,"Homework 1 will be published Friday and is due at 6 p.m. on September 11. Please complete the attendance-policy quiz by Friday, and check Brightspace for office hours. Last time, we modeled programs as sets of evaluation traces and distinguished faults, errors, and failures. Today we’ll use that foundation to dissect tests and compare unit with integration testing."," 
+"
+8,r239o8,SLIDES_API1555986033_1,"A program is more than its source text: it is a system that transforms inputs and states over time. In this Checkout example, a purchase first reserves inventory. If nothing is available, it returns OUT_OF_STOCK; otherwise it asks the payment gateway to charge the card and returns CONFIRMED or DECLINED. Think of the same cart being processed with stock available and then with no stock: these runs follow different traces. That behavioral view is what lets us reason about programs abstractly.","Well, it’s a bit more than a piece of program text. 
+ 
+This Checkout class models a simple e-commerce purchase flow. It depends on two external components — a PaymentGateway and an Inventory — which are injected at construction time.
+When purchase is called with a Cart, it does two things in sequence:
+Reserve inventory — it first checks whether the items in the cart are available. If not, it immediately returns a receipt with status OUT_OF_STOCK.
+Charge the card — if inventory is successfully reserved, it attempts to charge the card for the cart's total. If the charge succeeds, it returns CONFIRMED; otherwise, DECLINED.
+"
+9,p4,p4:notes_i596,"This example gives us a concrete program to analyze. Checkout depends on two collaborators, Inventory and PaymentGateway. A purchase may stop early when the inventory reservation fails; otherwise it attempts the charge and returns either CONFIRMED or DECLINED. We can ask which states are initial, which occur during execution, which are final, and which combinations are unreachable. For example, after an OUT_OF_STOCK result, the payment call should not occur.","Well, it’s a bit more than a piece of program text. 
+ 
+This Checkout class models a simple e-commerce purchase flow. It depends on two external components — a PaymentGateway and an Inventory — which are injected at construction time.
+When purchase is called with a Cart, it does two things in sequence:
+Reserve inventory — it first checks whether the items in the cart are available. If not, it immediately returns a receipt with status OUT_OF_STOCK.
+Charge the card — if inventory is successfully reserved, it attempts to charge the card for the cart's total. If the charge succeeds, it returns CONFIRMED; otherwise, DECLINED.
+"
+10,r233o10,SLIDES_API1303203441_3,"We can describe the program extensionally as the set of execution traces it allows. A trace is a sequence of states: starting state, intermediate changes, and eventual result. For example, a successful purchase starts with a cart, reserves its item, charges the card, and ends with CONFIRMED. Naming these state categories helps us discuss behavior without depending on the exact source-code implementation.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+11,r233o11,SLIDES_API1303203441_5,"One useful abstraction is to record the initial state: the incoming cart and the current inventory. This captures the conditions before Checkout acts. Two runs can begin with different initial states—for example, stock available versus stock depleted—and then follow different behaviors. Later, when we design tests, choosing initial states carefully will be central.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+12,r233o12,SLIDES_API1303203441_7,"Now include intermediate states. After the initial cart and inventory are set, Checkout attempts to reserve the item; the inventory may change before the payment step begins. This distinction matters because bugs can occur during a run even when the final output looks plausible. For instance, a system might charge a customer but fail to reserve the item.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+13,r233o13,SLIDES_API1303203441_9,"The execution also has final states: the receipt and the resulting inventory after the purchase attempt. A successful path ends with a confirmed receipt; a failed charge can end with a declined receipt, while an unavailable item ends out of stock. Tests often inspect these final observations, but the intermediate behavior can explain why a result occurred.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+14,r233o14,SLIDES_API1303203441_11,"Some states are unreachable because the program’s control flow rules them out. If inventory reservation fails, Checkout returns immediately; it cannot then reach the payment-charging step. This is useful when reasoning about faults: not every imaginable combination of values is a behavior the program can produce.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+15,r233o15,SLIDES_API1303203441_13,"Now that we have initial, intermediate, final, and unreachable states, we can distinguish the program’s actual behavior from an expected result. The same source code can produce different traces under different carts, stock levels, and gateway responses. Testing will compare selected traces with the behavior we intend.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+16,r233o16,SLIDES_API1303203441_15,"We can also describe expected final states. For a cart with available stock and an approving gateway, we expect a CONFIRMED receipt. With an unavailable item, we expect OUT_OF_STOCK and no gateway call. These expectations will become assertions in a test, and the distinction between actual and expected behavior will help us identify failures.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+17,r233o17,SLIDES_API1303203441_17,"This completes the behavioral picture: possible starting conditions lead through intermediate steps to final observations, while some combinations are unreachable. A useful test chooses one of these executions and checks whether the observed result matches the expected result. The key idea is to reason about behavior at a precise level without reproducing every implementation detail.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+18,p5,p5:notes_i598,"We have described program behavior through traces and state categories. In the successful purchase case, the initial cart and inventory lead through reservation and payment to a confirmed receipt; in the no-stock case, the path ends earlier. Expected final states let us say clearly what each run should produce. Next we will ask how a program that describes one run can serve as a test of another program.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+19,r235o19,SLIDES_API759976588_1,"The expected final state is now explicit: a successful purchase produces a confirmed receipt. This expectation is useful only if it is tied to an appropriate starting condition, such as available stock and an approving payment response. When we write a test, we choose these conditions deliberately and compare the actual result with this predicted one.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+20,p6,p6:notes_i600,"In this example, the expected final state for a successful purchase is a CONFIRMED receipt. The expectation is conditional: inventory must be available, and the payment gateway must approve the charge. A different setup should produce a different expected outcome, such as OUT_OF_STOCK. This relationship between setup, execution, and result is the foundation for the test structure we will study next.","Well, it’s a bit more than a piece of program text. 
+We’re going to think of a program extensionally, as a set of execution traces: potentially infinite sequences of program states that start from set of initial states. 
+Note that this allows us to distinguish between 
+"
+21,p7,p7:notes_i602,"This quotation gives us a useful way to think about abstraction. We are not trying to copy every detail of a real system; we are choosing a simpler model that lets us ask a precise question. For example, when testing checkout, we might represent a payment provider with only the behavior we need, such as approving or declining a charge. The abstraction is successful when its assumptions are explicit and the test’s conclusion is clear.","- Two dimensions of precision: not a perfect replica, but one in which there is no room for ambiguity.
+"
+22,r242o22,SLIDES_API1908826728_1,"Let’s briefly reconnect with the previous lecture before we introduce today’s material. We treated a program as a set of possible execution traces, which gave us a way to reason about behavior without tying ourselves to one implementation. We also separated faults in code from errors in internal state and failures visible to a user. Today we will use those ideas to ask what a test is and how its setup shapes the evidence it provides.","Starting point: if we want to dissect a test, we better now what one is!
+"
+23,r242o23,SLIDES_API1908826728_3,"A trace is one possible run of a program: a starting condition, the intermediate steps, and an outcome. A program may allow many such traces depending on its inputs and environment. This model is useful for testing because a test selects a particular situation and asks whether the observed trace is acceptable. We can compare two implementations even if their code differs, as long as their relevant observable behaviors agree.","Starting point: if we want to dissect a test, we better now what one is!
+"
+24,r242o24,SLIDES_API1908826728_5,"We also distinguished three terms that are easy to conflate. A fault is a defect in code, an error is an incorrect internal state produced during execution, and a failure is the externally visible behavior that violates an expectation. A fault can remain dormant, and even an error may never reach a user. When we design tests, we want inputs and observations that can expose these links rather than simply count lines executed.","Starting point: if we want to dissect a test, we better now what one is!
+"
+25,r242o25,SLIDES_API1908826728_7,"With that foundation in mind, today we turn to tests. We will treat a test as a small program that sets up a situation, exercises some behavior, and checks an expectation. That perspective helps us reason about test quality: which part of the system is being exercised, which assumptions are built into the setup, and whether the assertion would reveal a meaningful defect.","Starting point: if we want to dissect a test, we better now what one is!
+"
+26,r242o26,SLIDES_API1908826728_9,"Our main question is how to dissect a test case. We will identify its setup, the action performed by the system under test, and the check that determines whether the result was acceptable. We will also ask what should be reset afterward so that the next test starts from a known condition. This structure will help us compare a fast isolated test with a broader integration test.","Starting point: if we want to dissect a test, we better now what one is!
+"
+27,r242o27,SLIDES_API1908826728_11,"The same test idea can be applied at different levels. A unit test isolates a component using doubles for its collaborators; an integration test connects more realistic implementations; a system test exercises the full path a user would take. The choice changes both the cost and the kind of evidence we get. As we go, keep asking what behavior the test can actually support a conclusion about.","Starting point: if we want to dissect a test, we better now what one is!
+"
+28,p8,p8:notes_i604,"Test doubles are stand-ins for dependencies, and they give us control over the environment around the component we are testing. A stub payment gateway can reliably approve or decline a charge, for example, so we can exercise both outcomes without contacting a real payment service. That control is useful, but it also creates assumptions. We will examine both the benefits and the limits of those assumptions.","Starting point: if we want to dissect a test, we better now what one is!
+"
+29,p9,p9:notes_i606,"Look at the function on the screen and ask: is this a program? It creates collaborators, constructs a cart, calls checkout, and checks the receipt. One answer is yes: it is executable code with an observable effect. But its purpose is different from production code; it is meant to probe and evaluate another program. That distinction leads us to a more precise definition of a test.","Okay, here’s another program. Is this a test?
+"
+30,p10,p10:notes_i608,"The image poses the question in a deliberately playful way: is this a test? The code has the familiar ingredients of a program, but we need to ask what claim it is making. Here the setup assumes the gateway approves and the inventory is available; the action is a purchase; the assertion expects a confirmed receipt. As we unpack that structure, notice that the test’s result is only as meaningful as those assumptions and checks."," 
+"
+31,r243o31,SLIDES_API437368878_1,"The dictionary definition gives us a starting point: a test is a critical examination, observation, or evaluation. In software, we make that concrete by running a program under chosen conditions and observing what it does. The code on the slide is not merely an example input; it is a procedure that creates an environment, invokes checkout, and evaluates a claim about the receipt.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+32,r243o32,SLIDES_API437368878_3,"The word test carries the idea of a trial: we deliberately expose something to conditions that can tell us whether a claim holds. For software, this means selecting inputs and environmental conditions, running the program, and observing the result. A useful test makes the condition and the expected observation explicit, so another person can understand what evidence would count for or against the behavior.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+33,r243o33,SLIDES_API437368878_5,"Here the definition becomes more precise: a statement is submitted to conditions or operations that can validate or refute it. In the checkout example, the claim is that an approved payment and available stock lead to a confirmed receipt. If we instead set the gateway to decline, we can test a different claim. Choosing conditions is therefore part of the reasoning, not just test boilerplate.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+34,r243o34,SLIDES_API437368878_7,"A test should do more than execute code; it should create a meaningful opportunity to check a statement about behavior. For example, the purchase test asserts that a successful setup yields CONFIRMED. If the assertion were missing, the code could run without telling us whether the result was correct. If the setup never exercises the relevant branch, the test cannot validate that claim.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+35,r243o35,SLIDES_API437368878_9,"We can now connect the dictionary idea to our program model. A test is an executable trial that probes one or more possible behaviors. The checkout test chooses a cart, a stock state, and a gateway response, then observes the receipt status. It does not establish that every purchase scenario is correct; it provides evidence for this particular combination of conditions and expected behavior.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+36,p11,p11:notes_i608,"Let’s gather the definition into a practical view: a test is a program that probes another program’s behavior under selected conditions and evaluates what happens. It can check a return value, a state change, a message, or an interaction with a dependency. The strength of its conclusion depends on whether the chosen setup reaches the behavior we care about and whether the observation distinguishes correct from faulty results.","Broadly speaking, a test is a hypothesis about what a program can do.
+For our purposes, a test is also a program, that probes the behavior of a program in
+"
+37,r244o37,SLIDES_API467320926_1,"We can dissect a test case into a few recurring responsibilities. First we arrange the environment, then act by invoking the system under test, then assert that the observed result matches an expectation. Some tests also need teardown to return shared resources to a clean state. We will use the checkout function to make each responsibility concrete and see where assumptions enter.","Broadly speaking, a test is a hypothesis about what a program can do.
+But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+"
+38,r244o38,SLIDES_API467320926_3,"The arrange phase establishes the conditions for the question we want to ask. In this example, we configure an approving gateway, create an inventory, construct checkout, and prepare a cart. If we want to test the out-of-stock path instead, we must change the inventory setup. A test’s setup should make its preconditions clear and should avoid depending on leftover state from another test.","Broadly speaking, a test is a hypothesis about what a program can do.
+But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+"
+39,r244o39,SLIDES_API467320926_5,"The act phase is the actual operation under test: here, calling purchase with the prepared cart. Keeping that action distinct makes it easier to see what behavior the test is exercising. In a larger system, the action might be an API request or a user interaction. We should avoid hiding multiple unrelated operations in this phase, because then a failure is harder to interpret.","Broadly speaking, a test is a hypothesis about what a program can do.
+But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+"
+40,r244o40,SLIDES_API467320926_7,"The assert phase checks whether the observed outcome matches the test’s expectation. This example expects a CONFIRMED receipt, which is appropriate only because the setup supplies stock and an approving gateway. A stronger test suite would also check declined payment and missing stock. Assertions should focus on outcomes that matter to callers, rather than merely confirming that the code executed without crashing.","Broadly speaking, a test is a hypothesis about what a program can do.
+But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+"
+41,p12,p12:notes_i610,"Teardown returns the environment to a safe starting point for later tests. Here the objects are local and in memory, so they disappear when the test ends. Real tests may need to close files, roll back database changes, stop servers, or remove temporary records. Cleanup matters because leaked state can make a test pass or fail depending on what ran before it.","Broadly speaking, a test is a hypothesis about what a program can do.
+But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+"
+42,p13,p13:notes_i612,"Arrange, Act, Assert is a convenient way to organize the logic we just identified. Arrange the cart and collaborators, act by calling purchase, and assert that the receipt is confirmed. Teardown is often treated as a fourth responsibility when resources persist beyond the test. The pattern is not a rigid template; it is a reading aid that makes the test’s question and evidence easy to see.","But first, an aside on what tests can look like. Broadly speaking they can have more than just inputs and output values: we could do 
+
+https://jamescooke.info/arrange-act-assert-pattern-for-python-developers.html
+"
+43,p14,p14:notes_i614,"Behavior-driven development often phrases the same structure as Given, When, Then. Given the inventory is available and payment is approved; when the customer submits the cart; then the receipt should be confirmed. That wording can make a test easier for non-programmers to discuss because it describes the scenario and outcome. The underlying logic is still setup, action, and observation.","BDD = Behaviour-Driven Development
+"
+44,p15,p15:notes_i616,"Now let’s dissect a smaller test using Python’s list.reverse method. The docstring states the behavior we expect: reversing the list changes its order in place. The test creates a list, invokes reverse, and checks both that the method returns None and that the list now contains the elements in the opposite order. Which lines establish the condition, perform the action, and evaluate the claim?","Ask them to dissect this test.
+"
+45,p16,p16:notes_i618,Take a moment to think about the arrange phase for this reverse test. We need a list with an order we can recognize; four distinct values make the result easy to inspect. We might also consider whether an empty list or a one-element list should be covered in separate tests. The key is to choose setup data that can reveal the behavior or edge case the test is intended to examine.,"Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+46,p17,p17:notes_i620,"The Checkout component cannot run by itself because it depends on an inventory and a payment gateway. Those dependencies are part of its environment. In this test, we supply an in-memory inventory and a stub gateway, which are real objects but simpler than production services. That lets us control the conditions, while reminding us that our conclusion covers the assembled test environment we chose.","In order for this program to run, we need 
+StubGateway doubles the payment gateway — a stub, canned to approve.
+InMemoryInventory doubles the inventory/data store — and this one is a fake (a real, working in-memory implementation), not a stub.
+"
+47,r247o47,SLIDES_API475178089_1,"The art of testing often lies in choosing the setup. If we choose only one ordinary case, we may miss boundary conditions such as zero stock, a declined charge, or a malformed cart. For list reversal, a list of distinct items reveals order changes more clearly than repeated values. Good setup data is selected to distinguish plausible correct behavior from likely mistakes.","Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+48,r247o48,SLIDES_API475178089_3,"The first question is how many environments we need and what kind they should be. One setup may be enough to verify a normal path, but a second may be needed for a failure branch. For Checkout, we could compare available inventory with empty inventory, or an approving gateway with a declining one. Each environment should correspond to a behavior we want evidence about.","Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+49,r247o49,SLIDES_API475178089_5,"The run phase is often the simplest part: invoke the system under test. In the reverse example, call greek.reverse(); in the checkout example, call purchase(cart). The challenge is deciding what should count as the system under test. If the goal is to test Checkout’s decision logic, we may isolate it; if the goal is to test request handling through storage and payment, we need a broader system.","Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+50,r247o50,SLIDES_API475178089_7,"The check phase raises the test oracle problem: how do we know the expected behavior? Here the expected reversed list is easy to calculate, but real systems may have complex outputs or no single obvious answer. We can use specifications, invariants, reference implementations, or carefully chosen properties. The expected result must be independent enough that the test does not simply repeat the same faulty logic.","Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+51,p18,p18:notes_i622,"The cleanup phase removes or resets what this test changed so that later tests do not inherit hidden state. In this example, the list is local, so no explicit teardown is needed. If a test wrote to a shared database or created a temporary file, it would need to restore or delete that resource. Reliable cleanup helps make tests order-independent and easier to reproduce.","Brainstorm everything that could go in the arrange phase…
+Inputs / test data (the obvious one):
+The values under test: the cart, the card, the amount.
+The SUT itself: theobject under test and wiring its dependencies (Checkout(gateway, inventory)).
+The world:
+Doubles / collaborators
+External / environmental state: a test database, temp files, environment variables
+Controlling nondeterminism: 
+Freezing the clock so a timestamped result is assertable.
+Seeding the RNG; pinning UUID generation.
+Preconditions / guards: checking the state is consistent with your expectations
+- Note: A test that needs forty lines of setup is usually telling you the SUT has too many dependencies
+"
+52,r248o52,SLIDES_API1035707744_1,"These definitions give us a small, controllable environment for comparing test setups. The in-memory inventory stores stock locally, and the stub gateway returns a configured approval result. We can use the same Checkout logic with these components to test decisions quickly. The important question is what we gain by replacing production dependencies, and what behavior that replacement can no longer represent.","We can get three different kinds of tests, just by changing the implementations included in the setup!
+Think stunt-man here
+What are the cons
+"
+53,r248o53,SLIDES_API1035707744_3,"A test double is a stand-in for a dependency. Here, StubGateway can return a predictable charge result, while InMemoryInventory models a limited stock count. This makes it possible to exercise a case such as payment approval without relying on a network or payment account. A double should reflect the aspects of the real collaborator that matter to the behavior being tested.","We can get three different kinds of tests, just by changing the implementations included in the setup!
+Think stunt-man here
+What are the cons
+"
+54,r248o54,SLIDES_API1035707744_5,"The first advantage is control. We can tell the stub gateway to approve or decline every charge and set inventory to available or empty. That lets us reach branches that would be hard, costly, or unsafe to trigger through a real service. The tradeoff is that a test can pass even if the production gateway behaves differently, so controlled tests are only one layer of evidence.","We can get three different kinds of tests, just by changing the implementations included in the setup!
+Think stunt-man here
+What are the cons
+"
+55,r248o55,SLIDES_API1035707744_7,"Precise control makes edge cases repeatable. We can test the declined-payment branch every time by constructing StubGateway with approves=False, rather than hoping a real service declines at just the right moment. Deterministic setups make failures easier to diagnose. We still need broader tests to check that the real implementation honors the same contract.","We can get three different kinds of tests, just by changing the implementations included in the setup!
+Think stunt-man here
+What are the cons
+"
+56,p19,p19:notes_i624,"Doubles are also useful when a dependency is missing, expensive, or unavailable during development. We can test Checkout before the real payment integration is complete by supplying a stub with the expected interface. This allows independent progress, but the placeholder can conceal mismatched method names or data formats unless we later verify the real integration.","We can get three different kinds of tests, just by changing the implementations included in the setup!
+Think stunt-man here
+What are the cons
+"
+57,p20,p20:notes_i626,"At the unit level, the test supplies doubles around Checkout and focuses on its own behavior. This is fast and gives us strong control over the gateway’s response and the inventory state. For example, we can check that an approved charge returns CONFIRMED. We should be clear that this does not prove the real gateway or inventory implementation works correctly.","Think stunt-man here
+What are the cons
+"
+58,p21,p21:notes_i628,"At the integration level, we replace the doubles with actual implementations so that their interaction is exercised. That can reveal mismatches in contracts, serialization, or state handling that a unit test cannot see. Integration tests usually cost more to set up, but they tell us whether components cooperate as assembled, not just whether Checkout responds correctly to idealized collaborators.","Think stunt-man here
+What are the cons
+"
+59,p22,p22:notes_i630,"A system test follows the complete path through the application, often using an external request and checking a user-visible response. Here, handle_purchase represents that broader boundary. Such a test can catch wiring and configuration problems, though a failure may be harder to localize. A useful suite balances these broader checks with faster focused tests.","Think stunt-man here
+What are the cons
+"
+60,r252o60,SLIDES_API705835171_1,"The distinction among unit, integration, and system testing depends largely on what the setup includes. The core questions remain the same: what conditions are arranged, what behavior is invoked, and what observation is checked? In this class we will focus on those reasoning tools across different granularities, rather than treating one label as the only correct form of testing.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+61,r252o61,SLIDES_API705835171_3,"A unit test often runs quickly because collaborators are replaced with simple doubles and no external services need to start. Faster feedback encourages us to run the tests frequently, including after small changes. Speed is valuable, but it is not the only measure of quality; we also want tests that represent the behavior and environment that matter.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+62,r252o62,SLIDES_API705835171_5,"Doubles allow us to control the dependency response precisely. We can force a gateway approval, a decline, or an inventory failure without relying on unpredictable external systems. This makes branch coverage and failure reproduction easier. The same precision can also make a test environment unrealistic, so we should pair it with checks that validate how the real collaborators behave.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+63,r252o63,SLIDES_API705835171_7,"When a focused test fails, there are fewer moving parts to investigate. If Checkout uses an in-memory inventory and a stub gateway, a failure is likely in Checkout’s own decision logic or in the test setup. That faster fault isolation helps developers pinpoint causes. In a full system test, the same symptom might originate anywhere along the request path.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+64,r252o64,SLIDES_API705835171_9,"Using actual implementations gives an integration test greater fidelity to production behavior. It can expose serialization differences, database constraints, network errors, and other mismatches that a stub does not model. Fidelity has a cost in time and maintenance, so teams choose representative integration coverage for the risks that matter most.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+65,r252o65,SLIDES_API705835171_11,"Broader, more realistic tests can increase confidence that components work together as intended. Confidence comes from several kinds of evidence, not from one large test alone: focused unit checks, contract checks, and representative integration or system tests each cover different assumptions. We want the suite to show both that components behave individually and that their boundaries agree.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+66,p23,p23:notes_i632,"False negatives occur when a test passes even though a defect exists. A stub can contribute to this if it encodes the same mistaken assumption as the code under test. For instance, a stub may always return a response shape that the real gateway never uses. Comparing test results at multiple levels helps us notice where our model is too optimistic.","Because test doubles let a unit impersonate the whole system. That freedom is powerful — and, as we'll see, it is exactly where the bodies are buried.
+
+"
+67,p24,p24:notes_i634,"Doubles are the mechanism that lets us choose what to include in the environment. We can keep one collaborator real and replace another, or replace several, depending on the question. Think of the testing boundary as a deliberate choice: every replacement improves control but removes some evidence about the real dependency. Make that tradeoff explicit.","This is the takeaway:
+Transition: let’s talk about doubles
+"
+68,p25,p25:notes_i636,"The older terminology describes drivers and stubs in terms of where they sit in a test. A driver calls the tested unit and controls the test case; a stub is a partial implementation used by a component under test, often returning fixed values. These ideas still appear in modern testing, though people now commonly use the broader term test double for many kinds of substitutes.","You may or may not have heard of doubles before. Lots of terminology here. 
+The driver controls the test; the double replaces something the unit depends on.
+Old vocabulary (Perry & Evangelist, 1987): driver + stub. The modern toolbox is richer — next slide.
+
+"
+69,r255o69,SLIDES_API624928065_1,"Test doubles come in several forms, and the names describe how the substitute is used. Some are present only to fill a required parameter; others provide fixed answers, record interactions, or implement a lightweight version of a service. Knowing the role helps us choose the simplest double that supports the test’s question.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+70,r255o70,SLIDES_API624928065_3,"A dummy is passed into the system because the interface requires an object, but the test does not expect the system to use it. For example, an unused optional logger might be replaced with a minimal dummy. If the test depends on the object’s return value or interaction, then it is no longer just a dummy; we should choose a double type that matches that purpose.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+71,r255o71,SLIDES_API624928065_5,"A stub returns predetermined responses. A payment stub might always approve or decline, letting us test each Checkout branch. Stubs are useful for controlling indirect inputs, but they generally do not tell us whether the system called them the right number of times or with the right arguments unless they also record those details.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+72,r255o72,SLIDES_API624928065_7,"A spy records interactions while allowing the test to inspect them afterward. For example, a gateway spy could remember the amount charged, so the test can verify that Checkout passed the cart total. This can be helpful when the interaction itself is part of the behavior, but asserting too many implementation details can make tests brittle when internal design changes.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+73,r255o73,SLIDES_API624928065_9,"A mock checks expected interactions as the test runs or during verification. We might expect exactly one charge call for a successful purchase and no charge call when inventory is unavailable. Mocks can make collaboration rules explicit, although they may over-specify how the code works. Prefer interaction checks when the contract truly requires that interaction.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+74,r255o74,SLIDES_API624928065_11,"A fake is a lightweight working implementation, such as an in-memory inventory that tracks stock realistically enough for tests. Unlike a stub that simply returns a fixed answer, the fake can model state changes: reserving an item decrements stock. Fakes are convenient and fast, but their behavior may differ from the production database or service, so critical assumptions still need validation.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+75,r255o75,SLIDES_API624928065_13,"Each double embodies a theory about how an external component behaves. The theory might be ‘this gateway approves’ or ‘this inventory decrements stock after a reservation.’ If the theory is wrong, the test may give us false confidence. We should document important assumptions and verify them against the actual component through contracts or integration tests.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+76,p26,p26:notes_i638,"A double is not a neutral replacement; it encodes the behavior the test author expects from the external component. That can be exactly what we need for a controlled experiment, but it narrows the conclusion. We can say Checkout handles an approving gateway stub correctly; we cannot yet say the real gateway’s protocol and response handling are correct.","An experiment is only as good as the assumptions it makes
+- A mock for PaymentGateway lets you additionally verify that charge was called with the right card and amount, or that it was not called at all when inventory is out of stock
+"
+77,p27,p27:notes_i640,"This stub expresses a very specific assumption: every request is approved. That is useful for testing the successful purchase path, but it cannot reveal bugs that occur on declines, timeouts, or malformed responses. An experiment is only as good as its assumptions, so create additional setups for important alternatives and check those assumptions against real integrations.","Can anyone see any problems with the assumptions this test makes?
+"
+78,r257o78,SLIDES_API1291713896_1,"Let’s revisit why integration testing matters. A component can work with a test double while still disagreeing with its real collaborator about the contract. The mismatch may concern method behavior, data representation, call order, error handling, or resource ownership. Integration tests bring those boundaries together so we can observe whether both sides’ assumptions are compatible.","Lot’s of different ways the assumption a test makes and the assumptions a program make can be out of alignment!
+"
+79,r257o79,SLIDES_API1291713896_3,"A contract mismatch occurs when the caller and callee interpret their shared interface differently. The caller may expect cents while the payment service expects dollars, or one side may treat a missing field as zero while the other treats it as invalid. Each component can appear reasonable in isolation; the defect emerges only when they communicate.","Lot’s of different ways the assumption a test makes and the assumptions a program make can be out of alignment!
+"
+80,p28,p28:notes_i642,"Representation mismatches happen when two components encode the same concept differently. The Mars Climate Orbiter is a well-known example: one part of the system supplied force data in English units while another expected metric units, causing a navigation error. At software boundaries, analogous problems include timestamps in seconds versus milliseconds or text encoded differently.","Lot’s of different ways the assumption a test makes and the assumptions a program make can be out of alignment!
+"
+81,p29,p29:notes_i644,"We have now seen several reasons a component can behave correctly alone but fail when connected to another. Integration tests target those boundaries, where the caller’s expectations meet the callee’s actual behavior. A passing unit test tells us the component works with the model in its setup; an integration test asks whether that model matches the real collaborator.","Ask if anyone recognizes this. 
+NASA launched the $328 million Mars Climate Orbiter into space back in 1998, with the mission to study the climate of the planet. Just nine months after the craft was launched, and before it had begun its investigation, it lost all communications and signal with the ground. Partly this failure was all down to a lack of communication in the software development life cycle, something which still remains a reason for project failure today.
+
+
+"
+82,p30,p30:notes_i646,"The examples on this slide are categories of integration risk. A caller and callee may disagree on a contract, encode values differently, follow an unexpected protocol, handle errors differently, or disagree about who owns a resource. Each side can pass its own isolated tests and still fail together. A useful integration test focuses on the assumptions shared across that boundary.","The problem was that one half of the NASA team were using SI (standard units of measurement)  whereas the others were using imperial units. The orbiter was programmed to understand SI units but NASA was sending data to the Mars Climate Orbiter in imperial measurements. This caused the orbiter to burn out in the atmosphere and the $328 million project to fail.
+
+This expensive error could have been easily avoided had the teams communicated better, tested the systems more thoroughly and had clear requirements in place. This particular project failure may have happened a number of years ago, yet to this day software projects continue to fail.  The Chaos Manifesto 2013 states that a massive 61% of software projects are either challenged or cancelled.
+"
+83,r260o83,SLIDES_API1342131775_1,"The cited study reports that a notable portion of faults were related to integration. Treat that number as evidence that boundaries deserve attention, not as a universal rate for every project. The broader lesson is that component interfaces are a common source of defects because different teams or modules make different assumptions about the same data and behavior.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+84,r260o84,SLIDES_API1342131775_3,"The statistic provides motivation for looking beyond isolated components. Integration-related failures can arise even when each part seems sound in isolation, because the combined system depends on compatible expectations. For example, one service may treat a timeout as a retryable condition while its caller interprets it as a permanent failure. Testing the interface helps expose that disagreement.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+85,r260o85,SLIDES_API1342131775_5,"A contract mismatch is one specific boundary fault: the caller and callee disagree about what an operation means or requires. For example, a caller may pass a price in cents while the payment implementation interprets the number as dollars. The function signatures can match perfectly while the semantic contract is wrong.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+86,r260o86,SLIDES_API1342131775_7,Representations can also differ even when both components agree on the general concept. A timestamp might be expressed in seconds on one side and milliseconds on the other; a missing field might mean ‘unknown’ to one component and zero to another. Tests that cross the actual boundary can catch these mismatches before they become user-visible failures.,"Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+87,r260o87,SLIDES_API1342131775_9,"The Mars Climate Orbiter illustrates how a unit mismatch can have serious consequences. Navigation software received thrust data in English units while another part expected metric units, so calculations that were locally reasonable produced the wrong trajectory when combined. In everyday software, the scale may be smaller, but currency, time zones, encodings, and measurement units create the same kind of risk.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+88,r260o88,SLIDES_API1342131775_11,"A protocol mismatch concerns the sequence or state of interactions. A callee may require initialization before a request, or it may allow only one operation at a time, while the caller assumes requests are always safe. Testing a single method call in isolation will not expose every sequencing issue; the integration test should exercise a realistic interaction path.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+89,r260o89,SLIDES_API1342131775_13,"Error handling is another shared responsibility. If a downstream service fails, should the caller retry, report an error, use a fallback, or compensate for earlier work? Components can each handle errors sensibly yet disagree about who is responsible. Tests should cover the boundary conditions so that errors do not disappear, get duplicated, or leave inconsistent state.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+90,p31,p31:notes_i648,"Resource management creates similar questions: who opens and closes a connection, who releases a lock, and what happens if execution fails halfway through? A leak or double-close may only appear when the components are assembled. Include cleanup and failure paths in integration tests when ownership crosses a component boundary.","Must call open() before read(); must authenticate before query.
+null vs. exception vs. error code — who reports failure, and how?
+Who opens, who closes, who owns the connection or the lock?
+
+
+"
+91,p32,p32:notes_i650,"The study citation gives empirical support for treating interface faults as a real testing concern. It is not a guarantee that every system has the same distribution, but it helps explain why integration deserves explicit coverage. As you read the source, pay attention to how faults are categorized and how the study defines the system context.","This is an even bigger problem now: more libraries, more things outside our control that can change, 
+So, how do we do integration testing?
+Back in the 
+"
+92,p33,p33:notes_i652,"This chart summarizes the reported integration-related fault share. The percentage is a signal to investigate boundaries, not a prediction for a new project. A team can use it to motivate contract tests and integration checks, then rely on its own failure history to decide which interfaces deserve the most attention.","This is an even bigger problem now: more libraries, more things outside our control that can change, 
+So, how do we do integration testing?
+Back in the 
+"
+93,p34,p34:notes_i608,"Bottom-up testing begins with the lowest-level components and then adds the components that depend on them. Since the upper layers are not present yet, drivers may be needed to call the lower-level code in a test harness. This approach can establish a reliable foundation early, though it may delay testing the full user-facing path."," 
+"
+94,p35,p35:notes_i608,"Top-down testing starts with the controlling or highest-level component and adds the lower-level collaborators it calls. Stubs can stand in for components that are not ready yet. This lets a team exercise important control flow early, but the stubs must eventually be replaced or checked against the real implementations."," 
+"
+95,p36,p36:notes_i608,"Sandwich testing combines top-down and bottom-up work, meeting at a target layer in the middle. It can be useful when a system has several layers that can be developed and tested in parallel. The extra coordination and test scaffolding may outweigh the benefit in small systems, so the strategy depends on architecture and project constraints."," 
+"
+96,r266o96,SLIDES_API429952367_1,"These integration strategies were designed for a world where running tests could be slow and expensive. The cost of setting up hardware and environments often determined which components were tested together. That context matters: a testing strategy should respond to the real costs and risks of its time, rather than being followed as a ritual.","These answer a real 1987 question: when a build was a scarce, overnight artifact, how do you always have something runnable?
+Nowadays, we have containers, GitHub workflows, WireMock, contract testing, etc.
+You can learn these tools on your own, or your employer will help you learn how to use them.
+Meta-lesson: notice when a “technique” is really a workaround for a constraint that has since lifted.
+ 
+"
+97,r266o97,SLIDES_API429952367_3,"Continuous integration, containers, and inexpensive test environments have reduced some of the old barriers. Teams can often run broader combinations of components automatically on every change. This does not make all integration tests free—external services, data setup, and flakiness still cost time—but it encourages us to question assumptions that testing everything together is impractical.","These answer a real 1987 question: when a build was a scarce, overnight artifact, how do you always have something runnable?
+Nowadays, we have containers, GitHub workflows, WireMock, contract testing, etc.
+You can learn these tools on your own, or your employer will help you learn how to use them.
+Meta-lesson: notice when a “technique” is really a workaround for a constraint that has since lifted.
+ 
+"
+98,p37,p37:notes_i654,"The slogan ‘test everything, everywhere, all at once’ emphasizes that broad integration coverage is more feasible than it used to be. Read it as a provocation rather than a literal rule: large suites still need control of runtime, dependencies, and reliability. The aim is to automate representative interactions broadly enough to catch boundary problems early.","These answer a real 1987 question: when a build was a scarce, overnight artifact, how do you always have something runnable?
+Nowadays, we have containers, GitHub workflows, WireMock, contract testing, etc.
+You can learn these tools on your own, or your employer will help you learn how to use them.
+Meta-lesson: notice when a “technique” is really a workaround for a constraint that has since lifted.
+ 
+"
+99,r267o99,SLIDES_API1402148369_1,"A more durable solution is to make component assumptions explicit through contracts. If a component documents its preconditions and postconditions, callers and implementations have concrete obligations to check. Tests can then focus on whether each side honors the same contract, instead of relying on informal assumptions hidden in code or in a team’s memory.","A pact is a JSON file of expected request/response interactions, generated from the consumer's own unit tests (not hand-authored). During a consumer test, Pact stands up a local mock provider; the interactions you register against it get recorded to the pact. That's the artifact everything else revolves around, and it follows a versioned Pact Specification (v1–v4); v4 broadened it beyond HTTP to asynchronous/message pacts and a plugin mechanism, so it isn't only a REST tool anymore.
+- Ditto on learning how to use pact.
+"
+100,r267o100,SLIDES_API1402148369_3,"A contract states what must be true before an operation and what the operation promises afterward. For example, a reservation might require a positive quantity and promise either to decrement stock or leave it unchanged. Making these conditions visible lets both the caller and implementation be checked locally, and gives integration tests a precise agreement to verify.","A pact is a JSON file of expected request/response interactions, generated from the consumer's own unit tests (not hand-authored). During a consumer test, Pact stands up a local mock provider; the interactions you register against it get recorded to the pact. That's the artifact everything else revolves around, and it follows a versioned Pact Specification (v1–v4); v4 broadened it beyond HTTP to asynchronous/message pacts and a plugin mechanism, so it isn't only a REST tool anymore.
+- Ditto on learning how to use pact.
+"
+101,p38,p38:notes_i656,"Contract testing tools can automate some of this agreement across services. A consumer can publish the requests and responses it relies on, and the provider can verify that it satisfies them. This catches incompatible changes before deployment, though it does not replace end-to-end checks for behavior that spans the whole system.","A pact is a JSON file of expected request/response interactions, generated from the consumer's own unit tests (not hand-authored). During a consumer test, Pact stands up a local mock provider; the interactions you register against it get recorded to the pact. That's the artifact everything else revolves around, and it follows a versioned Pact Specification (v1–v4); v4 broadened it beyond HTTP to asynchronous/message pacts and a plugin mechanism, so it isn't only a REST tool anymore.
+- Ditto on learning how to use pact.
+"
+102,r268o102,SLIDES_API2105864765_1,"Let’s recap the main topics from this part of the lesson. We learned to read a test as setup, action, observation, and sometimes cleanup; we compared unit, integration, and system scopes; and we looked at how doubles create control while also encoding assumptions. Keep those tradeoffs in mind as we move to designing test inputs systematically."," 
+"
+103,r268o103,SLIDES_API2105864765_3,"The first takeaway is that a test is an argument supported by an experiment. Its setup chooses conditions, its action exercises behavior, and its assertions determine what observations count as evidence. Clear phases make it easier to see what the test covers and what it leaves unexamined."," 
+"
+104,r268o104,SLIDES_API2105864765_5,"The second takeaway is that test granularity changes what we learn. A focused unit test is fast and easy to diagnose, while integration and system tests reveal interactions that substitutes may hide. No one level answers every question, so a sound suite combines them according to the risks and boundaries in the system."," 
+"
+105,r268o105,SLIDES_API2105864765_7,"The third takeaway concerns doubles. Stubs, spies, mocks, fakes, and dummies serve different purposes, but all replace or represent collaborators in the test environment. They make experiments controlled and repeatable, while also creating assumptions that should be checked against real behavior."," 
+"
+106,r268o106,SLIDES_API2105864765_9,"Next we will ask how to choose inputs for a system under test. Many programs accept far too many possible values to try them all, so we need a principled way to group inputs and select representative cases. The goal is to reduce the number of tests while preserving useful coverage of distinct behaviors."," 
+"
+107,p39,p39:notes_i608,"Our next topic is systematic input arrangement: how to divide a large input domain into meaningful groups and choose test values from them. For a checkout system, that might mean grouping carts by valid versus invalid totals, or inventory states by available versus unavailable. A good partition reflects conditions likely to change program behavior."," 
+"
+109,p41,p41:notes_i608,"A program can have an enormous input space, and exhaustive testing is often impossible. Even a few fields with several possible values multiply into many combinations. Instead of sampling randomly, we can break the space into classes that are expected to behave similarly, then choose representative values and boundary cases from each class."," 
+"
+110,p42,p42:notes_i608,"Before we begin input-space partitioning, note today’s logistics: Homework 1 is released tomorrow and due September 11 at 6 p.m.; the attendance-policy poll closes tomorrow; and there are no office hours on Monday because of Labor Day. We’ll now move from dissecting test structure to choosing test inputs in a systematic way."," 
+"
+111,r271o111,SLIDES_API387382879_1,"Before starting the new material, let’s reconnect it to our previous discussion. We learned to dissect a test and to choose a testing scope, from isolated units through integrated components. We also saw that doubles give us control over collaborators. Those ideas matter because a test’s inputs and environment determine which behavior we actually get to observe."," 
+"
+112,r271o112,SLIDES_API387382879_3,"We began by separating a test into its setup, action, and check. The setup establishes the conditions, the action exercises the program, and the check compares what happened with what we expected. Keeping those responsibilities clear helps us see whether a test has a meaningful question or merely runs code."," 
+"
+113,r271o113,SLIDES_API387382879_5,We also compared unit and integration tests. A unit test isolates a component and can be fast and precise; an integration test uses real collaborators to see whether their assumptions match. Both are useful because a controlled test and a realistic test provide different kinds of evidence.," 
+"
+114,r271o114,SLIDES_API387382879_7,"Test doubles let us choose a collaborator’s behavior deliberately. A stub can approve every charge, while a fake inventory can track stock in memory. This makes particular outcomes easy to reproduce, but it means our conclusions are limited to the assumptions represented by those substitutes."," 
+"
+115,r271o115,SLIDES_API387382879_9,"Today we will shift from the structure of a test to the values we feed into a system. A test can only reveal behavior for the conditions it exercises. Since the number of possible inputs may be huge, we need a principled way to decide which cases are worth testing."," 
+"
+116,r271o116,SLIDES_API387382879_11,"A good test input is chosen because it helps distinguish behaviors that matter. For example, a function that searches a sorted list should be tried with the target absent, present once, and possibly repeated. The interface and expected behavior tell us which distinctions are likely to matter."," 
+"
+117,r271o117,SLIDES_API387382879_13,"We will use a black-box perspective: reason from the function’s interface and its specified behavior, without relying on knowledge of its internal code. That makes the test design independent of implementation details and helps us evaluate the behavior a caller can actually observe."," 
+"
+118,r271o118,SLIDES_API387382879_15,"The earlier trace model gives us a useful bridge. Each input condition can lead through intermediate behavior to an observable final result. Testing cannot explore every possible trace, so we choose input classes that are likely to trigger meaningfully different outcomes."," 
+"
+119,r271o119,SLIDES_API387382879_17,"An expected final state is a prediction about what the program should produce for a chosen setup. If we vary the inputs, we may reach a different expected result or a different path through the program. This is why systematic input selection is central to test design."," 
+"
+120,r271o120,SLIDES_API387382879_19,"The diagram reminds us that many initial conditions can lead to different execution paths and final observations. Some states are unreachable, and some paths may end in errors or failures. A test chooses a starting condition and checks an outcome, so the challenge is selecting a compact set of starting conditions that probes the important behavior."," 
+"
+121,r271o121,SLIDES_API387382879_21,"Suppose we group inputs according to the behavior we expect. Values in one group should exercise similar behavior, while values in another group may cross a branch or boundary. We can then choose examples from each group instead of attempting every possible input."," 
+"
+122,r271o122,SLIDES_API387382879_23,"For a search routine, a useful distinction might be whether the target occurs in the list. The empty list, a list with one element, and a longer list may also matter because they exercise different structural cases. These are hypotheses about behavior that we can check against the interface and specification."," 
+"
+123,r271o123,SLIDES_API387382879_25,"The goal is not to invent arbitrary categories. We want characteristics that explain when the program may behave differently. For example, whether an array is null, empty, or nonempty can determine whether the function returns a result, rejects the input, or encounters an error."," 
+"
+124,r271o124,SLIDES_API387382879_27,"Thinking in terms of characteristics turns a large domain into a manageable set of questions. For each input parameter, ask what property could change the program’s behavior: size, ordering, presence of a target, or a boundary value. The answer depends on the contract of the function."," 
+"
+125,r271o125,SLIDES_API387382879_29,"Once we have identified characteristics, each block represents one meaningful case for that characteristic. We can choose a representative value from each block and check whether our prediction holds. If two values from the same block behave differently, the partition may be too coarse."," 
+"
+126,r271o126,SLIDES_API387382879_31,"A good partition should support reasoning, not just reduce the number of tests. If the blocks hide a boundary where behavior changes, then the selected test suite can miss a defect. We will refine the blocks when the function’s interface or observed behavior suggests an important distinction."," 
+"
+127,r271o127,SLIDES_API387382879_33,Notice how a test suite based on representative blocks can be much smaller than exhaustive enumeration. We are trading exhaustive coverage for a reasoned model of behavioral equivalence. The quality of the suite depends on whether that model captures the distinctions that matter.," 
+"
+128,r271o128,SLIDES_API387382879_35,"Input-space modeling is a method for crafting a useful set of tests from the visible interface of a system. We identify the function and its inputs, divide each input domain into blocks, choose representatives, and combine them into test cases. Each step makes our assumptions explicit."," 
+"
+129,r271o129,SLIDES_API387382879_37,"The number of possible inputs can grow rapidly when a function has several parameters. Partitioning each parameter separately gives us a starting point, but we must also consider interactions when two characteristics together affect behavior. Later we will compare strategies for selecting combinations."," 
+"
+130,r271o130,SLIDES_API387382879_39,"The diagram’s many possible executions illustrate why we need to be selective. A test cannot try every value in an unbounded domain. Instead, we identify regions of the domain that seem behaviorally alike, then sample values that represent each region and test important boundaries."," 
+"
+131,r271o131,SLIDES_API387382879_41,"One practical question is whether a chosen representative is typical of its block. For an array-length block such as ‘greater than zero,’ a one-element array might exercise different code from a much longer array. If size affects loops or indexing, split the block further."," 
+"
+132,r271o132,SLIDES_API387382879_43,"Another question is whether the blocks cover unusual inputs. Null values and empty collections are often treated specially, so they deserve explicit attention when allowed by the interface. If they are invalid, test that the program rejects them consistently."," 
+"
+133,r271o133,SLIDES_API387382879_45,"We can also reason about the environment, not only direct parameters. A function may depend on locale, time, file permissions, or an external service. If those conditions can change behavior, they belong in the test model even if they are not listed as ordinary arguments."," 
+"
+134,r271o134,SLIDES_API387382879_47,The initial-state diagram is a reminder that test design begins before execution. We select the starting values and environment; the program then follows one path. A test suite samples those starts to learn whether outcomes match expectations across the important parts of the domain.," 
+"
+135,r271o135,SLIDES_API387382879_49,"When we say two inputs belong to the same block, we are making a prediction: the program should treat them similarly for the behavior we care about. This prediction can be wrong. If an example inside the block produces a different result, we need to refine our model."," 
+"
+136,r271o136,SLIDES_API387382879_51,"So the modeling process is iterative. Start from the function’s interface and requirements, propose useful characteristics, choose blocks, and inspect whether their representatives reveal distinct behavior. Add or split blocks when evidence or domain knowledge points to a missed case."," 
+"
+137,r271o137,SLIDES_API387382879_53,"A representative value should be easy to understand and should clearly belong to its block. For example, use null for a null block and an empty array for a zero-length block. For boundary blocks, values immediately on either side of a threshold often reveal off-by-one mistakes."," 
+"
+138,r271o138,SLIDES_API387382879_55,"Testing every combination of all characteristics can still become too expensive. We will later look at strategies that reduce combinations while preserving useful coverage. For now, focus on defining sound blocks for each individual input property."," 
+"
+139,r271o139,SLIDES_API387382879_57,"The graph shows multiple possible paths and outcomes, while our test budget is finite. Each test should be selected because it can teach us something about a behavior, not merely because it adds another input value. That is the practical motivation for systematic partitions."," 
+"
+140,r271o140,SLIDES_API387382879_59,"As we approach the concrete example, keep two ideas in mind: inputs should be divided into meaningful, non-overlapping cases, and each case should have a representative value. We will use an array parameter to see how characteristics lead to candidate blocks."," 
+"
+141,r271o141,SLIDES_API387382879_61,"The program may accept many arrays, but we can begin with simple distinctions. Is the array null? If it is not null, how long is it? These properties are visible from the interface and often control how code handles input before considering the individual elements."," 
+"
+142,r271o142,SLIDES_API387382879_63,"A characteristic is a property we use to describe an input. For an integer array, nullness and length are natural candidates. For a string, we might consider whether it is empty, its format, or whether it contains a required substring."," 
+"
+143,r271o143,SLIDES_API387382879_65,We can use characteristics to define blocks that are easier to test. Null arrays form one case; non-null arrays with length zero form another; nonempty arrays form a third. Those cases are disjoint and cover the array values under this simplified model.," 
+"
+144,r271o144,SLIDES_API387382879_67,"The array’s contents may require additional characteristics. If the function searches for a value, we may care whether that value appears, how many times it appears, and where it appears. Length alone cannot represent those behaviors."," 
+"
+145,r271o145,SLIDES_API387382879_69,"It is useful to begin with a small model and then refine it based on the function’s purpose. If the code only checks whether an array is null, content details may be irrelevant. If it searches for an element, content and position become central."," 
+"
+146,r271o146,SLIDES_API387382879_71,Input domain modeling is deliberately based on what a caller can know from the interface. We do not need to inspect the implementation to propose null and length cases. This makes the resulting tests useful even if the function is later rewritten.," 
+"
+147,r271o147,SLIDES_API387382879_73,"A black-box test treats the implementation as hidden and focuses on inputs and outputs. We use the method signature and contract to infer meaningful cases, then observe whether the output matches the expected behavior. This is especially helpful when testing third-party or legacy code."," 
+"
+148,r271o148,SLIDES_API387382879_75,"As we build the diagram, each initial condition stands for a possible test setup. Different inputs may follow different traces, but we can group them when we expect their observable behavior to be equivalent. Representative tests then probe those groups."," 
+"
+149,r271o149,SLIDES_API387382879_77,"A partition is a set of blocks that divide the input domain. To be useful, every allowed value must fit somewhere, and no value should be assigned to two blocks in the same partition. These requirements make the classification unambiguous."," 
+"
+150,r271o150,SLIDES_API387382879_79,"For example, null and non-null arrays cannot overlap. Among non-null arrays, zero length and positive length are also separate. Together these blocks cover all arrays if null is allowed; if the API forbids null, we should instead treat it as an invalid-input case and specify the expected response."," 
+"
+151,r271o151,SLIDES_API387382879_81,"The partition helps us choose a small, interpretable suite: one test for null, one for empty, and one for nonempty arrays. We may need more representatives when element values or ordering matter. The model should reflect the behavior promised by the function."," 
+"
+152,r271o152,SLIDES_API387382879_83,"If a particular input can belong to two blocks, the partition is ambiguous. For instance, defining one block as ‘length at least one’ and another as ‘length greater than zero’ overlaps completely. A test value in that overlap cannot tell us which case our reasoning intended."," 
+"
+153,r271o153,SLIDES_API387382879_85,"If some values fit into no block, we have left part of the domain untested by construction. For example, splitting lengths into zero and greater than one misses arrays of length one. Checking coverage forces us to notice gaps before we write tests."," 
+"
+154,r271o154,SLIDES_API387382879_87,"These simple checks—no overlap and no gaps—turn partitioning into a disciplined method. Once the blocks are valid, we can reason about representatives and combinations. Valid blocks do not guarantee perfect tests, but they make the test plan precise."," 
+"
+155,r271o155,SLIDES_API387382879_89,"The array example shows why boundaries deserve special attention. A nonempty array includes length one and larger lengths; if the function behaves differently for a singleton, we should split those into separate blocks. The right partition depends on the algorithm’s contract and likely edge cases."," 
+"
+156,r271o156,SLIDES_API387382879_91,"We can test a singleton with one value and a longer array with several values. For a search method, arrange cases where the target is absent, first, middle, and last. These examples probe behavior that a single generic ‘nonempty’ test would not distinguish."," 
+"
+157,r271o157,SLIDES_API387382879_93,"A characteristic table lets us see the blocks at a glance. Each row describes a property and each column a block. We can check that the values are mutually exclusive and collectively exhaustive, then attach concrete examples to the appropriate columns."," 
+"
+158,r271o158,SLIDES_API387382879_95,"The values below the table are representatives. Null belongs to the null block; an empty array belongs to the zero-length block; arrays with one or more elements belong to the nonempty block. When the function’s behavior depends on contents, add characteristics for those properties too."," 
+"
+159,r271o159,SLIDES_API387382879_97,"The diagram’s separate traces reflect the idea that different initial values can lead to different outcomes. The test designer’s task is to identify which distinctions in those inputs are relevant, then choose a manageable set that exercises them."," 
+"
+160,r271o160,SLIDES_API387382879_99,"By this point, we have moved from an unrestricted collection of possible inputs to a structured set of cases. Next we will make the function under test explicit and use its signature to decide which characteristics and blocks make sense."," 
+"
+161,p43,p43:notes_i608,"Let’s bring the previous lesson to a close and set up today’s question. We learned how tests are structured, how test doubles affect what we can conclude, and why integration boundaries matter. Now we will look at how to choose inputs when the system is treated as a black box and the number of possibilities is too large to test exhaustively."," 
+"
+162,p44,p44:notes_i608,"Today’s practical question is how to create good test input values. We will use the system’s interface to identify meaningful categories of inputs, then choose representative examples. This lets us reason systematically even when we cannot inspect the implementation or run every possible case."," 
+"
+163,p45,p45:notes_i608,"The black-box view means the implementation is hidden from the test designer. We can still use the function’s interface and specification to reason about inputs and expected outputs. For example, if a function asks whether a value is in a sorted list, we can test empty lists, present and absent values, and values at different positions without knowing its search algorithm."," 
+"
+164,p46,p46:notes_i608,"What if we have limited access to the system under test? We may not be able to inspect its code, instrument it, or run it freely. We can still design useful tests from the interface and stated behavior. That is the setting for input-domain modeling: organize possible inputs into cases that should exercise meaningfully different behavior."," 
+"
+165,p47,p47:notes_i1703,"Imagine someone asks us to test a function, but gives us little more than its input and output. We might try an empty list with a target that is not there, a populated list with a missing target, and a null list. We cannot enumerate every array, so we need representative cases. The goal is to choose examples likely to distinguish the function’s behavior.","This is black box. Walk through some example lists.
+l=[ ], s= 0
+l= [1, 2, 3], s= 4
+l=null, s=5
+Observe: we have not written a test for every possible input, that is too expensive! 
+Key Idea: we are somehow trying to pick out a sample of representative elements from the input space
+"
+166,r172o166,SLIDES_API1880896547_1,"Now the interface is visible: a Boolean function takes an integer array and a target value. Before choosing numbers, ask what the function promises and what properties might affect its result. Is the array null or empty? Is the target present? Is the array sorted as expected? These questions help us form test categories without peeking inside.","This is black box. Walk through some example lists.
+l=[ ], s= 0
+l= [1, 2, 3], s= 4
+l=null, s=5
+Observe: we have not written a test for every possible input, that is too expensive! 
+Key Idea: we are somehow trying to pick out a sample of representative elements from the input space
+"
+167,r173o167,SLIDES_API242699359_1,"Even with the implementation hidden, the parameter types constrain what values we can supply. An integer array may be null, empty, or contain many values; the target may appear zero, one, or multiple times. We should seek a small set of tests that covers those behaviorally distinct situations.","If we have more information about the semantics / functionality of the function being tested, we can be smarter about how we pick the values. Here are some more! 
+l=[ ], s= 0
+l= [1, 2, 3], s= 4
+l= [1, 2, 3], s=3
+l=[1, 5, 3], s=5
+l=null, s=5
+"
+168,r173o168,SLIDES_API242699359_3,"Let’s make the task concrete. We are asked to test a function that takes an array and an integer, but the name and contract are not yet clear. A few trial inputs can suggest useful distinctions, yet the interface alone may leave ambiguity. We will add the function’s meaning and use it to organize the domain.","If we have more information about the semantics / functionality of the function being tested, we can be smarter about how we pick the values. Here are some more! 
+l=[ ], s= 0
+l= [1, 2, 3], s= 4
+l= [1, 2, 3], s=3
+l=[1, 5, 3], s=5
+l=null, s=5
+"
+169,p48,p48:notes_i1705,"The function is called inSortedList, which suggests it checks whether a value occurs in a sorted list. The signature gives us an array and a target; the behavior gives us additional characteristics: target absent or present, position in the list, and whether the input is actually sorted. We can use these to create tests that expose edge cases and assumptions.","If we have more information about the semantics / functionality of the function being tested, we can be smarter about how we pick the values. Here are some more! 
+l=[ ], s= 0
+l= [1, 2, 3], s= 4
+l= [1, 2, 3], s=3
+l=[1, 5, 3], s=5
+l=null, s=5
+"
+170,r174o170,SLIDES_API391158608_1,"Input Domain Modeling is a method for designing test inputs from the system’s interface. We first identify the function and its parameters, then partition each input domain into blocks, choose a representative from each block, and combine representatives into complete test cases. It is a disciplined way to reduce a large space while keeping our reasoning visible.","Define what a partition is
+Define what a block is
+"
+171,r174o171,SLIDES_API391158608_3,"Step zero is to identify the function under test and all of its inputs. Here we have an integer array and a target value. We should also identify relevant environmental assumptions, such as whether null is permitted and whether the array is required to be sorted, because these affect which test cases are valid.","Define what a partition is
+Define what a block is
+"
+172,r174o172,SLIDES_API391158608_5,"For step one, partition the input domain into blocks. A block is a group of inputs that we expect to behave similarly for the property under test. We might initially divide arrays into null, empty, and nonempty. These are useful because many implementations handle those cases differently.","Define what a partition is
+Define what a block is
+"
+173,r174o173,SLIDES_API391158608_7,"A partition is a collection of subsets of the input domain. If the domain is all possible arrays, the blocks must give us a systematic classification of those arrays. We want each possible input to fit into one clear category, so that our test plan neither overlooks values nor counts the same case twice.","Define what a partition is
+Define what a block is
+"
+174,r174o174,SLIDES_API391158608_9,"The null array is a useful example of a block. It is distinct from an empty array: null means no array reference was supplied, while an empty array is a valid array with zero elements. The function’s contract should tell us whether null is invalid, supported, or unspecified.","Define what a partition is
+Define what a block is
+"
+175,r174o175,SLIDES_API391158608_11,"The blocks of a partition are the individual categories. For the first simple model, one block contains null, another contains non-null arrays of length zero, and a third contains non-null arrays of positive length. This classification focuses on shape; we may later refine it to consider elements and ordering.","Define what a partition is
+Define what a block is
+"
+176,r174o176,SLIDES_API391158608_13,"Thinking in blocks helps make test selection practical. We do not need to try every possible nonempty array just to establish that the category exists. We select a representative, then add further characteristics when the function’s behavior suggests that different nonempty arrays may produce different outcomes.","Define what a partition is
+Define what a block is
+"
+177,r174o177,SLIDES_API391158608_15,"After defining the initial blocks, step two asks us to choose representative values. Null represents the null block, an empty array represents zero length, and a short populated array can represent the nonempty block. Representatives should be easy to inspect and should clearly belong to the intended category.","Define what a partition is
+Define what a block is
+"
+178,p49,p49:notes_i1707,"The final step is to combine representatives from the relevant input partitions into complete test cases. Here the function also takes a target integer, so we need representative target values as well. A useful combination might pair an empty array with a target, or a nonempty array with a target that is absent or present.","Define what a partition is
+Define what a block is
+"
+179,p50,p50:notes_i1709,"The key idea is that a partition is a hypothesis about behavior. We assume inputs in one block will be treated similarly, based on what the interface and specification tell us. If our tests reveal different behavior within a block, we refine it. This makes test design an explicit model we can revise.","Define what a partition is
+Define what a block is
+"
+180,r176o180,SLIDES_API1890028324_1,"For this example, we begin with the array parameter and ask which characteristics may matter. Nullness is one; length is another. The function’s behavior may differ for a missing reference, an empty collection, a singleton, and a longer array. These characteristics give us a starting point for defining blocks.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+181,r176o181,SLIDES_API1890028324_3,The table starts by naming characteristics rather than immediately listing every possible array. ‘Is a null’ separates a missing reference from an actual array; ‘length’ describes how many elements are present. A good characteristic is useful when its values correspond to a plausible change in behavior.,"Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+182,r176o182,SLIDES_API1890028324_5,"The first proposed block is the null case: the array reference is null, and its length is irrelevant because no array exists. We should decide what the function is supposed to do here. It might reject the input, return false, or throw a documented exception; the test should follow the contract.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+183,r176o183,SLIDES_API1890028324_7,"The second block covers non-null arrays whose length is zero. This is different from null: the caller supplied a real array, but it contains no elements. For a membership check, the natural expected result is false for any target, unless the contract specifies some special behavior.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+184,r176o184,SLIDES_API1890028324_9,"The third block initially groups all nonempty arrays together. This gives us a simple, disjoint classification: null; non-null and empty; non-null and nonempty. It is a useful first pass, but it may be too broad if singleton and longer arrays exercise different behavior.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+185,r176o185,SLIDES_API1890028324_11,"At this point, we have a compact model of array shape. We can choose one example from each block and add cases for the target value. The next question is whether one representative for all nonempty arrays is enough; boundary reasoning suggests that length one may deserve its own category.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+186,r176o186,SLIDES_API1890028324_13,"For the first block, the representative is null. This makes the category tangible and lets us ask how the function handles a missing array reference. If null is forbidden by the API, this may be an invalid-input test; if it is allowed, we need to check the documented result.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+187,r176o187,SLIDES_API1890028324_15,"The null value belongs to the null block because the first characteristic is true. The point of the table is to map actual inputs to blocks, not merely to label abstract categories. Each representative should be assigned according to the characteristic values shown.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+188,r176o188,SLIDES_API1890028324_17,"An empty array belongs to the non-null, zero-length block. Notice that it does not belong to the null block: the reference exists, even though there are no elements. Testing this distinction often catches code that confuses ‘no collection’ with ‘empty collection.’","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+189,r176o189,SLIDES_API1890028324_19,"A one-element array is non-null and has positive length, so in this coarse partition it belongs to the nonempty block. We will shortly ask whether that block should be split, because a singleton is a boundary case for loops and indexing.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+190,r176o190,SLIDES_API1890028324_21,"A two-element array also belongs to the nonempty block in the current model. Its contents give us an opportunity to test whether the target is present or absent. We are still modeling array shape here, so content-based characteristics can be added separately.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+191,r176o191,SLIDES_API1890028324_23,The membership symbol records that an example belongs to a block. It is useful to make these assignments explicit because a partition is only useful if we can classify inputs consistently. Here both one- and two-element arrays currently fall in the same nonempty block.,"Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+192,r176o192,SLIDES_API1890028324_25,"A longer array remains in the same nonempty block under the current length rule. But for a search function, longer arrays may expose loop-boundary errors that a one-element array will not. That observation motivates refining our partition rather than assuming all positive lengths are equivalent.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+193,r176o193,SLIDES_API1890028324_27,"This example shows how the same concrete array can be described by several characteristics at once. It is non-null and has positive length, and it may also have a particular ordering or target position. A full model can combine these properties when they affect the function’s observable behavior.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+194,r176o194,SLIDES_API1890028324_29,"We can use a three-element array to represent a longer nonempty case. For a search routine, place the target at the first or last position to examine boundaries, or leave it absent to exercise the termination condition. The chosen values should make those scenarios obvious.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+195,r176o195,SLIDES_API1890028324_31,"The table is a model, not a claim that every positive-length array behaves identically. If sortedness matters, we need a characteristic for ordering. If duplicates matter, we need a count or position characteristic. The contract tells us which refinements are justified.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+196,r176o196,SLIDES_API1890028324_33,"Let’s add an example of each length pattern: null, empty, singleton, and longer. This immediately raises the question of whether singleton arrays should be separated from all other nonempty arrays. That is often useful because the first and last positions coincide in a singleton.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+197,p51,p51:notes_i1711,"This table groups null arrays, empty arrays, and nonempty arrays. It is a valid simple partition of array shape, but the single ‘length greater than zero’ block contains both singleton and longer arrays. If these cases may behave differently, we should refine that block before choosing final representatives.","Key idea: each individual characteristic defines an equivalence class. Give some examples
+Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+198,r177o198,SLIDES_API1494029312_1,"Now we move to choosing values from the blocks. If our partition is useful, selecting a representative should be straightforward: choose an input that clearly satisfies each block’s predicate. For example, use null, an empty array, and a short nonempty array for the three shape categories.","Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+199,r177o199,SLIDES_API1494029312_3,"A representative should be simple enough that we can predict the expected behavior. For the null block, use null; for the empty block, use []; for the nonempty block, use a small array such as [3, 5]. Then choose targets that demonstrate absent and present cases where relevant.","Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+200,r177o200,SLIDES_API1494029312_5,"The examples let us test our classifications. Null, an empty array, and a two-element array clearly belong to different blocks under the table. If we struggle to classify a value, the block definitions may be ambiguous or incomplete.","Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+201,r177o201,SLIDES_API1494029312_7,"We can also use representatives to reveal that the current partition needs more detail. A one-element array and a many-element array both land in the nonempty block, yet they may expose different boundary behavior. Good input modeling remains open to refinement.","Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+202,p52,p52:notes_i1713,"At this stage, we have representatives for null, empty, and nonempty arrays. This is a reasonable first suite for basic shape handling. To test a search function more thoroughly, we also need to distinguish whether the target occurs, how often it occurs, and where it occurs.","Observe: 
+Emphasize: a value is in this block if it satisfies these criteria
+different blocks can be combined to form different inputs (so, define blocks on individual components)
+Revisit our examples from before 
+"
+203,r178o203,SLIDES_API668401564_2,"The new table proposes four length/null blocks: null, empty, singleton, and length greater than one. The examples below show how values should be assigned. This is more informative for a search routine because singleton and longer arrays create different position possibilities.","We can refine blocks to provide a finer-grained partitioning
+"
+204,r178o204,SLIDES_API668401564_5,Block one is the null case: the array is null and its length is irrelevant. The remaining blocks require a non-null array. Writing that distinction explicitly prevents us from accidentally interpreting a nonexistent length for null.,"We can refine blocks to provide a finer-grained partitioning
+"
+205,r178o205,SLIDES_API668401564_8,"This is the empty-array block: the reference is not null, but it contains no elements. For a membership function, a useful expected result is that no target is found. Compare that with a null input, which may be rejected or treated as missing, and a nonempty array where the target may be present. Separating these cases makes the function’s behavior easier to specify and test.","We can refine blocks to provide a finer-grained partitioning
+"
+206,r178o206,SLIDES_API668401564_11,Block three covers arrays with exactly one element. A singleton lets us check the only possible position and can expose off-by-one errors at the beginning or end of a search. We should test both a target that matches the element and one that does not.,"We can refine blocks to provide a finer-grained partitioning
+"
+207,r178o207,SLIDES_API668401564_14,"Block four covers arrays with more than one element. Together, the four blocks cover null, zero length, one element, and multiple elements. We should check whether the conditions are mutually exclusive and whether every possible array fits exactly one of them.","We can refine blocks to provide a finer-grained partitioning
+"
+208,p53,p53:notes_i1715,"Here we assign a one-element array to the singleton block and a multi-element array to the longer-array block. This is more precise than grouping all positive lengths. Depending on the function, we may still refine longer arrays by target position or sortedness.","We can refine blocks to provide a finer-grained partitioning
+"
+209,p54,p54:notes_i1717,"This table displays the intended four-way partition, with the last block representing arrays of length greater than one. That condition is important: it should exclude singleton arrays. If we instead define it as length greater than zero, then it overlaps the singleton block.","We can refine blocks to provide a finer-grained partitioning
+"
+210,r179o210,SLIDES_API1247240680_11,"The crossed-out table exposes exactly that problem. The singleton block says length equals one, while the fourth block says length is greater than zero. Every singleton satisfies both, so the blocks are not disjoint. The fix is to define the fourth block as length greater than one.","We can refine blocks to provide a finer-grained partitioning
+"
+211,p55,p55:notes_i1719,"This table is deliberately marked invalid because its blocks overlap. For example, [2] has length one, which also satisfies ‘greater than zero’; it belongs to both b3 and b4. A valid partition assigns every value to exactly one block, so revise the last condition to >1.","We can refine blocks to provide a finer-grained partitioning
+"
+212,r181o212,SLIDES_API1002381358_1,"We can now state the mathematical requirements for a proper partition. Its blocks must be pairwise disjoint and collectively cover the entire input domain. These conditions turn our intuitive categories into a complete, unambiguous classification."," 
+"
+213,r181o213,SLIDES_API1002381358_3,"Pairwise disjoint means that no input belongs to two blocks at once. For example, the null case and non-null empty-array case cannot overlap. If a singleton satisfies both the ‘length equals one’ and ‘length greater than zero’ blocks, our partition is invalid."," 
+"
+214,r181o214,SLIDES_API1002381358_5,"Complete coverage means that every allowed input belongs to at least one block. If we define blocks for length zero and length greater than one but omit length one, singleton arrays fall through the gaps. Reviewing boundaries is a reliable way to find such omissions."," 
+"
+215,r181o215,SLIDES_API1002381358_7,"Together, disjointness and complete coverage mean each value belongs to exactly one block. This is the key test for a valid partition: no overlaps, no gaps. It lets us translate each block into a predicate and reason clearly about test membership."," 
+"
+216,p56,p56:notes_i608,"The crossed-out example helps emphasize why validity matters. A partition that overlaps or omits values makes it unclear what a representative test is supposed to cover. Once the blocks are disjoint and complete, each chosen input has a unique role in the test plan."," 
+"
+217,r182o217,SLIDES_API418776077_1,"This summary repeats the two conditions that make our blocks a valid partition: no overlap and no gaps. We can test those properties against the array examples by asking whether each input has one unique classification. If a value belongs to two blocks, refine their definitions; if it belongs to none, add the missing case.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+218,r182o218,SLIDES_API418776077_3,"Now apply the partition idea to inSortedList. Its input is an array, and the target value is fixed here as 2. Beyond nullness and length, the number of occurrences of 2, the position of its first occurrence, and whether the array is sorted can all affect the result or the path taken.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+219,r182o219,SLIDES_API418776077_5,"These characteristics capture several likely distinctions: zero, one, or multiple occurrences of the target; where the first occurrence lies; and whether elements are ordered. This is a richer model than simply testing arrays of different lengths, because it reflects the function’s search behavior.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+220,r182o220,SLIDES_API418776077_7,"The first block says the target 2 does not occur in the array. Its position is therefore irrelevant, and we make no assumption about sortedness. A representative such as [1, 3, 5] can test the absent-target case.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+221,r182o221,SLIDES_API418776077_9,The next block covers exactly one occurrence of 2 at the beginning of an ascending array. That provides a concrete present-target case and checks the first position. We need other blocks for a target later in the list or for multiple occurrences.,"There’s a problem with this set of blocks.
+How could we repair it?
+"
+222,r182o222,SLIDES_API418776077_11,"We add a case where 2 appears once at the beginning but the array is descending. This may be outside the function’s sorted-input precondition. Whether it is a valid test depends on the contract; if unsorted input is disallowed, we should test rejection only if that behavior is specified.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+223,r182o223,SLIDES_API418776077_13,"The table now includes multiple occurrences and unsorted arrays. However, check the block labels carefully: the two ‘one occurrence at position zero’ cases need distinct identifiers, and the categories should be defined precisely enough that ascending and descending inputs do not overlap.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+224,p57,p57:notes_i1721,"Here is the full proposed classification for the target count, first position, and sortedness. Before using it, check that every combination is meaningful and that every input fits exactly one block. Some combinations may be impossible, such as ‘zero occurrences’ with a first position where the target appears.","There’s a problem with this set of blocks.
+How could we repair it?
+"
+225,p58,p58:notes_i1723,The question asks whether this is a valid partitioning. Look for both overlap and impossible or uncovered combinations. A table can look systematic while still containing duplicate blocks or combinations that cannot correspond to any actual array.,"How could we repair it?
+"
+226,r184o226,SLIDES_API513678253_1,"We can describe each block formally as a predicate over the input domain. For the simple array-shape example, one predicate tests whether a is null, another whether it is non-null with length zero, and another whether it is non-null with positive length."," 
+"
+227,r184o227,SLIDES_API513678253_3,"The notation b1: int[] a → boolean means that block b1 is a Boolean-valued test on an array. For example, b1(a) could be true exactly when a is null. This formal view lets us state the partition conditions precisely."," 
+"
+228,r184o228,SLIDES_API513678253_5,"We can express each block as a Boolean predicate over the input domain. For an integer array, one predicate might say “the array is null,” another “it is non-null and empty,” and a third “it contains at least one element.” Every input is classified by evaluating these predicates; writing them down exposes overlap or gaps that vague labels can hide."," 
+"
+229,r184o229,SLIDES_API513678253_7,"Now all three predicates are visible. To verify the partition, try representative values: null should satisfy only b1, an empty array only b2, and a populated array only b3. If any example satisfies multiple predicates or none, revise the definitions."," 
+"
+230,r184o230,SLIDES_API513678253_9,"The slide is about to express validity using logic. We require every value to satisfy one of the block predicates, and we require it not to satisfy any other block predicate. This compact formula captures both complete coverage and pairwise disjointness."," 
+"
+231,p59,p59:notes_i608,"For every input v, there must be some block bi that accepts it, and every other block must reject it. In plain language: exactly one block applies to each value. This formal condition is a useful check when a partition has many cases."," 
+"
+232,p60,p60:notes_i1725,"A decision tree is one way to define blocks without listing every combination by hand. First ask whether the array is null; if not, ask whether its length is zero; for nonempty arrays, ask about sortedness or other relevant properties. Each path through the tree ends in a block.","Write out that this is just a propositional formula.
+"
+233,r186o233,SLIDES_API888431718_1,"We can connect partitions to equivalence relations. An equivalence relation is reflexive, symmetric, and transitive; intuitively, it groups values that count as the same for some purpose. For testing, the purpose is behavioral: inputs in one class are hypothesized to exercise equivalent behavior.","Define what a partition is
+Define what a block is
+"
+234,r186o234,SLIDES_API888431718_3,"Equality is one way to say two values are the same, but it is not the only useful notion. Two lists can be considered equivalent if they contain the same elements regardless of order, or two numbers if they have the same remainder modulo n. The relevant notion depends on what the program is meant to observe.","Define what a partition is
+Define what a block is
+"
+235,r186o235,SLIDES_API888431718_5,"For lists, set equivalence ignores order and duplicate counts: [1, 2] and [2, 1] represent the same set. That may be useful when testing a function whose behavior depends only on membership. It would be the wrong equivalence for a sorting function, because order is exactly what matters there.","Define what a partition is
+Define what a block is
+"
+236,r186o236,SLIDES_API888431718_7,"Congruence modulo n groups integers that leave the same remainder when divided by n. For example, 2, 7, and 12 are equivalent modulo 5. If a program only uses a value’s residue class, those inputs may exercise similar behavior; if it also checks magnitude, they may not.","Define what a partition is
+Define what a block is
+"
+237,r186o237,SLIDES_API888431718_9,"Same absolute value groups a and negative a together, since both have the same magnitude. This is useful for a function that intentionally ignores sign, but not for one whose behavior distinguishes positive from negative values. An equivalence relation must reflect the semantics we care about.","Define what a partition is
+Define what a block is
+"
+238,r186o238,SLIDES_API888431718_11,"Every equivalence relation divides its set into disjoint equivalence classes. Each element belongs to exactly one class, and all elements in a class are equivalent under the chosen relation. This is the mathematical idea behind testing one representative from each input block.","Define what a partition is
+Define what a block is
+"
+239,p61,p61:notes_i1727,"Two elements are in the same class when the relation says they are equivalent. In test design, we use this as a hypothesis: if two inputs are equivalent for the relevant behavior, one representative may provide evidence about the others. That hypothesis should be grounded in the interface and specification.","Define what a partition is
+Define what a block is
+"
+240,r188o240,SLIDES_API1407402472_103,"Each input block can be treated as an equivalence class under our chosen behavioral relation. We are asserting that values within the block are similar enough for the test purpose. For example, all null arrays belong together, while empty arrays form another class.","Define what a partition is
+Define what a block is
+"
+241,r188o241,SLIDES_API1407402472_207,"The key assumption is that equivalent inputs have equivalent behavior. If we test one input and it reveals a failure, we suspect the same defect affects its whole block. If this assumption is false, an untested value in that block may behave differently, so our model must be refined.","Define what a partition is
+Define what a block is
+"
+242,r188o242,SLIDES_API1407402472_311,The diagram shows how the input space is divided into blocks before values enter the black-box system. We observe an output for a representative from each block and use it to reason about the rest. The reliability of that inference depends on whether the block really captures equivalent behavior.,"Define what a partition is
+Define what a block is
+"
+243,r188o243,SLIDES_API1407402472_415,The first block contains one proposed class of inputs. We should ask what property defines it and whether all its members truly exercise similar behavior. A class based on nullness may be credible; a vague class such as ‘ordinary input’ needs a more precise definition.,"Define what a partition is
+Define what a block is
+"
+244,r188o244,SLIDES_API1407402472_519,"Testing one representative from the first block can save effort, but only if the block is behaviorally coherent. Choose a value that clearly satisfies the block predicate and whose expected result is known. Add boundary examples if the class includes values near a threshold.","Define what a partition is
+Define what a block is
+"
+245,r188o245,SLIDES_API1407402472_623,"Adding a second block lets us compare outcomes across categories. For an array function, b1 might be null and b2 empty. Those cases are distinct and often trigger different handling, so using one example from each gives more information than two similar populated arrays.","Define what a partition is
+Define what a block is
+"
+246,r188o246,SLIDES_API1407402472_727,"The two blocks should have different expected behavior or exercise a meaningful distinction. If they are merely two arbitrary subsets that the function treats identically, the split may add little value. Good partitions are guided by likely control-flow changes or specification clauses.","Define what a partition is
+Define what a block is
+"
+247,r188o247,SLIDES_API1407402472_831,"With three blocks, we can represent null, empty, and nonempty inputs. Each needs a clear predicate and a representative. If a nonempty array’s length or contents matter, we may later split that block into singleton, multiple-element, target-present, or target-absent cases.","Define what a partition is
+Define what a block is
+"
+248,r188o248,SLIDES_API1407402472_935,"Four blocks give us more precision, but each added block requires a reason. For a search function, we might distinguish target absent, present at the first position, present later, and repeated. Too many arbitrary blocks waste tests; too few can hide important behavioral differences.","Define what a partition is
+Define what a block is
+"
+249,p62,p62:notes_i1729,"If inputs within each block truly behave equivalently, one representative per block is a reasonable starting strategy. This is why equivalence classes reduce the test burden. The crucial qualifier is ‘if’: the class definition is a hypothesis, not a guarantee.","Define what a partition is
+Define what a block is
+"
+250,p63,p63:notes_i608,"A representative test can reveal a defect common to its whole class, but it cannot prove every value behaves identically. Consider the class of positive integers: a bug may occur only at the largest representable value. Boundary tests are often added to challenge broad equivalence assumptions."," 
+"
+251,p64,p64:notes_i1731,"Our goal is to use as few blocks as practical while preserving meaningful behavioral distinctions. A compact partition is valuable because it reduces the test suite, but it must still cover input regions where the program could behave differently.","Why? Minimize the number of inputs we need to test
+"
+252,p65,p65:notes_i608,"What if the assumption of equivalent behavior within a block is wrong? Then a single representative may pass while another value in the same block fails. We need ways to detect this, such as domain knowledge, boundaries, risk analysis, and additional representative values."," 
+"
+253,p66,p66:notes_i608,"The question asks us to challenge the equivalence assumption. Suppose all nonempty arrays are one block: an array with one element and a very long array may exercise different loop behavior. If we suspect that, split the block and test each case."," 
+"
+254,p67,p67:notes_i608,"Here the diagram suggests that a supposedly uniform class may contain inputs with different outcomes. One test value is not enough if a hidden boundary separates those behaviors. We should use evidence from the specification, implementation history, and observed defects to decide where to refine."," 
+"
+255,r193o255,SLIDES_API494159493_302,"This example makes the limitation explicit: equivalence classes are a useful compression, not a proof that every input is identical. A failing representative may expose a class-wide issue, but a passing representative does not rule out a narrow defect elsewhere in the block."," 
+"
+256,r194o256,SLIDES_API491287957_1,"There is creativity in choosing good blocks because the relevant distinctions depend on the domain. A date parser, for example, needs partitions for leap years and month lengths; a payment function needs boundaries around limits and currency rules. Domain knowledge helps us make a small but meaningful model.","+ Surprisingly good
++ Easy to identify characteristics 
++ Easy to translate to test cases
+- Less effective, because it does not use domain knowledge, e.g., relationships between parameters
+"
+257,r194o257,SLIDES_API491287957_3,"Let’s start with what we can infer from the input itself. Even without much domain knowledge, a function that takes an array can be tested with null, empty, and nonempty inputs. Once we know the function’s purpose, we can add behavioral cases: for a search, is the target absent, present once, or repeated? The interface gives us an easy starting point; domain knowledge helps us make partitions that distinguish outcomes the function actually cares about. Usually we want both.","+ Surprisingly good
++ Easy to identify characteristics 
++ Easy to translate to test cases
+- Less effective, because it does not use domain knowledge, e.g., relationships between parameters
+"
+258,r194o258,SLIDES_API491287957_5,"Interface-based partitioning starts from what is visible in the parameter types. For an array, we can consider nullness and length; for an integer, negative, zero, and positive values. These cases are easy to derive, even when the internal purpose is not fully known.","+ Surprisingly good
++ Easy to identify characteristics 
++ Easy to translate to test cases
+- Less effective, because it does not use domain knowledge, e.g., relationships between parameters
+"
+259,p68,p68:notes_i1733,"The table shows interface-based categories for an array: null, empty, and nonempty. This is a sensible baseline for many functions, but it says nothing about the array’s contents. We should add functionality-based characteristics when the operation, such as searching or sorting, makes contents relevant.","+ Surprisingly good
++ Easy to identify characteristics 
++ Easy to translate to test cases
+- Less effective, because it does not use domain knowledge, e.g., relationships between parameters
+"
+260,p69,p69:notes_i1735,"Functionality-based partitioning adds knowledge of the intended operation. For inSortedList, we can distinguish how many times the target occurs, its position, and whether the array is sorted. Those properties are more informative than type alone because they align directly with the function’s purpose.","Possible functionality-based characteristics:
++ Might yield better test cases due to domain knowledge
++ Can create these models from specifications, don't need implementations
+- May be hard to identify values and characteristics
+- Harder to generate tests from such IDMs
+"
+261,r137s1,SLIDES_API539280514_1,"Now we are looking for characteristics based on what the program does, rather than only the argument types. The function’s preconditions, postconditions, and specification often identify behavior that should change across inputs. These sources help us choose blocks that are meaningful for the actual domain."," 
+"
+262,r137s2,SLIDES_API539280514_4,"A precondition says what must be true before a call, and a postcondition says what the call guarantees afterward. Each condition suggests a testing distinction. For example, if an operation requires a lock to be held, tests can distinguish calls made with the lock held from calls made without it."," 
+"
+263,r137s3,SLIDES_API539280514_7,Object.wait requires the calling thread to hold the object’s monitor. That precondition suggests two useful cases: lock held and lock not held. The second case should produce the specified error rather than silently proceeding. This is a functionality-based characteristic derived directly from the contract.," 
+"
+264,r137s4,SLIDES_API539280514_10,"For inSortedList, the specification says the function reports whether a value occurs in a list. That immediately suggests target-present and target-absent cases, plus useful refinements for position and duplicates. Knowing the intended function helps us go beyond nullness and size."," 
+"
+265,r137s5,SLIDES_API539280514_13,Relationships between inputs can matter as well. Parameter aliasing occurs when two parameters refer to the same object; an operation that mutates one may then affect the other. Testing aliased and distinct objects can reveal behavior that independent parameter partitions miss.," 
+"
+266,r137s6,SLIDES_API539280514_16,"Specifications concentrate domain knowledge: they describe valid inputs, expected outcomes, and important constraints. We can extract characteristics directly from those statements, such as amount below or above a limit, list sortedness, or whether an operation’s precondition holds."," 
+"
+267,r137s7,SLIDES_API539280514_19,A written contract makes it easier to identify characteristics consistently. Translate each precondition and postcondition into questions that divide the inputs into cases. This produces a test model that can be reviewed alongside the specification and updated when requirements change.," 
+"
+268,r140s1,SLIDES_API1954756907_1,"When choosing representative test values, start by asking what kinds of inputs could lead the program down different paths. Boundaries such as just below, exactly at, or just above a threshold are useful, as are special values like zero, null, or an empty collection. For example, a discount rule at fifty dollars deserves tests on both sides of fifty and at the threshold itself."," 
+"
+269,r140s2,SLIDES_API1954756907_4,"The first prompt is to ask which input distinctions may lead to different behavior. We can use the program’s contract and domain to identify likely decision boundaries, then form blocks around them instead of picking examples arbitrarily."," 
+"
+270,r140s3,SLIDES_API1954756907_7,"A boundary value sits at a point where behavior may change; a non-boundary value sits comfortably within one region. If a discount applies only to purchases over $50, then $49 and $50 should not receive it, while $51 should. Testing all three distinguishes the intended rule from common mistakes such as using greater-than-or-equal by accident."," 
+"
+271,r140s4,SLIDES_API1954756907_10,"Special values often trigger separate branches or challenge assumptions: zero can behave differently from a positive number, null may mean “no object,” and an empty set contains no members. If the type permits a maximum integer, that upper limit can also reveal overflow. Select special cases that the contract allows or defines, and test invalid ones when rejection behavior matters."," 
+"
+272,r140s5,SLIDES_API1954756907_13,"Also separate valid and invalid inputs when the interface defines both. For example, a triangle side length of zero is invalid if the function expects positive lengths. Test invalid cases according to the specified behavior, such as returning notATriangle or raising an error."," 
+"
+273,r140s6,SLIDES_API1954756907_16,"If the initial blocks are too broad, refine them, especially among valid inputs where the program is expected to do useful work. For triangle classification, all positive side lengths are valid integers, but they produce different categories depending on equality and the triangle inequality."," 
+"
+274,r140s7,SLIDES_API1954756907_19,"After refining the blocks, recheck disjointness and coverage. Adding categories can create overlap or leave gaps. Every allowed input should fit one and only one block, and each block should have a clear representative test."," 
+"
+275,p72,p72:notes_i1739,"Let’s apply these ideas to a triangle classifier that accepts three side lengths and returns scalene, isosceles, equilateral, or not a triangle. We will design tests from the interface and behavior while keeping the implementation hidden. What input categories would distinguish those outcomes?","Walk through this on the doc cam.
+Note that there’s actually a bug here.
+Go through the 
+"
+276,p73,p73:notes_i1741,"We first partition each integer parameter using interface-level properties. A simple starting point is whether each side is positive, negative, or zero. This gives us a basic model for invalid values, though it will not yet capture whether three positive sides can form a triangle.","Convert this to a code demo test
+"
+277,r146slide2,SLIDES_API1195285398_17,"The three-block partition is an initial approximation for each side: greater than zero, less than zero, or equal to zero. Combining these across three sides already yields many possibilities, so we will use representative choices carefully.","Convert this to a code demo test
+"
+278,r146slide3,SLIDES_API1195285398_15,"For side x, the categories distinguish positive, negative, and zero lengths. Negative and zero values are clearly invalid for a geometric side. A positive value is only a candidate; we still need to check whether the three lengths satisfy the triangle inequality.","Convert this to a code demo test
+"
+279,r146slide4,SLIDES_API1195285398_13,"Now we are applying the same sign-based partition to side y: greater than zero, less than zero, or equal to zero. Keeping the categories consistent across x, y, and z makes the interface model easy to compare. But this only describes each side separately; it cannot yet distinguish a valid triangle from three positive lengths that violate the triangle inequality.","Convert this to a code demo test
+"
+280,r146slide5,SLIDES_API1195285398_11,"The third side receives the same partition. But interface-based partitions alone can miss important behavior: three positive values may form a triangle or fail to, depending on their relative sizes. We need a functionality-based characteristic for that relationship.","Convert this to a code demo test
+"
+281,r146slide6,SLIDES_API1195285398_9,"We can refine the positive category to distinguish values greater than one from exactly one. This may matter if the domain has a lower valid bound or if small values create special cases. The refinement increases combinations, so we should add it only when it helps distinguish behavior.","Convert this to a code demo test
+"
+282,r146slide7,SLIDES_API1195285398_7,"For x, the refined categories are negative, zero, exactly one, and greater than one. These blocks are easier to reason about near the boundary. The same refinement should be applied consistently to y and z if their roles are symmetric.","Convert this to a code demo test
+"
+283,r146slide8,SLIDES_API1195285398_5,"Now y has the same four categories. When parameters are interchangeable, symmetric partitions reduce accidental bias toward one position. Later test combinations should also account for permutations, since (3, 4, 5) and (5, 3, 4) describe the same geometric triangle.","Convert this to a code demo test
+"
+284,r146slide9,SLIDES_API1195285398_1,"We apply the four categories to z as well. This creates a useful low-level partition, but the Cartesian product can already contain many cases. Functionality-based partitions will let us select clearer tests for the classifier’s actual outcomes.","Convert this to a code demo test
+"
+285,p74,p74:notes_i1743,"The interface-based view has identified useful value boundaries for each side. Now we need representative values and combinations. A negative, zero, one, and a value above one can stand in for the four blocks, though many combinations will be redundant.","Go on over to the code demo.
+"
+286,b2r147s02slide,SLIDES_API1054599065_17,"The table is now moving from per-parameter blocks toward concrete representatives. Choosing clear examples such as -1, 0, 1, and 2 lets us see which cases are invalid by value alone before considering triangle geometry.","Go on over to the code demo.
+"
+287,b2r147s03slide,SLIDES_API1054599065_15,"For x, select one representative from each category: a negative value, zero, one, and a larger positive value. The values should make boundary membership obvious and should be small enough to reason about when combined with y and z.","Go on over to the code demo.
+"
+288,b2r147s04slide,SLIDES_API1054599065_13,"Do the same for y. If the side parameters are symmetric, we should avoid creating a test plan that only exercises one parameter in a boundary category. A few carefully chosen permutations can check whether the implementation treats all three sides consistently.","Go on over to the code demo.
+"
+289,b2r147s05slide,SLIDES_API1054599065_11,"With representatives for all three sides, we can construct complete triples. Exhaustively combining four choices per parameter gives 64 triples. That is manageable here, but richer domains grow quickly, so a more semantic partition can reduce unnecessary combinations.","Go on over to the code demo.
+"
+290,b2r147s06slide,SLIDES_API1054599065_9,"Step two is to choose values that represent each block; step three combines them into complete tests. For three sides, a triple is one test case. We should select combinations that cover each intended classification and important invalidity condition.","Go on over to the code demo.
+"
+291,b2r147s07slide,SLIDES_API1054599065_7,"We now assign representative values to the refined per-side blocks: a negative value, zero, one, and a value greater than one. Combining representatives across x, y, and z produces candidate triples. Some combinations are immediately invalid, while others may form different triangle classes; this gives us a systematic starting set before we add behavior-based categories.","Go on over to the code demo.
+"
+292,b2r147s08slide,SLIDES_API1054599065_5,"The table summarizes representatives for one parameter: negative, zero, one, and greater than one. We can use these values to build triples and inspect outcomes. Then we can ask whether this interface-driven suite adequately distinguishes the classifier’s promised results.","Go on over to the code demo.
+"
+293,b2r147s09slide,SLIDES_API1054599065_3,"The categories should cover each integer value exactly once. Values below zero, zero, one, and greater than one are disjoint and complete for integers. The examples -1, 0, 1, and 2 make the boundaries explicit.","Go on over to the code demo.
+"
+294,b2r147s10slide,SLIDES_API1054599065_1,"Here the representative values are aligned with their blocks. This gives us a valid per-parameter partition, but it is still only an interface-based model. It does not directly ensure that we test each kind of triangle, so we will use the function’s purpose next.","Go on over to the code demo.
+"
+295,p75,p75:notes_i608,"Now we know the function identifies triangle kinds. That domain knowledge suggests more useful blocks than simply positive versus nonpositive sides: scalene, isosceles, equilateral, and impossible triples. We can choose one concrete triple for each expected outcome."," 
+"
+296,b2r148s2_slide,SLIDES_API423467637_3,"The proposed categories appear to be scalene, isosceles, equilateral, and impossible. Before accepting them, check whether they are disjoint. The familiar definitions of triangle types overlap unless we state clearly whether ‘isosceles’ includes equilateral triangles."," 
+"
+297,b2r148s3_slide,SLIDES_API423467637_1,"Equilateral triangles have at least two equal sides, so under the broad definition they are also isosceles. If the categories are meant to be disjoint, define the second block as isosceles but not equilateral. This small wording change makes each test’s expected class unambiguous."," 
+"
+298,p76,p76:notes_i1747,"These representatives cover the four intended outcomes: (3,4,5) is scalene, (3,3,4) is isosceles but not equilateral, (3,3,3) is equilateral, and (-1,0,12) is invalid. Notice that the last case mixes negative and zero values; separate tests may clarify which rule is responsible for rejection.","Go to code demo!
+"
+299,p77,p77:notes_i608,"The impossible category should be refined to capture different causes. A negative side is invalid, but three positive sides can also fail the triangle inequality, such as (3,4,8). Testing each position as the longest side checks that the rule is applied symmetrically."," 
+"
+300,p78,p78:notes_i1751,"Now try building partitions for calculateDiscount. The customer category is Regular, Member, or VIP, and the discount also depends on price thresholds. We need to split price around $50 and $100, including exact boundary values, because the conditions use ‘above’ and ‘more than.’","Here are some characteristics that may lead to a not great partitioning:
+- Characteristic 1: Customer Type: Regular, Member, VIP
+- Characteristic 2: Purchase Amount: amount < 50, 50 ≤ amount < 100, amount ≥ 100
+Problems: 
+1.  Missing Invalid Inputs (purchaseAmount < 0) — Input domain modelling must include invalid inputs.
+2. They grouped ranges but didn’t explicitly consider: amount = 0, amount = 50, amount = 100
+- Are boundaries just part of a range, or do we treat them specially, to segue into boundary value analysis?
+3. Partitions Don’t Reflect Behavior for All Customer Types:
+- For Regular customers, the three purchase partitions are behaviorally identical — they all result in 0% discount. So, there’s no interaction here… 
+So for Regular, the purchaseAmount partitioning is irrelevant.
+Do we partition based on spec structure or observable behavior?
++ Are we over-partitioning?
+
+“If we fixed this properly, what would a better model look like?”
+"
+301,p79,p79:notes_i1753,"A natural first partition separates customers into Regular, Member, and VIP, and price into ranges around the discount thresholds. But combine those blocks carefully: members receive a discount only above $100, while VIPs receive one above $50. The exact values $50 and $100 matter because the wording says ‘above’ and ‘more than.’","Here are some characteristics that may lead to a not great partitioning:
+- Characteristic 1: Customer Type: Regular, Member, VIP
+- Characteristic 2: Purchase Amount: amount < 50, 50 ≤ amount < 100, amount ≥ 100
+Problems: 
+1.  Missing Invalid Inputs (purchaseAmount < 0) — Input domain modelling must include invalid inputs.
+2. They grouped ranges but didn’t explicitly consider: amount = 0, amount = 50, amount = 100
+- Are boundaries just part of a range, or do we treat them specially, to segue into boundary value analysis?
+3. Partitions Don’t Reflect Behavior for All Customer Types:
+- For Regular customers, the three purchase partitions are behaviorally identical — they all result in 0% discount. So, there’s no interaction here… 
+So for Regular, the purchaseAmount partitioning is irrelevant.
+Do we partition based on spec structure or observable behavior?
++ Are we over-partitioning?
+
+“If we fixed this properly, what would a better model look like?”
+"
+302,p80,p80:notes_i1755,"We can refine the price partition around zero, $50, and $100. Negative prices and zero may be invalid or special; positive values below and above each threshold may produce different results. Include the exact boundary values to determine whether the condition uses > or >= as intended.","Here are some characteristics that may lead to a not great partitioning:
+- Characteristic 1: Customer Type: Regular, Member, VIP
+- Characteristic 2: Purchase Amount: amount < 50, 50 ≤ amount < 100, amount ≥ 100
+Problems: 
+1.  Missing Invalid Inputs (purchaseAmount < 0) — Input domain modelling must include invalid inputs.
+2. They grouped ranges but didn’t explicitly consider: amount = 0, amount = 50, amount = 100
+- Are boundaries just part of a range, or do we treat them specially, to segue into boundary value analysis?
+3. Partitions Don’t Reflect Behavior for All Customer Types:
+- For Regular customers, the three purchase partitions are behaviorally identical — they all result in 0% discount. So, there’s no interaction here… 
+So for Regular, the purchaseAmount partitioning is irrelevant.
+Do we partition based on spec structure or observable behavior?
++ Are we over-partitioning?
+
+“If we fixed this properly, what would a better model look like?”
+"
+303,p81,p81:notes_i1757,"Here is one proposed combination of customer type and purchase amount. Check whether the price blocks cover all values, whether they overlap, and whether the exact thresholds are represented. For example, a Member paying exactly $100 should receive no 10% discount if the rule says ‘more than $100.’","Here’s a better partitioning table: 
+- I’m missing the = 0 case!
+We cover the boundary cases
+We consider possibly erroneous values
+We treat partitions differently
+"
+304,r156o304,SLIDES_API654964038_1,"Now that each input has its own partition, we need a strategy for combining their blocks into complete test cases. With several parameters, the number of possible combinations can grow rapidly. We will compare methods that trade test-suite size against how thoroughly they cover interactions.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+305,r156o305,SLIDES_API654964038_3,"Combining blocks means selecting one representative category for each parameter to form a test. For a customer type and price, a complete test pairs one type with one price range. For more inputs, each test is a tuple with one choice from every partition.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+306,r156o306,SLIDES_API654964038_5,"Suppose we have three inputs with independent partitions. We can form candidate tests by selecting one block from each partition. The central design question is how many combinations to include: all of them, selected pairs, or a smaller set that covers each individual block.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+307,r156o307,SLIDES_API654964038_7,"The first parameter has two blocks, A and B. A could represent one operating system family, while B represents another. We will combine these with the blocks of the other parameters to see how quickly exhaustive testing grows.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+308,r156o308,SLIDES_API654964038_9,"The second parameter has three blocks, 1, 2, and 3. If these were browser versions or user roles, we would want to test how their combinations interact with the first parameter. Adding even one more parameter multiplies the number of full combinations.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+309,p82,p82:notes_i1765,"The third parameter has two blocks, x and y. Across partitions of sizes two, three, and two, all combinations coverage requires 2 × 3 × 2 = 12 tests. This is manageable here, but the product becomes enormous as parameters are added.","The advantage here is that we can be systematic: 
+- The independence criteria means that every combination of values is valid:
+"
+310,r157o310,SLIDES_API465483745_1,"All Combinations Coverage requires every possible combination of blocks to appear in at least one test. It provides thorough interaction coverage for the modeled partitions, but the suite size is the product of the number of blocks for each input.","Note: this is a big number!
+"
+311,r157o311,SLIDES_API465483745_3,"For these three parameters, the complete set includes every pairing of A or B with 1, 2, or 3 and x or y. Each test covers one triple. If all combinations matter to the system, this is the clearest coverage requirement.","Note: this is a big number!
+"
+312,p83,p83:notes_i1767,"The twelve tuples show exhaustive coverage for the small example. We have strong evidence across the modeled combinations, but not proof for every concrete input within each block. The quality still depends on the partition assumptions and representative values.","Note: this is a big number!
+"
+313,p84,p84:notes_i1769,"All Combinations Coverage asks us to include every possible combination of blocks across the parameters. If there are three binary parameters, that means 2 × 2 × 2, or eight tests. With ten binary parameters the total is 1,024, and with twenty it exceeds a million. That growth is why we may need weaker but targeted criteria, such as pairwise coverage.","Note: this is a big number!
+ACoC is the gold standard — but it does not scale.
+
+"
+314,r159o314,SLIDES_API1537155886_1,"Pair-wise coverage requires every pair of blocks from every pair of parameters to occur together in at least one test. It does not cover every full tuple, but it targets the idea that many faults are triggered by interactions among a small number of inputs.","This 
+"
+315,r159o315,SLIDES_API1537155886_3,"This smaller suite covers all pairs for the three partitions. Instead of all twelve triples, six carefully selected tests are enough here. We must verify that each pair of blocks appears somewhere; a compact suite is only useful if it meets the criterion.","This 
+"
+316,r159o316,SLIDES_API1537155886_5,"Pairwise testing relies on a hypothesis: many faults arise from interactions among a small number of parameters. It can substantially reduce test count, but a bug requiring a specific three-way interaction may escape. Use higher-order coverage when the risk justifies it.","This 
+"
+317,r159o317,SLIDES_API1537155886_7,"Pairwise testing is also called all-pairs testing because it covers every pair of parameter blocks. It is commonly used for configuration testing, where dimensions such as operating system, browser, screen size, and locale create too many combinations to enumerate.","This 
+"
+318,r159o318,SLIDES_API1537155886_9,"A configuration space is a natural example: an application may run on several operating systems, browsers, display sizes, and locales. Pairwise suites ensure that every pair of choices occurs together at least once, offering broad interaction coverage with far fewer tests than exhaustive enumeration.","This 
+"
+319,p85,p85:notes_i1771,"Here the dimensions could be operating system × browser × screen size × locale. A pairwise test set might catch a browser-specific problem on one OS or a locale issue at a particular screen size. It will not guarantee every four-way combination, so add targeted cases for known risks.","This 
+"
+320,p86,p86:notes_i1773,"The table compares full combinations with pairwise coverage. All Combinations Coverage grows exponentially when each added parameter has multiple blocks, while pairwise suites typically grow much more slowly. The approximate numbers illustrate the reduction, not a universal exact formula.","This 
+"
+321,r164o321,SLIDES_API2117571645_1,"There is a computational challenge: finding the smallest pairwise suite is a combinatorial optimization problem. For realistic numbers of parameters and constraints, searching every possible suite is impractical. The good news is that efficient algorithms can construct small covering arrays.","This 
+"
+322,r164o322,SLIDES_API2117571645_3,"Although an optimal suite is difficult to compute, practical algorithms produce compact pairwise sets quickly. The important teaching point is that test designers do not need to hand-enumerate every tuple; tools can generate combinations once the parameter blocks and constraints are defined.","This 
+"
+323,r164o323,SLIDES_API2117571645_5,"PICT is one tool for generating pairwise test cases. The quality of its output depends on the model we provide: parameters, their possible values, and any constraints. We still need domain knowledge to define useful categories and to review generated cases.","This 
+"
+324,r164o324,SLIDES_API2117571645_7,"A pairwise generator can support more than simple unconstrained combinations. It can account for combinations that are invalid, emphasize values of particular interest, and generate higher-order coverage. Those options let us tune the suite to system risks.","This 
+"
+325,r164o325,SLIDES_API2117571645_9,"Constraints rule out combinations that cannot occur or cannot be tested. For example, a browser version may be unavailable on an older operating system. Encoding that constraint prevents the generator from wasting tests on impossible cases while preserving coverage of valid pairs.","This 
+"
+326,r164o326,SLIDES_API2117571645_11,"Weights can bias the generator toward values that deserve more attention, such as a new release or a high-risk configuration. Weighting changes how often a value appears; it should complement, not replace, a clear coverage goal.","This 
+"
+327,p87,p87:notes_i1775,"Higher-order coverage requires every combination among triples or quadruples of parameters to appear, which can catch interactions that pairwise testing misses. As interaction strength increases, suite size also increases, so choose it based on risk and evidence from the system.","This 
+"
+328,r165o328,SLIDES_API236345792_1,Base Choice Coverage begins by selecting one representative block from each partition as the normal or base case. Then we vary one characteristic at a time while keeping the others at their base choices. This gives a compact set of comparisons around a meaningful baseline.,"In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+329,r165o329,SLIDES_API236345792_3,"The base choices should form a valid, representative scenario—often the most typical input combination. For a checkout system, that could be a regular customer, a valid positive price, and available inventory. The base test gives us a reference point for later variations.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+330,r165o330,SLIDES_API236345792_5,"For every characteristic, Base Choice Coverage adds tests that substitute each non-base block while holding the other choices fixed. This isolates the effect of changing one input dimension. It can miss interactions between two non-base values, so use it alongside other coverage when needed.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+331,r165o331,SLIDES_API236345792_7,"In our small example, choose A, 1, and x as the base blocks. These values make the baseline tuple (A, 1, x). We then vary one parameter at a time to see how each alternative affects behavior while the other inputs remain controlled.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+332,r165o332,SLIDES_API236345792_9,"The base test is (A, 1, x). It serves as the reference case. If the system behaves differently when we change only the first parameter, we can attribute that difference more easily than if all three inputs changed at once.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+333,r165o333,SLIDES_API236345792_11,"The remaining tests change one choice from the base: B instead of A, 2 or 3 instead of 1, and y instead of x. This covers each block while preserving a controlled comparison. It is often efficient when a clear normal case exists.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+334,p88,p88:notes_i1777,The formula counts one base test plus the alternative blocks for each characteristic. This is usually much smaller than the full Cartesian product. The savings come with a limitation: combinations where multiple inputs simultaneously take non-base values may not be tested.,"In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+335,r166o335,SLIDES_API1306774927_1,"Each Choice Coverage is a lighter strategy: every block from every partition must appear in at least one test, but combinations are otherwise unconstrained. It ensures each individual input category is exercised at least once.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+336,r166o336,SLIDES_API1306774927_3,"The phrase ‘each choice’ means that for every parameter, every block has a representative in the test set. We may combine those representatives in any way that produces complete tests, as long as all blocks appear somewhere.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+337,r166o337,SLIDES_API1306774927_5,"This first set of tuples includes each block at least once across the three parameters. It is compact and simple to construct. However, seeing every value individually does not guarantee that important interactions have been covered.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+338,r166o338,SLIDES_API1306774927_7,"The second example shows another possible arrangement. Each Choice Coverage can be satisfied by several different test sets, so choose combinations that also make practical sense and respect constraints. If interactions are important, use pairwise or stronger criteria.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+339,p89,p89:notes_i1779,"Each Choice Coverage ensures that every block is probed, but says little about interactions among parameters. A defect that occurs only when a particular customer type and price range coincide may be missed. It is a low-cost baseline rather than a comprehensive interaction strategy.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+340,r167o340,SLIDES_API1055186784_1,"We can compare criteria using subsumption. Criterion C1 subsumes C2 if every test set meeting C1 also meets C2. This gives us a way to order coverage strengths, though it does not by itself tell us which strategy is best for a particular risk.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+341,r167o341,SLIDES_API1055186784_3,"All Combinations Coverage is the strongest of these criteria: if every full combination is present, then every pair and every individual block necessarily appears. It subsumes weaker criteria, at the cost of a much larger test set.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+342,r167o342,SLIDES_API1055186784_5,"Subsumption means that satisfying one criterion guarantees satisfaction of another. If every combination of every parameter is tested, then every pair of blocks appears, so All Combinations Coverage subsumes Pairwise Coverage. Pairwise coverage in turn includes each individual block, so it subsumes Each Choice. These are guarantees about the modeled blocks, not proof that the model itself is complete.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+343,r167o343,SLIDES_API1055186784_7,"Each Choice Coverage is weaker than pairwise coverage. It can include every value in isolation while missing a particular pair, such as one browser paired with one operating system. The diagram places it lower in the coverage hierarchy.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+344,r167o344,SLIDES_API1055186784_9,The relationships help us understand what is guaranteed. Moving upward means satisfying stronger interaction requirements and generally requiring more tests. The right criterion depends on the consequences of missed interactions and the cost of running tests.,"In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+345,r167o345,SLIDES_API1055186784_11,"Base Choice Coverage provides a baseline plus one-factor variations. It guarantees every individual block appears, like Each Choice, but its structured comparisons can make it easier to understand how behavior changes relative to a normal case. It does not necessarily cover all pairs.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+346,r167o346,SLIDES_API1055186784_13,Do not read the diagram as a ranking of overall test quality. Subsumption compares formal guarantees over the modeled blocks; it does not measure whether the blocks themselves reflect real behavior or whether assertions are correct.,"In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+347,p90,p90:notes_i1781,"The criteria form a hierarchy of guarantees: all combinations implies pairwise coverage, while pairwise implies each-choice coverage. Base-choice coverage gives a different kind of structured variation. Select the smallest criterion that addresses the interaction risks you care about, then add targeted tests where needed.","In geometry, an isosceles triangle is a triangle that has two sides of equal length. Euclid defined an isosceles triangle as a triangle with exactly two equal sides,[1] but modern treatments prefer to define isosceles triangles as having at least two equal sides. 
+"
+348,r168o348,SLIDES_API1080207766_93,"Let’s recap input-domain modeling. We use interface and functional knowledge to divide inputs into blocks, choose clear representatives, and combine them under a coverage strategy. The central assumption is that values in a block behave similarly, which is useful but should be challenged with boundary and risk-based tests.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+349,r168o349,SLIDES_API1080207766_187,"Input-domain modeling is an art as well as a recipe. The steps provide structure, while domain knowledge helps identify the blocks that matter. For example, a triangle classifier needs semantic categories such as scalene and equilateral; the parameter types alone do not reveal those outcomes.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+350,p91,p91:notes_i1783,"The key idea is that a partition is a hypothesis about how behavior changes across inputs. We infer that hypothesis from the interface and specification, test representatives, and refine the blocks when evidence suggests they contain different behaviors.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+351,r169o351,SLIDES_API1497272261_1,"Let’s bring the input-modeling process together. We partition each input into meaningful blocks, choose representative values, and combine them according to a coverage strategy. All Combinations is thorough but can grow rapidly; Pairwise and Each Choice reduce the number of tests while making weaker guarantees. We choose among them based on interaction risk, test cost, and the behavior we must protect.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+352,r169o352,SLIDES_API1497272261_3,"All Combinations is exhaustive across the modeled blocks, pairwise covers every pair, and each-choice ensures every block appears at least once. Base Choice varies one parameter at a time around a baseline. Each makes a different tradeoff between cost and interaction coverage.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+353,r169o353,SLIDES_API1497272261_5,"A smaller suite is not automatically better if it misses a critical interaction. Use the system’s failure history, requirements, and domain constraints to choose a coverage criterion, then supplement it with targeted cases for high-risk combinations.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+354,r169o354,SLIDES_API1497272261_7,"The practical output of input-domain modeling is a defensible set of test inputs. Document the characteristics, blocks, representative values, and combination criterion so another tester can understand what the suite covers and where its assumptions lie.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+355,r169o355,SLIDES_API1497272261_9,"Next time we will inspect the system under test to build better tests. That moves us beyond interface-only reasoning and lets us use implementation structure to identify additional paths and cases, while preserving the black-box tests as evidence of externally visible behavior.","Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"
+356,p92,p92:notes_i1785,We have completed this section by modeling inputs and comparing ways to combine their blocks. Next we will inspect the system under test and use what we learn to improve the test suite. Keep the distinction clear: black-box partitions use the contract; implementation inspection can add white-box coverage.,"Interface-based partitioning: use the types of arguments
+Functionality-based partitioning: use knowledge about what program under test is (or should be) doing
+If this assumption breaks down, oh well.
+"

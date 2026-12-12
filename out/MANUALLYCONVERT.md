@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-11 22:33 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-12 14:54 EST (America/Indiana/Indianapolis)
 
-No manual Keynote export is currently queued. Batch 5 is accepted at live Slides API revision `qXGxanXmPiZ0Sw`, with 265 ordered slides. Batch 6 is active: its current native deck is readable through the connected Slides API at revision `JqRC3C52HV6E4Q`, with a 69-page API PDF and a 69-row source map. The selected source PDFs and their source/build audits are available locally, so no user export is needed now. See the [Batch 5 acceptance record](combined/final-batches/batch-05-acceptance.md), [Batch 6 plan](PLAN.md), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
+No manual Keynote export is currently queued. Batch 2 Pass 2 is complete on the native 356-slide Google Slides deck. The current conversion pipeline has Batches 1–5 accepted and Batch 6 WIP; Batch 6 source/build reconciliation is active. Its source PDFs and source/build audits are available locally, so no user export is needed now. See the [Batch 2 checkpoint](PLAN.md#cs-408-slide-conversion-plan), [Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
-Continue Batch 6, then Batches 7–16 in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
+Continue Batch 6 source/build reconciliation, then proceed through the WIP conversion queue in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
 
 Temporary Drive copies used for package validation were moved to Trash and verified absent before the Batch 5 rename. The accepted deck remains at revision `qXGxanXmPiZ0Sw`. The approved usage reader timed out while reading Codex `/status`; current usage percentages are unavailable.
 
@@ -16,6 +16,10 @@ Fresh native Slides API order and notes checks pass for Batch 5: 265/265 map pos
 ## Build and transition handling
 
 User direction (2026-12-09): transitions are generally unnecessary and should be omitted. When meaningful objects appear step by step, make ordered static slides by duplicating the prior state and revealing the next content, within reason. Keep the source order and preserve each meaningful content state. Do not create an excessive number of near-duplicate slides for decorative motion or minor visual changes. If the source has no object builds or chunks, one static slide showing its final composition is sufficient. Read and edit slide content through the connected Google Slides API; document any source effect that cannot be expressed through that API.
+
+## Speaker-note soundtracks
+
+For each non-administrative slide, add a `Soundtrack:` section to the speaker notes with a natural script the professor could say aloud, almost verbatim. Make it sufficiently developed to explain the idea, generally longer than a slide caption; add an illustrative example, implication, or useful context beyond the visible slide when it helps students understand. Keep a staged slide's narration specific to the content visible in that state and explain the concept naturally; do not narrate reveal counts, tell the professor to point things out, or use generic presenter directions in place of a script. After the soundtrack, put `=====` on its own line and preserve the original speaker-note text exactly after it. Set every note run to 9 pt and verify the note text, original suffix, and size through native Slides API readback.
 
 ## Historical conversion and review records (dated evidence; manual-export queue is above)
 
