@@ -2,9 +2,9 @@
 
 This folder holds durable pilot documentation, source/build maps, rebuild scripts, and compact review reports. Older round logs may name local PPTX/PDF files that are absent from a fresh checkout. Keep rebuildable PPTX/PDF/render outputs and transfer scratch inside the project workspace, under ignored `out/.build/` where practical. For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`; see the [workspace-only artifact policy](../../MANUALLYCONVERT.md#temporary-render-and-export-files). The Google Drive `Pilots` folder is narrower and holds only small isolated native test decks.
 
-**Current project status:** All 16 batch decks are present in Drive; Batches 1–4 are accepted and Batches 5–16 remain WIP. Batch 5 has 239 ordered Google Slides API slides at revision `npfKnPNbCkcHPg`. Its fresh connected-API PDF has 239 pages, 3,755,800 bytes, SHA256 `04466a36fe982cca28811ddeb6c71b963242c098ef688d8d25f0fd920f32698a`. Round 36 added five slides for the six cumulative By Paragraph states on source page 45: outputs 230–235 were individually reviewed at 120 dpi against the exact source and decoded chunk order. Outputs 229 and 236–239 were compared with source pages 44 and 46–49 in the same fresh API export. Output 236 retains its table with a restored editable equivalence header; outputs 237–238 now match their text-only source pages after removal of extra imported tables. Thirty distinct outputs have historical repair/restoration actions in prior ledgers; that is not a count of current defects or a complete independent second pass. Batch 5 is not accepted: source/build reconciliation and an independent full-batch second pass of all 239 slides, followed by native order/9 pt notes/package audit, remain. See the [Round 36 page 45 build review](../final-batches/batch-05-round36-page45-build-review.csv), [Round 36 pages 44 and 46–49 review](../final-batches/batch-05-round36-pages46-49-review.csv), [current 239-row map](../final-batches/batch-05-wip-source-map.csv), and [source build audit](../../.build/wip-batch-05/round58-source/09-active-logic-build-sequences.csv).
+**Current project status:** All 16 batch decks are present in Drive. Batches 1–5 are accepted; Batches 6–16 remain WIP. Batch 6 is active at Slides API revision `JqRC3C52HV6E4Q`, with 69 ordered slides in its current map. Its fresh API PDF has 69 pages and SHA256 `a77bb369f13d5e4733162ac745272cbc75de2f68ce94f0001ffb8ed31108b05c`. The map covers dividers plus 42 Mutation Testing and 25 Randomized Testing source PDF pages; source audits identify 37 build-bearing slides in each source deck, whose cumulative states remain to be reconciled. Batch 6 has not passed full-size review or acceptance. See the [current project status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md#ordered-next-work--2026-12-11-2105-est), and [conversion audit](../SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
-The 2026-12-09 cleanup is complete: all 14,042 explicitly approved paths were deleted and verified absent; the path manifest and ledger remain at [the manifest](../final-batches/cleanup-candidate-file-paths-2026-12-09.txt) and [ledger](../final-batches/cleanup-candidate-ledger-2026-12-09.csv).
+The 2026-12-11 cleanup is complete: all 7,157 explicitly approved paths were deleted and verified absent. The manifest and ledger remain at [the manifest](../final-batches/cleanup-candidate-file-paths-2026-12-11.txt) and [ledger](../final-batches/cleanup-candidate-ledger-2026-12-11.csv).
 
 Persistent source/build maps, scripts, and the editable-parts manifest stay in
 `out/combined/`. Temporary full-batch PPTX candidates and local PDF renders
@@ -146,8 +146,9 @@ unfinished deck `WIP - needs fixes` in its title, improve that same native
 Google Slides deck in place, and rename it as the accepted batch only after
 full readback and page-by-page PDF review. Keep the local PPTX and maps as the
 reproducible source. The initial pilot work preceded the final batch sequence.
-Batch 1 was accepted on 2026-11-29 and Batch 2 is active; continue in order
-through all 16 batches. See the [live plan](../../PLAN.md).
+Batch 1 was accepted on 2026-11-29. The former Batch 2 sequencing note is
+historical; the current sequence is Batch 6, after acceptance of Batches 1–5.
+See the [live plan](../../PLAN.md).
 At the November 24, 2026 checkpoint, all 17 presentations previously listed
 at the shared root were pilot/test decks and had been moved into `Pilots`.
 The full Batch 1 WIP was later uploaded to the root and accepted in place; full
@@ -319,9 +320,10 @@ deck changed. No `curl` or other shell downloader was used.
 
 **Historical Round 16 transition:** after all 38 pilot pages received close
 review, the project moved to the fixed 16-batch outline and completed Batch 1.
-Batch 1 is now accepted and Batch 2 is active. All full batch decks, including
-WIP decks, go directly in the shared folder root above `Pilots`; the Drive
-`Pilots` folder remains limited to small test sets.
+At this historical Round 16 point, Batch 1 had been accepted and Batch 2 was
+active. All full batch decks, including WIP decks, go directly in the shared
+folder root above `Pilots`; the Drive `Pilots` folder remains limited to small
+test sets. The current project status appears at the top of this README.
 
 ## Round 127 — Input Space slide 22
 

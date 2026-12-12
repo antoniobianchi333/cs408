@@ -1,16 +1,15 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-11 16:16 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-11 21:05 EST (America/Indiana/Indianapolis)
 
+No manual Keynote export is currently queued. Batch 5 is accepted at live Slides API revision `qXGxanXmPiZ0Sw`, with 265 ordered slides. Batch 6 is active: its current native deck is readable through the connected Slides API at revision `JqRC3C52HV6E4Q`, with a 69-page API PDF and a 69-row source map. The selected source PDFs and their source/build audits are available locally, so no user export is needed now. See the [Batch 5 acceptance record](combined/final-batches/batch-05-acceptance.md), [Batch 6 plan](PLAN.md#ordered-next-work--2026-12-11-2105-est), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
-All 16 batch decks are in Google Drive. Batches 1–4 are accepted; Batches 5–16 remain WIP. Batch 5 has 265 ordered slides at live Slides API revision `qXGxanXmPiZ0Sw`; its fresh 265-page API PDF is 4,151,192 bytes, SHA256 `05e9812facd870c6d59ef1432c29f6177daf9bccb7e969e018b08958cd6449e4`. Round 49 added 16 editable cumulative states for Active Logic Coverage pages 5–6: outputs 78–87 reveal the truth table, output 88 is its complete table/callout state, outputs 89–94 reveal Game Plan text, and output 95 is complete. All 18 states were inspected full-size against source and ordered chunks; new notes are one 9 pt run each. The fresh full-deck reconciliation found all 249 previous native slide IDs pixel-identical to their Round 46 renders; the 16 new states have focused review evidence. Round 43 repaired and source-checked the five footer-art issues on outputs 35, 36, 38, 40, and 41, and these frames remain unchanged.
+Continue Batch 6, then Batches 7–16 in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
 
-The 20 build-state frames added in Rounds 46 and 49 have passed an independent second pass against the current API export (20/20 pass); see [Round 50](combined/final-batches/batch-05-round50-independent-build-state-second-pass.csv). The open source/build reconciliation queue is 65 Logic Coverage pages (outputs 2–66), which are review targets rather than confirmed defects or a known number of required additions. Batch 5 remains WIP pending this work and current-revision notes/order, package, and acceptance audits. No manual Keynote export is currently queued. See the [Round 49 focused review](combined/final-batches/batch-05-round49-opening-active-build-review.csv), [full-deck reconciliation](combined/final-batches/batch-05-round49-full-deck-render-reconciliation.csv), and [current map](combined/final-batches/batch-05-wip-source-map.csv).
+Temporary Drive copies used for package validation were moved to Trash and verified absent before the Batch 5 rename. The accepted deck remains at revision `qXGxanXmPiZ0Sw`. The approved usage reader timed out while reading Codex `/status`; current usage percentages are unavailable.
 
-The approved usage reader timed out at 16:05 EST while reading Codex `/status`; current five-hour and weekly usage percentages are unavailable.
-
-Fresh native Slides API readback confirms that all 265 slides match the current map in exact order and each has exactly one explicit 9 pt notes run. The notes and order checks are closed for revision `qXGxanXmPiZ0Sw`; package-integrity and acceptance checks remain open.
+Fresh native Slides API order and notes checks pass for Batch 5: 265/265 map positions and exactly one explicit 9 pt notes run per slide. Package integrity passes for all 265 slides. Batch 5 is accepted; Batch 6 is active and has not passed its full review or acceptance gate.
 
 ## Build and transition handling
 
@@ -213,3 +212,7 @@ When cleanup is requested, first inventory candidate files, check they are ignor
 ### 2026-12-09 cleanup — completed after explicit approval
 
 The [exact-path manifest](combined/final-batches/cleanup-candidate-file-paths-2026-12-09.txt) and [ledger](combined/final-batches/cleanup-candidate-ledger-2026-12-09.csv) were prepared first. After the user explicitly instructed deletion, all 14,042 unique listed ignored scratch files (3,460,301,256 bytes) were removed. Pre-delete validation found all listed paths present and no `/tmp` entries; post-delete validation found zero listed files remaining, with no unlisted file removed. The manifest and ledger remain preserved. `du -sh out/.build` reports 2.4G. No source/course files or Drive decks were removed.
+
+### 2026-12-11 cleanup — completed after explicit approval
+
+The [exact-path manifest](combined/final-batches/cleanup-candidate-file-paths-2026-12-11.txt) and [ledger](combined/final-batches/cleanup-candidate-ledger-2026-12-11.csv) were prepared first. After the user authorized deleting every listed file, all 7,157 unique ignored scratch files (2,070,643,401 bytes) were removed. Verification found zero listed paths remaining and 11,525 files (3,993,653,571 bytes) still present under the three scoped roots. Deletion was limited to the exact approved manifest paths. The manifest and ledger remain preserved. No source/course files or Drive decks were removed.

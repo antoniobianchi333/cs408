@@ -5,6 +5,8 @@
 **Drive ID:** `100HzfcYswlw208vUyzIezyGOA0bfEleFd0XCrIUH3lw`  
 **Slides API revision at acceptance:** `S5XiTW1_UhOf9g`
 
+**Current project sync — 2026-12-11:** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. This sync does not change Batch 4's acceptance evidence. See the [current status](../../../README.md#current-project-status) and [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+
 ## Source and state coverage
 
 The source-selection crosswalk identifies `slides/f26-pdfs/07-408st-data-flow.pdf` as the complete Fall 2026 Data-Flow source. Its 43 ordered pages map one-to-one to outputs 2–44. Output 1 is the separate editable divider. All source pages appear exactly once and in order. The PDF contains visible stepwise frames, including the CFG-annotation sequence on pages 11–17; every source PDF page is retained as its own static output, so the visible progression is preserved without transitions. The 44-row [source map](batch-04-wip-source-map.csv) assigns every output a native slide ID, source PDF page or divider role, and state disposition.
