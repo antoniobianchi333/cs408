@@ -17,9 +17,11 @@ The 2026-12-11 cleanup was completed after explicit approval: all 7,157 manifest
 
 Omit transitions by default. When meaningful content appears step by step, create ordered static slides that duplicate the previous state and reveal the next content, within reason. Preserve meaningful source states and avoid excessive near-duplicates for decorative motion. If source build/chunk evidence is empty, one final static slide is sufficient. All native slide reads and edits use the connected Google Slides API.
 
-### Batch 3 Round 312 — independent full-batch second pass
+## Historical conversion evidence (dated records; current status and queue are above)
 
-The fresh connected-API PDF at revision `Uj1tNuKFRvF0og` has 313 pages and matches the map order. The independent review covers all 313 slides: 166 current renders match a previously reviewed API PNG for the same slide ID, and 147 were individually inspected at full size. Current source/build order and visual states pass; no new clipping, unintended overlap, or sequence error was found. The complete row-by-row evidence is in [Round 312](combined/final-batches/batch-03-round312-independent-second-pass.csv). Batch 3 acceptance is recorded in [the acceptance report](combined/final-batches/batch-03-acceptance.md); Batch 4 is next.
+### Historical Batch 3 Round 312 — independent full-batch second pass
+
+The fresh connected-API PDF at revision `Uj1tNuKFRvF0og` has 313 pages and matches the map order. The independent review covers all 313 slides: 166 current renders match a previously reviewed API PNG for the same slide ID, and 147 were individually inspected at full size. Current source/build order and visual states pass; no new clipping, unintended overlap, or sequence error was found. The complete row-by-row evidence is in [Round 312](combined/final-batches/batch-03-round312-independent-second-pass.csv). Batch 3 was later accepted; Batch 5 is now accepted and Batch 6 is active. The current queue is at the top of this plan.
 
 ### Batch 3 Round 269 — Structural Coverage page 27 static review
 

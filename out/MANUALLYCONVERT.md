@@ -3,7 +3,7 @@
 
 ## Current manual-export queue — 2026-12-11 21:05 EST (America/Indiana/Indianapolis)
 
-No manual Keynote export is currently queued. Batch 5 is accepted at live Slides API revision `qXGxanXmPiZ0Sw`, with 265 ordered slides. Batch 6 is active: its current native deck is readable through the connected Slides API at revision `JqRC3C52HV6E4Q`, with a 69-page API PDF and a 69-row source map. The selected source PDFs and their source/build audits are available locally, so no user export is needed now. See the [Batch 5 acceptance record](combined/final-batches/batch-05-acceptance.md), [Batch 6 plan](PLAN.md#ordered-next-work--2026-12-11-2105-est), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
+No manual Keynote export is currently queued. Batch 5 is accepted at live Slides API revision `qXGxanXmPiZ0Sw`, with 265 ordered slides. Batch 6 is active: its current native deck is readable through the connected Slides API at revision `JqRC3C52HV6E4Q`, with a 69-page API PDF and a 69-row source map. The selected source PDFs and their source/build audits are available locally, so no user export is needed now. See the [Batch 5 acceptance record](combined/final-batches/batch-05-acceptance.md), [Batch 6 plan](PLAN.md), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
 Continue Batch 6, then Batches 7–16 in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
 

@@ -16,11 +16,11 @@ All 265 current renders are pixel-identical to the reviewed Round 49 set. Indepe
 
 Usage percentages remain unavailable because the approved reader timed out while reading Codex `/status`.
 
-### Batch 5 Round 49 — opening Active Logic build states and full-deck reconciliation
+### Historical Batch 5 Round 49 — opening Active Logic build states and full-deck reconciliation
 
 The fresh Slides API outline confirms 265 ordered slides at revision qXGxanXmPiZ0Sw. Round 49 added 16 editable cumulative states for Active Logic Coverage source pages 5–6: outputs 78–87 reveal the truth table row by row, output 88 is the complete table and observation callout, outputs 89–94 reveal Game Plan paragraphs, and output 95 is complete. All 18 states were inspected full-size against the exact source and ordered Keynote chunks, and native API readback confirmed the new states and 9 pt notes. The fresh API PDF has 265 pages, 4,151,192 bytes, SHA256 05e9812facd870c6d59ef1432c29f6177daf9bccb7e969e018b08958cd6449e4.
 
-The full-deck reconciliation compares all 249 prior slides by stable native ID: all are pixel-identical to Round 46, and all 16 new frames have focused review evidence. Five source-footer repairs on outputs 35, 36, 38, 40, and 41 were previously source-checked and remain unchanged. The open source/build queue is 65 Logic Coverage pages (outputs 2–66); those are reconciliation targets, not confirmed defects or a known count of required additional states. Batch 5 remains WIP pending this work, current notes/order and package audits, and acceptance. See the [Round 49 focused review](final-batches/batch-05-round49-opening-active-build-review.csv), [265-slide reconciliation](final-batches/batch-05-round49-full-deck-render-reconciliation.csv), and [current map](final-batches/batch-05-wip-source-map.csv).
+The full-deck reconciliation compared all 249 then-existing slides by stable native ID: all were pixel-identical to Round 46, and all 16 newly added frames had focused review evidence. Five source-footer repairs on outputs 35, 36, 38, 40, and 41 were source-checked. At that checkpoint, the open source/build queue was 65 Logic Coverage pages (outputs 2–66). This pre-acceptance checkpoint was superseded by Rounds 50–67 and the accepted Batch 5 record above. See the [Round 49 focused review](final-batches/batch-05-round49-opening-active-build-review.csv), [265-slide reconciliation](final-batches/batch-05-round49-full-deck-render-reconciliation.csv), and [current map](final-batches/batch-05-wip-source-map.csv).
 
 ### Historical Batch 5 Round 48 — opening Active Logic source/build queue correction
 

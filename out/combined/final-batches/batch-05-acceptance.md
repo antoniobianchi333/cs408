@@ -5,7 +5,7 @@
 **Drive ID:** `1rsgMWEyjd2T4JSuV7554e8Uqjm1AyiqUzpo8zO0Zkjo`  
 **Slides API revision at acceptance:** `qXGxanXmPiZ0Sw`
 
-**Current project sync — 2026-12-11:** Batch 5 remains accepted; Batch 6 is the active WIP and Batches 7–16 remain WIP. This sync does not change Batch 5's acceptance evidence. See the [current status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md#ordered-next-work--2026-12-11-2105-est), and [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+**Current project sync — 2026-12-11:** Batch 5 remains accepted; Batch 6 is the active WIP and Batches 7–16 remain WIP. This sync does not change Batch 5's acceptance evidence. See the [current status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md), and [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 ## Source and state coverage
 
