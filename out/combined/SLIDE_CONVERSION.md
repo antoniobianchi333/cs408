@@ -32,13 +32,13 @@ The current live deck was read through the Slides API at revision `3lziM391PWIj6
 
 The deck at revision `PRRwkEpaSLfggw` was exported by the connected API to a complete 69-page PDF (3,685,099 bytes; SHA256 `c2e1abeeb2d80284af5ac80a247c5b9c8b26486fe0dc1bbcb7abe635c52e25fc`). Full-size comparison of output 16 / Mutation Testing PDF page 15 / original Keynote order 20 found its final reference DOI clipped at the bottom edge. The ten citation text objects were reduced from 20 pt to 16 pt with their existing bold and link styling preserved. The fresh API PDF page 16 shows all three citations, including the final DOI, inside the slide. The [Round 75 ledger](final-batches/batch-06-round75-targeted-fullsize-review.csv) records the repair. Batch 6 remains WIP; the full-size review of the other slides, source/build reconciliation, independent pass, and acceptance checks continue.
 
-### Batch 6 Round 78 — output 25 formula fit
-
-At API revision `ZHwjLTkEMkzYdw`, the complete connected-API PDF has 69 pages, 3,685,161 bytes, and SHA256 `6eaf54bc440395b03c6242492dade34f5f3055d4ce9e4604988868ec50b3e0d7`. Full-size comparison of output 25 / Mutation Testing PDF page 24 / original Keynote order 29 showed two 24 pt imported formula lines wrapping into adjacent expressions and the diagram. Both editable formula text boxes were reduced to 18 pt with colors preserved. The fresh API page 25 render shows each expression on one line, clear spacing, and the diagram intact. See the [Round 78 ledger](final-batches/batch-06-round78-targeted-fullsize-review.csv). Batch 6 remains WIP; full-size review of the remaining slides, source/build reconciliation, independent pass, and acceptance checks continue.
-
 ### Batch 6 Round 76 — output 63 table/text clearance
 
 The current deck revision `-VLu-PnT36KrBQ` has a complete 69-page API export (3,685,105 bytes; SHA256 `ea175facea4685ae95a6476361fe02e2ba5345181338d1c43d4ba1a3720ec4cd`). Full-size comparison of output 63 / Randomized Testing PDF page 19 / Keynote order 19 found its first explanatory line encroaching on the adjacent table. The three-line paragraph was reduced from 33 pt to 29 pt, preserving its emphasis. Fresh API page 63 shows a clear gap and all words readable. See the [Round 76 ledger](final-batches/batch-06-round76-targeted-fullsize-review.csv). Batch 6 remains WIP; full-size reviews of the other slides, source/build reconciliation, independent pass, and acceptance checks continue.
+
+### Batch 6 Round 78 — output 25 formula fit
+
+At API revision `ZHwjLTkEMkzYdw`, the complete connected-API PDF has 69 pages, 3,685,161 bytes, and SHA256 `6eaf54bc440395b03c6242492dade34f5f3055d4ce9e4604988868ec50b3e0d7`. Full-size comparison of output 25 / Mutation Testing PDF page 24 / original Keynote order 29 showed two 24 pt imported formula lines wrapping into adjacent expressions and the diagram. Both editable formula text boxes were reduced to 18 pt with colors preserved. The fresh API page 25 render shows each expression on one line, clear spacing, and the diagram intact. See the [Round 78 ledger](final-batches/batch-06-round78-targeted-fullsize-review.csv). Batch 6 remains WIP; full-size review of the remaining slides, source/build reconciliation, independent pass, and acceptance checks continue.
 
 ### Batch 5 Round 67 — accepted
 
