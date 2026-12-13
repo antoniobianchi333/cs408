@@ -1,5 +1,5 @@
-# Proposed cleanup candidates. No files have been deleted.
-# Review and approve before any deletion.
+# Cleanup manifest — completed 2026-12-13 after user authorization.
+# Exactly 708 unique in-workspace files (122,229,342 bytes) were removed and verified absent. This manifest is preserved as the deletion record.
 /home/antoniob/git/cs408/out/.build/batch-03-soundtrack/sample5.jpg
 /home/antoniob/git/cs408/out/.build/batch-03-soundtrack/sample4.jpg
 /home/antoniob/git/cs408/out/.build/batch-03-soundtrack/sample203.jpg
