@@ -6,6 +6,10 @@
 
 The round entries below are dated acceptance evidence, not live sequencing instructions. Batch 3 was accepted on 2026-12-09; Batches 4 and 5 have also since been accepted. Batch 6 is the active WIP.
 
+## Pass 2 follow-up — 2026-12-13
+
+The same accepted Drive presentation was reviewed in place and renamed to [CS408 Batch 3 - accepted - 313 slides (Round 312) - Pass 2](https://docs.google.com/presentation/d/1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc/edit). Fresh Slides API readback confirms 313 slides, 305 professor-ready soundtracks, exact original speaker-note suffixes after `=====`, and 9 pt note runs. The fresh 313-page API PDF is 2,959,799 bytes (SHA256 `99576bf2ef321e7fa415356e14873230420d18ccf1c8a22a2c6c3370dd7da18d`). All pages were checked; 45 received documented layout repairs and were rechecked in the final full-deck render. See the [speaker-note ledger](batch-03-pass2-speaker-notes.csv), [visual review ledger](batch-03-pass2-review.csv), and [Pass 2 procedure](../../PASS2.md).
+
 ## Final artifact
 
 - Drive presentation ID: `1dUcF8Ewhlgr-6GmdYzGZnQqFS4yeChH1TDMrX_l8Soc` (same ID retained in place).
