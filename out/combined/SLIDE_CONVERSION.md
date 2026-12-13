@@ -1,6 +1,6 @@
-## Current checkpoint — 2026-12-12 14:54 EST (America/Indiana/Indianapolis)
+## Current checkpoint — 2026-12-12 16:02 EST (America/Indiana/Indianapolis)
 
-All round records below this checkpoint are dated evidence and may describe superseded revisions, queues, or open findings. Batches 1–5 are accepted in the conversion pipeline; Batches 1 and 2 Pass 2 are complete. Batch 6 remains WIP and its source/build audit is active. Use the [current project checkpoint](../../README.md#current-project-status), [ordered plan](../PLAN.md#cs-408-slide-conversion-plan), and [acceptance records](final-batches/) for present state. Keep the live STATUS Doc aligned after milestones and about hourly during sustained work. `GOAL.md` is unchanged and its starting-point section records the original baseline.
+All round records below this checkpoint are dated evidence and may describe superseded revisions, queues, or open findings. Batches 1–5 are accepted in the conversion pipeline; Batches 1 and 2 Pass 2 are complete. Batch 3 Pass 2 is active. Batch 6 is next for WIP conversion after the cleanup proposal and documentation update. Use the [current project checkpoint](../../README.md#current-project-status), [ordered plan](../PLAN.md#cs-408-slide-conversion-plan), and [acceptance records](final-batches/) for present state. Keep the live STATUS Doc aligned after milestones and about hourly during sustained work. `GOAL.md` is unchanged and its starting-point section records the original baseline.
 
 ### Batch 1 Pass 2 — spoken soundtracks and current-render verification
 

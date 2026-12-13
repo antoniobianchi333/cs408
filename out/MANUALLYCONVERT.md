@@ -1,11 +1,11 @@
 # Manual Keynote PDF exports
 
 
-## Current manual-export queue — 2026-12-12 14:54 EST (America/Indiana/Indianapolis)
+## Current manual-export queue — 2026-12-12 16:02 EST (America/Indiana/Indianapolis)
 
-No manual Keynote export is currently queued. Batch 2 Pass 2 is complete on the native 356-slide Google Slides deck. The current conversion pipeline has Batches 1–5 accepted and Batch 6 WIP; Batch 6 source/build reconciliation is active. Its source PDFs and source/build audits are available locally, so no user export is needed now. See the [Batch 2 checkpoint](PLAN.md#cs-408-slide-conversion-plan), [Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
+No manual Keynote export is currently queued. Batch 2 Pass 2 is complete on the native 356-slide Google Slides deck. The current conversion pipeline has Batches 1–5 accepted and Batch 6 WIP; Batch 3 Pass 2 is underway before Batch 6 source/build reconciliation resumes. Its source PDFs and source/build audits are available locally, so no user export is needed now. See the [Batch 2 checkpoint](PLAN.md#cs-408-slide-conversion-plan), [Drive inventory](combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [Batch 6 API/source audit](combined/SLIDE_CONVERSION.md#batch-6-round-68--current-api-and-source-audit).
 
-Continue Batch 6 source/build reconciliation, then proceed through the WIP conversion queue in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
+Finish Batch 3 Pass 2 and the cleanup proposal first. Continue Batch 6 source/build reconciliation, then proceed through the WIP conversion queue in numerical order. Request a complete source-deck PDF only if the exact selected source PDF and documented source/build evidence cannot answer a specific unresolved visual or sequence question. Do not request a partial deck or split a conceptual topic.
 
 Temporary Drive copies used for package validation were moved to Trash and verified absent before the Batch 5 rename. The accepted deck remains at revision `qXGxanXmPiZ0Sw`. The approved usage reader timed out while reading Codex `/status`; current usage percentages are unavailable.
 
