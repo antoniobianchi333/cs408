@@ -1,0 +1,7 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+98,p61,17,"Hypothesis: Strategies with filtered integer strategies and API screenshot; source composition matches selected F26 page 17, all content in bounds.",PASS; focused source comparison; source/build audit open
+99,p62,18,"Generating Valid Inputs with precondition filtering, custom-generator prompt, code and API screenshot; card overlap matches selected F26 page 18.",PASS; source-matched overlap; source/build audit open
+100,p63,19,Distribution table and explanation; table and text fit; matches selected F26 page 19.,PASS; focused source comparison; source/build audit open
+101,p64,20,Custom generator state; screenshot partially behind code panel and content is dense; matches selected F26 page 20.,PASS; source-matched composition; source/build audit open
+102,p65,21,Recap with binary-tree generator illustrations; content appears in bounds and matches selected F26 page 21.,PASS; focused source comparison; source/build audit open
+103,p66,22,Your Turn exercise with prompt and code; dense but visible and matches selected F26 page 22.,PASS; focused source comparison; source/build audit open

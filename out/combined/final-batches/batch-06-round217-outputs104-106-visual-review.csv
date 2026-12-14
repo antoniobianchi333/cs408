@@ -1,0 +1,4 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+104,p67,23,"Your Turn prompt and binary tree generator code; legible, in bounds, matches selected F26 source page 23.",PASS; focused source comparison; build-state mapping open
+105,p68,24,Hypothesis: Shrinking diagram with question/answer cards; card overlays are present in the selected F26 source page 24 and remain inside the slide bounds.,PASS; source-matched visual composition; movie playback and build-state correspondence remain open
+106,p69,25,Recap slide is legible and in bounds; matches selected F26 source page 25.,PASS; focused source comparison; build-state mapping open

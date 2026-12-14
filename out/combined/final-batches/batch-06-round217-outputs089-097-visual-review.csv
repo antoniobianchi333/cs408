@@ -1,0 +1,10 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+89,p52,8,"Hypothesis: PBT for Python; dense but readable at 120 dpi, no observed edge overflow. Exact F26 source composition matches.",PASS; source-matched focused screen; source/build audit open
+90,p53,9,Hypothesis: Properties; question/answer cards overlay code and answer card crosses bullet content. Exact F26 page 9 has same layout.,PASS; source-matched overlap; no conversion repair indicated
+91,p54,10,Hypothesis: Properties; key-idea card overlays bottom bullet content. Exact F26 page 10 matches.,PASS; source-matched overlap; no conversion repair indicated
+92,p55,11,Hypothesis: Properties 2.0; cards overlap code panels and extend to right edge. Exact F26 page 11 matches.,PASS; source-matched overlap; no conversion repair indicated
+93,p56,12,Hypothesis: Properties 2.0; key-idea card overlaps lower code panel. Exact F26 page 12 matches.,PASS; source-matched overlap; no conversion repair indicated
+94,p57,13,Generating Inputs; code box overlays lower source screenshots. Exact F26 page 13 matches.,PASS; source-matched overlap; no conversion repair indicated
+95,p58,14,Generating Structured Inputs; Observe card overlays lower generator code. Exact F26 page 14 matches.,PASS; source-matched overlap; no conversion repair indicated
+96,p59,15,Hypothesis: Strategies; content is in bounds and source composition matches exact F26 page 15.,PASS; focused source comparison; source/build audit open
+97,p60,,"Generating Inputs with a Random API screenshot and test panel; unlike adjacent selected F26 pages, exact source/build page is not yet reconciled.",OPEN; source/build mapping required
