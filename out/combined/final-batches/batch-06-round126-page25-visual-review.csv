@@ -1,0 +1,6 @@
+output_slide,native_slide_id,source_pdf_page,keynote_order,state,visual_result,finding_120dpi
+45,b6p26state1,25,30,question only,PASS,"Question-only baseline; title, question, professor image, and spacing clear. Fresh 120 dpi Slides API export at revision j37xbfDIwvWVoA."
+46,b6p26state2,25,30,professor-mistake example,PASS,Professor-mistake example is fully readable in left column; image no longer overlaps text. Fresh 120 dpi Slides API export at revision j37xbfDIwvWVoA.
+47,b6p26state3,25,30,effective-test objective,PASS,Effective-test objective fits in left column; emphasis preserved; no overlap. Fresh 120 dpi Slides API export at revision j37xbfDIwvWVoA.
+48,b6p26state4,25,30,mutation strategy and rationale,PASS,All mutation examples and rationale fit within slide; professor photo remains lower-right and clear of text. Fresh 120 dpi Slides API export at revision j37xbfDIwvWVoA.
+49,p26,25,30,complete source frame,PASS,"Complete state is readable and within bounds; source title, all text, emphasis, and image visible. Final phrase now fits fully in the left column above the photo. Fresh 120 dpi Slides API export at revision j37xbfDIwvWVoA."

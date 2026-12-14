@@ -1,0 +1,6 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+65,p29,28,"Variable Swapping: title, explanatory text, original and M5/M6 code panels, arrows, and labels are legible and within bounds; no apparent collisions.",PASS visual screen; detailed source/build mapping remains open
+66,p30,29,"Inserting Operators: title and Crash/conditional assertions are legible; code panels and arrow are visible and within bounds; no apparent collisions.",PASS visual screen; detailed source/build mapping remains open
+67,p31,30,"Your Turn: mutant-testing prompt, kill/dump/kiss/marry definitions, original code, and mutant panels are visible; no apparent clipping or overlap.",PASS visual screen; detailed source/build mapping remains open
+68,p32,31,"Your Turn: test input/result table, key terms, code, and mutant panels are visible and within slide bounds; no apparent collisions.",PASS visual screen; detailed source/build mapping remains open
+69,p33,32,"Strong versus Weak: all explanatory bullets fit; final Con line is near but inside the slide edge; no clipping or unintended overlap observed.",PASS visual screen; detailed source/build mapping remains open

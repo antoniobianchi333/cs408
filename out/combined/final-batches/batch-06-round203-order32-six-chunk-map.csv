@@ -1,0 +1,7 @@
+chunk_order,source_build_order,source_action,source_drawable_id,matched_source_content,expected_cumulative_state,current_live_candidate,disposition
+1,4,All-at-once wipe of the M3 code panel,2916220,"M3 panel visual (shape mapping unresolved)",Original guard text plus original min program; both mutant panels absent,output 53 currently source-derived baseline candidate,inspect exact source crop and API render; keep M3 absent
+2,5,Automatic appear of M2 mutant code panel,2916231,"M2 min variant code",Original plus M2 panel,output 54 source-derived original-plus-M2 candidate,inspect API render; confirms chunk 2
+3,6,Automatic appear of M2 label,2916263,"Mutant (M2) label",Original plus M2 code and M2 label,planned output 55,prepared localized source-frame candidate; fresh API verification pending
+4,1,All-at-once wipe of the M2 code panel,2916239,"M2 panel visual (shape mapping unresolved)",Original only; M2 panel and label absent,planned output 56,prepared baseline source-frame candidate after M2 wipe; fresh API verification pending
+5,3,Automatic appear of M3 mutant code panel,2916264,"M3 min variant code",Original plus M3 panel; M2 panel absent,planned output 57,prepared M3-only cumulative source-frame candidate; fresh API verification pending
+6,2,Automatic appear of M3 label,2916233,"Mutant (M3) label",Original plus M3 code and M3 label; M2 absent,planned output 58,prepared M3 final-label source-frame candidate; fresh API verification pending

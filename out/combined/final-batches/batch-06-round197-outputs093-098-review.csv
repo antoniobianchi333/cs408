@@ -1,0 +1,7 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+93,p56,12,Hypothesis Properties 2.0; code panel overlaps heading/callout. Exact source page 12 has the same composition; no added conversion defect found.,PASS; source-matched overlap; build review open
+94,p57,13,Generating Inputs; code panel intersects source screenshots. Exact source page 13 shows same overlap and clipping-like screenshot content; retained as source-matched.,PASS; source-matched composition; build review open
+95,p58,14,Generating Structured Inputs; original 48 pt Q&A text overflowed right side of callout. Reduced all three lines uniformly to 35 pt via guarded Slides API update. Fresh 120 dpi export confirms full wording inside card.,REPAIRED; fresh-export visual check passed; source/build grouping open
+96,p59,15,Hypothesis Strategies; Observe card overlaps code panel. Exact source page 15 has the same composition.,PASS; source-matched overlap; source/build mapping open
+97,p60,16,Generating Inputs with code and API screenshot; Observe banner overlays code. Exact source page 16 has the same overlap.,PASS; source-matched overlap; build grouping open
+98,p61,17,Generating Inputs; title underline is present and content fits within bounds in prior focused export.,PASS; visual screen; source/build mapping open

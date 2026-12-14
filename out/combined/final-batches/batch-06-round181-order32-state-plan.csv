@@ -1,0 +1,4 @@
+sequence_position,desired_state,visual_basis,current_or_planned_native_slide,review_status
+1,Original min program with both mutant panels withheld,"Round 194 source-derived high-resolution baseline candidate; compare exact selected Mutation PDF page 27",output 53 / b6p28round181b_base,Slides API image replacement and reorder verified; fresh Round 195 120 dpi PDF review passed for content, legibility, and bounds
+2,Original min program with Mutant M2 visible,"Round 194 source-derived high-resolution M2-only candidate; compare exact selected Mutation PDF page 27",output 54 / b6p28round181b_m2,Slides API image replacement and reorder verified; fresh Round 195 120 dpi PDF review passed for content, legibility, and bounds
+3,Complete source frame with Mutants M2 and M3 visible,"Exact selected Mutation PDF page 27",output 55 / p28,Preserved editable source frame; fresh Round 195 120 dpi PDF review passed; ordered progression verified

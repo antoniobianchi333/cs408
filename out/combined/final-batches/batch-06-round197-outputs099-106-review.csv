@@ -1,0 +1,9 @@
+output_slide,native_slide_id,source_pdf_page,visual_review,decision
+99,p62,18,"Generating Valid Inputs; large dashed code panel and API screenshot remain legible; overlap is present in exact Fall page 18.","PASS; source-matched composition; source/build mapping open"
+100,p63,19,"The efficiency comparison and numeric table are legible and fit within bounds; previously reviewed in focused pass.","PASS; visual screen; source/build mapping open"
+101,p64,20,"Hypothesis Shrinking; question and answer cards overlay the body/diagram. Exact Fall page 20 has the same composition and no additional conversion drift.","PASS; source-matched overlap; build mapping open"
+102,p65,21,"Recap text and tree-generator diagram are legible and fit; previously reviewed in focused pass.","PASS; visual screen; source/build mapping open"
+103,p66,22,"Hypothesis Shrinking; text and code panel fit; crowded question card overlaps body as in exact Fall page 22.","PASS; source-matched overlap; source/build mapping open"
+104,p67,23,"Recap bullets and tree illustrations fit within slide bounds and remain legible.","PASS; visual screen; source/build mapping open"
+105,p68,24,"Your Turn prompt and code panel are readable and within bounds; composition matches exact Fall page 24.","PASS; visual screen; source/build mapping open"
+106,p69,25,"Recap content and title are readable and within bounds; composition matches exact Fall page 25.","PASS; visual screen; source/build mapping open"

@@ -1,0 +1,16 @@
+round,wip_output,native_slide_id,selected_source,source_pdf_page,render_dpi,pixel_mae_rgb,pct_pixels_channel_delta_gt_80,visual_review,source_build_review
+182,65,p29,10-408st-mutation-testing.pdf,28,120,6.793,3.318,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,66,p30,10-408st-mutation-testing.pdf,29,120,6.386,3.135,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,67,p31,10-408st-mutation-testing.pdf,30,120,5.191,1.830,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,68,p32,10-408st-mutation-testing.pdf,31,120,4.985,1.626,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,69,p33,10-408st-mutation-testing.pdf,32,120,20.181,8.850,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,70,p34,10-408st-mutation-testing.pdf,33,120,4.116,1.453,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,71,p35,10-408st-mutation-testing.pdf,34,120,6.606,3.823,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,72,p36,10-408st-mutation-testing.pdf,35,120,1.227,0.000,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,73,p37,10-408st-mutation-testing.pdf,36,120,7.359,4.458,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,74,p38,10-408st-mutation-testing.pdf,37,120,4.407,1.660,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,75,p39,10-408st-mutation-testing.pdf,38,120,30.016,15.822,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,76,p40,10-408st-mutation-testing.pdf,39,120,5.559,0.008,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,77,p41,10-408st-mutation-testing.pdf,40,120,3.852,1.475,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN
+182,78,p42,10-408st-mutation-testing.pdf,41,120,18.200,8.851,OPEN; output 78/source page 41 used wrong source raster in prior comparison,OPEN
+182,79,p43,10-408st-mutation-testing.pdf,42,120,15.636,7.551,"PASS; visually inspected source/output pair for clipping, overflow, collision, font-size anomaly, and off-slide content",OPEN

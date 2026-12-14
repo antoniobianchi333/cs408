@@ -1,0 +1,12 @@
+output_slide,native_slide_id,source_page,visual_review,decision
+82,p46,2,"Game Plan announcement list is legible; all items fit within the slide.",PASS visual screen; source/build review open
+83,p47,3,"Automated testing recap text and diagram are readable and within slide bounds.",PASS visual screen; source/build review open
+84,p48,4,"Prior repaired recap slide: text and flow diagram remain legible and fit; previously inspected in Round 171/173.",PASS visual screen; source/build review open
+85,b6p81state1,5,"Last Time recap-only state is legible and within bounds; Today content withheld as planned.",PASS visual screen; build mapping open
+86,p49,5,"Complete recap/Today state follows output 85; text is legible and within bounds.",PASS visual screen; build mapping open
+87,p50,6,"Automated Testing history slide: bullets and paper image fit; no visible clipping.",PASS visual screen; source/build review open
+88,p51,7,"Property-Based Testing slide: text and code panel are legible and within bounds; language list/logo area is visually dense but matches source.",PASS visual screen; build-state grouping open
+89,p52,8,"Hypothesis example and explanatory text are visible; comparison confirms the background, framework logos, and their positions match exact Fall page 8. No conversion-specific defect found.",PASS source-matched visual; source/build mapping open
+90,p53,9,"Question/answer cards and lower metrics overlay code as in the exact source; all card text remains legible and on-slide.",PASS visual screen; source/build mapping open
+91,p54,10,"Question/answer cards overlap code and prose in the same arrangement as exact Fall source page 10; no added conversion drift observed.",PASS source-matched visual; source/build mapping open
+92,p55,11,"Question/answer cards overlay property examples as in source; banner readable and within bounds.",PASS visual screen; source/build mapping open
