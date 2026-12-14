@@ -9,10 +9,10 @@ Mutation Testing,10-408st-mutation-testing.pdf,7,12,3140059,0,4,14,13:0.562; 12:
 Mutation Testing,10-408st-mutation-testing.pdf,8,13,2781519,0,1,1,13:0.466; 12:0.379; 21:0.362,visual correspondence confirmed in ordered contact sheets; source/version differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,9,14,2784334,0,15,17,46:0.556; 54:0.556; 14:0.472,visual correspondence confirmed in ordered contact sheets; source/version differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,10,15,2692293,0,4,6,15:0.441; 21:0.250; 20:0.235,visual correspondence confirmed in ordered contact sheets; source/version differences require page-level check
-Mutation Testing,10-408st-mutation-testing.pdf,11,,,,,,,no extractable source text; visual confirmation required
-Mutation Testing,10-408st-mutation-testing.pdf,12,,,,,,,no extractable source text; visual confirmation required
-Mutation Testing,10-408st-mutation-testing.pdf,13,,,,,,,no extractable source text; visual confirmation required
-Mutation Testing,10-408st-mutation-testing.pdf,14,,,,,,,no extractable source text; visual confirmation required
+Mutation Testing,10-408st-mutation-testing.pdf,11,16,,0,,,,"visual match to ordered Keynote render confirmed (page 11 → order 16); API/source audit has 0 decoded build events or chunks for that order, so this is a single static source page"
+Mutation Testing,10-408st-mutation-testing.pdf,12,17,,0,,,,"visual match to ordered Keynote render confirmed (page 12 → order 17); API/source audit has 0 decoded build events or chunks for that order, so this is a single static source page"
+Mutation Testing,10-408st-mutation-testing.pdf,13,18,,0,,,,"visual match to ordered Keynote render confirmed (page 13 → order 18); API/source audit has 0 decoded build events or chunks for that order, so this is a single static source page"
+Mutation Testing,10-408st-mutation-testing.pdf,14,19,,0,,,,"visual match to ordered Keynote render confirmed (page 14 → order 19); API/source audit has 0 decoded build events or chunks for that order, so this is a single static source page"
 Mutation Testing,10-408st-mutation-testing.pdf,15,20,3153455,0,2,6,21:0.208; 23:0.194; 20:0.188,visual correspondence confirmed in ordered contact sheets; cumulative build state and source/version differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,16,21,3180975,0,1,1,21:0.185; 23:0.178; 20:0.172,visual correspondence confirmed in ordered contact sheets; cumulative build state and source/version differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,17,22,3183809,0,4,8,23:0.674; 22:0.628; 13:0.326,visual correspondence confirmed in ordered contact sheets; cumulative build state and source/version differences require page-level check
@@ -37,7 +37,7 @@ Mutation Testing,10-408st-mutation-testing.pdf,35,40,3014226,0,0,0,,visual corre
 Mutation Testing,10-408st-mutation-testing.pdf,36,41,3024798,0,0,0,39:0.875; 41:0.875; 46:0.292,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,37,42,2708715,0,0,0,42:1.000; 45:1.000; 1:0.667,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,38,43,2708716,0,0,0,43:0.739; 39:0.130; 42:0.130,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
-Mutation Testing,10-408st-mutation-testing.pdf,39,,,,,,,no extractable source text; visual confirmation required
+Mutation Testing,10-408st-mutation-testing.pdf,39,39,2692274,0,0,0,,"visual match to Keynote order 39 confirmed: both show the same Spring Boot test-log screenshot; source audit reports no builds, so one static page"
 Mutation Testing,10-408st-mutation-testing.pdf,40,45,2708714,0,0,0,42:1.000; 45:1.000; 1:0.667,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,41,46,3030195,0,1,9,46:0.536; 54:0.357; 15:0.232,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
 Mutation Testing,10-408st-mutation-testing.pdf,42,54,1962841,0,1,7,54:0.574; 22:0.389; 23:0.370,visual correspondence confirmed in ordered contact sheets; source/version and build-state differences require page-level check
