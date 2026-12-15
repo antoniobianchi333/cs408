@@ -1,4 +1,8 @@
-## Current checkpoint — 2026-12-15, Batch 6 Round 301 focused source-state review (America/Indiana/Indianapolis)
+## Current checkpoint — 2026-12-15, Batch 6 Round 302 output 98 repair (America/Indiana/Indianapolis)
+
+### Round 302 — output 98 stray compute-test overlay repair
+
+Compared live output 98 / native `p57` with exact selected Fall PDF page 13 (“Generating Inputs”). The source page contains the title, random-integer statement, and three documentation images; its rendered lower screenshot areas contain no compute-test code panel. A revision-guarded Slides API update required revision `2Fo3eqNAptI0TA` and removed the unrelated code frame/backing shapes `p57_i3287`–`p57_i3292` plus code text objects `p57_i3294`–`p57_i3297`. Fresh API readback at revision `g4lf7fnbUiPNkw` confirms 10 page elements; extracted text is limited to title, bullet, and statement, with three image elements retained. The new PDF export is 115 pages and 6,159,107 bytes, but its Drive file reference did not materialize locally, so visual confirmation of the current render remains pending. See the [115-row source map](final-batches/batch-06-wip-source-map.csv) and [Round 301 visual ledger, corrected by Round 302](final-batches/batch-06-round301-outputs088-099-visual-review.csv). Batch 6 remains WIP.
 
 ### Round 301 visual screening — outputs 70–115
 
