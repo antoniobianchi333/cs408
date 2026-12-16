@@ -1,0 +1,7 @@
+batch,output_slide,native_slide_id,api_revision,render,observed_state,verification
+06,54,b6p28r286_state1,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-054.png,Original baseline after M3 panel wipe; no mutant panel,Current API render inspected at full size; expected source playback position 1.
+06,55,b6p28r286_state2,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-055.png,Original plus M2 code panel; M2 label withheld,Current API render inspected at full size; expected source playback position 2.
+06,56,p28,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-056.png,Original plus M2 code and M2 label,Current API render inspected at full size; expected source playback position 3.
+06,57,b6p28r286_state4,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-057.png,Original-only reset after M2 panel wipe,Current API render inspected at full size; expected source playback position 4; pixel-identical to baseline output 54.
+06,58,SLIDES_API270506718_0,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-058.png,Original plus M3 code panel; M3 label withheld,Current API render inspected at full size; expected source playback position 5.
+06,59,SLIDES_API156206953_0,TMZrm0OwMjCC9Q,out/.build/wip-batch-06/round341-current-reexport/slide-059.png,Original plus M3 code and M3 label,Current API render inspected at full size; expected source playback position 6.
