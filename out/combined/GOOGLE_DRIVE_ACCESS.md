@@ -1,14 +1,50 @@
 # Connect Google Drive to Codex for CS 408
 
-## Current Batch 6 API checkpoint — 2026-12-16, Round 460
+## Mandatory rule: slide and PDF bytes come through the API
 
-**Superseded by Round 457:** current live revision is `cROGSKVEPdhBVA`, still 200 slides. Revision-guarded Slides API transforms moved the “Inserting Operators” title left on all 12 Order 31 sequence slides (outputs 55–66); current API readback confirms the transforms. The fresh PDF/thumbnail pixel verification has not yet succeeded. Outputs 80–136 remain unresolved diagnostics; see current plan and conversion runbook.
+Always access slide content, thumbnails, and presentation/PDF bytes through the
+connected Google Slides or Drive API tools. A `download_url`, `file_uri`,
+thumbnail `contentUrl`, or other URL returned in an API response is only a
+reference; never open it or pass it to a browser, `curl`, `wget`, `urllib`,
+`urlretrieve`, or any other direct URL/network downloader. Use the connector's
+API fetch/export operation and its supported inline-base64 or receiver workflow
+to materialize bytes in the project workspace. If that API workflow cannot
+materialize the artifact, do not fall back to the URL: record the limitation
+and continue with API-verifiable work. For oversized artifacts, split the
+presentation into contiguous temporary copies through the Slides API, then
+export and fetch each part through the Drive API and reconcile it to the source
+map. Local parsing and rendering are allowed only after API transfer.
+
+This rule applies to every batch, every slide, and every PDF, including files
+described in historical round notes. Historical mentions of an API export or
+download mean the bytes were obtained through the connected API workflow; they
+do not authorize fetching a returned URL directly.
+
+This is an API-only acquisition requirement, not merely a ban on `curl`: never
+download a slide deck, PDF, slide image, or thumbnail by any non-API route. Do
+not use a browser, shell downloader, local Drive sync, or direct URL/network
+client as a substitute. Source PDFs used for comparison must also have entered
+the workspace through the connected Drive/Slides API workflow (or already be
+documented as API-materialized project artifacts). For oversized PDFs, split
+the presentation with Slides API copies, then export and receive every segment
+through the APIs and reconcile each to the source map. Only after API receipt
+may local tools parse, inspect, or render the bytes.
+
+## Current Batch 6 API checkpoint — 2026-12-17, Round 492
+
+Fresh Slides API outline confirms `CS408 Batch 6 - WIP - needs fixes` has 201 slides in order at revision `1VwUT2Cw55RuBA`. The map has 201 rows and unique slide IDs aligned by position; its revision metadata still needs a full refresh. Round 492 corrected earlier overstatements: output 186 contains its introductory bullets, efficiency text, table, and distribution summary; output 189 contains the Improved Solution heading, custom-generator code, and docs image; output 190's recap matches selected source page 22. These are matches in the existing API-materialized render, not current-revision visual verification. Output 187's three Question transforms were restored by guarded Slides API edit and verified by API readback. Drive export/fetch still returned the unchanged pre-edit PDF, so that edit's visual result is unverified. Output 187 is the Order 20 Question-only state before the Question+Answer endpoint, but its late position must be reconciled against copies crosswalked to outputs 103–104. Other open items include output 181's text/render discrepancy, output 185's colored line artifact, missing arrows/backing at 173, output 191/192 sequence, output 195 recap expansion, progressive orders 9/10, whole-deck source/build review, independent visual review, and notes/order/package checks. Batch 6 is WIP and not close to acceptance. See [Round 492](SLIDE_CONVERSION.md#round-492--source-page-and-event-audit-correction-for-outputs-186190), [Round 491](SLIDE_CONVERSION.md#round-491--output-187-transform-restoration-export-freshness-unresolved), [plan](../PLAN.md), and [live map](final-batches/batch-06-wip-source-map.csv).
+
+The API-only acquisition requirement is categorical: do not download slide, PDF, thumbnail, or source bytes from API-returned URLs using any tool, including browsers, shell commands, Python URL clients, or other direct network clients. Use connected Slides/Drive API fetch/export plus its supported inline-base64/receiver workflow. If an artifact is too large, split it into contiguous temporary Slides API copies and API-fetch every segment. Local render/parse is allowed only after API receipt. Never use `curl` as the downloader (and do not substitute another downloader). Keep received and temporary files inside the project workspace.
+
+### Superseded Round 480 checkpoint
+
+Fresh Slides API readback confirms `CS408 Batch 6 - WIP - needs fixes` has 201 slides at revision `aCn-wLlfbFcjIg`; native order and all 201 map IDs/positions match. The current PDF was fetched through the connected Drive API and materialized with the supported receiver: 201 pages, 7,208,204 bytes, SHA256 `fc1c982d135b7f362c44ffe72a7affd199fa6b13fd907b5759b2830e3ae25794`. Round 480 overview-screened all pages, and individually compared outputs 7–13 to selected source pages. A full API notes read confirms 197 substantive bodies have Soundtrack, `=====`, and 9 pt runs; only administrative outputs 1, 3, 166, 167 are blank. Outputs 175–179 map to randomized pages/orders 9–12; orders 9 and 10 still require cumulative states after exact event/object reconciliation. The earlier guarded duplication attempt returned project-wide 429 and committed no copies. Outputs 80–136 remain duplicate/incomplete diagnostics; 143–149 recovery roles and output 151 geometry remain open. Full-size/source review, independent pass, package/order checks and acceptance are not complete. See [Round 480 runbook](SLIDE_CONVERSION.md#round-480--full-deck-visual-overview-and-notes-structure-audit), [plan](../PLAN.md), and [201-row live map](final-batches/batch-06-wip-source-map.csv).
 
 Round 458 read the live speaker notes for outputs 55–66 through `get_presentation`/`get_slide`: all 12 have distinct state-specific soundtracks, retain their original note suffix after `=====`, and use explicit 9 pt text. Outputs 61–65 retain blank/whitespace suffixes exactly as API readback returned them. Evidence is in the [notes ledger](final-batches/batch-06-round458-outputs055-066-notes-review.csv).
 
 **Round 460:** Full `get_presentation` API readback audited all 200 notes pages at revision `cROGSKVEPdhBVA`. All 195 nonempty bodies had Soundtrack, `=====`, and 9 pt text. Output 2’s course opener was the only substantive slide with empty notes; added its soundtrack using a revision-guarded Slides API request and verified the original whitespace suffix at 9 pt. Full re-audit at revision `vKjRTY_YJjz67g` leaves only administrative outputs 1, 3, 166 and 167 blank. The 200-row source map is refreshed to `vKjRTY_YJjz67g`. This does not complete Batch 6 acceptance.
 
-The live WIP has 200 slides at revision `vplXaIAg6LsBfg`; the source map matches all 200 unique IDs and positions. The Round 454 connected API PDF was rendered at 120 dpi for outputs 80–119. The order-31 recovery block is mostly incomplete/duplicated/malformed; its four ledgers record exact pages. A guarded Slides API position update moved the obsolete paragraph-only diagnostic after the 12 consecutive source-order states at outputs 55–66. The current API outline confirms slide count and exact 12-state order. Batch 6 remains WIP pending full source/build reconciliation, full-deck and independent visual reviews, current notes/order/package audits, and acceptance. No slide or file was deleted or renamed. See the [Round 456 runbook](SLIDE_CONVERSION.md#round-456--restore-order-31-cumulative-sequence-adjacency), [plan](../PLAN.md), and [source map](final-batches/batch-06-wip-source-map.csv).
+The preceding checkpoint recorded an earlier revision; see the current Round 461 status above. No slide or file was deleted or renamed during Round 461.
 
 ### Historical API checkpoint — Round 429 (superseded)
 
@@ -828,8 +864,10 @@ If wrapping the helper's `tools.exec_command`, pass `tty: true` receiver session
 
 **API-only download rule:** retrieve all slide content, thumbnails, exports,
 and file bytes through the connected Google Slides/Drive APIs. Never use
-`curl` or another shell/network client to retrieve Drive files or signed file
-references. If an artifact is too large for one API export/transfer, split it
+`curl`, `wget`, `urllib`, `urlretrieve`, a browser, or another direct URL/network
+client to retrieve Drive files, thumbnail content, or signed file references.
+A URL returned by an API is not itself an API download method. If an artifact
+is too large for one API export/transfer, split it
 into contiguous temporary presentation copies through the Slides API and
 download each part through the Drive API. Record every part's source slide
 range, order, byte count, and hash; validate the parts and reconcile their
@@ -879,7 +917,11 @@ manifested with exact paths/IDs, and approved.
 
 Round 443 verified all 356 slides in sixteen API-exported parts: 001–040 (6,623,833 bytes on the current API re-fetch), 041–080 (4,566,892), 081–100 (5,283,075), 101–120 (8,574,474), 121–140 (627,463), 141–160 (637,759), 161–180 (4,593,913), 181–200 (1,164,552), 201–220 (4,082,463), 221–240 (1,090,863), 241–260 (904,140), 261–280 (962,802), 281–300 (941,065), 301–320 (705,658), 321–340 (1,555,249), and 341–356 (1,060,583). All sixteen parts pass expected slide/notes counts, ZIP CRC, and internal relationship checks. Fresh Slides API reads confirm all sixteen copies exactly match their original contiguous slide-ID ranges; their ordered aggregate covers every WIP position once. The 081–120 40-slide intermediate measured 11,849,400 bytes, thus required two 20-slide API copies. See the Round 443 split-export record.
 
-### Root cause, separated from size limits
+### Historical connector investigation — superseded by the mandatory API-only rule
+
+The investigation below preserves dated connector behavior and historical fallback attempts. Any suggestion to use an authenticated browser or directly retrieve a returned file reference is superseded: all slide/PDF bytes must be materialized through connected Drive/Slides API tools. Follow [Mandatory rule: slide and PDF bytes come through the API](#mandatory-rule-slide-and-pdf-bytes-come-through-the-api) and [Verified API-first slide access and download workflow](#verified-api-first-slide-access-and-download-workflow). If API materialization is unavailable, document the blocker and continue with API-verifiable work; do not use a URL fallback.
+
+### Root cause, separated from size limits (historical investigation)
 
 The missing local path is **not caused by a PDF being too large**. The same
 `include_base64: false` fetch returned a `file_uri` without `workspace_path`
@@ -914,7 +956,8 @@ The connected tool surface exposes `google_drive_fetch` and
 `google_drive_export_file`, but no separate `operations.get` or
 `file_uri`-to-workspace materialization action. Therefore the API-level path
 is documented, while completion of the final local transfer still depends on
-the connector/helper or the authenticated browser. Google's long-running
+the connector/helper's API-backed receiver. A browser is not an approved
+retrieval fallback. Google's long-running
 operation guide says both `files.download` and `operations.get` consume normal
 Drive API quota and recommends polling with backoff (for example, ten-second
 intervals). Save the operation name and poll it; do not start a duplicate
@@ -973,8 +1016,9 @@ for a >10 MB Google Slides PDF is documented but has not been tested through
 this connector and local materializer. A separate large-file test is not a
 project gate. Aim for batch PDFs below 10 MB where whole-topic boundaries
 naturally allow; if an actual complete batch exceeds the direct export limit,
-use the LRO or authenticated-browser route for that batch. Keep source
-decks/topics whole.
+use only the current API-only contiguous-copy/export/fetch procedure above.
+The former LRO or authenticated-browser retrieval recommendation is
+superseded. Keep source decks/topics whole.
 
 For Round 13 (November 25), the known `include_base64: false` behavior was
 avoided rather than triggering a second export: the export/render helper was
@@ -1063,7 +1107,9 @@ never print or persist the encoded payload. See the current
 [Google Drive export/download reference](https://developers.google.com/workspace/drive/api/reference/rest/v3/files/export)
 and [files.download reference](https://developers.google.com/workspace/drive/api/reference/rest/v3/files/download).
 
-## Upload or export in the browser
+## Historical manual browser workflow — do not use for this project
+
+This legacy procedure is retained only as historical reference and is not an approved workflow for this project. Do not upload/import, export, or retrieve slide/PDF bytes through the browser. Use the connected Google Drive/Slides API and the API-only transfer procedure at the top of this guide.
 
 1. Open the CS 408 test folder in Drive while signed in to the connected
    account. Upload the local PPTX with **New → File upload**.
