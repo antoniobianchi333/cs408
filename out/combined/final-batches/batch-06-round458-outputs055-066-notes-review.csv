@@ -1,0 +1,13 @@
+batch,output,native_slide_id,api_revision,soundtrack_review,original_notes_suffix,font_runs_pt,notes_result
+06,55,b6p27_r434_s01,cROGSKVEPdhBVA,Distinct narration introduces controlled faulty versions and two arithmetic mutations; content matches the first paragraph reveal.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,56,b6p27_r434_s02,cROGSKVEPdhBVA,Explains abs around x*3 and gives x=-2 yielding -6 versus 6; matches absolute-value heading.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,57,b6p27_r434_s03,cROGSKVEPdhBVA,Explains positive versus negative input and how positive-only tests may miss the absolute-value mutation; matches formula reveal.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,58,b6p27_r434_s04,cROGSKVEPdhBVA,Introduces negation and compares x=2 and x=-2; matches negation heading reveal.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,59,b6p27_r434_s05,cROGSKVEPdhBVA,Compares both arithmetic mutants using x=2 and x=-2; matches complete examples reveal.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,60,b6p27r434base,cROGSKVEPdhBVA,Establishes original min behavior with min(3,8) and min(-4,2); matches Original baseline.,Present after =====; preserved prior explanatory notes.,9,Pass API readback
+06,61,b6p27r420s01,cROGSKVEPdhBVA,Explains M1's v=x to v=abs x change and example (-4,2); matches M1 code reveal.,Present after =====; exact retained suffix is blank/whitespace.,9,Pass API readback
+06,62,b6p27r420s02,cROGSKVEPdhBVA,Explains M2's v=y to v=-y change using x=5,y=2; matches M2 code reveal.,Present after =====; exact retained suffix is blank/whitespace.,9,Pass API readback
+06,63,b6p27r420s03,cROGSKVEPdhBVA,Explains the M2 label and false branch for x=5,y=2; matches label reveal.,Present after =====; exact retained suffix is blank/whitespace.,9,Pass API readback
+06,64,b6p27r420s04,cROGSKVEPdhBVA,Compares original and both mutant programs and explains branch reach/output observation; matches both-code state.,Present after =====; exact retained suffix is blank/whitespace.,9,Pass API readback
+06,65,b6p27r420s05,cROGSKVEPdhBVA,Explains M1/M2 labels and the need to reach the changed branch and observe output; matches M1 label reveal.,Present after =====; exact retained suffix is blank/whitespace.,9,Pass API readback
+06,66,b6p27r420s06,cROGSKVEPdhBVA,Explains both mutations with distinguishing input examples; matches M2 code endpoint.,Present after =====; prior notes suffix retained.,9,Pass API readback

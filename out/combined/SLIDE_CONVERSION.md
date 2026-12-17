@@ -1,4 +1,87 @@
-## Current checkpoint — 2026-12-16, Batch 6 Round 433 (America/Indiana/Indianapolis)
+## Current checkpoint — 2026-12-16, Batch 6 Round 454 (America/Indiana/Indianapolis)
+
+### Round 455 — order-31 diagnostic visual screen, outputs 80–119
+
+The fresh 200-page Slides API PDF at revision `egX_b4w46pGjOg` was rendered at 120 dpi for outputs 80–119 and each page was inspected. The [source map](final-batches/batch-06-wip-source-map.csv) was reconciled to the exact 200-slide live API order and current revision; it now contains 200 unique slide IDs and contiguous positions. Four focused ledgers record outputs 80–89, 90–99, 100–109, and 110–119.
+
+Outputs 80–83 are paragraph snapshots, but their current order is 4/5, 5/5, 2/5, 3/5, rather than the required progressive order. Output 84 is a readable complete-explanation/Original baseline; 85 has readable Original and M1 panels; 86 shows the complete composition but its lower M2 panel is crowded at the bottom. Outputs 87–119 are mostly incomplete recovery/diagnostic frames: detached closing punctuation or M2 labels, missing explanation or mutant panels, repeated states, and several M2 panels clipped/crowded at the slide edge. None of outputs 80–119 forms a verified canonical cumulative sequence; preserve them pending exact source/build reconciliation and rebuild. No slide or Drive file was deleted or renamed.
+
+Evidence: [80–89](final-batches/batch-06-round455-outputs080-089-order31-current-review.csv), [90–99](final-batches/batch-06-round455-outputs090-099-order31-current-review.csv), [100–109](final-batches/batch-06-round455-outputs100-109-order31-current-review.csv), [110–119](final-batches/batch-06-round455-outputs110-119-order31-current-review.csv), and the current 120 dpi pages under `out/.build/wip-batch-06/round454-output143/`. Next, rebuild the order-31 event sequence from source and perform native Notes API checks on each valid state; then continue full-size visual review in source order. Batch 6 remains WIP and nowhere near acceptance: the 120 dpi screen is limited to outputs 80–119 and does not pass other batch gates.
+
+The Slide API verification established 200 live slides at revision `egX_b4w46pGjOg`; the map is current at this revision. The PDF is the Round 454 export (200 pages, 7,205,062 bytes, SHA256 `2fe1c8646729ac43734f7c30509eb3a9fd985e7fc63dcf77c0b58d126bca2335`).
+
+### Round 457 — Order 31 title alignment, API update and current visual proof pending
+
+Fresh Slides API readback before the edit showed the shared “Inserting Operators” title on outputs 55–66 at x=3,071,880 EMU, which extended beyond the right edge. The source title is left aligned. A revision-guarded `updatePageElementTransform` moved output 55’s title to x=457,200 EMU while preserving its scale and y position, then applied the same transform to the other 11 slides. The API readback at revision `cROGSKVEPdhBVA` confirms all 12 title transforms match. The Round 456 200-page export predates this correction. The fresh Round 457 export did not successfully materialize through the terminal receiver, so the repair is not yet visually certified. Do not mark it verified until a new connected Drive export or fresh Slides thumbnail can be inspected at full size. Outputs 80–136 remain the largest open source/build diagnostic block. Batch 6 remains WIP.
+
+### Round 460 — full-deck live speaker-notes audit and course opener
+
+A full Google Slides API read of the 200-slide deck at revision `cROGSKVEPdhBVA` found no missing notes placeholders. All 195 nonempty bodies already began `Soundtrack:`, retained a `=====`, and had explicitly 9 pt text runs. Empty bodies occurred on outputs 1, 2, 3, 166, and 167. Source-map context identifies 1/3/166/167 as administrative divider or announcement/game-plan cards; output 2 is a substantive course opener (“Sometimes breaking bad is a good thing… Mutation Testing”), so it needs spoken context. Added a professor-ready narration to output 2 through a revision-guarded Slides API batchUpdate, retained the exact original whitespace after `=====`, and set Arial 9 pt. Live readback at revision `vKjRTY_YJjz67g` confirms the note text and font. A repeated full-deck API audit now finds only outputs 1, 3, 166, and 167 with empty bodies; every other slide has a Soundtrack, separator, and 9 pt text. The source map has 200 unique IDs and positions refreshed to the new revision. This closes the notes audit only; full visual review, source/build reconciliation, independent pass, order/package audits, and acceptance remain open. `GOAL.md` unchanged.
+
+### Round 458 — live speaker-notes audit, outputs 55–66
+
+Read the current notes page for each of the 12 Order 31 sequence slides through the Google Slides API at revision `cROGSKVEPdhBVA`. Every body contains a unique soundtrack describing the exact reveal state; the scripts read naturally as professor narration and include brief behavior examples. The previous note suffix remains after `=====`, and all text runs are explicitly 9 pt. For outputs 61–65, the retained suffix is blank/whitespace; that is the exact API content and was not replaced. The 12-row [notes ledger](final-batches/batch-06-round458-outputs055-066-notes-review.csv) records the result. This does not close the whole-deck notes or visual audit, and the title position still needs a fresh rendered visual check.
+
+### Round 456 — restore order-31 cumulative sequence adjacency
+
+The Round 454 fresh API PDF was rendered at 120 dpi for outputs 50–67. Outputs 56–67 are the 12 expected order-31 states: five paragraph reveals, Original-only baseline, lower/M2 arrow, upper/M1 arrow, M2 label, M1 code, M1 label, and M2 code. Each was individually inspected; text is legible and within the slide, code panels and arrows fit, and the endpoint at output 67 is complete. The source endpoint at `out/.build/wip-batch-06/round428-source-pages/mutation-26.png` confirms the finished composition.
+
+The full-paragraph diagnostic `b6p27_order31_examples_only` had been inserted before the progressive states. A revision-guarded Slides API `updateSlidesPosition` moved this preserved diagnostic to output 67, immediately after the twelve-state sequence; the coherent progression now occupies outputs 55–66. API readback confirms 200 slides remain, the exact 12 IDs are consecutive and ordered, and the diagnostic follows them. This was a position-only operation; no slide was deleted or renamed. The write committed at revision `vplXaIAg6LsBfg`; the map was then refreshed at Round 457 to `cROGSKVEPdhBVA`, and at Round 460 to current revision `vKjRTY_YJjz67g`.
+
+The visual source-event sequence is now coherent at outputs 55–66, but no final acceptance claim follows from this local repair: current API speaker-note readback for all twelve states, exact source event/chunk mapping, independent review, global notes/order/package audits, and the remaining Batch 6 full-size visual/source review still remain open. Earlier diagnostic block outputs 68–136 are preserved. Continue by reading notes from the live Slides API and reconciling all diagnostic candidates before disposition.
+
+### Round 454 — repair malformed code at output 143
+
+The live 200-slide WIP was read from Google Slides at revision `94CJXurrNg8Zig`. Output 143 / `b6p28round139_m2` had two editable mutant-code layers: the intended M2 code at 17 pt and a stale M3 layer at 24 pt, including a detached closing brace. A required-revision Slides API batch update deleted the nine obsolete code-row text elements while preserving the intended editable M2 code, line numbers, orange dashed frame, and all other slide objects. The update committed at revision `egX_b4w46pGjOg`; native readback confirms 70 page elements remain and the intended lines/numbering are present.
+
+A fresh connected Drive API export was received through the documented Slides receiver in the workspace: 200 pages, 7,205,062 bytes, SHA256 `2fe1c8646729ac43734f7c30509eb3a9fd985e7fc63dcf77c0b58d126bca2335`, at `out/.build/wip-batch-06/round454-output143/presentation.pdf`. The focused 120 dpi page 143 render confirms the M2 code is legible, entirely inside its orange dashed panel, and has no detached brace or overflow. The repaired slide now duplicates output 142's full M3 endpoint, so this recovery copy remains diagnostic and needs exact order-32 source/build reconciliation before it can represent a canonical output. The source map records the repair and its remaining sequence limitation. Batch 6 remains WIP; no slide or Drive file was deleted or renamed.
+
+### Round 453 — current visual screen, outputs 1–200 (overview) and source comparison 12–16
+
+### Round 453 — current visual screen, outputs 1–200 (overview) and source comparison 12–16
+
+The current Round 452 Slides API export was rendered to 200 overview images at 60 dpi and ten 20-slide contact sheets. All 200 outputs received a visual overview screen; this is triage evidence only, not a full-size fit/font review or an independent pass. The order-31 recovery/diagnostic block has obvious incomplete and duplicate states in the overview (current outputs 80–136); these remain preserved for source reconciliation and are not accepted as canonical slides. A 120 dpi check of output 143 confirms a severe defect: its code panel is nearly blank and a closing brace is detached at the far right. Focused full-size source comparisons of outputs 12–16 against exact Fall pages 7–9 show no test-result mark/caption collisions: the result marks align beside their T1/T2/T3 labels as in source. Output 16 retains the source-native Observe callout/code overlap. The live map notes have been corrected and the five-row ledger is [here](final-batches/batch-06-round453-outputs012-016-visual-review.csv). Contact sheets and all rendered pages remain under `out/.build/wip-batch-06/round452-order24-states/`.
+
+Next: full-size review flagged outputs and complete order-31 reconciliation, then continue current API render comparisons in source order. The overview alone does not certify any slide, source/build order, fonts, notes, or batch acceptance. Batch 6 remains WIP.
+
+### Round 452 — Keynote order 24 cumulative static states
+
+Fresh connected Slides API readback confirms 200 slides at revision `94CJXurrNg8Zig`. The prior four accidental diagnostic copies after `p20` were repurposed, and one additional copy of the intact final frame was created. They are now ordered as outputs 28–32 (`b6p20state1` through `b6p20state5`), followed by output 33 (`p20`), which remains the complete endpoint. This reproduces Keynote order 24/source ID `2838293`: a title/code-only baseline; first paragraph “Not every mutant is interesting”; second “Invalid mutants do not compile”; third “Trivial mutants are killed by almost every test case”; fourth “Equivalent mutants are indistinguishable from the original program”; then the discussion question appears all at once.
+
+Each new slide has a state-specific professor soundtrack followed by `=====`, its exact original note suffix, and explicit 9 pt font runs. The original endpoint notes remain unchanged. Fresh 200-page API PDF export: `out/.build/wip-batch-06/round452-order24-states/receiver/current.pdf` (7,205,912 bytes; SHA256 `d00a7af17d4aee285b45620821430c98c746a3fe8a1b53c1f9bfac98a6190f7d`). Rendered pages 28–33 were individually inspected at 120 dpi; all six are readable and in bounds. The map contains all 200 unique live slide IDs and positions at revision `94CJXurrNg8Zig`.
+
+This closes only the targeted order-24 static-state sequence and focused visual check. Batch 6 remains WIP: full source/build crosswalk, whole-deck visual and independent review, global notes/order/package audits, and acceptance remain open. Four order-31 diagnostic slides remain preserved at their shifted output positions.
+
+### Round 445 — output 27 editable callout repair
+
+### Round 445 — output 27 editable callout repair
+
+At live Slides API revision `QHD_wPp5lPmYXQ`, Batch 6 contains 195 ordered
+slides. The fresh connected Drive API PDF is 195 pages, 7,183,890 bytes, SHA256
+`7d3b5bc6a2ecacf6d6ea9da5104f2147cea4209b8bb6bf31c28441c0355a70b0`.
+Output 27 / native `p19` now has two editable blue left-arrow callouts with
+source wording. Its fresh 1600 px render shows both callouts legibly in the
+middle-right open area, separated from each other and clear of the title,
+Coupling Effect paragraph, T1/T2 tests, and mutant panels. The original notes
+remain unchanged at 9 pt. The source page 18 was inspected at 1600 px; the full
+page was not copied, so the unrelated baseline-failure row was not introduced.
+See the [Round 445 output 27 row](final-batches/batch-06-round434-outputs051-055-order31-review.csv)
+and [fresh export](../.build/wip-batch-06/round438-output27/round445-current.pdf).
+
+The same live deck remains at 195 slides. Outputs 51–55 are editable paragraph
+states, 56 is the Original-only baseline, and 57–62 are the six comparison
+reveals; all 12 were focused-reviewed in Round 438. Their bullets are aligned,
+baseline code is inside its frame, and all seven baseline/comparison states
+have distinct professor-ready soundtracks with exact original notes below
+`=====` and 9 pt runs. The 195-row map matches current order and revision.
+Output 27's focused repair is verified; full source/build reconciliation,
+whole-batch visual and independent review, global notes/order/package audits,
+and acceptance remain open. Four accidental duplicate slides remain preserved
+at outputs 63–66. See [Round 438/445 review ledger](final-batches/batch-06-round434-outputs051-055-order31-review.csv),
+[current source map](final-batches/batch-06-wip-source-map.csv), and PDF/render
+files under `out/.build/wip-batch-06/round438-output27/`.
+
+### Historical Round 433 — Order 31 diagnostic block audit
 
 ### Round 432 — API render verification and outputs 12–61 rescreen (historical)
 
@@ -85,7 +168,7 @@ No further Slides API edits were made in Round 418. The 179-row map has current 
 
 ## Historical checkpoint — 2026-12-16, Batch 6 Round 415
 
-## Current checkpoint — 2026-12-16, Batch 6 Round 409 (America/Indiana/Indianapolis)
+## Historical checkpoint — 2026-12-16, Batch 6 Round 409 (superseded)
 
 **Live state:** The Batch 6 WIP is still 170 slides. Fresh Slides API readback at the end of Round 409 is revision `I4jp6TSiorkU_w`; the source-map order matches live IDs. Output 71 (`b6p27r408v3s06`) is now a visually verified complete endpoint snapshot, though not a progressive state.
 
