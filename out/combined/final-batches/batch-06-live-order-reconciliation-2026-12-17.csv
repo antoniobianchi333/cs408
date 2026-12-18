@@ -1,8 +1,8 @@
 current_position,native_slide_id,source_map_prior_position,mapping_status,current_api_revision,slide_title,outline_text
-1,p1,1,mapped existing source-map row,qXV7zTZ_72WgDQ,10-408st-mutation-testing.pdf,"10-408st-mutation-testing.pdf
+1,p1,1,mapped existing source-map row,kxPPO_8eoeAdSw,10-408st-mutation-testing.pdf,"10-408st-mutation-testing.pdf
 
 Mutation Testing"
-2,p2,2,mapped existing source-map row,qXV7zTZ_72WgDQ,Sometimes breaking bad,"Sometimes breaking bad
+2,p2,2,mapped existing source-map row,kxPPO_8eoeAdSw,Sometimes breaking bad,"Sometimes breaking bad
 
 Is a good thing, and not just
 
@@ -15,7 +15,7 @@ UTATION
 T
 
 ESTING"
-3,p3,3,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+3,p3,3,mapped existing source-map row,kxPPO_8eoeAdSw,Game Plan,"Game Plan
 
 •
 
@@ -50,7 +50,7 @@ Project 1 will be released the week of the Midterm
 •
 
 Due ~four weeks after"
-4,p4,4,mapped existing source-map row,qXV7zTZ_72WgDQ,mutant (n.) — An organism or cell that has,"mutant (n.) — An organism or cell that has
+4,p4,4,mapped existing source-map row,kxPPO_8eoeAdSw,mutant (n.) — An organism or cell that has,"mutant (n.) — An organism or cell that has
 
 undergone a change in its genetic material,
 
@@ -59,8 +59,8 @@ causing it to diﬀer in one or more characteristics
 from its parent form.
 
 Mutants"
-5,p5,5,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-6,p6,6,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate all the Things,"Let’s Mutate all the Things
+5,p5,5,mapped existing source-map row,kxPPO_8eoeAdSw,,
+6,p6,6,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate all the Things,"Let’s Mutate all the Things
 
 •
 
@@ -83,7 +83,7 @@ invalid inputs
 •
 
 must-have toys for this holiday season"
-7,b6p7state1,7,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+7,b6p7state1,7,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -135,7 +135,7 @@ each of these faults?
 T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 T3: min(0, 1) ≡ 0"
-8,b6p7state2,8,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+8,b6p7state2,8,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -233,7 +233,7 @@ each of these faults?
 T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 T3: min(0, 1) ≡ 0"
-9,b6p7state3,9,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+9,b6p7state3,9,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -377,7 +377,7 @@ each of these faults?
 T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 T3: min(0, 1) ≡ 0"
-10,p7,10,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+10,p7,10,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -567,7 +567,7 @@ each of these faults?
 T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 T3: min(0, 1) ≡ 0"
-11,b6p8state1,11,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+11,b6p8state1,11,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -764,216 +764,7 @@ T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 
 T3: min(0, 1) ≡ 0"
-12,b6p8state2,12,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
-
-•
-
-Consider three faulty mutants of the min function:
-
-•
-
-How well do these tests detect
-
-each of these faults?
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-original
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = -y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Faulty (m
-
-3
-
-)
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x <= y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Faulty (m
-
-2
-
-)
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x >= y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Faulty (m
-
-1
-
-)
-
-T1:
-
-T2:
-
-T3:
-
-T1:
-
-T2:
-
-T3:
-
-T1: min(0, 0) ≡ 0
-
-T2: min(1, 0) ≡ 0
-
-T3: min(0, 1) ≡ 0"
-13,b6p8state3,13,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+12,b6p8state2,12,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -1177,6 +968,215 @@ T2:
 
 T3:
 
+T1: min(0, 0) ≡ 0
+
+T2: min(1, 0) ≡ 0
+
+T3: min(0, 1) ≡ 0"
+13,b6p8state3,13,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
 T1:
 
 T2:
@@ -1188,7 +1188,7 @@ T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 
 T3: min(0, 1) ≡ 0"
-14,p8,14,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+14,p8,14,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -1401,7 +1401,7 @@ T1: min(0, 0) ≡ 0
 T2: min(1, 0) ≡ 0
 
 T3: min(0, 1) ≡ 0"
-15,b6p9state1,15,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+15,b6p9state1,15,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -1616,7 +1616,7 @@ T1:✅
 T2:✅
 
 T3:✅"
-16,p9,16,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+16,p9,16,mapped existing source-map row,kxPPO_8eoeAdSw,Let’s Mutate a Program!,"Let’s Mutate a Program!
 
 •
 
@@ -1837,7 +1837,7 @@ tell us something
 about the quality of
 
 our test suite!"
-17,b6p10s1,17,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+17,b6p10s1,17,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing,"Mutation Testing
 
 Original
 
@@ -1864,7 +1864,7 @@ Result?
 Coverage
 
 Report"
-18,p10,18,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+18,p10,18,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing,"Mutation Testing
 
 •
 
@@ -1909,7 +1909,7 @@ Result?
 Coverage
 
 Report"
-19,p11,19,mapped existing source-map row,qXV7zTZ_72WgDQ,Test Utility,"Test Utility
+19,p11,19,mapped existing source-map row,kxPPO_8eoeAdSw,Test Utility,"Test Utility
 
 1.
 
@@ -2080,11 +2080,11 @@ case that will kill M₂?
 
 • The kill rate is the ratio of mutants killed by a test suite
   against the total number of mutants"
-20,p12,20,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-21,p13,21,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-22,p14,22,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-23,p15,23,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-24,p16,24,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
+20,p12,20,mapped existing source-map row,kxPPO_8eoeAdSw,,
+21,p13,21,mapped existing source-map row,kxPPO_8eoeAdSw,,
+22,p14,22,mapped existing source-map row,kxPPO_8eoeAdSw,,
+23,p15,23,mapped existing source-map row,kxPPO_8eoeAdSw,,
+24,p16,24,mapped existing source-map row,kxPPO_8eoeAdSw,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
 
 1.
 
@@ -2183,7 +2183,7 @@ faults in software testing? (FSE 2014). https://doi.org/
 10.1145/2635868.2635929
 
 ?"
-25,p17,25,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
+25,p17,25,mapped existing source-map row,kxPPO_8eoeAdSw,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
 
 1.
 
@@ -2282,8 +2282,8 @@ Holmes, and Gordon Fraser. 2014. Are mutants a valid substitute for real
 faults in software testing? (FSE 2014). https://doi.org/
 
 10.1145/2635868.2635929"
-26,p18,26,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-27,p19,27,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants,"Killing Mutants
+26,p18,26,mapped existing source-map row,kxPPO_8eoeAdSw,,
+27,p19,27,mapped existing source-map row,kxPPO_8eoeAdSw,Killing Mutants,"Killing Mutants
 
 Identifying Faults
 
@@ -2404,7 +2404,7 @@ T2: PASS
 Neither test satisfies the boundary condition, so both mutants survive.
 
 Only a test that reaches z = 1 can expose this fault."
-28,b6p20state1,28,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+28,b6p20state1,28,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -2473,7 +2473,7 @@ return head;
 19.
 
 }"
-29,b6p20state2,29,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+29,b6p20state2,29,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2546,7 +2546,7 @@ return head;
 19.
 
 }"
-30,b6p20state3,30,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+30,b6p20state3,30,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2623,7 +2623,7 @@ return head;
 19.
 
 }"
-31,b6p20state4,31,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+31,b6p20state4,31,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2704,7 +2704,7 @@ return head;
 19.
 
 }"
-32,b6p20state5,32,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+32,b6p20state5,32,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2791,7 +2791,7 @@ return head;
 19.
 
 }"
-33,p20,33,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+33,p20,33,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2890,7 +2890,7 @@ uninteresting snoc
 mutant from each of
 
 these three categories?"
-34,p21,34,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+34,p21,34,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -2989,7 +2989,7 @@ uninteresting snoc
 mutant from each of
 
 these three categories?"
-35,p22,35,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+35,p22,35,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -3088,7 +3088,7 @@ uninteresting snoc
 mutant from each of
 
 these three categories?"
-36,p23,36,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+36,p23,36,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Not every mutant is interesting:
 
@@ -3187,7 +3187,7 @@ uninteresting snoc
 mutant from each of
 
 these three categories?"
-37,b6p28state1,37,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+37,b6p28state1,37,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3264,7 +3264,7 @@ return min;
 Mutant
 
 Original"
-38,b6p28state2,38,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+38,b6p28state2,38,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3345,7 +3345,7 @@ Original
 •
 
 We cannot automatically filter out equivalent mutants"
-39,b6p28state3,39,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+39,b6p28state3,39,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3430,7 +3430,7 @@ We cannot automatically filter out equivalent mutants
 •
 
 A kill rate of 1 may be impossible to achieve in practice"
-40,b6p28state4,40,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+40,b6p28state4,40,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3521,7 +3521,7 @@ A kill rate of 1 may be impossible to achieve in practice
 Tools typically report mutation score = killed / (non-
 
 equivalent mutants)"
-41,b6p28state5,41,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+41,b6p28state5,41,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3616,7 +3616,7 @@ equivalent mutants)
 •
 
 The survivors are the important output:"
-42,b6p28state6,42,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+42,b6p28state6,42,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3717,7 +3717,7 @@ The survivors are the important output:
 Triage survivors to figure out if each is missing test, weak
 
 assertion, or an equivalent mutant"
-43,p24,43,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+43,p24,43,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Mutants,"Uninteresting Mutants
 
 1.
 
@@ -3824,7 +3824,7 @@ Takeaway: Surviving
 mutants are a TODO
 
 list, not a score"
-44,b6p25state1,44,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Factoids:,"Uninteresting Factoids:
+44,b6p25state1,44,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Factoids:,"Uninteresting Factoids:
 
 (cons 42 (cons 67 (cons 32 nil)))
 
@@ -3833,7 +3833,7 @@ list, not a score"
 67
 
 32"
-45,b6p25state2,45,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Factoids:,"Uninteresting Factoids:
+45,b6p25state2,45,mapped existing source-map row,kxPPO_8eoeAdSw,Uninteresting Factoids:,"Uninteresting Factoids:
 
 (cons 42 (cons 67 (cons 32 nil)))
 
@@ -3848,7 +3848,7 @@ list, not a score"
 14
 
 (cons 8 (cons 14 nil))"
-46,b6p25state3,46,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+46,b6p25state3,46,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 In Lisp, the cons function constructs a pair of values and
 
@@ -3869,7 +3869,7 @@ Uninteresting Factoids:
 14
 
 (cons 8 (cons 14 nil))"
-47,b6p25state4,47,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+47,b6p25state4,47,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 In Lisp, the cons function constructs a pair of values and
 
@@ -3894,7 +3894,7 @@ Uninteresting Factoids:
 14
 
 (cons 8 (cons 14 nil))"
-48,b6p25state5,48,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+48,b6p25state5,48,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 In Lisp, the cons function constructs a pair of values and
 
@@ -3923,7 +3923,7 @@ Uninteresting Factoids:
 14
 
 (cons 8 (cons 14 nil))"
-49,p25,49,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+49,p25,49,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 In Lisp, the cons function constructs a pair of values and
 
@@ -3964,25 +3964,12 @@ snoc (cons 42 (cons 67 (cons 32 nil))) 8 ≡
 8
 
 32"
-50,b6p26state1,50,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+50,b6p26state1,50,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 How to generate interesting mutants?
 
 Interesting Mutants"
-51,b6p26state2,51,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
-
-How to generate interesting mutants?
-
-•
-
-Pretend you are Professor Delaware: introduce small,
-
-silly errors that an absent-minded programmer would
-
-make
-
-Interesting Mutants"
-52,b6p26state3,52,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+51,b6p26state2,51,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 How to generate interesting mutants?
 
@@ -3994,12 +3981,8 @@ silly errors that an absent-minded programmer would
 
 make
 
-•
-
-Identify faults eﬀective tests catch in practice
-
 Interesting Mutants"
-53,b6p26state4,53,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+52,b6p26state3,52,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 How to generate interesting mutants?
 
@@ -4015,30 +3998,8 @@ make
 
 Identify faults eﬀective tests catch in practice
 
-•
-
-Focus on mutating single statements, by e.g.,
-
-•
-
-Inserting new operators,
-
-•
-
-Deleting existing operators, or
-
-•
-
-Modifying the statement operands
-
-•
-
-In a way that ensures type safety and is likely to
-
-introduce a fault
-
 Interesting Mutants"
-54,p26,54,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+53,b6p26state4,53,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 How to generate interesting mutants?
 
@@ -4077,19 +4038,58 @@ In a way that ensures type safety and is likely to
 introduce a fault
 
 Interesting Mutants"
-55,b6p27_r434_s01,55,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+54,p26,54,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
+
+How to generate interesting mutants?
+
+•
+
+Pretend you are Professor Delaware: introduce small,
+
+silly errors that an absent-minded programmer would
+
+make
+
+•
+
+Identify faults eﬀective tests catch in practice
+
+•
+
+Focus on mutating single statements, by e.g.,
+
+•
+
+Inserting new operators,
+
+•
+
+Deleting existing operators, or
+
+•
+
+Modifying the statement operands
+
+•
+
+In a way that ensures type safety and is likely to
+
+introduce a fault
+
+Interesting Mutants"
+55,b6p27_r434_s01,55,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 •"
-56,b6p27_r434_s02,56,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+56,b6p27_r434_s02,56,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:
 
 •"
-57,b6p27_r434_s03,57,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+57,b6p27_r434_s03,57,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4100,7 +4100,7 @@ x * 3   ⇒   abs (x * 3)
 •
 
 •"
-58,b6p27_r434_s04,58,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+58,b6p27_r434_s04,58,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4113,7 +4113,7 @@ Negating a value:
 •
 
 •"
-59,b6p27_r434_s05,59,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+59,b6p27_r434_s05,59,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4128,7 +4128,7 @@ x * 3   ⇒   -1 * (x * 3)
 •
 
 •"
-60,b6p27r434base,60,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+60,b6p27r434base,60,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4185,7 +4185,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-61,b6p27r420s01,61,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+61,b6p27r420s01,61,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4242,7 +4242,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-62,b6p27r420s02,62,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+62,b6p27r420s02,62,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4299,7 +4299,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-63,b6p27r420s03,63,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+63,b6p27r420s03,63,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4358,7 +4358,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-64,b6p27r420s04,64,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+64,b6p27r420s04,64,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4455,7 +4455,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-65,b6p27r420s05,65,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+65,b6p27r420s05,65,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4558,7 +4558,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-66,b6p27r420s06,66,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+66,b6p27r420s06,66,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -4701,7 +4701,7 @@ return v;
 10.
 
 }"
-67,b6p27_order31_examples_only,67,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+67,b6p27_order31_examples_only,67,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4712,7 +4712,7 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-68,SLIDES_API499878299_0,68,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+68,SLIDES_API499878299_0,68,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4723,7 +4723,7 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-69,SLIDES_API1594961449_0,69,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+69,SLIDES_API1594961449_0,69,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4734,7 +4734,7 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-70,SLIDES_API224704780_0,70,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+70,SLIDES_API224704780_0,70,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4745,7 +4745,7 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-71,SLIDES_API1396594521_0,71,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+71,SLIDES_API1396594521_0,71,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4756,22 +4756,22 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-72,b6p27_r399_s01,72,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+72,b6p27_r399_s01,72,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:"
-73,b6p27_r399_s02,73,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+73,b6p27_r399_s02,73,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:"
-74,b6p27_r399_s03,74,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+74,b6p27_r399_s03,74,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:
 
 x * 3   ⇒   abs (x * 3)"
-75,b6p27_r399_s04,75,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+75,b6p27_r399_s04,75,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4780,7 +4780,7 @@ Inserting an absolute value:
 x * 3   ⇒   abs (x * 3)
 
 Negating a value:"
-76,b6p27_r399_s05,76,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+76,b6p27_r399_s05,76,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4791,22 +4791,22 @@ x * 3   ⇒   abs (x * 3)
 Negating a value:
 
 x * 3   ⇒   -1 * (x * 3)"
-77,b6p27_order31_state01,77,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+77,b6p27_order31_state01,77,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:"
-78,b6p27_order31_state02,78,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+78,b6p27_order31_state02,78,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:"
-79,b6p27_order31_state03,79,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+79,b6p27_order31_state03,79,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:
 
 x * 3   ⇒   abs (x * 3)"
-80,b6p27_order31_state04b,80,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+80,b6p27_order31_state04b,80,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
@@ -4815,7 +4815,7 @@ Inserting an absolute value:
 x * 3   ⇒   abs (x * 3)
 
 Negating a value:"
-81,b6p27_order31_state05,81,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+81,b6p27_order31_state05,81,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 x * 3   ⇒   -1 * (x * 3)
 
@@ -4826,19 +4826,19 @@ Inserting an absolute value:
 x * 3   ⇒   abs (x * 3)
 
 Negating a value:"
-82,b6p27_order31_state04,82,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+82,b6p27_order31_state04,82,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:"
-83,b6p27_order31_state04c,83,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+83,b6p27_order31_state04c,83,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:
 
 x * 3   ⇒   abs (x * 3)"
-84,b6p27_order31_original_only_clean,84,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+84,b6p27_order31_original_only_clean,84,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 public static
 
@@ -4931,7 +4931,7 @@ return v;
 10.
 
 }"
-85,b6p27clean_m1,85,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+85,b6p27clean_m1,85,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -5032,525 +5032,7 @@ return v;
 10.
 
 }"
-86,p27,86,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Mutant (m
-
-1
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = -y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}"
-87,b6p27r414s01,87,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-88,b6p27r414s02,88,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-89,b6p27r414s03,89,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-90,b6p27r414s04,90,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-91,b6p27r414s05,91,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Mutant (m
-
-1
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-92,b6p27r414s06,92,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+86,p27,86,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -5693,7 +5175,7 @@ return v;
 10.
 
 }"
-93,b6p27r409s01,93,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+87,b6p27r414s01,87,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -5733,7 +5215,7 @@ return v;
 
 10.
 
-}
+)
 
 Original
 
@@ -5750,7 +5232,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-94,b6p27r408v3s01,94,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+88,b6p27r414s02,88,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -5790,7 +5272,7 @@ return v;
 
 10.
 
-}
+)
 
 Original
 
@@ -5807,7 +5289,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-95,b6p27r408v3s02,95,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+89,b6p27r414s03,89,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -5847,64 +5329,7 @@ return v;
 
 10.
 
-}
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-96,b6p27r411s01,96,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
+)
 
 Original
 
@@ -5923,125 +5348,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-97,b6p27r411s02,97,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-98,b6p27r408v3s03,98,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-99,b6p27r408v3s04,99,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+90,b6p27r414s04,90,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6121,6 +5428,8 @@ return v;
 
 10.
 
+)
+
 Original
 
 Modifying arithmetic expressions is often useful:
@@ -6138,7 +5447,110 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-100,b6p27r408v3s05,100,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+91,b6p27r414s05,91,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+92,b6p27r414s06,92,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6281,7 +5693,595 @@ return v;
 10.
 
 }"
-101,b6p27r408v3s06,101,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+93,b6p27r409s01,93,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+94,b6p27r408v3s01,94,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+95,b6p27r408v3s02,95,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+96,b6p27r411s01,96,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+97,b6p27r411s02,97,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+98,b6p27r408v3s03,98,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+99,b6p27r408v3s04,99,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+100,b6p27r408v3s05,100,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+101,b6p27r408v3s06,101,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6424,7 +6424,7 @@ return v;
 10.
 
 }"
-102,b6p27r408s01,102,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+102,b6p27r408s01,102,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6481,7 +6481,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-103,b6p27r408s02,103,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+103,b6p27r408s02,103,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6538,7 +6538,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-104,b6p27r408s03,104,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+104,b6p27r408s03,104,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -6597,350 +6597,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-105,b6p27r408s04,105,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-106,b6p27r408s05,106,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Mutant (m
-
-1
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2"
-107,b6p27_order31_r407_s05,107,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Mutant (m
-
-1
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = -y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}"
-108,b6p27_order31_r407_s04,108,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+105,b6p27r408s04,105,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7037,7 +6694,350 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-109,b6p27_order31_r407_s03,109,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+106,b6p27r408s05,106,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+107,b6p27_order31_r407_s05,107,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+108,b6p27_order31_r407_s04,108,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+109,b6p27_order31_r407_s03,109,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7096,7 +7096,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-110,b6p27_order31_r407_s02,110,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+110,b6p27_order31_r407_s02,110,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7155,7 +7155,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 M2"
-111,b6p27_order31_r407_s01,111,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+111,b6p27_order31_r407_s01,111,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7210,7 +7210,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-112,b6p27_round407_probe,112,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+112,b6p27_round407_probe,112,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7353,7 +7353,7 @@ return v;
 10.
 
 }"
-113,b6p27_r404_s06,113,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+113,b6p27_r404_s06,113,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7454,7 +7454,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-114,b6p27_r404_s05,114,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+114,b6p27_r404_s05,114,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7555,7 +7555,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-115,b6p27_r404_s04,115,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+115,b6p27_r404_s04,115,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7610,7 +7610,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-116,b6p27_r404_s03,116,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+116,b6p27_r404_s03,116,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7665,7 +7665,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-117,b6p27_r404_s02,117,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+117,b6p27_r404_s02,117,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7720,7 +7720,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-118,b6p27_r404_s01,118,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+118,b6p27_r404_s01,118,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7775,7 +7775,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-119,b6p27_r403_s05,119,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+119,b6p27_r403_s05,119,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -7872,150 +7872,7 @@ return v;
 10.
 
 }"
-120,b6p27_r403_s04,120,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = abs x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-Mutant (m
-
-1
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•
-
-M2
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = -y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}"
-121,b6p27_r403_s03,121,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+120,b6p27_r403_s04,120,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8158,7 +8015,7 @@ return v;
 10.
 
 }"
-122,b6p27_r403_s02,122,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+121,b6p27_r403_s03,121,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8301,7 +8158,7 @@ return v;
 10.
 
 }"
-123,b6p27_r403_s01,123,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+122,b6p27_r403_s02,122,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8444,7 +8301,7 @@ return v;
 10.
 
 }"
-124,b6p27_r402_s06,124,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+123,b6p27_r403_s01,123,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8587,7 +8444,7 @@ return v;
 10.
 
 }"
-125,b6p27_r402_s05,125,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+124,b6p27_r402_s06,124,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8730,7 +8587,150 @@ return v;
 10.
 
 }"
-126,b6p27_r402_s04,126,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+125,b6p27_r402_s05,125,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+126,b6p27_r402_s04,126,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8867,7 +8867,7 @@ return v;
 10.
 
 }"
-127,b6p27_r402_s03,127,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+127,b6p27_r402_s03,127,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -8964,7 +8964,7 @@ return v;
 10.
 
 }"
-128,b6p27_r402_s02,128,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+128,b6p27_r402_s02,128,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9019,7 +9019,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-129,b6p27_r402_s01,129,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+129,b6p27_r402_s01,129,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9074,7 +9074,7 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-130,b6p27_r401_s07,130,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+130,b6p27_r401_s07,130,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9217,7 +9217,7 @@ return v;
 10.
 
 }"
-131,b6p27_r401_s06,131,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+131,b6p27_r401_s06,131,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9360,7 +9360,7 @@ return v;
 10.
 
 }"
-132,b6p27_r401_s05,132,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+132,b6p27_r401_s05,132,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9503,184 +9503,7 @@ return v;
 10.
 
 }"
-133,b6p27_r401_s04,133,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-134,b6p27_r401_s03,134,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-135,b6p27_r401_s02,135,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-)
-
-Original
-
-Modifying arithmetic expressions is often useful:
-
-Inserting an absolute value:
-
-x * 3  ⇒  abs (x * 3)
-
-Negating a value:
-
-x * 3  ⇒  -1 * (x * 3)
-
-•
-
-•"
-136,b6p27_r401_s01,136,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+133,b6p27_r401_s04,133,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -9739,7 +9562,184 @@ x * 3  ⇒  -1 * (x * 3)
 •
 
 •"
-137,b6p28r286_state1,137,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+134,b6p27_r401_s03,134,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+135,b6p27_r401_s02,135,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+136,b6p27_r401_s01,136,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+137,b6p28r286_state1,137,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -9798,7 +9798,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-138,b6p28r286_state2,138,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+138,b6p28r286_state2,138,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -9897,7 +9897,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-139,p28,139,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+139,p28,139,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10002,7 +10002,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-140,b6p28r286_state4,140,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+140,b6p28r286_state4,140,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10061,7 +10061,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-141,SLIDES_API270506718_0,141,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+141,SLIDES_API270506718_0,141,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10160,7 +10160,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-142,SLIDES_API156206953_0,142,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+142,SLIDES_API156206953_0,142,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10199,194 +10199,6 @@ v = y;
 return v;
 
 10.
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x > y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-Mutant (m
-
-3
-
-)
-
-Original
-
-Focusing on guard conditions can also be effective:
-
-if (x > 3)  ⇒  if !(x > 3)
-
-if (b₁ && b₂)  ⇒  if (b₁ || b₂)
-
-while (x > 3)  ⇒  while (x >= 3)
-
-if (x < 3 && 0 < x)  ⇒  if (x < 3)
-
-•
-
-•
-
-•
-
-•"
-143,b6p28round139_m2,143,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
-
-1.
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-8.
-
-9.
-
-10.
-
-Original
-
-Focusing on guard conditions can also be effective:
-
-if (x > 3)  ⇒  if !(x > 3)
-
-if (b₁ && b₂)  ⇒  if (b₁ || b₂)
-
-while (x > 3)  ⇒  while (x >= 3)
-
-if (x < 3 && 0 < x)  ⇒  if (x < 3)
-
-•
-
-•
-
-•
-
-•"
-144,SLIDES_API1673608130_0,144,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
-
-1.
-
-public static
-
-2.
-
-int min (int x, int y) {
-
-3.
-
-int v = 0;
-
-4.
-
-if (x < y) {
-
-5.
-
-v = x;
-
-6.
-
-} else {
-
-7.
-
-v = y;
-
-8.
-
-}
-
-9.
-
-return v;
-
-10.
-
-}
 
 1.
 
@@ -10453,7 +10265,195 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-145,SLIDES_API377795233_0,145,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+143,b6p28round139_m2,143,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+144,SLIDES_API1673608130_0,144,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x > y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+3
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+145,SLIDES_API377795233_0,145,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10606,7 +10606,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-146,SLIDES_API2140914604_0,146,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+146,SLIDES_API2140914604_0,146,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10713,7 +10713,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-147,b6p28round139_base,147,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+147,b6p28round139_base,147,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10774,7 +10774,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-148,b6p28round181_baseNative,148,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+148,b6p28round181_baseNative,148,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10815,7 +10815,7 @@ return v;
 10.
 
 Original"
-149,b6p28round181_m2Native,149,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+149,b6p28round181_m2Native,149,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
@@ -10920,7 +10920,7 @@ if (x < 3 && 0 < x)  ⇒  if (x < 3)
 •
 
 •"
-150,p29,150,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+150,p29,150,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 It can also be eﬀective to replace variables with others
 
@@ -11077,7 +11077,7 @@ Mutant (m
 )
 
 Original"
-151,p30,151,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+151,p30,151,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Crashing, either immediately or on a condition:
 
@@ -11268,7 +11268,7 @@ Mutant (m
 )
 
 Original"
-152,p31,152,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+152,p31,152,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 For each of the following mutants of indexOf, identify tests that:
 
@@ -11387,7 +11387,7 @@ c
 )
 
 Original"
-153,p32,153,mapped existing source-map row,qXV7zTZ_72WgDQ,Your Turn,"Your Turn
+153,p32,153,mapped existing source-map row,kxPPO_8eoeAdSw,Your Turn,"Your Turn
 
 1.
 
@@ -11562,7 +11562,7 @@ Kiss: Execute mutation, no error state
 Marry: cause an error state, no failure
 
 Original"
-154,p33,154,mapped existing source-map row,qXV7zTZ_72WgDQ,Strong versus Weak,"Strong versus Weak
+154,p33,154,mapped existing source-map row,kxPPO_8eoeAdSw,Strong versus Weak,"Strong versus Weak
 
 •
 
@@ -11593,7 +11593,7 @@ Pro: more sensitive fault detection
 •
 
 Con: requires run-time instrumentation"
-155,p34,155,mapped existing source-map row,qXV7zTZ_72WgDQ,Strong versus Weak,"Strong versus Weak
+155,p34,155,mapped existing source-map row,kxPPO_8eoeAdSw,Strong versus Weak,"Strong versus Weak
 
 1.
 
@@ -11700,7 +11700,7 @@ Original
 •
 
 A test that strongly kills a mutant will also weakly kill it"
-156,p35,156,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing++,"Mutation Testing++
+156,p35,156,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing++,"Mutation Testing++
 
 Original
 
@@ -11743,8 +11743,8 @@ Tests
 Killer Test
 
 Suite"
-157,p36,157,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-158,p37,158,mapped existing source-map row,qXV7zTZ_72WgDQ,Faulty,"Faulty
+157,p36,157,mapped existing source-map row,kxPPO_8eoeAdSw,,
+158,p37,158,mapped existing source-map row,kxPPO_8eoeAdSw,Faulty,"Faulty
 
 Mutants
 
@@ -11799,8 +11799,8 @@ Program
 😓
 
 Mutation Testing++"
-159,p38,159,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing Tools,Mutation Testing Tools
-160,p39,160,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+159,p38,159,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing Tools,Mutation Testing Tools
+160,p39,160,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Conditionals Boundary
 
@@ -11869,9 +11869,9 @@ Experimental Switch
 Mutator
 
 Mutation Testing Tools"
-161,p40,161,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-162,p41,162,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing Tools,Mutation Testing Tools
-163,p42,163,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+161,p40,161,mapped existing source-map row,kxPPO_8eoeAdSw,,
+162,p41,162,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing Tools,Mutation Testing Tools
+163,p42,163,mapped existing source-map row,kxPPO_8eoeAdSw,Mutation Testing,"Mutation Testing
 
 •
 
@@ -11936,7 +11936,7 @@ Oracle
 Coverage
 
 Report"
-164,p43,164,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap,"Recap
+164,p43,164,mapped existing source-map row,kxPPO_8eoeAdSw,Recap,"Recap
 
 •
 
@@ -11969,10 +11969,10 @@ Next Time:
 •
 
 Mostly Automated Testing!"
-165,p44,165,mapped existing source-map row,qXV7zTZ_72WgDQ,10-408st-randomized-testing.pdf,"10-408st-randomized-testing.pdf
+165,p44,165,mapped existing source-map row,kxPPO_8eoeAdSw,10-408st-randomized-testing.pdf,"10-408st-randomized-testing.pdf
 
 Randomized and Property-Based Testing"
-166,p45,166,mapped existing source-map row,qXV7zTZ_72WgDQ,I,"I
+166,p45,166,mapped existing source-map row,kxPPO_8eoeAdSw,I,"I
 
 NTRODUCTION
 
@@ -11999,7 +11999,7 @@ ANDOMIZED
 T
 
 ESTING"
-167,p46,167,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+167,p46,167,mapped existing source-map row,kxPPO_8eoeAdSw,•,"•
 
 Announcements:
 
@@ -12030,7 +12030,7 @@ Brightspace
 Solutions for Homework 3 coming soon
 
 Game Plan"
-168,p47,168,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap: Automated Testing,"Recap: Automated Testing
+168,p47,168,mapped existing source-map row,kxPPO_8eoeAdSw,Recap: Automated Testing,"Recap: Automated Testing
 
 •
 
@@ -12053,8 +12053,8 @@ A test oracle that judges if the SUT performed as expected
 (Optional) Minimizers to isolate failures
 
 automatically generated test inputs"
-169,p48,169,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-170,b6p81state1,170,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+169,p48,169,mapped existing source-map row,kxPPO_8eoeAdSw,,
+170,b6p81state1,170,mapped existing source-map row,kxPPO_8eoeAdSw,Game Plan,"Game Plan
 
 •
 
@@ -12083,7 +12083,7 @@ Metamorphic Testing is a particular instance of PBT that
 probes relationships between the outputs of related test
 
 inputs"
-171,p49,171,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+171,p49,171,mapped existing source-map row,kxPPO_8eoeAdSw,Game Plan,"Game Plan
 
 •
 
@@ -12120,7 +12120,7 @@ Today:
 How to generate good tests automatically?
 
 •"
-172,p50,172,mapped existing source-map row,qXV7zTZ_72WgDQ,Automated Testing,"Automated Testing
+172,p50,172,mapped existing source-map row,kxPPO_8eoeAdSw,Automated Testing,"Automated Testing
 
 •
 
@@ -12163,7 +12163,7 @@ Fuzzing
 •
 
 Property-Based Testing"
-173,p51,173,mapped existing source-map row,qXV7zTZ_72WgDQ,Property-Based Testing,"Property-Based Testing
+173,p51,173,mapped existing source-map row,kxPPO_8eoeAdSw,Property-Based Testing,"Property-Based Testing
 
 •
 
@@ -12198,7 +12198,7 @@ Rust: proptest
 •
 
 … and many more"
-174,p52,174,mapped existing source-map row,qXV7zTZ_72WgDQ,Hypothesis: PBT for Python,"Hypothesis: PBT for Python
+174,p52,174,mapped existing source-map row,kxPPO_8eoeAdSw,Hypothesis: PBT for Python,"Hypothesis: PBT for Python
 
 •
 
@@ -12251,7 +12251,7 @@ def test_reverse_twice(xs):
 6.
 
 assert list(reversed(list(reversed(xs)))) == xs"
-175,p53,175,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+175,p53,175,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12322,7 +12322,7 @@ Hypothesis find
 the fault?
 
 Answer: Demo!"
-176,SLIDES_API11269375_0,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+176,SLIDES_API11269375_0,,Round 567 order-10 state 1/7: baseline with clean horizontal editable Key Idea card; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12341,7 +12341,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-177,SLIDES_API11269375_31,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+177,SLIDES_API11269375_31,,Round 567 order-10 state 2/7: top green arrow; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12360,7 +12360,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-178,SLIDES_API11269375_62,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+178,SLIDES_API11269375_62,,Round 567 order-10 state 3/7: top and middle green arrows; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12379,7 +12379,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-179,SLIDES_API11269375_93,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+179,SLIDES_API11269375_93,,Round 567 order-10 state 4/7: all three green arrows; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12398,7 +12398,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-180,SLIDES_API11269375_124,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+180,SLIDES_API11269375_124,,Round 567 order-10 state 5/7: three arrows plus top green check; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12417,7 +12417,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-181,SLIDES_API11269375_155,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+181,SLIDES_API11269375_155,,"Round 567 order-10 state 6/7: three arrows, top check, red X; soundtrack corrected; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped",kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12436,7 +12436,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-182,SLIDES_API11269375_186,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+182,SLIDES_API11269375_186,,"Round 567 order-10 state 7/7: three arrows, two green checks, red X; soundtrack corrected; Round 567 repaired in canonical Batch 6; Round 568 fresh eight-page review confirms state and endpoint order; exact source build roles mapped",kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12455,7 +12455,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-183,SLIDES_API2012033890_155,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+183,p54,176,original source endpoint retained immediately after seven Round 567 states; Round 568 render shows source-native tilted Key Idea box overlaps lower dashed code frame; repair pending,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties
 
@@ -12474,273 +12474,7 @@ compute(x, y)
 Key idea: Write a single oracle, use hypothesis to
 
 test on a bunch of inputs."
-184,SLIDES_API2012033890_124,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-185,SLIDES_API2012033890_93,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-186,SLIDES_API2012033890_62,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-187,SLIDES_API2012033890_31,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-188,SLIDES_API2012033890_0,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-189,SLIDES_API532800061_0,,Additional order-10 endpoint clone; diagnostic; exact build state unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-190,p54,176,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-191,SLIDES_API477429113_186,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-192,SLIDES_API477429113_155,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-193,SLIDES_API477429113_124,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-194,SLIDES_API477429113_93,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-195,SLIDES_API477429113_62,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-196,SLIDES_API477429113_31,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-197,SLIDES_API477429113_0,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
-
-Hypothesis: Properties
-
-•
-
-Let’s say hello to our old friend compute:
-
-# --- test compute function using an implicit oracle
-
-@given(st.integers(), st.integers())
-
-def test_compute_never_crashes(x, y):
-
-compute(x, y)
-
-Key idea: Write a single oracle, use hypothesis to
-
-test on a bunch of inputs."
-198,b6r478_order11_question,177,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+184,b6r478_order11_question,177,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties 2.0
 
@@ -12775,7 +12509,7 @@ are some good
 properties to
 
 test on?"
-199,p55,178,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+185,p55,178,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties 2.0
 
@@ -12812,7 +12546,7 @@ properties to
 test on?
 
 Answer: Demo!"
-200,p56,179,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+186,p56,179,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Properties 2.0
 
@@ -12865,7 +12599,7 @@ Key idea: Most properties are partial
 specifications: a program that satisfies a property
 
 can still misbehave."
-201,p57,180,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+187,p57,180,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Inputs
 
@@ -12874,7 +12608,7 @@ Generating Inputs
 Most languages have a mechanism for generating random
 
 strings of bits (integers)"
-202,p58,181,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+188,p58,181,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Structured Inputs
 
@@ -12905,7 +12639,7 @@ randomly generate
 structured data?
 
 Answer: Demo!"
-203,p59,182,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+189,p59,182,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Strategies
 
@@ -12958,7 +12692,7 @@ return (draw(trees_depth_biased(values, max_depth - 1)),
 draw(values),
 
 draw(trees_depth_biased(values, max_depth - 1)))"
-204,p60,183,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+190,p60,183,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Strategies
 
@@ -13015,7 +12749,7 @@ draw(trees_depth_biased(values, max_depth - 1)))
 Observe: The distribution of values generated
 
 matters!"
-205,p61,184,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+191,p61,184,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Strategies
 
@@ -13068,7 +12802,7 @@ strings of bits (integers)
 •
 
 But: not every random bit string corresponds to a valid input"
-206,p62,185,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+192,p62,185,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Valid Inputs
 
@@ -13133,7 +12867,7 @@ assume (y >= 0) # this is a precondition for
 13.
 
 assert Calculator.add(x, y) >= x"
-207,p63,186,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+193,p63,186,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Valid Inputs
 
@@ -13246,7 +12980,7 @@ This table shows the distribution of
 4000 randomly generated trees,
 
 filtered by sortedness:"
-208,b6_order20_question_only_final,187,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+194,b6_order20_question_only_final,187,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Valid Inputs
 
@@ -13365,7 +13099,7 @@ Question: How to randomly
 generate valid structured
 
 data eﬀectively?"
-209,p64,188,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+195,p64,188,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Valid Inputs
 
@@ -13486,7 +13220,7 @@ generate valid structured
 data eﬀectively?
 
 Answer: Demo!"
-210,p65,189,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+196,p65,189,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Generating Valid Inputs
 
@@ -13553,7 +13287,7 @@ assume (y > 0)
 10.
 
 assert Calculator.add(x, y) >= x"
-211,p66,190,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+197,p66,190,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Recap:
 
@@ -13590,7 +13324,7 @@ flip a coin to choose which one to use
 binary_tree_gen()
 
 …"
-212,p67,191,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+198,p67,191,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Your Turn:
 
@@ -13653,7 +13387,7 @@ draw(values),
 11.
 
 draw(trees_depth_biased(values, max_depth - 1)))"
-213,b6p67_myturn,192,mapped existing source-map row,qXV7zTZ_72WgDQ,My Turn:,"My Turn:
+199,b6p67_myturn,192,mapped existing source-map row,kxPPO_8eoeAdSw,My Turn:,"My Turn:
 
 1. # A generator for binary search trees:
 2. @st.composite
@@ -13671,7 +13405,7 @@ draw(trees_depth_biased(values, max_depth - 1)))"
 
 Define a generator that always produces binary search trees,
 without resorting to filtering a randomly generated tree."
-214,p68,193,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+200,p68,193,mapped existing source-map row,kxPPO_8eoeAdSw,.,".
 
 Hypothesis: Shrinking
 
@@ -13710,7 +13444,7 @@ we care about
 shrinking?
 
 Answer: Demo!"
-215,b6p27clean_base,194,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying arithmetic expressions is often useful:,"Modifying arithmetic expressions is often useful:
+201,b6p27clean_base,194,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying arithmetic expressions is often useful:,"Modifying arithmetic expressions is often useful:
 
 Inserting an absolute value:
 
@@ -13767,7 +13501,7 @@ return v;
 }
 
 Original"
-216,p69,195,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap,"Recap
+202,p69,195,mapped existing source-map row,kxPPO_8eoeAdSw,Recap,"Recap
 
 •
 
@@ -13806,7 +13540,7 @@ Next Time:
 •
 
 Mutation-based input generation and fuzzing"
-217,b6p27_order31_original_plus_m1,196,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+203,b6p27_order31_original_plus_m1,196,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -13903,7 +13637,7 @@ return v;
 10.
 
 }"
-218,b6p27_order31_original_only_native,197,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+204,b6p27_order31_original_only_native,197,mapped existing source-map row,kxPPO_8eoeAdSw,Inserting Operators,"Inserting Operators
 
 1.
 
@@ -14044,10 +13778,10 @@ return v;
 10.
 
 }"
-219,b6p27_order31_original_only_rebuilt,198,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-220,b6p28round181b_base,199,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-221,b6p28round181b_m2,200,mapped existing source-map row,qXV7zTZ_72WgDQ,,
-222,b6p28round141_baseline,201,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+205,b6p27_order31_original_only_rebuilt,198,mapped existing source-map row,kxPPO_8eoeAdSw,,
+206,b6p28round181b_base,199,mapped existing source-map row,kxPPO_8eoeAdSw,,
+207,b6p28round181b_m2,200,mapped existing source-map row,kxPPO_8eoeAdSw,,
+208,b6p28round141_baseline,201,mapped existing source-map row,kxPPO_8eoeAdSw,Modifying Operators,"Modifying Operators
 
 1.
 
