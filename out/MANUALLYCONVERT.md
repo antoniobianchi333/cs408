@@ -3,6 +3,8 @@
 
 # Manual Keynote PDF exports
 
+**Current Batch 6 checkpoint — Round 563 (2026-12-18):** Google Drive and Slides API access is live. Canonical Batch 6 remains 222 slides at revision `qXV7zTZ_72WgDQ`. Fresh API PDF review of outputs 176–190 found that 14 order-10 diagnostic clones have incomplete/misordered arrows and result marks; original endpoint `p54` remains at output 190. Round 562's clean 8-slide pilot and notes are verified but not integrated. Reconcile exact source/build state and clone IDs before a guarded canonical edit. Temporary/intermediate decks belong in Drive `Pilots`; root has exactly sixteen deliverable batch decks. See [Round 563](combined/SLIDE_CONVERSION.md#round-563--fresh-full-canonical-api-render-identifies-unresolved-order-10-clones) and the [Drive rule](combined/GOOGLE_DRIVE_ACCESS.md#drive-folder-organization).
+
 ## Google Drive batch placement
 
 Keep exactly 16 deliverable batch presentations in the project root, one per

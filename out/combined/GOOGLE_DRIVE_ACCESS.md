@@ -2,7 +2,9 @@
 
 ## Drive folder organization
 
-The Drive project root contains exactly 16 deliverable batch presentations, one per batch, named WIP or accepted. **No temporary or intermediate batch deck belongs at the root**, even if it covers a whole batch or is intended to be merged later. Place every temporary, intermediate, test, and review presentation in the existing `Pilots` folder. The root may also contain project administration items such as STATUS and the Pilots folder itself; “16 in total” refers to the 16 batch presentations. For a move, read the file's current parent and destination-folder metadata first; add the verified Pilots parent and remove only the verified project-root parent, then read back metadata to verify. Do not delete temporary presentations during normal work.
+The Drive project root contains exactly 16 deliverable batch presentations, one per batch, named WIP or accepted. **No temporary or intermediate batch deck belongs at the root**, even if it covers a whole batch or is intended to be merged later. Place every temporary, intermediate, partial-build, test, and review presentation in the existing `Pilots` folder. The root may also contain project administration items such as STATUS and the Pilots folder itself; “16 in total” refers to the 16 batch presentations. Verify every new presentation's parent and every move by reading Drive metadata before and after the operation. For a move, add the verified Pilots parent and remove only the verified project-root parent. Do not delete temporary presentations during normal work.
+
+**Latest checked access:** 2026-12-18. Connected Drive search and Slides API reads succeed for the project root, `Pilots`, canonical Batch 6, and isolated pilots. Copies and temporary review decks are available through Drive API copy/move operations; metadata-only rename/move, API upload, and native Slides batch updates are exposed. Round 567 order-10 pilot `1Y28EMDzvXNUPf-E-18Xv3kj1y-BMxceq9GbCQKKH__o` is verified under the `Pilots` parent. Its source-ordered mark sequence is still under repair. The canonical WIP was not changed; leave the root's 16 deliverables unchanged.
 
 ## Mandatory acquisition rule (all batches)
 
@@ -2018,7 +2020,8 @@ Batch 1 is accepted; Batch 2 is active and not accepted. The full native
 [CS408 Batch 2 - WIP - needs fixes](https://docs.google.com/presentation/d/1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs/edit),
 ID `1HsgXNJ7KM8oRSr-OpyC0zT-y_MYTO2dHB3e0Kx85yBs`, revision
 `C6Djthxksswvog`. The verified title follows `CS408 Batch 2 - ...`; repair
-this same native file in place, and use `Pilots` only for small tests.
+this same native file in place. Temporary and intermediate presentations,
+including full-batch drafts or partial batches, belong in `Pilots`.
 
 After native repairs to output pages 2–3, one fresh export produced a 92-page
 Google PDF, 8,036,076 bytes, SHA256

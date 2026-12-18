@@ -6,7 +6,9 @@
 
 # CS 408 slide conversion plan
 
-**Current Batch 6 checkpoint — Rounds 538–540 (2026-12-18):** Live API is available; canonical WIP remains 222 slides at revision `qXV7zTZ_72WgDQ`. Outputs 171–175 match source. Fresh seven-page API export of outputs 176–182 confirms the current order-10 clones are not cumulative: arrows are omitted or unheaded, and later result marks are incomplete. Rebuild them using the proven Round 517 native sequence, after mapping the canonical native element IDs and preserving each clone’s notes. Drive root has exactly 16 deliverable batches; temporary/review decks are in Pilots. Remaining work: order 7 state mapping, order 9, outputs 187/192/195, clone reconstruction/roles, full source/build and visual review, independent pass, notes/order/package gates. Batch 6 is WIP. See [Round 540](combined/SLIDE_CONVERSION.md#current-checkpoint--2026-12-18-batch-6-round-540-live-api-review-resumed).
+**Current Batch 6 checkpoint — Rounds 538–567 (2026-12-18):** Live Slides API access is available; canonical WIP remains 222 slides at revision `qXV7zTZ_72WgDQ`. Outputs 171–175 match source. Round 567 pilot `1Y28EMDzvXNUPf-E-18Xv3kj1y-BMxceq9GbCQKKH__o` is in Drive `Pilots`, nine slides at revision `P8M2GBRPtDaU_A`. Its endpoint diagnostic clone now has a clean horizontal editable Key Idea card, verified from a fresh API PDF (82,131 bytes; SHA256 `6e8cc6012a1a5aede00116c839311b0a61efdc79919627de3cbfa8aaf6a936f1`). This fix is only on the endpoint diagnostic clone; reveal states 2–7 remain unresolved and must not be reported fixed. Repair and render the seven source-ordered states and notes, then reconcile the 14 diagnostic clones at outputs 176–189 before canonical edits. Continue order 7, order 9, outputs 187/192/195, remaining clone roles, full source/build and visual review, independent pass, and notes/order/package gates. Batch 6 remains WIP and not near acceptance. See [Round 567](combined/SLIDE_CONVERSION.md#current-checkpoint--2026-12-18-batch-6-round-567-order-10-pilot-repair).
+
+**Drive placement:** Keep exactly 16 deliverable batch presentations (one per batch, titled WIP or accepted) at the project root. Put every temporary, intermediate, partial-build, test, and review deck in the Drive `Pilots` folder, including decks that may later be merged into a batch. STATUS and the Pilots folder are administrative items and are outside the 16-deck count. Before and after creating or moving a presentation, verify its parent via Drive metadata. See [Drive folder organization](combined/GOOGLE_DRIVE_ACCESS.md#drive-folder-organization).
 **Round 534 structural gate update:** A full Slides API read confirms all 222 slides have notes pages and explicit 9 pt note runs; four administrative notes bodies contain a single 9 pt space. The current-order index has 222 unique contiguous IDs: 201 match the original map and 21 remain diagnostic clones with unresolved roles. Visual/source acceptance remains open; see [Round 534 audit](combined/SLIDE_CONVERSION.md#round-534--full-batch-6-speaker-notes-and-order-index-audit).
 
 **Batch 6 follow-up — Rounds 487/535:** Outputs 165–176 were reviewed against API-materialized selected Randomized source pages. Output 173 matches the source in content and visual composition, including the white-backed QuickCheck logo and absence of arrows. The exact order-7 event/chunk sequence and number of useful cumulative states remain to reconcile against output candidates. Outputs 174–176 have source/build sequence questions; see live map. No slide mutation.
@@ -1512,9 +1514,11 @@ order, editability, and notes, export a Google PDF, and compare every page
 with an exact-revision source PDF or the best available verified reference.
 Repair defects, record reusable conversion rules, and update the linked
 Markdown and maps. Finish Batch 1 completely before starting Batch 2, and
-continue in order. Keep exactly the 16 full batch decks (WIP or accepted) in the
-shared Drive root, one per batch. Put every temporary, intermediate, test,
-review, and diagnostic deck in Pilots. Name unfinished deliverable decks
+continue in order. Keep exactly the 16 deliverable batch decks (WIP or accepted)
+in the shared Drive root, one per batch. Put every temporary or intermediate
+deck in Pilots, including full-batch drafts, partial batches intended for later
+merging, tests, reviews, and diagnostics. Administrative items such as STATUS
+and the Pilots folder itself are outside the 16-deck count. Name unfinished deliverable decks
 `WIP - needs fixes`; keep improving the same native Google Slides deck and
 rename it after acceptance.
 Use existing PDFs first; consult out/MANUALLYCONVERT.md only after other

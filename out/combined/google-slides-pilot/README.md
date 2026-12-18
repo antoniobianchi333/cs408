@@ -1,6 +1,6 @@
 # Pilot files
 
-This folder holds durable pilot documentation, source/build maps, rebuild scripts, and compact review reports. Older round logs may name local PPTX/PDF files that are absent from a fresh checkout. Keep rebuildable PPTX/PDF/render outputs and transfer scratch inside the project workspace, under ignored `out/.build/` where practical. For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`; see the [workspace-only artifact policy](../../MANUALLYCONVERT.md#temporary-render-and-export-files). The Google Drive `Pilots` folder is narrower and holds only small isolated native test decks.
+This folder holds durable pilot documentation, source/build maps, rebuild scripts, and compact review reports. Older round logs may name local PPTX/PDF files that are absent from a fresh checkout. Keep rebuildable PPTX/PDF/render outputs and transfer scratch inside the project workspace, under ignored `out/.build/` where practical. For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`; see the [workspace-only artifact policy](../../MANUALLYCONVERT.md#temporary-render-and-export-files). Google Drive `Pilots` holds all temporary/intermediate presentations, including full-batch drafts and partial batches, as well as small isolated native test decks.
 
 **Current project status — 2026-12-13 14:15 EST (America/Indiana/Indianapolis):** All 16 batch decks are present in Drive. Batches 1–5 are accepted; Batches 6–16 remain WIP. Pass 2 is complete for Batches 1–3 and deferred. Batch 6 is active at Slides API revision `ZHwjLTkEMkzYdw`, with 69 ordered slides and a fresh 69-page API PDF (SHA256 `6eaf54bc440395b03c6242492dade34f5f3055d4ce9e4604988868ec50b3e0d7`). Its source crosswalk maps 62 of 67 source pages; Mutation Testing pages 11–14 and 39 remain unresolved. Outputs 16, 25, 51–52, and 63 received targeted full-size review; output 25's two formula lines now fit cleanly above the diagram. Output 51's logo parity, remaining full-size review, source/build reconciliation, independent second pass, and acceptance remain open. The exact-path cleanup manifest lists 708 files that were user-approved, deleted, and verified absent; the manifest is preserved. See the [current project status](../../../README.md#current-project-status), [Batch 6 plan](../../PLAN.md), [67-row source-to-Keynote crosswalk](../final-batches/batch-06-source-keynote-crosswalk.csv), and [conversion audit](../SLIDE_CONVERSION.md).
 
@@ -10,10 +10,13 @@ Persistent source/build maps, scripts, and the editable-parts manifest stay in
 `out/combined/`. Temporary full-batch PPTX candidates and local PDF renders
 belong in ignored `out/.build/batch-NN/` directories; they are regenerable and
 do not belong in Git. Full-batch WIP and accepted decks live in the shared
-Google Drive project root. Keep only small isolated tests in Drive `Pilots`.
+Google Drive project root. Keep all temporary/intermediate presentations in
+Drive `Pilots`; this includes full-batch drafts and partial batches.
 The batch manifest is
-[`../editable-parts-manifest.json`](../editable-parts-manifest.json). Do not
-put a full batch deck in this pilot folder.
+[`../editable-parts-manifest.json`](../editable-parts-manifest.json). A
+temporary full-batch draft may be staged in Drive `Pilots`; it does not count
+as a deliverable and must not replace the single WIP/accepted batch deck in
+the Drive root. Keep local rebuild artifacts under `out/.build/`.
 
 Pilots are methods work, not project completion. The current batch work and
 ordered continuation are recorded in the [project plan](../../PLAN.md). Complete
@@ -139,20 +142,20 @@ document the evidence. Rebuildable PPTX/PDF/render files remain under ignored
 
 The user's shared CS408 folder is
 [the Drive root for this project](https://drive.google.com/drive/folders/16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn).
-Keep only small pilots and disposable API/edit tests in its [`Pilots` subfolder](https://drive.google.com/drive/folders/1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj).
-Every full batch deck goes directly to the shared folder root, one level above
-`Pilots`, from its first working upload through final acceptance. Mark an
-unfinished deck `WIP - needs fixes` in its title, improve that same native
-Google Slides deck in place, and rename it as the accepted batch only after
-full readback and page-by-page PDF review. Keep the local PPTX and maps as the
-reproducible source. The initial pilot work preceded the final batch sequence.
+Use the [`Pilots` subfolder](https://drive.google.com/drive/folders/1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj)
+for every temporary or intermediate presentation, not only small tests. This
+includes full-batch drafts and partial batches intended for later merging.
+The project root contains exactly the 16 deliverable batch decks, one per
+batch, each WIP or accepted. Keep each deliverable in the root and improve
+that same native deck through acceptance; rename it only after full readback
+and page-by-page PDF review. Keep the local PPTX and maps as the reproducible
+source. The initial pilot work preceded the final batch sequence.
 Batch 1 was accepted on 2026-11-29. The former Batch 2 sequencing note is
 historical; the current sequence is Batch 6, after acceptance of Batches 1–5.
 See the [live plan](../../PLAN.md).
 At the November 24, 2026 checkpoint, all 17 presentations previously listed
 at the shared root were pilot/test decks and had been moved into `Pilots`.
-The full Batch 1 WIP was later uploaded to the root and accepted in place; full
-batch WIP and accepted deck placement continues to follow the root-only rule.
+The full Batch 1 WIP was later uploaded to the root and accepted in place.
 The small Round 18–25 slide subsets remain in `Pilots`, including the Round 24
 divider geometry test and Round 25 two-slide Course Grading font/alignment
 import pilot. Their native links and results are in the
@@ -321,9 +324,9 @@ deck changed. No `curl` or other shell downloader was used.
 **Historical Round 16 transition:** after all 38 pilot pages received close
 review, the project moved to the fixed 16-batch outline and completed Batch 1.
 At this historical Round 16 point, Batch 1 had been accepted and Batch 2 was
-active. All full batch decks, including WIP decks, go directly in the shared
-folder root above `Pilots`; the Drive `Pilots` folder remains limited to small
-test sets. The current project status appears at the top of this README.
+active. The current rule places only the 16 deliverable batch decks in the
+shared folder root; all temporary/intermediate decks go in `Pilots`. The
+current project status appears at the top of the main README.
 
 ## Round 127 — Input Space slide 22
 
