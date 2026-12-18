@@ -2,7 +2,7 @@
 
 ## Drive folder organization
 
-The Drive project root contains only the 16 deliverable batch presentations, one per batch, named WIP or accepted. Place every temporary, intermediate, test, and review presentation in the existing `Pilots` folder. For a move, read the file's current parent and destination-folder metadata first; add the verified Pilots parent and remove only the verified project-root parent, then read back metadata to verify. Do not delete temporary presentations during normal work.
+The Drive project root contains exactly 16 deliverable batch presentations, one per batch, named WIP or accepted. **No temporary or intermediate batch deck belongs at the root**, even if it covers a whole batch or is intended to be merged later. Place every temporary, intermediate, test, and review presentation in the existing `Pilots` folder. The root may also contain project administration items such as STATUS and the Pilots folder itself; “16 in total” refers to the 16 batch presentations. For a move, read the file's current parent and destination-folder metadata first; add the verified Pilots parent and remove only the verified project-root parent, then read back metadata to verify. Do not delete temporary presentations during normal work.
 
 ## Mandatory acquisition rule (all batches)
 

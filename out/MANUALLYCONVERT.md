@@ -3,6 +3,15 @@
 
 # Manual Keynote PDF exports
 
+## Google Drive batch placement
+
+Keep exactly 16 deliverable batch presentations in the project root, one per
+batch and each named WIP or accepted. Put all temporary/intermediate batch
+decks (including smaller partial batches that will later be merged), tests,
+and review decks in the Drive `Pilots` folder. Administrative items such as
+STATUS and the Pilots folder itself are outside the count of 16. Never put an
+intermediate batch beside the deliverables. See the [Drive workflow](combined/GOOGLE_DRIVE_ACCESS.md#drive-folder-organization).
+
 ## Google Drive folder organization
 
 Keep the Drive project root limited to the 16 deliverable batch presentations, one per batch, each named WIP or accepted. Every temporary, intermediate, test, or review presentation belongs in the existing `Pilots` folder. Before ending work that creates a Drive presentation, verify its parent folder. Do not delete temporary presentations during ordinary work.
