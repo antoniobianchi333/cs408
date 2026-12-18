@@ -1,0 +1,9 @@
+output_slide,native_slide_id,api_revision,page_elements,soundtrack_words,separator_present,notes_font_exceptions,visual_state_from_live_api,visual_verification
+176,SLIDES_API11269375_0,aknElmsR-xyFoA,17,55,yes,0,"Clean Key Idea baseline; no arrows/checks/X",Needs fresh current-revision API PDF render
+177,SLIDES_API11269375_31,aknElmsR-xyFoA,17,40,yes,0,"Baseline plus top green arrow",Needs fresh current-revision API PDF render
+178,SLIDES_API11269375_62,aknElmsR-xyFoA,18,48,yes,0,"Baseline plus top and middle green arrows",Needs fresh current-revision API PDF render
+179,SLIDES_API11269375_93,aknElmsR-xyFoA,19,45,yes,0,"Baseline plus all three green arrows",Needs fresh current-revision API PDF render
+180,SLIDES_API11269375_124,aknElmsR-xyFoA,20,42,yes,0,"Three arrows plus top green check",Needs fresh current-revision API PDF render
+181,SLIDES_API11269375_155,aknElmsR-xyFoA,21,53,yes,0,"Three arrows, top green check, and bottom red X",Needs fresh current-revision API PDF render
+182,SLIDES_API11269375_186,aknElmsR-xyFoA,22,53,yes,0,"Three arrows, top and middle green checks, and bottom red X",Needs fresh current-revision API PDF render
+183,p54,aknElmsR-xyFoA,26,93,yes,0,"Full endpoint with three arrows, checks, red X, and source Key Idea",Needs fresh current-revision API PDF render
