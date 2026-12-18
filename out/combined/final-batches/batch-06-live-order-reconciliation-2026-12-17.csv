@@ -1,0 +1,14108 @@
+current_position,native_slide_id,source_map_prior_position,mapping_status,current_api_revision,slide_title,outline_text
+1,p1,1,mapped existing source-map row,qXV7zTZ_72WgDQ,10-408st-mutation-testing.pdf,"10-408st-mutation-testing.pdf
+
+Mutation Testing"
+2,p2,2,mapped existing source-map row,qXV7zTZ_72WgDQ,Sometimes breaking bad,"Sometimes breaking bad
+
+Is a good thing, and not just
+
+For winning Emmys
+
+M
+
+UTATION
+
+T
+
+ESTING"
+3,p3,3,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+
+•
+
+Announcements:
+
+•
+
+HW2 due Friday (9/25)
+
+•
+
+HW3 due next Friday (10/2)
+
+•
+
+Midterm 1 in 2 weeks, in class (10/8)
+
+•
+
+Register for Accommodated Testing via
+
+RegisterBlast on Brightspace
+
+•
+
+Will release a practice exam next week
+
+•
+
+Project 1 will be released the week of the Midterm
+
+•
+
+Due ~four weeks after"
+4,p4,4,mapped existing source-map row,qXV7zTZ_72WgDQ,mutant (n.) — An organism or cell that has,"mutant (n.) — An organism or cell that has
+
+undergone a change in its genetic material,
+
+causing it to diﬀer in one or more characteristics
+
+from its parent form.
+
+Mutants"
+5,p5,5,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+6,p6,6,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate all the Things,"Let’s Mutate all the Things
+
+•
+
+Big Idea: sometimes mutants are bad!
+
+•
+
+Today: by mutating good things, we can produce useful
+
+bad things:
+
+•
+
+buggy program under test
+
+•
+
+invalid inputs
+
+•
+
+must-have toys for this holiday season"
+7,b6p7state1,7,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+• How well do these tests detect
+each of these faults?
+
+T1: min(0, 0) ≡ 0
+T2: min(1, 0) ≡ 0
+T3: min(0, 1) ≡ 0"
+8,b6p7state2,8,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+• How well do these tests detect
+each of these faults?
+
+T1: min(0, 0) ≡ 0
+T2: min(1, 0) ≡ 0
+T3: min(0, 1) ≡ 0"
+9,b6p7state3,9,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+• How well do these tests detect
+each of these faults?
+
+T1: min(0, 0) ≡ 0
+T2: min(1, 0) ≡ 0
+T3: min(0, 1) ≡ 0"
+10,p7,10,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+• How well do these tests detect
+each of these faults?
+
+T1: min(0, 0) ≡ 0
+T2: min(1, 0) ≡ 0
+T3: min(0, 1) ≡ 0"
+11,b6p8state1,11,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1: min(0, 0) ≡ 0
+
+T2: min(1, 0) ≡ 0
+
+T3: min(0, 1) ≡ 0"
+12,b6p8state2,12,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
+T1: min(0, 0) ≡ 0
+
+T2: min(1, 0) ≡ 0
+
+T3: min(0, 1) ≡ 0"
+13,b6p8state3,13,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
+T1: min(0, 0) ≡ 0
+
+T2: min(1, 0) ≡ 0
+
+T3: min(0, 1) ≡ 0"
+14,p8,14,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+2
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
+T1:
+
+T2:
+
+T3:
+
+T1: min(0, 0) ≡ 0
+
+T2: min(1, 0) ≡ 0
+
+T3: min(0, 1) ≡ 0"
+15,b6p9state1,15,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+T1:min(0, 0) ≡ 0
+
+T2:min(1, 0) ≡ 0
+
+T3:min(0, 1) ≡ 0
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+Faulty (m
+
+3
+
+)
+
+Faulty (m
+
+2
+
+)
+
+Faulty (m
+
+1
+
+)
+
+T1:✅
+
+T2:❌
+
+T3:❌
+
+T1:✅
+
+T2:✅
+
+T3:✅
+
+T1:✅
+
+T2:✅
+
+T3:✅"
+16,p9,16,mapped existing source-map row,qXV7zTZ_72WgDQ,Let’s Mutate a Program!,"Let’s Mutate a Program!
+
+•
+
+Consider three faulty mutants of the min function:
+
+•
+
+How well do these tests detect
+
+each of these faults?
+
+T1:min(0, 0) ≡ 0
+
+T2:min(1, 0) ≡ 0
+
+T3:min(0, 1) ≡ 0
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+original
+
+Faulty (m
+
+3
+
+Faulty (m
+
+2
+
+)
+
+Faulty (m
+
+1
+
+)
+
+T1:✅
+
+T2:❌
+
+T3:❌
+
+T1:✅
+
+T2:✅
+
+T3:✅
+
+T1:✅
+
+T2:✅
+
+T3:✅
+
+Observe: these results
+
+tell us something
+
+about the quality of
+
+our test suite!"
+17,b6p10s1,17,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+
+Original
+
+Program
+
+Faulty
+
+Mutants
+
+Test Suite
+
+Program
+
+Mutator
+
+Test
+
+Runner
+
+Same
+
+Result?
+
+Coverage
+
+Report"
+18,p10,18,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+
+•
+
+The goal of mutation testing is to evaluate quality of a test
+
+suite by:
+
+•
+
+Automatically generating faulty versions of original
+
+program by mutating it
+
+•
+
+Checking if our test suite can distinguish between
+
+original program and faulty ones
+
+Original
+
+Program
+
+Faulty
+
+Mutants
+
+Test Suite
+
+Program
+
+Mutator
+
+Test
+
+Runner
+
+Same
+
+Result?
+
+Coverage
+
+Report"
+19,p11,19,mapped existing source-map row,qXV7zTZ_72WgDQ,Test Utility,"Test Utility
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+3
+
+)
+
+Faulty? (m
+
+2
+
+)
+
+Faulty (m
+
+1
+
+)
+
+T1:❌
+
+T2:✅
+
+T3:✅
+
+T1:✅
+
+T2:✅
+
+T3:✅
+
+T1:✅
+
+T2:✅
+
+T3:✅
+
+Can you think of a test
+case that will kill M₃?
+
+Can you think of a test
+case that will kill M₂?
+
+• We will use the kill rate to judge test suite quality
+
+• A test case t kills a mutant m of a program p if m and p
+  produce different results on t
+
+• The kill rate is the ratio of mutants killed by a test suite
+  against the total number of mutants"
+20,p12,20,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+21,p13,21,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+22,p14,22,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+23,p15,23,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+24,p16,24,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:❌
+
+T2:✅
+
+T3:✅
+
+•
+
+What does finding silly bugs really tell us about test suite
+
+quality?
+
+•
+
+The Coupling Eﬀect: In many cases tests of a program
+
+that uncover simple errors are also eﬀective in uncovering
+
+much more complex errors.
+
+1
+
+•
+
+Empirical studies suggest that suites killing first-order
+
+mutants also detect most higher-order and real faults
+
+2,3
+
+1. R. A. DeMillo, R. J. Lipton, and F. G. Sayward. 1978. Hints on Test Data
+
+Selection: Help for the Practicing Programmer. Computer 11, 4 (April
+
+1978), 34–41. https://doi.org/10.1109/C-M.1978.218136
+
+2. A. Jeﬀerson Oﬀutt. 1992. Investigations of the software testing coupling
+
+eﬀect. ACM Trans. Softw. Eng. Methodol. 1, 1 (Jan. 1992), 5–20. https://
+
+doi.org/10.1145/125489.125473
+
+3. René Just, Darioush Jalali, Laura Inozemtseva, Michael D. Ernst, Reid
+
+Holmes, and Gordon Fraser. 2014. Are mutants a valid substitute for real
+
+faults in software testing? (FSE 2014). https://doi.org/
+
+10.1145/2635868.2635929
+
+?"
+25,p17,25,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants ⇒ Identifying Faults,"Killing Mutants ⇒ Identifying Faults
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x >= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Faulty (m
+
+1
+
+)
+
+T1:❌
+
+T2:✅
+
+T3:✅
+
+?
+
+•
+
+What does finding silly bugs really tell us about test suite
+
+quality?
+
+•
+
+The Coupling Eﬀect: In many cases tests of a program
+
+that uncover simple errors are also eﬀective in uncovering
+
+much more complex errors.
+
+1
+
+•
+
+Empirical studies suggest that suites killing first-order
+
+mutants also detect most higher-order and real faults
+
+2,3
+
+1. R. A. DeMillo, R. J. Lipton, and F. G. Sayward. 1978. Hints on Test Data
+
+Selection: Help for the Practicing Programmer. Computer 11, 4 (April
+
+1978), 34–41. https://doi.org/10.1109/C-M.1978.218136
+
+2. A. Jeﬀerson Oﬀutt. 1992. Investigations of the software testing coupling
+
+eﬀect. ACM Trans. Softw. Eng. Methodol. 1, 1 (Jan. 1992), 5–20. https://
+
+doi.org/10.1145/125489.125473
+
+3. René Just, Darioush Jalali, Laura Inozemtseva, Michael D. Ernst, Reid
+
+Holmes, and Gordon Fraser. 2014. Are mutants a valid substitute for real
+
+faults in software testing? (FSE 2014). https://doi.org/
+
+10.1145/2635868.2635929"
+26,p18,26,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+27,p19,27,mapped existing source-map row,qXV7zTZ_72WgDQ,Killing Mutants,"Killing Mutants
+
+Identifying Faults
+
+•
+
+The Coupling Eﬀect: In many cases tests of a program
+
+that uncover simple errors are also eﬀective in uncovering
+
+much more complex errors.
+
+T1: comp(1,-1) ≡ 0
+
+T2: comp(-1,1) ≡ 0
+
+static int comp(int x, int y) {
+
+int z = 1;
+
+if (x > 0) {z = 0;}
+
+if (y > 0) {z = x / z;}
+
+return z;
+
+}
+
+static int
+
+comp(int x, int y) {
+
+int z = 1;
+
+if (x >= 0)
+
+z = 0;}
+
+if (y > 0)
+
+z = x / z;
+
+return z;
+
+}
+
+Faulty (m
+
+1
+
+)
+
+static int
+
+comp(int x, int y) {
+
+int z = 1;
+
+if (x > 0)
+
+z = 0;}
+
+if (y >= 0)
+
+z = x / z;
+
+return z;
+
+}
+
+Faulty (m
+
+2
+
+)
+
+T1: PASS
+
+T2: PASS
+
+static int
+
+comp(int x, int y) {
+
+int z = 1;
+
+if (x > 0)
+
+z = 0;}
+
+if (y > 0)
+
+z = x * z;
+
+return z;
+
+}
+
+Faulty (m
+
+3
+
+)
+
+T1: PASS
+
+T2: PASS
+
+T1: PASS
+
+T2: PASS
+
+T1: PASS
+
+T2: PASS
+
+⇒
+
+Neither test satisfies the boundary condition, so both mutants survive.
+
+Only a test that reaches z = 1 can expose this fault."
+28,b6p20state1,28,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}"
+29,b6p20state2,29,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}"
+30,b6p20state3,30,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}"
+31,b6p20state4,31,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}"
+32,b6p20state5,32,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+•
+
+Equivalent mutants are indistinguishable from the
+
+original program
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}"
+33,p20,33,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+•
+
+Equivalent mutants are indistinguishable from the
+
+original program
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}
+
+•
+
+Can you propose an
+
+example of an
+
+uninteresting snoc
+
+mutant from each of
+
+these three categories?"
+34,p21,34,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+•
+
+Equivalent mutants are indistinguishable from the
+
+original program
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return 0;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}
+
+•
+
+Can you propose an
+
+example of an
+
+uninteresting snoc
+
+mutant from each of
+
+these three categories?"
+35,p22,35,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+•
+
+Equivalent mutants are indistinguishable from the
+
+original program
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (head == null) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return last;
+
+19.
+
+}
+
+•
+
+Can you propose an
+
+example of an
+
+uninteresting snoc
+
+mutant from each of
+
+these three categories?"
+36,p23,36,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Not every mutant is interesting:
+
+•
+
+Invalid mutants do not compile
+
+•
+
+Trivial mutants are killed by almost every test case
+
+•
+
+Equivalent mutants are indistinguishable from the
+
+original program
+
+Uninteresting Mutants
+
+1.
+
+public static Node snoc(Node head, int newData) {
+
+2.
+
+// 1. Create the new node
+
+3.
+
+Node newNode = new Node(newData);
+
+4.
+
+5.
+
+// 2. If the original list was empty,
+
+6.
+
+//    the new node is the head
+
+7.
+
+if (null == head) return newNode;
+
+8.
+
+9.
+
+// 3. Otherwise, go to the end of the list
+
+10.
+
+Node last = head;
+
+11.
+
+while (last.next != null) last = last.next;
+
+12.
+
+13.
+
+// 4. Insert the new node at the end of the list
+
+14.
+
+last.next = newNode;
+
+15.
+
+16.
+
+// 5. The new end should point to previous one
+
+17.
+
+newNode.prev = last;
+
+18.
+
+return head;
+
+19.
+
+}
+
+•
+
+Can you propose an
+
+example of an
+
+uninteresting snoc
+
+mutant from each of
+
+these three categories?"
+37,b6p28state1,37,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original"
+38,b6p28state2,38,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants"
+39,b6p28state3,39,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants
+
+•
+
+A kill rate of 1 may be impossible to achieve in practice"
+40,b6p28state4,40,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants
+
+•
+
+A kill rate of 1 may be impossible to achieve in practice
+
+•
+
+Tools typically report mutation score = killed / (non-
+
+equivalent mutants)"
+41,b6p28state5,41,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants
+
+•
+
+A kill rate of 1 may be impossible to achieve in practice
+
+•
+
+Tools typically report mutation score = killed / (non-
+
+equivalent mutants)
+
+•
+
+The survivors are the important output:"
+42,b6p28state6,42,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants
+
+•
+
+A kill rate of 1 may be impossible to achieve in practice
+
+•
+
+Tools typically report mutation score = killed / (non-
+
+equivalent mutants)
+
+•
+
+The survivors are the important output:
+
+•
+
+Triage survivors to figure out if each is missing test, weak
+
+assertion, or an equivalent mutant"
+43,p24,43,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Mutants,"Uninteresting Mutants
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < min) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+We cannot automatically filter out equivalent mutants
+
+•
+
+A kill rate of 1 may be impossible to achieve in practice
+
+•
+
+Tools typically report mutation score = killed / (non-
+
+equivalent mutants)
+
+•
+
+The survivors are the important output:
+
+•
+
+Triage survivors to figure out if each is missing test, weak
+
+assertion, or an equivalent mutant
+
+Takeaway: Surviving
+
+mutants are a TODO
+
+list, not a score"
+44,b6p25state1,44,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Factoids:,"Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32"
+45,b6p25state2,45,mapped existing source-map row,qXV7zTZ_72WgDQ,Uninteresting Factoids:,"Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32
+
+8
+
+14
+
+(cons 8 (cons 14 nil))"
+46,b6p25state3,46,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+In Lisp, the cons function constructs a pair of values and
+
+is used to build up more complex data structures like lists
+
+Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32
+
+8
+
+14
+
+(cons 8 (cons 14 nil))"
+47,b6p25state4,47,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+In Lisp, the cons function constructs a pair of values and
+
+is used to build up more complex data structures like lists
+
+•
+
+Conceptually, cons puts something on the front of a list
+
+Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32
+
+8
+
+14
+
+(cons 8 (cons 14 nil))"
+48,b6p25state5,48,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+In Lisp, the cons function constructs a pair of values and
+
+is used to build up more complex data structures like lists
+
+•
+
+Conceptually, cons puts something on the front of a list
+
+•
+
+The snoc function does the reverse, putting it at the end
+
+Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32
+
+8
+
+14
+
+(cons 8 (cons 14 nil))"
+49,p25,49,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+In Lisp, the cons function constructs a pair of values and
+
+is used to build up more complex data structures like lists
+
+•
+
+Conceptually, cons puts something on the front of a list
+
+•
+
+The snoc function does the reverse, putting it at the end
+
+Uninteresting Factoids:
+
+(cons 42 (cons 67 (cons 32 nil)))
+
+42
+
+67
+
+32
+
+8
+
+14
+
+(cons 8 (cons 14 nil))
+
+snoc (cons 42 (cons 67 (cons 32 nil))) 8 ≡
+
+(cons 42 (cons 67 (cons 32 (cons 8 nil))))
+
+42
+
+67
+
+8
+
+32"
+50,b6p26state1,50,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+How to generate interesting mutants?
+
+Interesting Mutants"
+51,b6p26state2,51,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+How to generate interesting mutants?
+
+•
+
+Pretend you are Professor Delaware: introduce small,
+
+silly errors that an absent-minded programmer would
+
+make
+
+Interesting Mutants"
+52,b6p26state3,52,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+How to generate interesting mutants?
+
+•
+
+Pretend you are Professor Delaware: introduce small,
+
+silly errors that an absent-minded programmer would
+
+make
+
+•
+
+Identify faults eﬀective tests catch in practice
+
+Interesting Mutants"
+53,b6p26state4,53,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+How to generate interesting mutants?
+
+•
+
+Pretend you are Professor Delaware: introduce small,
+
+silly errors that an absent-minded programmer would
+
+make
+
+•
+
+Identify faults eﬀective tests catch in practice
+
+•
+
+Focus on mutating single statements, by e.g.,
+
+•
+
+Inserting new operators,
+
+•
+
+Deleting existing operators, or
+
+•
+
+Modifying the statement operands
+
+•
+
+In a way that ensures type safety and is likely to
+
+introduce a fault
+
+Interesting Mutants"
+54,p26,54,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+How to generate interesting mutants?
+
+•
+
+Pretend you are Professor Delaware: introduce small,
+
+silly errors that an absent-minded programmer would
+
+make
+
+•
+
+Identify faults eﬀective tests catch in practice
+
+•
+
+Focus on mutating single statements, by e.g.,
+
+•
+
+Inserting new operators,
+
+•
+
+Deleting existing operators, or
+
+•
+
+Modifying the statement operands
+
+•
+
+In a way that ensures type safety and is likely to
+
+introduce a fault
+
+Interesting Mutants"
+55,b6p27_r434_s01,55,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+•"
+56,b6p27_r434_s02,56,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+•"
+57,b6p27_r434_s03,57,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+•
+
+•"
+58,b6p27_r434_s04,58,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+•
+
+•"
+59,b6p27_r434_s05,59,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)
+
+•
+
+•"
+60,b6p27r434base,60,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+61,b6p27r420s01,61,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+62,b6p27r420s02,62,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+63,b6p27r420s03,63,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+64,b6p27r420s04,64,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+65,b6p27r420s05,65,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+66,b6p27r420s06,66,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+67,b6p27_order31_examples_only,67,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+68,SLIDES_API499878299_0,68,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+69,SLIDES_API1594961449_0,69,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+70,SLIDES_API224704780_0,70,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+71,SLIDES_API1396594521_0,71,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+72,b6p27_r399_s01,72,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:"
+73,b6p27_r399_s02,73,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:"
+74,b6p27_r399_s03,74,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)"
+75,b6p27_r399_s04,75,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:"
+76,b6p27_r399_s05,76,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:
+
+x * 3   ⇒   -1 * (x * 3)"
+77,b6p27_order31_state01,77,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:"
+78,b6p27_order31_state02,78,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:"
+79,b6p27_order31_state03,79,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)"
+80,b6p27_order31_state04b,80,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:"
+81,b6p27_order31_state05,81,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+x * 3   ⇒   -1 * (x * 3)
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)
+
+Negating a value:"
+82,b6p27_order31_state04,82,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:"
+83,b6p27_order31_state04c,83,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3   ⇒   abs (x * 3)"
+84,b6p27_order31_original_only_clean,84,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+85,b6p27clean_m1,85,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+86,p27,86,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+87,b6p27r414s01,87,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+88,b6p27r414s02,88,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+89,b6p27r414s03,89,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+90,b6p27r414s04,90,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+91,b6p27r414s05,91,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+92,b6p27r414s06,92,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+93,b6p27r409s01,93,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+94,b6p27r408v3s01,94,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+95,b6p27r408v3s02,95,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+96,b6p27r411s01,96,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+97,b6p27r411s02,97,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+98,b6p27r408v3s03,98,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+99,b6p27r408v3s04,99,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+100,b6p27r408v3s05,100,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+101,b6p27r408v3s06,101,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+MUTANT (M2)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+102,b6p27r408s01,102,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+103,b6p27r408s02,103,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+104,b6p27r408s03,104,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+105,b6p27r408s04,105,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+106,b6p27r408s05,106,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+107,b6p27_order31_r407_s05,107,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+108,b6p27_order31_r407_s04,108,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+109,b6p27_order31_r407_s03,109,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+110,b6p27_order31_r407_s02,110,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2"
+111,b6p27_order31_r407_s01,111,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+112,b6p27_round407_probe,112,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+113,b6p27_r404_s06,113,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+114,b6p27_r404_s05,114,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+115,b6p27_r404_s04,115,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+116,b6p27_r404_s03,116,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+117,b6p27_r404_s02,117,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+118,b6p27_r404_s01,118,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+119,b6p27_r403_s05,119,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+120,b6p27_r403_s04,120,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+121,b6p27_r403_s03,121,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+122,b6p27_r403_s02,122,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+123,b6p27_r403_s01,123,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+124,b6p27_r402_s06,124,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+125,b6p27_r402_s05,125,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+126,b6p27_r402_s04,126,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+127,b6p27_r402_s03,127,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+128,b6p27_r402_s02,128,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+129,b6p27_r402_s01,129,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+130,b6p27_r401_s07,130,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+131,b6p27_r401_s06,131,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+132,b6p27_r401_s05,132,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+M2
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = -y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+133,b6p27_r401_s04,133,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+134,b6p27_r401_s03,134,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+135,b6p27_r401_s02,135,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+136,b6p27_r401_s01,136,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•"
+137,b6p28r286_state1,137,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+138,b6p28r286_state2,138,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•"
+139,p28,139,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+2
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+140,b6p28r286_state4,140,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+141,SLIDES_API270506718_0,141,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x > y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+142,SLIDES_API156206953_0,142,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x > y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+3
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+143,b6p28round139_m2,143,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+2.
+
+3.
+
+4.
+
+5.
+
+6.
+
+7.
+
+8.
+
+9.
+
+10.
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+144,SLIDES_API1673608130_0,144,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x > y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+3
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+145,SLIDES_API377795233_0,145,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x > y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+3
+
+)
+
+Mutant (m
+
+2
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+146,SLIDES_API2140914604_0,146,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+2
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+147,b6p28round139_base,147,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+148,b6p28round181_baseNative,148,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original"
+149,b6p28round181_m2Native,149,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x <= y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+2
+
+)
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
+150,p29,150,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+It can also be eﬀective to replace variables with others
+
+that are in scope and have the same type :
+
+•
+
+x = a*b ⟹ x = a*a
+
+•
+
+x = a*b ⟹ a = x*b
+
+•
+
+y = a*b; …; x = c*d ⟹
+
+•
+
+y = a*b; …; x = y*d
+
+Variable Swapping
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = x;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+6
+
+)
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < v) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+5
+
+)
+
+Original"
+151,p30,151,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Crashing, either immediately or on a condition:
+
+•
+
+s
+
+1
+
+; s
+
+2
+
+⟹ s
+
+1
+
+; assert false; s
+
+2
+
+•
+
+s
+
+1
+
+; s
+
+2
+
+⟹
+
+s
+
+1
+
+;
+
+if (x == 0) {
+
+assert false
+
+};
+
+s
+
+2
+
+Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+assert false;
+
+9.
+
+}
+
+10.
+
+return v;
+
+11.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+if (v==0) assert false;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Mutant (m
+
+4
+
+)
+
+Mutant (m
+
+3
+
+)
+
+Original"
+152,p31,152,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+For each of the following mutants of indexOf, identify tests that:
+
+•
+
+Kill: Kill the mutant
+
+•
+
+For at least one of these mutants, can you find interesting tests that:
+
+•
+
+Dump: Do not execute the mutation
+
+•
+
+Kiss: Execute the mutation but do not cause an error
+
+•
+
+Marry: Execute the mutation, cause an error state, and do not
+
+result in a failure
+
+Your Turn
+
+1.
+
+public static
+
+2.
+
+int indexOf (int[] arr, int v) {
+
+3.
+
+for (int i = 0; i < arr.length; i++){
+
+4.
+
+if (arr[i] == v){
+
+5.
+
+return i;
+
+6.
+
+}
+
+7.
+
+}
+
+8.
+
+return -1;
+
+9.
+
+}
+
+1.
+
+…
+
+3.
+
+for (…; i >= arr.length; …){
+
+4.
+
+…
+
+Mutant (m
+
+A
+
+)
+
+1.
+
+…
+
+4.
+
+if (arr[i] != v){
+
+5.
+
+…
+
+Mutant (m
+
+b
+
+)
+
+1.
+
+…
+
+3.
+
+for (…; …; i--){
+
+4.
+
+…
+
+Mutant (m
+
+c
+
+)
+
+Original"
+153,p32,153,mapped existing source-map row,qXV7zTZ_72WgDQ,Your Turn,"Your Turn
+
+1.
+
+public static
+
+2.
+
+int indexOf (int[] arr, int v) {
+
+3.
+
+for (int i = 0; i < arr.length; i++){
+
+4.
+
+if (arr[i] == v){
+
+5.
+
+return i;
+
+6.
+
+}
+
+7.
+
+}
+
+8.
+
+return -1;
+
+9.
+
+}
+
+1.
+
+…
+
+3.
+
+for (…; i >= arr.length; …){
+
+4.
+
+…
+
+Mutant (m
+
+A
+
+)
+
+1.
+
+…
+
+4.
+
+if (arr[i] != v){
+
+5.
+
+…
+
+Mutant (m
+
+b
+
+)
+
+1.
+
+…
+
+3.
+
+for (…; …; i--){
+
+4.
+
+…
+
+Mutant (m
+
+c
+
+)
+
+In: arr
+
+In: v
+
+Out:
+
+M
+
+1
+
+M
+
+2
+
+M
+
+3
+
+null
+
+0
+
+NPE
+
+NPE
+
+NPE
+
+NPE
+
+[]
+
+0
+
+-1
+
+AIOOBE
+
+-1
+
+-1
+
+[1]
+
+0
+
+-1
+
+-1
+
+0
+
+AIOOBE
+
+[0]
+
+0
+
+0
+
+-1
+
+-1
+
+0
+
+•
+
+Kill: Kill the mutant
+
+•
+
+Dump: Do not execute the mutation
+
+•
+
+Kiss: Execute mutation, no error state
+
+•
+
+Marry: cause an error state, no failure
+
+Original"
+154,p33,154,mapped existing source-map row,qXV7zTZ_72WgDQ,Strong versus Weak,"Strong versus Weak
+
+•
+
+Note: some mutants may correspond to faults but not
+
+cause observable failures
+
+•
+
+Can be too strong
+
+•
+
+Solution: also compare intermediate program states
+
+•
+
+A test weakly kills a mutant if it executes the mutation,
+
+and the program state of the mutant immediately
+
+afterwards diﬀers from the original program
+
+•
+
+Pro: more sensitive fault detection
+
+•
+
+Con: requires run-time instrumentation"
+155,p34,155,mapped existing source-map row,qXV7zTZ_72WgDQ,Strong versus Weak,"Strong versus Weak
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = a;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+•
+
+Reachability (Kiss?):
+
+•
+
+Infection (Marry?):
+
+•
+
+Propagation (Kill?):
+
+•
+
+A = 8, B = 2 (result = 2, expected = 2)
+
+•
+
+A = 5, B = 7 (result = 7, expected = 5)
+
+Inevitable
+
+Requires b != a
+
+Requires b > a
+
+1.
+
+public static
+
+2.
+
+int min(int a, int b) {
+
+3.
+
+int min;
+
+4.
+
+min = b;
+
+5.
+
+if (b < a) {
+
+6.
+
+min = b;
+
+7.
+
+}
+
+8.
+
+return min;
+
+9.
+
+}
+
+Mutant
+
+Original
+
+•
+
+A test that strongly kills a mutant will also weakly kill it"
+156,p35,156,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing++,"Mutation Testing++
+
+Original
+
+Program
+
+Faulty
+
+Mutants
+
+Test Suite
+
+Program
+
+Mutator
+
+Lightweight
+
+Equivalence
+
+Check
+
+Same
+
+result?
+
+Test
+
+Runner
+
+Input
+
+Generator
+
+Filter
+
+Useless
+
+Tests
+
+Killer Test
+
+Suite"
+157,p36,157,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+158,p37,158,mapped existing source-map row,qXV7zTZ_72WgDQ,Faulty,"Faulty
+
+Mutants
+
+Test Suite
+
+Program
+
+Mutator
+
+Lightweight
+
+Equivalence
+
+Check
+
+Same
+
+result?
+
+Test
+
+Runner
+
+Input
+
+Generator
+
+Filter
+
+Useless
+
+Tests
+
+Killer Test
+
+Suite
+
+Ultra-Killer
+
+Test Suite
+
+Check
+
+Kill Rate
+
+Original
+
+Program
+
+🤗
+
+😓
+
+Mutation Testing++"
+159,p38,159,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing Tools,Mutation Testing Tools
+160,p39,160,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Conditionals Boundary
+
+Mutator
+
+•
+
+Negate Conditionals Mutator
+
+•
+
+Remove Conditionals
+
+Mutator
+
+•
+
+Math Mutator
+
+•
+
+Increments Mutator
+
+•
+
+Invert Negatives Mutator
+
+•
+
+Inline Constant Mutator
+
+•
+
+ReturnValues Mutator
+
+•
+
+Void Method Calls Mutator
+
+•
+
+NonVoid Method Calls
+
+Mutator
+
+•
+
+Constructor Calls Mutator
+
+•
+
+Experimental Inline
+
+Constant Mutator
+
+•
+
+Experimental
+
+MemberVariable Mutator
+
+•
+
+Experimental Switch
+
+Mutator
+
+Mutation Testing Tools"
+161,p40,161,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+162,p41,162,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing Tools,Mutation Testing Tools
+163,p42,163,mapped existing source-map row,qXV7zTZ_72WgDQ,Mutation Testing,"Mutation Testing
+
+•
+
+Mutation testing evaluates the quality of a test suite by checking
+
+if it can distinguish between original program and mutants
+
+•
+
+Pros:
+
+•
+
+Goes beyond syntactic coverage metrics
+
+•
+
+Can expose weak or missing test assertions
+
+•
+
+Can identify redundant tests
+
+•
+
+Cons:
+
+•
+
+Scalability: need lots of mutants for large code bases (no CI)
+
+•
+
+Impossible to kill or detect equivalent mutants
+
+•
+
+Hard to interpret mutants
+
+Original
+
+Program
+
+Faulty
+
+Mutants
+
+Test Suite
+
+Program
+
+Mutator
+
+Test
+
+Runner
+
+Test
+
+Oracle
+
+Coverage
+
+Report"
+164,p43,164,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap,"Recap
+
+•
+
+Today:
+
+•
+
+By mutating good things, we can produce useful (bad) things
+
+•
+
+Mutation testing evaluates the quality of a test suite by
+
+checking if it can distinguish between original program and
+
+mutants
+
+•
+
+Key Hypothesis: (Coupling Eﬀect): In many cases tests of
+
+a program that uncover simple errors are also eﬀective in
+
+uncovering much more complex errors.
+
+•
+
+Next Time:
+
+•
+
+Mostly Automated Testing!"
+165,p44,165,mapped existing source-map row,qXV7zTZ_72WgDQ,10-408st-randomized-testing.pdf,"10-408st-randomized-testing.pdf
+
+Randomized and Property-Based Testing"
+166,p45,166,mapped existing source-map row,qXV7zTZ_72WgDQ,I,"I
+
+NTRODUCTION
+
+TO
+
+T
+
+YPE
+
+S
+
+YSTEMS
+
+Writing tests is ﬁne
+
+if a little tedious
+
+lets automate it
+
+R
+
+ANDOMIZED
+
+T
+
+ESTING"
+167,p46,167,mapped existing source-map row,qXV7zTZ_72WgDQ,•,"•
+
+Announcements:
+
+•
+
+HW3 due tomorrow (10/2)
+
+•
+
+Midterm 1 next Thursday (10/8), in class
+
+•
+
+Practice exam available on Brightspace
+
+•
+
+Will review next Tuesday
+
+•
+
+Solutions for Homework 1+2 available on
+
+Brightspace
+
+•
+
+Solutions for Homework 3 coming soon
+
+Game Plan"
+168,p47,168,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap: Automated Testing,"Recap: Automated Testing
+
+•
+
+Three ingredients for automated testing
+
+•
+
+System under test (SUT)
+
+•
+
+An input generator that automatically generates inputs
+
+•
+
+A test oracle that judges if the SUT performed as expected
+
+•
+
+(Optional) Minimizers to isolate failures
+
+automatically generated test inputs"
+169,p48,169,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+170,b6p81state1,170,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+
+•
+
+Last Time:
+
+•
+
+Test Oracles define the expected behavior of a system
+
+•
+
+Implicit oracles use generic, broadly understood notions
+
+of program correctness to identify when a test has failed
+
+•
+
+Property-Based Testing tests (application specific)
+
+properties that should hold for every input
+
+•
+
+Metamorphic Testing is a particular instance of PBT that
+
+probes relationships between the outputs of related test
+
+inputs"
+171,p49,171,mapped existing source-map row,qXV7zTZ_72WgDQ,Game Plan,"Game Plan
+
+•
+
+Last Time:
+
+•
+
+Test Oracles define the expected behavior of a system
+
+•
+
+Implicit oracles use generic, broadly understood notions
+
+of program correctness to identify when a test has failed
+
+•
+
+Property-Based Testing tests (application specific)
+
+properties that should hold for every input
+
+•
+
+Metamorphic Testing is a particular instance of PBT that
+
+probes relationships between the outputs of related test
+
+inputs
+
+•
+
+Today:
+
+How to generate good tests automatically?
+
+•"
+172,p50,172,mapped existing source-map row,qXV7zTZ_72WgDQ,Automated Testing,"Automated Testing
+
+•
+
+Random testing has been around for a long time
+
+•
+
+Roots in hardware testing
+
+•
+
+Today comes in many of diﬀerent flavors:
+
+•
+
+Fuzzing
+
+•
+
+Property-Based Testing
+
+Automated Testing
+
+•
+
+Random testing has been around for a long time
+
+•
+
+Roots in hardware testing
+
+•
+
+Today comes in many of diﬀerent flavors:
+
+•
+
+Fuzzing
+
+•
+
+Property-Based Testing"
+173,p51,173,mapped existing source-map row,qXV7zTZ_72WgDQ,Property-Based Testing,"Property-Based Testing
+
+•
+
+PBT in a nutshell: Don’t check exact outputs, check
+
+(application specific) properties that must always hold
+
+•
+
+PBT frameworks exist for most mainstream languages:
+
+•
+
+Python: Hypothesis
+
+•
+
+JavaScript: fast-check
+
+•
+
+Haskell: QuickCheck
+
+•
+
+Java: jqwik
+
+•
+
+Rust: proptest
+
+•
+
+… and many more"
+174,p52,174,mapped existing source-map row,qXV7zTZ_72WgDQ,Hypothesis: PBT for Python,"Hypothesis: PBT for Python
+
+•
+
+PBT in a nutshell: Don’t check exact outputs, check
+
+(application specific) properties that must always hold
+
+•
+
+PBT frameworks exist for most mainstream languages:
+
+•
+
+Hypothesis is a PBT library for python where:
+
+•
+
+You write one property, and it is testing against 100s of
+
+automatically generated inputs
+
+•
+
+Input generators are called strategies
+
+•
+
+When a test fails, Hypothesis shrinks the test to the
+
+smallest version that still fails
+
+1.
+
+from hypothesis import given
+
+2.
+
+from hypothesis.strategies import lists, integers
+
+3.
+
+4.
+
+@given(st.lists(st.integers()))
+
+5.
+
+def test_reverse_twice(xs):
+
+6.
+
+assert list(reversed(list(reversed(xs)))) == xs"
+175,p53,175,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+1.
+
+public int compute(int x, int y) {
+
+2.
+
+int z = 1;
+
+3.
+
+if (x > 0) {
+
+4.
+
+z = 0;
+
+5.
+
+}
+
+6.
+
+if (y > 0) {
+
+7.
+
+z = x / z;
+
+8.
+
+}
+
+9.
+
+return z;
+
+10.
+
+}
+
+•
+
+Our old unit (passing) test suite achieved:
+
+•
+
+100% node,  edge, and all-defs coverage,
+
+•
+
+<100% all-use coverage
+
+•
+
+PIT: three mutants survived
+
+Question: will
+
+Hypothesis find
+
+the fault?
+
+Answer: Demo!"
+176,SLIDES_API11269375_0,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+177,SLIDES_API11269375_31,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+178,SLIDES_API11269375_62,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+179,SLIDES_API11269375_93,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+180,SLIDES_API11269375_124,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+181,SLIDES_API11269375_155,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+182,SLIDES_API11269375_186,,Round 526 order-10 clone; sequence state unresolved visually because arrowheads missing in isolated render,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+183,SLIDES_API2012033890_155,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+184,SLIDES_API2012033890_124,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+185,SLIDES_API2012033890_93,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+186,SLIDES_API2012033890_62,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+187,SLIDES_API2012033890_31,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+188,SLIDES_API2012033890_0,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+189,SLIDES_API532800061_0,,Additional order-10 endpoint clone; diagnostic; exact build state unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+190,p54,176,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+191,SLIDES_API477429113_186,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+192,SLIDES_API477429113_155,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+193,SLIDES_API477429113_124,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+194,SLIDES_API477429113_93,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+195,SLIDES_API477429113_62,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+196,SLIDES_API477429113_31,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+197,SLIDES_API477429113_0,,Additional order-10 diagnostic clone cluster; duplicate of same source endpoint; exact intended state order unresolved,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties
+
+•
+
+Let’s say hello to our old friend compute:
+
+# --- test compute function using an implicit oracle
+
+@given(st.integers(), st.integers())
+
+def test_compute_never_crashes(x, y):
+
+compute(x, y)
+
+Key idea: Write a single oracle, use hypothesis to
+
+test on a bunch of inputs."
+198,b6r478_order11_question,177,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties 2.0
+
+•
+
+A mystery returns!
+
+1.
+
+def mysteryA(xs):
+
+2.
+
+"""""" Reverses a list (probably)“””
+
+Redacted
+
+1.
+
+def mysteryB(XS):
+
+2.
+
+"""""" Reverses a list (probably)“””
+
+Redacted
+
+Question: what
+
+are some good
+
+properties to
+
+test on?"
+199,p55,178,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties 2.0
+
+•
+
+A mystery returns!
+
+1.
+
+def mysteryA(xs):
+
+2.
+
+"""""" Reverses a list (probably)“””
+
+Redacted
+
+1.
+
+def mysteryB(XS):
+
+2.
+
+"""""" Reverses a list (probably)“””
+
+Redacted
+
+Question: what
+
+are some good
+
+properties to
+
+test on?
+
+Answer: Demo!"
+200,p56,179,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Properties 2.0
+
+•
+
+A mystery returns!
+
+1.
+
+# Reverse should contain the same elements
+
+as the original list
+
+2.
+
+@given(st.lists(st.integers()))
+
+3.
+
+def test_mysteryA_permutation(xs):
+
+4.
+
+for el in mysteryA(xs):
+
+5.
+
+assert el in xs
+
+6.
+
+7.
+
+@given(st.lists(st.integers()))
+
+8.
+
+def test_mysteryB_permutation(xs):
+
+9.
+
+for el in mysteryB(xs):
+
+10.
+
+assert el in xs
+
+Key idea: Most properties are partial
+
+specifications: a program that satisfies a property
+
+can still misbehave."
+201,p57,180,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)"
+202,p58,181,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Structured Inputs
+
+•
+
+But: We care about more things than integers:
+
+•
+
+Lists
+
+•
+
+Tuples
+
+•
+
+Strings
+
+•
+
+Trees
+
+Question: How to
+
+randomly generate
+
+structured data?
+
+Answer: Demo!"
+203,p59,182,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Strategies
+
+•
+
+But: We care about more things than integers:
+
+•
+
+Recipe: define the diﬀerent ways of constructing the data type
+
+by combing smaller values of that type or more basic values
+
+•
+
+Example: a binary tree is either:
+
+•
+
+An internal node built using two subtrees and a payload, or
+
+•
+
+A leaf
+
+•
+
+Define a recursive function that flips a coin to choose between
+
+which to constructor to use
+
+# A generator for binary trees:
+
+@st.composite
+
+def trees_depth_biased(draw, values=st.integers(), max_depth=4):
+
+if max_depth <= 0:
+
+return None
+
+# chance of stopping rises as we go deeper
+
+if draw(st.integers(min_value=0, max_value=max_depth)) == 0:
+
+return None
+
+return (draw(trees_depth_biased(values, max_depth - 1)),
+
+draw(values),
+
+draw(trees_depth_biased(values, max_depth - 1)))"
+204,p60,183,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Strategies
+
+•
+
+But: We care about more things than integers:
+
+•
+
+Recipe: define the diﬀerent ways of constructing the data type
+
+by combing smaller values of that type or more basic values
+
+•
+
+Example: a binary tree is either:
+
+•
+
+An internal node built using two subtrees and a payload, or
+
+•
+
+A leaf
+
+•
+
+Define a recursive function that flips a coin to choose between
+
+which to constructor to use
+
+# A generator for binary trees:
+
+@st.composite
+
+def trees_depth_biased(draw, values=st.integers(), max_depth=4):
+
+if max_depth <= 0:
+
+return None
+
+# chance of stopping rises as we go deeper
+
+if draw(st.integers(min_value=0, max_value=max_depth)) == 0:
+
+return None
+
+return (draw(trees_depth_biased(values, max_depth - 1)),
+
+draw(values),
+
+draw(trees_depth_biased(values, max_depth - 1)))
+
+Observe: The distribution of values generated
+
+matters!"
+205,p61,184,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Strategies
+
+1.
+
+# Only want to consider cases where y is non-zero
+
+2.
+
+@given(st.integers(), st.integers())
+
+3.
+
+@settings(max_examples=60, database=None)
+
+4.
+
+def test_div_auto(x, y):
+
+5.
+
+assert Calculator.divide(x, y) == x / y
+
+7.
+
+# Only want to consider cases where y is non-negative
+
+8.
+
+@given(st.integers(), st.integers())
+
+9.
+
+@settings(max_examples=60, database=None)
+
+10.
+
+def test_add_auto_2(x, y):
+
+11.
+
+assert Calculator.add(x, y) >= x
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input"
+206,p62,185,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Valid Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input
+
+•
+
+Partial Solution: use a precondition to discard invalid inputs
+
+1.
+
+# Only want to consider cases where y is non-zero
+
+2.
+
+@given(st.integers(), st.integers().filter(lambda y: y != 0))
+
+3.
+
+@settings(max_examples=60, database=None)
+
+4.
+
+def test_div_auto(x, y):
+
+5.
+
+assert Calculator.divide(x, y) == x / y
+
+7.
+
+# Only want to consider cases where y is non-negative
+
+8.
+
+@given(st.integers(), st.integers())
+
+9.
+
+@settings(max_examples=60, database=None)
+
+10.
+
+def test_add_auto_2(x, y):
+
+11.
+
+assume (y >= 0) # this is a precondition for
+
+12.
+
+# this test
+
+13.
+
+assert Calculator.add(x, y) >= x"
+207,p63,186,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Valid Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input
+
+•
+
+Partial Solution: use a precondition to discard invalid inputs
+
+•
+
+But
+
+2
+
+: This is ineﬀicient if the precondition throws away a lot of
+
+random values
+
+List length
+
+count
+
+#sorted Used
+
+1
+
+289
+
+289
+
+100%
+
+2
+
+292
+
+220
+
+75%
+
+3
+
+397
+
+178
+
+45%
+
+4
+
+361
+
+71
+
+20%
+
+5
+
+305
+
+21
+
+6.9%
+
+6
+
+292
+
+4
+
+1.4%
+
+7
+
+279
+
+2
+
+0.7%
+
+8–12
+
+1784
+
+0
+
+0%
+
+all
+
+4000
+
+786
+
+19.7%
+
+•
+
+This table shows the distribution of
+
+4000 randomly generated trees,
+
+filtered by sortedness:"
+208,b6_order20_question_only_final,187,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Valid Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input
+
+•
+
+Partial Solution: use a precondition to discard invalid inputs
+
+•
+
+But
+
+2
+
+: This is ineﬀicient if the precondition throws away a lot of
+
+random values
+
+List length
+
+count
+
+#sorted Used
+
+1
+
+289
+
+289
+
+100%
+
+2
+
+292
+
+220
+
+75%
+
+3
+
+397
+
+178
+
+45%
+
+4
+
+361
+
+71
+
+20%
+
+5
+
+305
+
+21
+
+6.9%
+
+6
+
+292
+
+4
+
+1.4%
+
+7
+
+279
+
+2
+
+0.7%
+
+8–12
+
+1784
+
+0
+
+0%
+
+all
+
+4000
+
+786
+
+19.7%
+
+•
+
+This table shows the distribution of
+
+4000 randomly generated trees,
+
+filtered by sortedness:
+
+Question: How to randomly
+
+generate valid structured
+
+data eﬀectively?"
+209,p64,188,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Valid Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input
+
+•
+
+Partial Solution: use a precondition to discard invalid inputs
+
+•
+
+But
+
+2
+
+: This is ineﬀicient if the precondition throws away a lot of
+
+random values
+
+List length
+
+count
+
+#sorted Used
+
+1
+
+289
+
+289
+
+100%
+
+2
+
+292
+
+220
+
+75%
+
+3
+
+397
+
+178
+
+45%
+
+4
+
+361
+
+71
+
+20%
+
+5
+
+305
+
+21
+
+6.9%
+
+6
+
+292
+
+4
+
+1.4%
+
+7
+
+279
+
+2
+
+0.7%
+
+8–12
+
+1784
+
+0
+
+0%
+
+all
+
+4000
+
+786
+
+19.7%
+
+•
+
+This table shows the distribution of
+
+4000 randomly generated trees,
+
+filtered by sortedness:
+
+Question: How to randomly
+
+generate valid structured
+
+data eﬀectively?
+
+Answer: Demo!"
+210,p65,189,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Generating Valid Inputs
+
+•
+
+Most languages have a mechanism for generating random
+
+strings of bits (integers)
+
+•
+
+But: not every random bit string corresponds to a valid input
+
+•
+
+Partial Solution: use a precondition to discard invalid inputs
+
+•
+
+But
+
+2
+
+: This is ineﬀicient if the precondition throws away a lot of
+
+random values
+
+•
+
+Improved Solution: write a custom generator
+
+1.
+
+@st.composite
+
+2.
+
+def pos_ints(draw):
+
+3.
+
+return (abs(draw(st.integers())) + 1)
+
+5.
+
+# Only want to consider cases where y is non-negative
+
+6.
+
+@given(st.integers(), pos_ints())
+
+7.
+
+@settings(max_examples=60, database=None)
+
+8.
+
+def test_add_auto_3(x, y):
+
+9.
+
+assume (y > 0)
+
+10.
+
+assert Calculator.add(x, y) >= x"
+211,p66,190,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Recap:
+
+•
+
+Input generators are just random functions
+
+•
+
+If you already have a generator for a type and the
+
+precondition of the function under test is not very strict, just
+
+filter invalid inputs (in hypothesis, use assume)
+
+•
+
+If the precondition is strict, use a source of randomness
+
+define a generator that always produces valid inputs
+
+•
+
+When define a generator for a structured datatype:
+
+•
+
+identify the constructors of the datatype, and
+
+•
+
+flip a coin to choose which one to use
+
+binary_tree_gen()
+
+…"
+212,p67,191,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Your Turn:
+
+•
+
+Define a generator that always produces binary search trees, without
+
+resorting to filtering a randomly generated tree
+
+•
+
+Hint 1: You are allowed to modify the signature of the generator
+
+•
+
+Hint 2: the following generator returns a number between x and y, inclusive:
+
+st.integers(min_value=x, max_value=y)
+
+1.
+
+# A generator for binary trees:
+
+2.
+
+@st.composite
+
+3.
+
+def trees_depth_biased(draw, values=st.integers(), max_depth=4):
+
+4.
+
+if max_depth <= 0:
+
+5.
+
+return None
+
+6.
+
+# chance of stopping is consistent throughout
+
+7.
+
+if draw(st.booleans():
+
+8.
+
+return None
+
+9.
+
+return (draw(trees_depth_biased(values, max_depth - 1)),
+
+10.
+
+draw(values),
+
+11.
+
+draw(trees_depth_biased(values, max_depth - 1)))"
+213,b6p67_myturn,192,mapped existing source-map row,qXV7zTZ_72WgDQ,My Turn:,"My Turn:
+
+1. # A generator for binary search trees:
+2. @st.composite
+3. def bsts(draw, lo=-1000, hi=1000, max_depth=5):
+4.     if max_depth <= 0 or lo > hi or
+       draw(st.integers(0, 2)) == 0:
+5.         return None
+6.     v = draw(st.integers(min_value=lo,
+                    max_value=hi))
+7.     return (draw(bsts(lo, v - 1,
+                      max_depth - 1)),
+8.             v,
+9.             draw(bsts(v + 1, hi,
+                       max_depth - 1)))
+
+Define a generator that always produces binary search trees,
+without resorting to filtering a randomly generated tree."
+214,p68,193,mapped existing source-map row,qXV7zTZ_72WgDQ,.,".
+
+Hypothesis: Shrinking
+
+Black-Box SUT
+
+automatically generated test inputs
+
+test oracle
+
+•
+
+Three ingredients for automated testing
+
+•
+
+System under test (SUT)
+
+•
+
+An input generator that automatically generates inputs
+
+•
+
+A test oracle that judges if the SUT performed as expected
+
+•
+
+(Optional) Minimizers to isolate failures
+
+shrinker
+
+Question: Why do
+
+we care about
+
+shrinking?
+
+Answer: Demo!"
+215,b6p27clean_base,194,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying arithmetic expressions is often useful:,"Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original"
+216,p69,195,mapped existing source-map row,qXV7zTZ_72WgDQ,Recap,"Recap
+
+•
+
+Today:
+
+•
+
+To automate testing, need to automatically generate inputs
+
+•
+
+A Hypothesis strategy is a hypothesis about what inputs
+
+matter
+
+•
+
+Key idea: use nondeterministic functions for this!
+
+•
+
+If the system has a strict precondition define a generator that
+
+always produces valid inputs
+
+•
+
+Can build structured data by randomly choosing constructors
+
+and using recursion for sub-values
+
+•
+
+Next Time:
+
+•
+
+Mutation-based input generation and fuzzing"
+217,b6p27_order31_original_plus_m1,196,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+218,b6p27_order31_original_only_native,197,mapped existing source-map row,qXV7zTZ_72WgDQ,Inserting Operators,"Inserting Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = abs x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Mutant (m
+
+1
+
+)
+
+Original
+
+Modifying arithmetic expressions is often useful:
+
+Inserting an absolute value:
+
+x * 3  ⇒  abs (x * 3)
+
+Negating a value:
+
+x * 3  ⇒  -1 * (x * 3)
+
+•
+
+•
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+}"
+219,b6p27_order31_original_only_rebuilt,198,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+220,b6p28round181b_base,199,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+221,b6p28round181b_m2,200,mapped existing source-map row,qXV7zTZ_72WgDQ,,
+222,b6p28round141_baseline,201,mapped existing source-map row,qXV7zTZ_72WgDQ,Modifying Operators,"Modifying Operators
+
+1.
+
+public static
+
+2.
+
+int min (int x, int y) {
+
+3.
+
+int v = 0;
+
+4.
+
+if (x < y) {
+
+5.
+
+v = x;
+
+6.
+
+} else {
+
+7.
+
+v = y;
+
+8.
+
+}
+
+9.
+
+return v;
+
+10.
+
+Original
+
+Focusing on guard conditions can also be effective:
+
+if (x > 3)  ⇒  if !(x > 3)
+
+if (b₁ && b₂)  ⇒  if (b₁ || b₂)
+
+while (x > 3)  ⇒  while (x >= 3)
+
+if (x < 3 && 0 < x)  ⇒  if (x < 3)
+
+•
+
+•
+
+•
+
+•"
