@@ -1,5 +1,9 @@
 # Connect Google Drive to Codex for CS 408
 
+## Drive folder organization
+
+The Drive project root contains only the 16 deliverable batch presentations, one per batch, named WIP or accepted. Place every temporary, intermediate, test, and review presentation in the existing `Pilots` folder. For a move, read the file's current parent and destination-folder metadata first; add the verified Pilots parent and remove only the verified project-root parent, then read back metadata to verify. Do not delete temporary presentations during normal work.
+
 ## Mandatory acquisition rule (all batches)
 
 **Correction recorded 2026-12-17:** This is an absolute rule for every slide,
@@ -62,13 +66,17 @@ the presentation with Slides API copies, then export and receive every segment
 through the APIs and reconcile each to the source map. Only after API receipt
 may local tools parse, inspect, or render the bytes.
 
-## Last verified Batch 6 API checkpoint — 2026-12-17, Round 532 (superseded for current status by Round 537)
+## Last verified Batch 6 API checkpoint — 2026-12-18, Round 538
+
+Live API access has recovered. Canonical deck remains 222 slides at `qXV7zTZ_72WgDQ`. Round 538–539 review copies were API-created, reduced to contiguous segments, exported/fetched through Drive API and materialized with the supported receiver in the workspace. Their outlines and page counts were verified; no thumbnail URL was opened and no canonical slide was changed. Both review copies were moved into `Pilots`. The project root was rechecked and contains exactly the 16 deliverable batches. See current rounds in `SLIDE_CONVERSION.md`.
+
+**Historical access interruption — Round 537:** A prior outline call returned HTTP 401 `token_expired`; this no longer blocks live API work.
 
 At Round 532, a fresh Slides API outline confirmed the canonical Batch 6 deck `1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg` remains at 222 slides and revision `qXV7zTZ_72WgDQ`; original endpoint `p54` is output 190. A fresh `get_slide` read returned its source text/geometry and 9 pt soundtrack structure unchanged. A LARGE `get_slide_thumbnail` returned 1600×1200 metadata, an internal `sediment://` pointer, and a `contentUrl`, but this session has no supported image-payload inspector for that pointer. Do not fetch `contentUrl` directly; API-returned URLs are not a permitted byte-acquisition path. Continue with API-verifiable source/build work or the documented API export/receiver workflow when image inspection is needed. Round 531 diagnostic remains seven slides only; the seven reveal renders passed, but the eight-slide endpoint render discrepancy is unresolved. No canonical slide mutation occurred.
 
 Output 173 / source page 7 was rechecked with zoomed crops from retained Round 487 API-received current and source renders, then checked against the source PPTX page/media. Both source and current output show the white rectangular backing behind the Haskell/QuickCheck logo, and neither shows the previously alleged arrows. No logo or arrow repair is indicated. Exact order-7 event/chunk-to-output reconciliation remains open. See Round 535 runbook and live-map row 173.
 
-**Round 537 current access status:** A new `get_presentation_outline` attempt returned HTTP 401 `token_expired`; the count/revision recorded below are the Round 532 snapshot, not current live confirmation. Reauthenticate before resuming live Slides work.
+**Round 537 historical access interruption:** A `get_presentation_outline` attempt returned HTTP 401 `token_expired`; Round 538 confirms live API access has recovered. Do not treat this historical interruption as the current status.
 
 Round 537 inspected the API-received source PPTX text shape: it has eight paragraphs (PBT explanation, framework lead, five language examples, and “... and many more”). The 12 Keynote chunks interleave text with image events; they are not paragraph numbers and do not automatically imply 12 static slides. Exact chunk-to-visible-text deltas remain open. Continue local source-side audits meanwhile; do not use URL downloads.
 
@@ -1351,20 +1359,20 @@ Keep the versioned pilot/reference artifacts under
 [`combined/google-slides-pilot/`](google-slides-pilot/README.md). Keep
 temporary full-batch PPTX candidates, PDFs, and renders in ignored
 `out/.build/batch-NN/`; keep the scripts, compact maps, and editable batch
-manifest in Git under `combined/`. The current native full-batch WIP belongs
-in the shared Google Drive project root, above `Pilots`.
+manifest in Git under `combined/`. Keep exactly the 16 native full-batch WIP
+or accepted decks in the shared Drive project root; put temporary,
+intermediate, test, review, and diagnostic decks in `Pilots`.
 
 For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`. This includes scratch files, API downloads, exports, logs, caches, and application profiles. Store scratch under ignored `out/.build/`; configure tool output and temporary paths there when required. During ordinary work, retain every file. File removal belongs only to a separate, explicitly requested cleanup: prepare and share an exact-path manifest first, then wait for separate approval before removing only the listed files. Preserve the manifest and verify the approved cleanup. See the [temporary artifact rule](../MANUALLYCONVERT.md#temporary-render-and-export-files).
 
 In Google Drive, use the shared CS408 folder
 [`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`](https://drive.google.com/drive/folders/16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn)
-for every full batch deck, including a working copy that still needs fixes.
-Put each batch at the shared root level and mark an unfinished deck clearly in
-its title (for example, `WIP - needs fixes`). Keep the deck there while it is
-improved; rename it as the accepted batch only after every acceptance check
-passes. The [`Pilots` subfolder](https://drive.google.com/drive/folders/1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj)
-is only for small, isolated test decks and disposable edit tests, never a
-full-batch working copy.
+for the 16 deliverable batch decks, one per batch. Put each batch at the shared
+root level and mark an unfinished deck clearly in its title (for example,
+`WIP - needs fixes`). Keep it there while it is improved; rename it as the
+accepted batch only after every acceptance check passes. Put every temporary,
+intermediate, test, review, and diagnostic presentation in the
+[`Pilots` subfolder](https://drive.google.com/drive/folders/1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj).
 Keep one native Google Doc titled `STATUS` directly in this same project
 folder root, above `Pilots`. It is the live progress report, not a pilot.
 Update the same document about hourly during sustained work and after major

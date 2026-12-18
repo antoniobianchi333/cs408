@@ -8,13 +8,15 @@ If a Drive/Slides call returns 404, double-check and correct the exact ID agains
 
 **Workspace-only file rule:** For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`. Retain all files during ordinary work: do not delete temporary, failed, superseded, or other files. File removal belongs only to a separate, explicitly requested cleanup: prepare and share an exact-path manifest first, then wait for separate approval before removing only the listed files. See the [temporary artifact and cleanup policy](out/MANUALLYCONVERT.md#temporary-render-and-export-files).
 
+**Drive folder rule:** The Drive project root must contain only the 16 deliverable batch decks, one per batch, each WIP or accepted. Put every temporary, intermediate, test, or review presentation in the existing `Pilots` folder. See [Drive organization](out/combined/GOOGLE_DRIVE_ACCESS.md#drive-folder-organization).
+
 ## Current project status
 
-**Current Batch 6 checkpoint — Round 537 (2026-12-17):** Last verified canonical API state remains the 222-slide WIP at revision `qXV7zTZ_72WgDQ`; the historic 201-row map predates 21 diagnostic clones, indexed in `out/combined/final-batches/batch-06-live-order-reconciliation-2026-12-17.csv`. Its original endpoint `p54` was at position 190 in that snapshot. Seven reveal slides remain isolated in diagnostic copy `1teSZQSWO-66aaDbFupqN2mBpUWTRCi6dB1MmnmGP4Gg` and are not integrated; the 8-slide render-context overlap remains unresolved. New source-side review of API-received PPTX slide 7 found eight text paragraphs; Keynote's 12 interleaved chunks do not equal 12 paragraphs or 12 automatically justified slides. Output 173's source/output comparison is corrected: the white-backed QuickCheck logo matches and neither has arrows. Live Slides API outline currently fails with HTTP 401 `token_expired`, so the prior revision/order must be refreshed after account reauthentication before any live edit. Order 9, exact order-7 delta mapping, outputs 187/192/195, 21 clone roles, full source/build reconciliation, independent full-deck review, and package/order gates remain open. Batch 6 remains WIP, not near acceptance. See [Round 537 runbook](out/combined/SLIDE_CONVERSION.md#current-checkpoint--2026-12-17-batch-537-source-side-progress-api-auth-required-for-live-slides-work).
+**Current Batch 6 checkpoint — Rounds 538–540 (2026-12-18):** Live API access is available; canonical WIP remains 222 slides at revision `qXV7zTZ_72WgDQ`. Outputs 171–175 match their source pages. API review of order-10 outputs 176–182 found a failed cumulative sequence: the seven clones omit or partially draw the source arrows, and the last clones omit some marks; reconstruction needs use the proven isolated Round 517 sequence. The Drive root contains exactly 16 deliverable batch decks; temporary/review decks are in `Pilots`. Order 7 mapping, order 9, outputs 187/192/195, clone roles/reconstruction, full source/build and visual review, independent pass, notes/order/package gates remain open. Batch 6 is WIP, not near acceptance. See [current runbook](out/combined/SLIDE_CONVERSION.md#current-checkpoint--2026-12-18-batch-6-round-540-live-api-review-resumed).
 **Round 534 structural gate update:** Fresh full API read confirms all 222 Batch 6 slides have notes pages and explicit 9 pt note runs; four administrative notes bodies contain only a single 9 pt space. The live-order index has 222 unique IDs at contiguous positions and maps 201 IDs to the original 201-row source map; 21 clone roles remain unresolved diagnostics. This does not pass visual/source acceptance. See [Round 534 audit](out/combined/SLIDE_CONVERSION.md#round-534--full-batch-6-speaker-notes-and-order-index-audit).
 **Round 535 source/build update:** Output 173 matches source page 7’s white-backed QuickCheck logo and no-arrow composition. The twelve order-7 playback records are extracted and reconciled by event/chunk order; useful cumulative-state grouping and mapping to live outputs remain open. A follow-up full-deck soundtrack-quality API read failed at connector transport, so only the earlier 9 pt structural audit is claimed.
 
-**Round 537 source-side update:** The order-7 object crosswalk maps all four source logo events to distinct PPTX pictures (box geometry within 0.30 pt) and all eight text chunks to the single native framework text box. This confirms source object identity but not chunk-specific text visibility. See [12-row order-7 crosswalk](out/combined/final-batches/batch-06-round537-order7-object-crosswalk.csv). The fresh live Slides outline returned HTTP 401 `token_expired`; local source review continues, and the connected account must be reauthenticated before further live Slides API audit or edits.
+**Round 537 source-side update:** The order-7 object crosswalk maps all four source logo events to distinct PPTX pictures (box geometry within 0.30 pt) and all eight text chunks to the single native framework text box. This confirms source object identity but not chunk-specific text visibility. See [12-row order-7 crosswalk](out/combined/final-batches/batch-06-round537-order7-object-crosswalk.csv). Its temporary token-expired response was resolved in Round 538; live Slides API review has resumed.
 
 Round 487 checked outputs 165–176 against exact selected randomized source pages. The section cover, announcements, recap, Game Plan states, and several PBT/property frames are source-matched. Round 535 corrected output 173 interpretation: the source and output both contain the white QuickCheck backing and neither has arrows. No visual repair is indicated; the five-event/twelve-chunk source progression remains to reconcile into reasonable states. Outputs 174–176 need source/build order reconciliation. Output 165 is a generated divider awaiting order/package disposition; the recap sequence has 47 events / 51 chunks requiring cumulative-state reconciliation. See the [Round 487 checkpoint](out/combined/SLIDE_CONVERSION.md#round-487--randomized-source-review-outputs-165176).
 
@@ -41,7 +43,7 @@ All 16 batch decks are in Drive. Batch 1 Pass 2 is complete on the native deck [
 
 `GOAL.md` is intentionally unchanged as instructed; its “Current starting point” records the original project baseline. For present batch status and next steps, use this checkpoint and the linked [plan](out/PLAN.md), [Drive inventory](out/combined/GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [batch records](out/combined/final-batches/).
 
-**Batch 6 — active WIP:** The current canonical deck has 222 slides at API revision `qXV7zTZ_72WgDQ`; the 201-row source map predates 21 diagnostic clones. See the current Round 537 checkpoint above and the [live-order reconciliation](out/combined/final-batches/batch-06-live-order-reconciliation-2026-12-17.csv). Order 9, outputs 173/187/192/195, full source/build review, independent second pass, notes/order/package audits, and acceptance remain open; Batch 6 is not close to acceptance.
+**Batch 6 — active WIP:** The current canonical deck has 222 slides at API revision `qXV7zTZ_72WgDQ`; the 201-row source map predates 21 diagnostic clones. See the current Round 538 checkpoint above and the [live-order reconciliation](out/combined/final-batches/batch-06-live-order-reconciliation-2026-12-17.csv). Order 7 state mapping, order 9, outputs 187/192/195, full source/build review, independent second pass, notes/order/package audits, and acceptance remain open; Batch 6 is not close to acceptance.
 
 The WIP is not accepted.
 
@@ -177,8 +179,10 @@ the same gate to all 16 batches. Every full batch deck, including its WIP
 working copy, belongs directly in the shared Google Drive folder root, one
 level above `Pilots`. Use `CS408 Batch <n> - WIP - needs fixes` for an active
 full-batch deck; rename that same file only after acceptance, using
-`CS408 Batch <n> - accepted - <descriptor>`. Use `Pilots` only for small
-isolated test decks.
+`CS408 Batch <n> - accepted - <descriptor>`. Keep exactly these 16 deliverable
+decks at the root. Put every temporary, intermediate, test, review, or
+diagnostic deck in `Pilots`, and preserve it unless separately approved for
+cleanup.
 
 **Google slide access and file-transfer rule:** Read and edit slides, and
 export and download artifacts, only through the connected Google Drive/Slides
@@ -723,9 +727,9 @@ For final deliverables, follow [the 16 batch boundaries](out/combined/BATCH_BOUN
 and the [final-batch workspace and records](#final-batch-workspace-and-acceptance-records).
 Keep each source deck, topic, and meaningful build sequence whole and ordered.
 Keep reproducible scripts, maps, manifests, and concise evidence in Git; put
-rebuildable PPTX/PDF/render files in ignored `out/.build/`; put full-batch
-Google Slides decks in the shared project root and small isolated test decks
-in `Pilots`. The [runbook](out/combined/SLIDE_CONVERSION.md) and
+rebuildable PPTX/PDF/render files in ignored `out/.build/`; put exactly the 16
+deliverable Google Slides decks in the shared project root and all temporary,
+intermediate, or review decks in `Pilots`. The [runbook](out/combined/SLIDE_CONVERSION.md) and
 [Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) give the conversion and
 round-trip procedures.
 
@@ -735,7 +739,7 @@ round-trip procedures.
 | --- | --- | --- |
 | 1. Locate the source | Use the [source and slide mapping guide](#source-and-slide-mapping), then follow the active batch map and the [completed content audits](#project-documents). | The exact source deck/revision, source slide, build state, and current batch output position. |
 | 2. Build and diagnose the current batch | Follow the [conversion runbook](out/combined/SLIDE_CONVERSION.md). Reuse verified rules; create only small pilots for unfamiliar slide families. Add one full-slide solid pale-yellow (`#FFF2CC`) editable divider before every original source deck. Center the exact source filename in 24 pt bold Arial and the following topic in 28 pt regular Arial. Map each divider separately. Build and repair the reproducible PPTX locally before import. | The current batch PPTX, its ordered source/build map, divider rows, and local diagnostics. |
-| 3. Upload and verify in Google | Use the [Google Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) for paced imports, native readback, and API-only PDF export/fetch, including contiguous API copies when an export exceeds transfer limits. Put every full-batch WIP or accepted deck directly in the shared folder root; put only small isolated tests in `Pilots`. | The batch's native deck URL, structural readback, Google PDF, and page-by-page review. |
+| 3. Upload and verify in Google | Use the [Google Drive guide](out/combined/GOOGLE_DRIVE_ACCESS.md) for paced imports, native readback, and API-only PDF export/fetch, including contiguous API copies when an export exceeds transfer limits. Keep exactly 16 deliverable WIP/accepted batch decks at root; put temporary/intermediate/test/review copies in `Pilots`. | The batch's native deck URL, structural readback, Google PDF, and page-by-page review. |
 | 4. Compare and improve | Follow the [roundtrip checks](out/combined/SLIDE_CONVERSION.md#run-and-evaluate-a-google-roundtrip) and run the [local audit script](out/combined/google-slides-pilot/audit_conversion_pilot.py). Check page order, content and code, image crops, graph endpoints, and actual editability. Record where each defect first appeared and retest the smallest repair. Retain disposable render PNGs, contact sheets, and repair images during ordinary work. Remove files only during a separately requested cleanup: prepare and share an exact-path manifest, then wait for the user's separate approval before deleting only those listed paths. | The comparison result, a reusable repair rule, any exceptions, and what remains open. |
 | 5. Apply verified repairs to the batch | Keep one full-batch WIP deck in the shared Drive root and apply confirmed visual fixes in that same native deck. Keep the local PPTX and maps as the reproducible source; use local rebuilds when a structural or content change requires them, then reconcile the WIP deck and verify the affected order/pages. | A versioned WIP deck, its PDF comparison, and an updated runbook. |
 
@@ -801,7 +805,7 @@ Keep this branch as a reproducible project record, not an archive of large
 rendered slide files. Track Markdown, scripts, maps, manifests, compact
 reports, and small evidence. Keep rebuildable full-size PPTX/PDF/render files
 in ignored `out/.build/`; keep full native batch decks in the shared Drive
-project root and only small test decks in `Pilots`. Verify file ID, type,
+project root and every temporary/intermediate/test/review deck in `Pilots`. Verify file ID, type,
 parent, and size before relying on a Drive artifact; never assume an untracked
 local file has been uploaded.
 
@@ -908,7 +912,8 @@ remains user-owned and must not be edited unless the user says to do so.
 - [Temporary local render and audit work](out/.build). Keep rebuildable PPTX,
   PDF, render, and transfer files here, ignored by Git. Keep durable scripts,
   maps, manifests, and compact reports in `combined/`; keep only small live
-  test decks in Drive `Pilots` and full-batch WIP/accepted native decks in the
+  temporary, intermediate, and review decks in Drive `Pilots` and the 16
+  full-batch WIP/accepted native decks in the
   shared Drive root.
 Round 51–56b Google exports and review images were temporary ignored scratch
   and are not expected to remain after cleanup. Their durable review evidence

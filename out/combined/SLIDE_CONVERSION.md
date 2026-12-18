@@ -1,10 +1,20 @@
-## Current checkpoint — 2026-12-17, Batch 537 (source-side progress; API auth required for live Slides work)
+## Current checkpoint — 2026-12-18, Batch 6 Round 540 (live API review resumed)
+
+**Round 540 — outputs 176–182 source/build-state correction:** Fresh canonical Slides API reads at revision `qXV7zTZ_72WgDQ` confirm outputs 176–182 are seven clones of the order-10 source endpoint. The 7-page temporary API export was received through the Drive API and supported workspace receiver; all seven pages were individually inspected at 120 dpi. Output 176 has the complete Key Idea card and code, but omits all three arrows and all result marks. Output 177 adds two unheaded green shafts; 178 and 179 have the same two shafts; 180 has all three shafts but no arrowheads/results; 181 adds the top green check; 182 shows the final checks/X but omits the arrows. Thus these seven canonical clones do **not** form the correct cumulative sequence established by Round 517’s separately staged sequence, whose seven states retain the shortened Key Idea and cumulative arrows/check/X. Source page 10 endpoint does show all arrows and marks (exact source PDF image at `out/.build/wip-batch-06/round538-current-segment-171-175/source-page10-10.png`). Native API readback also confirms the card wording on current clones is the long source-endpoint wording, whereas the prior seven-state pilot used the concise “Use one oracle to test many inputs.” The canonical clones need reconstruction from the proven Round 517 sequence, after the current clone-to-state mapping and notes have been verified. Do not accept or delete any clone based on this visual pass. Review copy `1yEvsF7gEu4Q0t06W72nD7SnPnpu6tP4rsVQvnGDmXyc` is in Pilots; PDF/hash and images are retained under `out/.build/wip-batch-06/round540-current-segment-176-182/`.
+
+**Fresh live API state:** Google Slides API access has recovered. The canonical Batch 6 WIP remains 222 slides at revision `qXV7zTZ_72WgDQ`. A review copy (`10F7sxDwFsDRHxfET5jHmwmWtOg1CpfZ2ePR14tj5u6Q`) was made via Slides API and revision-guarded to outputs 171–175; a fresh outline confirms exactly five slides in source order: p49, p50, p51, p52, p53. The Slides thumbnail API still returns only an opaque pointer, so no visual claim is made from thumbnails. The PDF export was fetched through Drive API and materialized with the documented receiver inside `out/.build/wip-batch-06/round538-current-segment-171-175/`; it contains five pages. At 120 dpi, all five were inspected individually against the exact source render. Outputs 171–173 are readable and in bounds; output 173’s white-backed QuickCheck image and lack of arrows match source. Output 174’s close code-frame/bullet spacing is also present in source at comparable proportional spacing, not an introduced overlap. Output 175’s Answer-card collision is source-native. These are not WIP-introduced defects. This is a focused source-match check for these five slides, not full-batch acceptance.
+
+**Round 539 — outputs 176–180 visual check:** A fresh API copy was reduced with revision guard to exactly five slides, IDs `SLIDES_API11269375_0`, `_31`, `_62`, `_93`, and `_124`; API outline confirmed five slides and the PDF export contains five pages. All five were rendered at 120 dpi and inspected. They are identical cumulative copies of the same “Hypothesis: Properties” frame with identical answer card; only the two green indicator lines on the first two pages differ slightly by visibility/state. The card crosses in front of the lower dashed code-frame edge exactly as on the adjacent endpoint/source-family slide, and no text is clipped or off-canvas. This is a rendering/legibility note, not yet proof these are five distinct intended build states: source/build role and sequence remain unresolved. The review copy is in the Drive `Pilots` folder and its workspace PDF/render artifacts are retained under `out/.build/wip-batch-06/round539-current-segment-176-180/`.
+
+**Continued open work:** Exact order-7 event-to-visible-state reconciliation; order 9; outputs 187/192/195; roles of 21 diagnostic clones; source/build reconciliation across all slides; fresh full-deck visual review; independent second pass; notes, order and package gates. Batch 6 remains WIP and is not close to acceptance. The review copy and rendered artifacts are retained; no files were deleted and canonical slides were not changed.
+
+### Round 537 — order-7 source object crosswalk
 
 **Latest structural work:** Round 535 corrected the output 173 source comparison and extracted the 12-row order-7 playback sequence. Round 534's full read verified all 222 note pages and 9 pt runs. A separate full-read attempt for narrative completeness failed transiently at the connector transport; no soundtrack completeness result is inferred from that failure.
 
 **Round 537 source-side finding:** Inspected the API-received source PPTX slide 7's native text-body paragraphs. The framework text shape has eight actual paragraphs: PBT explanatory sentence; framework lead; Python/Hypothesis; JavaScript/fast-check; Haskell/QuickCheck; Java/jqwik; Rust/proptest; and “… and many more.” Keynote's 12 chunk records are not one-to-one paragraph indices and interleave those text changes with fast-check, QuickCheck, dragonfly, and Rust images. The source-object crosswalk resolves all four logo build IDs by geometry to distinct PPTX picture shapes 345–348 with maximum box deltas 0.007–0.290 pt; all eight text chunks resolve to the same editable PPTX text shape 341 with 0.008 pt geometry delta. The retained PPTX is a full endpoint, so these identities do not reveal chunk-specific text deltas or the appropriate cumulative static-slide count. The cumulative slide count must follow verified visible deltas and reasonable pacing, not equal 12 by default. The 12-row, locator-only crosswalk is `final-batches/batch-06-round537-order7-object-crosswalk.csv`. Exact chunk-to-visible-text delta and mapping to already present outputs remain unresolved.
 
-**Live API recheck:** `get_presentation_outline` for the canonical Batch 6 deck returned HTTP 401 `token_expired`. This confirms no current revision/order check, native-object mapping, export, or live edit can proceed until the connected Google account is reauthenticated. No URL or alternate downloader was used. Continue local source-audit tasks in the meantime.
+**Live API recheck at Round 537:** `get_presentation_outline` for the canonical Batch 6 deck returned HTTP 401 `token_expired`. Access has since recovered; see Round 538 above. No URL or alternate downloader was used.
 
 **Canonical API state:** Fresh Slides API outline confirms the canonical WIP deck `1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg` still has 222 slides at revision `qXV7zTZ_72WgDQ`. The current live-order reconciliation covers all 222 positions; its 201-row source map remains pre-clone. Original endpoint `p54` is live position 190. Fresh `get_slide` confirms the endpoint's native objects, text and geometry remain intact and its speaker notes include a `Soundtrack:` section and explicit 9 pt runs before `=====`. No canonical mutation occurred in Round 532.
 
@@ -3145,9 +3155,11 @@ batch size, API behavior, and review effort become measurable.
   decks/topics and the syllabus/homework sequence. Then complete Batch 1 in
   full—map, convert, repair, upload, read back, export, inspect every page,
   and document—before starting Batch 2. Repeat in order through Batch 16.
-- Put every full-batch deck, including WIP copies, directly in the shared
-  Google Drive folder root, one level above `Pilots`. Mark unfinished decks
-  `WIP - needs fixes`; use `Pilots` only for small isolated test sets.
+- Keep exactly the 16 deliverable batch decks (one per batch, WIP or accepted)
+  in the shared Google Drive root. Put all temporary, intermediate, test,
+  review, and diagnostic presentations in `Pilots`. Preserve them during
+  ordinary work; delete only through a separately approved cleanup. Mark
+  unfinished deliverable decks `WIP - needs fixes`.
 - Aim to keep a batch PDF below 10 MB when its natural conceptual boundaries
   allow it. Do not split a source deck or topic for size. If a real export
   exceeds the API transfer limit, use the documented API-only contiguous-copy,
@@ -3330,10 +3342,11 @@ order, editability, and notes, export a Google PDF, and compare every page
 with an exact-revision source PDF or the best available verified reference.
 Repair defects, record reusable conversion rules, and update the linked
 Markdown and maps. Finish Batch 1 completely before starting Batch 2, and
-continue in order. Put every full batch deck, including WIP copies, directly
-in the shared Drive root, one level above Pilots. Name unfinished decks `WIP -
-needs fixes`; keep improving the same native Google Slides deck there and
-rename it after acceptance. Use Pilots only for small isolated test decks.
+continue in order. Keep exactly the 16 full batch decks (WIP or accepted) in the
+shared Drive root, one per batch. Put every temporary, intermediate, test,
+review, and diagnostic deck in Pilots. Name unfinished deliverable decks
+`WIP - needs fixes`; keep improving the same native Google Slides deck and
+rename it after acceptance.
 Use existing PDFs first; consult out/MANUALLYCONVERT.md only after other
 reference options fail. Aim for batch PDFs below 10 MB when natural
 boundaries allow. If a real API export exceeds the limit, split it into
