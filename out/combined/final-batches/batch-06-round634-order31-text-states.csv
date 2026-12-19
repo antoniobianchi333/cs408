@@ -1,0 +1,6 @@
+stage,pilot_position,slide_object_id,visible_explanatory_chunks,original_static_baseline,source_bullets,api_text_readback,visual_review,speaker_notes
+1,60,SLIDES_API1401059210_0,opening explanation only,yes,2,verified,not yet rendered,retained baseline notes pending rewrite
+2,59,SLIDES_API898252228_0,opening + absolute-value heading,yes,2,verified,not yet rendered,retained baseline notes pending rewrite
+3,58,SLIDES_API2027720417_0,opening + absolute-value heading + equation,yes,2,verified,not yet rendered,retained baseline notes pending rewrite
+4,57,SLIDES_API1184543114_0,opening + absolute-value heading/equation + negation heading,yes,2,verified,not yet rendered,retained baseline notes pending rewrite
+5,56,SLIDES_API855824825_0,all five explanation chunks,yes,2,verified,not yet rendered,retained baseline notes pending rewrite
