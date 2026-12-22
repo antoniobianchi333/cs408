@@ -9,7 +9,7 @@
 
 # CS 408 slide conversion plan
 
-**Current Batch 6 checkpoint — 2026-12-22 Round 657:** Canonical remains 213 slides at `1s58jL0GvWnxMg`. Order 31's source chronology is five paragraph chunks, M2 arrow, M1 code, M1 label, M1 arrow, M2 code, M2 label. In the `Pilots` rebuild copy, Slides API verified `duplicateObject` on a slide ID: one adjacent clone, 101 remapped child IDs, notes preserved; Pilot revision is `jgkSRZuT2CeIMA` with 214 slides. The clone is only an API probe. Next build and inspect exact cumulative states through the Pilot, then integrate only after visual/source review. See [Round 657 runbook](combined/SLIDE_CONVERSION.md#round-657--order-31-slide-duplication-probe-and-live-pilot-state-2026-12-22).
+**Current Batch 6 checkpoint — 2026-12-22 Round 659:** Canonical remains 213 slides at `1s58jL0GvWnxMg`. The Round 656 rebuild Pilot in Drive `Pilots` is 220 slides at revision `BsJd6OKxyOIFlA`. Its new five text stages now include the first source bullet with the absolute-value equation and the second with the negation equation; fresh API export frames 61–65 were inspected. The first five Order 31 events are staged, but the seven later arrow/code/label events still need exact cumulative states, notes, and visual/source review. Older diagnostic stages remain preserved in the Pilot. No canonical state was changed. See [Round 659 checkpoint](combined/SLIDE_CONVERSION.md#round-659--order-31-text-stage-bullet-fix-and-current-pilot).
 
 **Historical Batch 6 checkpoint — 2026-12-19 Round 645 (superseded by Round 650):** This isolated Pilot's five text states passed their focused render check at that revision. Do not treat it as the current Pilot; see the live checkpoint below.
 
