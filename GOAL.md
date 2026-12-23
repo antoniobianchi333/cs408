@@ -63,6 +63,19 @@ Complete Batch 1 before starting Batch 2, then proceed in order through Batch
 
 ## Operating rules
 
+### Absolute file-retention rule
+
+**Never delete, trash, unlink, or otherwise remove any local or Google Drive
+project file unless the user explicitly requests a cleanup and then separately
+approves the exact full-path cleanup list.** Before deletion, create and present
+the exact path list and wait for explicit approval of those listed paths. A
+cleanup request without approval of the list, an earlier cleanup approval, or
+the file appearing temporary, failed, duplicate, obsolete, or superseded is
+not authorization. Delete only the approved listed files during that cleanup;
+preserve every other file. This applies to generated and intermediate files as
+well as source files. Do not delete files as part of ordinary slide repair,
+documentation, conversion, or upload work.
+
 - Pace Google Drive calls serially, leaving at least 5.5 seconds between calls.
   Use the connected Drive and Slides tools. **Never use `curl` or another shell
   or network downloader for Drive files or signed references.** Follow the

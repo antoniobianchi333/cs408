@@ -1,5 +1,9 @@
 # Pass 2 review procedure
 
+**File deletion rule:** Outside a user-directed cleanup, delete no files. During cleanup, delete only the exact paths the user reviewed and explicitly approved. This applies to every local and Google Drive project file, including temporary, failed, duplicate, obsolete, and superseded files.
+
+**Direct reminder — 2026-12-22:** The user has repeated this requirement countless times. Never delete any file unless they specifically instruct deletion during an explicit cleanup. First provide the exact full-path list and wait for explicit approval of those paths. A cleanup list alone is not permission. Delete only approved files and preserve every other local and Drive file.
+
 Pass 2 is a second review of a batch that has already passed its conversion acceptance checks. It adds a spoken soundtrack to every instructional slide and independently checks the full deck’s appearance against the current, exact-revision rendering and the mapped source/build evidence. Administrative dividers and announcements keep their existing notes.
 
 ## Soundtrack standard
@@ -18,4 +22,6 @@ Put the script at the start of the speaker notes as `Soundtrack: <spoken text>`,
 6. Rename the same Drive file with the suffix `- Pass 2` only after every slide, note, visual comparison, and revision has been checked. Confirm the final title and location through Drive metadata.
 7. Update README, PLAN, MANUALLYCONVERT, Drive access instructions, the conversion runbook, the batch acceptance record, and the live STATUS document. Then return to the WIP conversion queue. Do not begin another Pass 2 unless the user requests it.
 
-Keep all generated files inside the project workspace, normally under ignored `out/.build/`. Keep durable maps, ledgers, and documentation tracked under `out/combined/` or the established documentation paths. Do not delete cleanup candidates until the user approves the exact manifest.
+Keep all generated files inside the project workspace, normally under ignored `out/.build/`. Keep durable maps, ledgers, and documentation tracked under `out/combined/` or the established documentation paths. Never delete, trash, overwrite, or otherwise remove project files during Pass 2 or any ordinary work. Preserve failed, zero-byte, temporary, duplicate, obsolete, and superseded artifacts. File deletion is allowed only in a separate cleanup explicitly requested by the user, after sharing an exact-path manifest and receiving separate approval for that exact list; remove only listed files and keep the manifest. Without both request and exact-list approval, delete nothing. Slide-element removal through the Slides API is a presentation content edit, not project-file deletion.
+
+**User reaffirmation — 2026-12-22:** Do not delete any file unless the user explicitly requests a cleanup, is shown the exact-path list, and then explicitly approves deletion of the listed files. A list by itself does not authorize deletion. This requirement applies to every local and Drive project file, including files created during Pass 2.
