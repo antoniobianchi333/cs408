@@ -2,6 +2,10 @@
 
 # Connect Google Drive to Codex for CS 408
 
+## Live STATUS update cadence and timestamp
+
+Refresh the same Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must begin `Last updated:` and state the current local date/time in both Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`), with each time zone named. Update the times at the moment of the edit, then read the document back through the Docs API to confirm the timestamp is first and current. Follow the required field order in `GOAL.md`; include complete `out/MANUALLYCONVERT.md` and `out/PLAN.md` contents at the end of STATUS, in that order. Keep the local plan and live STATUS synchronized.
+
 ## Non-negotiable file deletion rule
 
 **Outside a user-directed cleanup, delete no files. During cleanup, delete only the exact paths the user reviewed and explicitly approved.** This applies to all local and Google Drive files, including temporary, failed, duplicate, obsolete, and superseded files.
@@ -1438,11 +1442,16 @@ Update the same document about hourly during sustained work and after major
 milestones, with approvals needed, usage percentages from `codex_usage.py`,
 current/near-term work, and the full current manual-conversion list and plan
 in the order specified by [`PLAN.md`](../PLAN.md#required-live-status-document).
+Place the latest update timestamp on the very first line, before the title or
+any other content. Include both Indianapolis local time
+(`America/Indiana/Indianapolis`) and Italy local time (`Europe/Rome`), each
+with date, time, and timezone/DST abbreviation. Refresh both timestamps on
+every update; do not append stale timestamp history. State explicitly when
+usage percentages are unavailable.
 Set every character, including section headings and the final paragraph mark,
 to Arial 8 pt. Bold or italic emphasis is allowed as long as it stays Arial
 8 pt.
-Write the STATUS `Updated:` timestamp in current Indianapolis local time
-(`America/Indiana/Indianapolis`) and label the timezone explicitly.
+Put the dual-zone `Last updated:` timestamp first, before the STATUS title.
 Before any future permission request, first try to update this Doc with the
 exact blocked operation and scope; use the actual platform approval flow only
 if the action remains blocked.
