@@ -1,5 +1,29 @@
 ## Historical checkpoint — 2026-12-22, Round 698 (superseded by Round 706)
 
+## Google Drive slide-byte access rule — 2026-12-24
+
+Slides and PDF bytes must be obtained through the connected Google Drive API workflow. Materialize API-returned file references only through an API-supported receiver into this workspace. Do not download Google Drive content or use an API-issued signed URL with curl, wget, Python `requests`, a browser, or another direct network method. If an API-issued file reference cannot be materialized using a supported receiver, keep it in Drive, continue work that does not need the bytes, and mark visual verification as pending. Do not retry with a direct downloader.
+
+### Batch 6 Round 941 — Order 24 outputs 28–30 visual and notes review
+
+Using the fresh Round 940 API-exported PDF at `out/.build/wip-batch-06/round940-output31-32-visual-check/presentation.pdf`, rendered outputs 28–30 at 120 dpi. Output 28's title and snoc code panel are readable and contained; output 29 adds “Not every mutant is interesting”; output 30 adds “Invalid mutants do not compile.” No clipping or new overlap appears. Slides API readback confirms each slide has a stage-specific professor-ready script, exactly one `=====`, original notes after the separator, and 9 pt runs. Updated live map rows 28–30. Focused visual/notes checks pass; exact source chunk membership and full Batch 6 acceptance remain open.
+
+### Batch 6 Round 941 continuation — outputs 34–36 static mutants
+
+Rendered outputs 34–36 from the same fresh 213-page API PDF at 120 dpi and compared their visible code variants with exact selected Fall PDF pages 20–22. Output 34 shows the invalid `return 0` mutant; output 35 shows the trivial `return last` mutant; output 36 shows the equivalent `null == head` comparison. Text and code fit and remain readable. Output 36's question extends into the upper code-panel area, matching the source composition and staying readable. Slides API notes readback confirms each has professor narration, one separator, preserved original notes, and 9 pt runs. Updated map rows 34–36. These source slides are static endpoints; no additional reveal states are inferred. Full batch review and acceptance remain open.
+
+### Batch 6 Round 941 continuation — Order 28 outputs 37–43
+
+Rendered outputs 37–43 from the same fresh current-revision API PDF at 120 dpi. Output 37 has the Original/M1 comparison baseline. Outputs 38–42 add, in order, the equivalent-mutant limitation, impractical perfect score, mutation-score definition, survivor importance, and survivor triage. Output 43 is the complete takeaway endpoint. All text is readable and within slide bounds; output 42's triage line wraps cleanly. The rotated blue takeaway card at output 43 overlaps part of the M1 panel as in the selected source composition; its text remains readable. Slides API readback for all seven notes confirms state-specific professor narration, one separator, preserved original suffix, and 9 pt runs. Updated source-map rows 37–43. Full event-to-object audit and batch acceptance remain open.
+
+### Batch 6 Round 940 — output 31–33 focused visual and notes verification
+
+The Round 939 edit was exported through the connected Drive API and materialized through the Google Slides skill's stdin receiver, without a direct URL download. The fresh canonical PDF is `out/.build/wip-batch-06/round940-output31-32-visual-check/presentation.pdf`, 7,538,462 bytes, SHA256 `4a910a42522e59e2a954efbddbaaa63f4a1b792749bcbffe9e596a05c5efd819`; `pdfinfo` confirms 213 pages. Outputs 31–33 were rendered at 120 dpi. The Trivial-mutant sentence on output 31 and the Trivial- and Equivalent-mutant sentences on output 32 now fit within the right slide boundary, remain readable, and do not collide with the code panel. Output 33's endpoint versions of both lines also fit. Slides API notes readback for output 32 confirms a professor-ready script, exactly one `=====`, original note text preserved below it, and 9 pt runs. Focused visual/narration check passes for these slides. Full source/build reconciliation and Batch 6 acceptance gates remain open.
+
+### Batch 6 Round 939 — output 31–32 bullet fit API update
+
+Prior raster review showed the long “Trivial mutants…” and “Equivalent mutants…” lines on outputs 31–32 extending beyond the right slide edge. Current Slides API outline/readback identified outputs 31–32 as `b6p20state4` and `b6p20state5`, with 36 pt text. An initial update targeted duplicate slides 34–35 by mistake; those four text objects were restored to 36 pt. A revision-guarded follow-up changed only the three intended text objects on outputs 31–32 to 30 pt, returning revision `xr4k2OgNz75pEg`. Round 940 API export/render verified the edits; see the immediately preceding entry. The outputs remain WIP pending broader source/build reconciliation and Batch 6 acceptance.
+
 **Latest direct reminder — 2026-12-22:** The user has reiterated this requirement countless times. Never delete any file unless the user specifically tells us to delete it during an explicit cleanup. First give the user the exact full-path list; wait for their explicit approval of those listed paths; then delete only those paths. No other instruction or routine task grants permission. This rule applies to every local and Google Drive project file.
 
 ## Non-negotiable file deletion rule
