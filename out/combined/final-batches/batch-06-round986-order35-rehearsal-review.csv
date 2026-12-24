@@ -1,0 +1,6 @@
+rehearsal_slide,native_slide_id,expected_source_state,visual_result,observed_issue
+1,r986_order35_state1,baseline plus A label,Fail,"Original panel and course text render; A panel shows only fragments/ellipsis, no A comparison code."
+2,r986_order35_state2,A label + B != comparison,Fail,B comparison appears; A code remains absent and B label appears prematurely.
+3,r986_order35_state3,A/B labels and B comparison,Fail,A loop code is absent; labels visible.
+4,r986_order35_state4,prior state + A loop condition,Fail,A loop condition appears; C panel still has stray content before its reveal.
+5,r986_order35_state5,complete endpoint,Fail,C decrement code appears but labels/code are incomplete or poorly grouped; endpoint is not source-faithful.

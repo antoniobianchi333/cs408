@@ -1,0 +1,10 @@
+source_order,build_id,build_chunk_order,build_chunk_index,build_chunk_archive_id,drawable_id,delivery,candidate_source_paragraph,candidate_native_object_ids,evidence_and_limit
+45,2130690,1,1,2130719,1962875,By Paragraph,Today heading,p69_i3897;p69_i3898,"The animated drawable references body text storage beginning with Today. Recap is a separate static title drawable."
+45,2130690,2,2,2130720,1962875,By Paragraph,"To automate testing, need to automatically generate inputs",p69_i3899;p69_i3900,"Index 2 aligns with the second body paragraph and current endpoint objects."
+45,2130690,3,3,2130721,1962875,By Paragraph,"A Hypothesis strategy is a hypothesis about what inputs matter",p69_i3901;p69_i3902;p69_i3903,"Index 3 aligns with the third body paragraph and its wrapped endpoint objects."
+45,2130690,4,4,2130722,1962875,By Paragraph,"Key idea: use nondeterministic functions for this!",p69_i3904;p69_i3905,"Index 4 aligns with the fourth body paragraph and live endpoint object."
+45,2130690,5,5,2130723,1962875,By Paragraph,"If the system has a strict precondition define a generator that always produces valid inputs",p69_i3906;p69_i3907;p69_i3908,"Index 5 aligns with the fifth body paragraph and its wrapped endpoint objects."
+45,2130690,6,6,2130724,1962875,By Paragraph,"Can build structured data by randomly choosing constructors and using recursion for sub-values",p69_i3909;p69_i3910;p69_i3911,"Index 6 is one body paragraph wrapped across two endpoint text objects."
+45,2130690,7,7,2130725,1962875,By Paragraph,"Next Time heading",p69_i3912;p69_i3913,"Index 7 aligns with the seventh body paragraph. Recap title is separate and static."
+45,2130690,8,9,2273462,1962875,By Paragraph,"Mutation-based input generation and fuzzing",p69_i3914;p69_i3918,"Index 8 is absent from the chunk list; index 9 is the eighth body text paragraph, the already-visible fuzzing bullet."
+45,2130690,9,10,2306836,1962875,By Paragraph,"But mostly midterm prep",r952_order45_final_bullet,"Index 10 is the ninth body text paragraph, absent from selected page 25/canonical p69. Pilot object and render show it after fuzzing; exact Keynote playback-frame membership remains open."

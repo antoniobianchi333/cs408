@@ -2,6 +2,12 @@
 
 # Connect Google Drive to Codex for CS 408
 
+## Mandatory API-only access rule
+
+**Never download or retrieve slide, PDF, image, or other file bytes directly from Google Drive. Always use the connected Google Drive or Google Slides API tools and their supported inline-base64/file-reference receiver workflow.** This applies to originals, exports, thumbnails, and large files. Do not use `curl`, `wget`, browser downloads, Python/JavaScript URL clients, direct HTTP requests to API-returned URLs, or local Drive sync. Do not open thumbnail `contentUrl` values outside the connected API tool. If an export is too large, use the API's supported streamed file reference or split the work into smaller API-backed exports; materialize only within this workspace. If no supported API path is available, record the blocker and do not substitute a direct downloader. The user has repeatedly stated this requirement; it is mandatory for all batches and future sessions.
+
+For visual inspection, use Slides API structure/notes readback and an API-exported PDF received through the documented workspace receiver. Local rendering of already API-materialized project artifacts is allowed. Do not claim visual verification based only on a URL or API metadata.
+
 ## Live STATUS update cadence and timestamp
 
 Refresh the same Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must begin `Last updated:` and state the current local date/time in both Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`), with each time zone named. Update the times at the moment of the edit, then read the document back through the Docs API to confirm the timestamp is first and current. Follow the required field order in `GOAL.md`; include complete `out/MANUALLYCONVERT.md` and `out/PLAN.md` contents at the end of STATUS, in that order. Keep the local plan and live STATUS synchronized.
@@ -93,6 +99,8 @@ Keep all received or generated files inside this project folder. See the
 for the detailed receiver and large-export instructions.
 
 ## Mandatory rule: slide and PDF bytes come through the API
+
+**Direct reminder — 2026-12-24:** Never download slides, PDFs, images, or source artifacts directly from Google Drive. Always obtain them through the connected Slides/Drive API and its supported receiver. Do not use URL downloads or another route.
 
 Never download any slide deck, PDF, slide image, thumbnail, or source artifact outside the connected Google Slides/Drive API workflow. This rule is mandatory for every batch and every review pass. Do not use `curl` (or any shell/network downloader) or fetch a URL returned by an API. Use API reads/exports and the supported API inline-base64 or receiver workflow to save bytes inside the project workspace. For oversized artifacts, split the deck into contiguous Slides API copies, then export and receive each segment through Drive API. Only after API receipt may local rendering or parsing begin. If the API workflow fails, record the blocker and continue with work that can be verified through the API.
 
