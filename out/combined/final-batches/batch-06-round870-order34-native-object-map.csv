@@ -1,0 +1,8 @@
+batch,canonical_output,canonical_slide_id,role,object_ids,source_build_chunk_order,source_event,disposition
+06,147,p30,M3 orange dashed frame,p30_i2097,1,wipe M3 panel,Exact visible M3 frame object; source drawable wipe 2916085 remains without a resolved archive object ID.
+06,147,p30,M3 numbered code lines,p30_i2110-p30_i2130,2,reveal M3 crash code,Editable line numbers and code lines including assert false at p30_i2125; preserve M3 endpoint code objects.
+06,147,p30,M3 mutant label,p30_i2168-p30_i2169;p30_i2174,3,reveal M3 label,Editable label runs for Mutant (m3); keep label hidden until event 3 in staged state.
+06,147,p30,M4 orange dashed frame,p30_i2131,4,wipe M4 panel,Exact visible M4 frame object; source drawable wipe 2916104 remains without a resolved archive object ID.
+06,147,p30,M4 numbered code lines,p30_i2144-p30_i2164,5,reveal M4 crash code,Editable line numbers and code lines including conditional assertion at p30_i2158; keep all lines grouped semantically as M4.
+06,147,p30,M4 mutant label,p30_i2165-p30_i2167,6,reveal M4 label,Editable label runs for Mutant (m4); keep label hidden until event 6 in staged state.
+06,147,p30,endpoint source image overlay,b6r604_p30_restoreframe,all,static source fidelity overlay,Full-slide image covers native objects and is the reason copied native stages previously rendered identically; removal exposes malformed/displaced imported objects. Preserve canonical endpoint.

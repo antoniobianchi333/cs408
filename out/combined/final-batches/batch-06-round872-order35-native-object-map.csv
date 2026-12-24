@@ -1,0 +1,6 @@
+batch,wip_output_slide,canonical_slide_id,source_keynote_order,source_build_chunk,source_drawable_id,source_build_text,canonical_native_object_ids,mapping_status,notes
+06,148,p31,35,1,2942394,Mutant (mA)*,p31_i2235;p31_i2236;p31_i2241,high confidence by visible text and mutant card position,Label is split into prefix m / A / closing parenthesis elements; object i2235 also contains "Mutant (m".
+06,148,p31,35,2,2945867,if (arr[i] != v){,p31_i2245,high confidence exact text match,Editable condition line in mutant B card.
+06,148,p31,35,3,2945861,Mutant (mb)*,p31_i2253;p31_i2254;p31_i2259,high confidence by visible text and mutant card position,Label is split into prefix m / b / closing parenthesis elements; object i2253 also contains "Mutant (m".
+06,148,p31,35,4,2942390,for (...; i >= arr.length; ...){,p31_i2227,partial exact visible text match,Editable mutant A loop condition line; adjacent code-color fragments i2229-i2233 require confirmatory membership before staging.
+06,148,p31,35,5,2947295,for (...; ...; i--){ plus Mutant (mc)*,p31_i2263;p31_i2267;p31_i2268;p31_i2269,high confidence by text and mutant C card position,Loop condition and split label; adjacent code-color fragments i2265 and possibly i2269 need visual/source geometry reconciliation.
