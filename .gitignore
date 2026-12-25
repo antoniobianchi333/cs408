@@ -29,6 +29,11 @@ _minted*
 # Scratch build tree: generated diagnostics, renders, and extracted inputs.
 /out/.build/
 
+# Rendered/review PNGs are local artifacts; do not add new PNGs to Git.
+# Intentional source PNGs already tracked remain tracked.
+*.png
+*.PNG
+
 # Page images rendered from source PDFs are review-only; keep the PDFs instead.
 /slides/f26-pdfs/*.png
 
