@@ -233,15 +233,23 @@ def geometry_match(bbox: tuple[float, float, float, float] | None,
             )
             area = max(cw, 0.0) * max(ch, 0.0)
             ranked.append((distance, area, obj))
-        elif height <= 0.5 and width > 0.5:
-            # A horizontal line target has a zero-height source box.
-            horizontal_gap = max(cx - (x + width), 0.0, x - (cx + cw))
-            vertical_gap = max(cy - y, 0.0, y - (cy + ch))
-            ranked.append((max(horizontal_gap, vertical_gap), cw * ch, obj))
-        elif width <= 0.5 and height > 0.5:
-            vertical_gap = max(cy - (y + height), 0.0, y - (cy + ch))
-            horizontal_gap = max(cx - x, 0.0, x - (cx + cw))
-            ranked.append((max(horizontal_gap, vertical_gap), cw * ch, obj))
+        elif (width > 0.5 and height <= 0.5) or (width <= 0.5 and height > 0.5):
+            # LineDrawForLine records can keep horizontal dimensions even
+            # when the authored line is vertical. Compare the source bounds
+            # in both orientations around its center against the destination.
+            source_center_x = x + width / 2
+            source_center_y = y + height / 2
+            candidates = [bbox, (
+                source_center_x - height / 2,
+                source_center_y - width / 2,
+                height,
+                width,
+            )]
+            distance = min(
+                max(abs(left - right) for left, right in zip(candidate, (cx, cy, cw, ch)))
+                for candidate in candidates
+            )
+            ranked.append((distance, cw * ch, obj))
         else:
             candidate = (cx, cy, cw, ch)
             distance = max(abs(left - right) for left, right in zip(bbox, candidate))
@@ -317,7 +325,11 @@ def main() -> int:
                 best = ranked[0] if ranked else (0.0, {})
                 runner = ranked[1] if len(ranked) > 1 else (0.0, {})
                 score, shape = best
-                accepted_shape = shape if score >= 0.35 else {}
+                is_line_draw = "LineDrawForLine" in row.get("effect", "")
+                # DrawnShapeArchive records can carry text from referenced
+                # neighboring objects. That text is not evidence that the
+                # build event targets the matching text box.
+                accepted_shape = shape if score >= 0.35 and not is_line_draw else {}
                 text_object_id = accepted_shape.get("pptx_shape_id", "")
                 geometry_object_id = geometry_object.get("pptx_shape_id", "")
                 table_object = {}
@@ -383,6 +395,7 @@ def main() -> int:
                     "runner_up_text_f1": f"{runner[0]:.4f}",
                     "review_status": (
                         "exact geometry locator; visually verify editable object" if geometry_is_exact and not text_object_id
+                        else "line-draw path identity unresolved; text references are not target evidence" if is_line_draw and not geometry_is_exact
                         else "no text located; map visual object manually" if not source_text
                         else "text match below 0.35; map source object manually" if score < 0.35
                         else "text locator only; verify source object and converted shape visually"
