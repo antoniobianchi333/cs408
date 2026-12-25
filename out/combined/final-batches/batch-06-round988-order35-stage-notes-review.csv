@@ -1,0 +1,6 @@
+pilot_slide,native_slide_id,expected_visible_state,notes_review,evidence
+148,r986_order35_state1,Prompt/original and mutant A label,Pass,"Stage-specific professor script introduces indexOf, identifies the three mutations, and asks students to propose tests."
+149,r986_order35_state2,Mutant A loop condition,Pass,"Script explains the reversed condition and a nonempty-array killing test, then previews mutant B."
+150,r986_order35_state3,Mutant B comparison,Pass,Script explains the != mutation and a one-element matching-array test that returns the wrong index.
+151,r986_order35_state4,Mutant C decrement loop,Pass,"Script explains the decrementing index and a test searching beyond index zero, then transitions to the outcome table."
+152,r986_order35_state5,Outcome table and Dump/Kiss/Marry definitions,Pass,"Script discusses the visible null, empty, and one-element rows, exception outcomes, and classification definitions."

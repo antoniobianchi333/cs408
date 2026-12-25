@@ -1,0 +1,9 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,93,b6p27r411s02,slide-093.png,Original and M2 panel visible; examples/text/arrows absent.,Incomplete recovery state,Keep for sequence reconciliation.
+06,94,b6p27r408v3s03,slide-094.png,Original, arrows, M2 label, and M2 code panel visible; M1 absent.,Incomplete recovery state,Keep for sequence reconciliation.
+06,95,b6p27r408v3s04,slide-095.png,Original panel, two arrows, and M2 code visible; labels and explanation missing.,Incomplete recovery state,Keep for sequence reconciliation.
+06,96,b6p27r408v3s05,slide-096.png,Original and M2 code panel visible; other source elements missing.,Incomplete recovery state,Keep for sequence reconciliation.
+06,97,b6p27r408v3s06,slide-097.png,Original and M2 code panel visible; M1 and source explanation absent.,Incomplete recovery state,Keep for sequence reconciliation.
+06,98,b6p27r408s01,slide-098.png,Arithmetic examples and Original panel visible in bounds.,Order 31 partial build candidate,Keep for sequence reconciliation.
+06,99,b6p27r408s02,slide-099.png,Arithmetic examples, Original panel, and both arrows visible.,Order 31 partial build candidate,Keep for sequence reconciliation.
+06,100,b6p27r408s03,slide-100.png,Arithmetic examples and Original panel visible; lower arrow remains visible.,Order 31 partial build candidate,Keep for sequence reconciliation.

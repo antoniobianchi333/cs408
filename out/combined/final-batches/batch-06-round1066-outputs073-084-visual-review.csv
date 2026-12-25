@@ -1,0 +1,9 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,73,b6p27_order31_state01,slide-073.png,Example fragment shows absolute-value text and no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,74,b6p27_order31_state02,slide-074.png,Example fragment shows negation text; no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,75,b6p27_order31_state03,slide-075.png,Arithmetic examples visible; no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,76,b6p27_order31_state04b,slide-076.png,Examples-only fragment with title; no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,77,b6p27_order31_state05,slide-077.png,Negation example visible; no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,78,b6p27_order31_state04,slide-078.png,Example text visible; no code panels.,Diagnostic fragment,Keep for reconciliation.
+06,79,b6p27_order31_state04c,slide-079.png,Arithmetic examples plus Original panel visible in bounds.,Recovery candidate; exact role unresolved.,Keep for reconciliation.
+06,80,b6p27_order31_original_only_clean,slide-080.png,Original code appears large at left; M1 code panel at upper right; no visible overflow.,Recovery candidate,Keep for reconciliation.

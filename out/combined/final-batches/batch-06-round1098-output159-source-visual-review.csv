@@ -1,0 +1,2 @@
+batch,round,output_slide,native_slide_id,api_revision,wip_render,selected_source,comparison_result,visual_disposition
+06,1098,159,p30,V0HTKBjbvhBhVQ,out/.build/wip-batch-06/round1015-order34-native/endpoint154-154.png,slides/f26-pdfs/10-408st-mutation-testing.pdf page 29,"Title, crash examples, Original/M3/M4 code panels, arrows, colors, panel positions and close overlaps match; no WIP-only clipping or geometry defect identified.",Source-native composition; keep unchanged. Clear prior repair flag.

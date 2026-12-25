@@ -1,0 +1,6 @@
+batch,round,output_slide,native_slide_id,api_revision,visible_state,notes_separator_count,notes_font_pt,original_suffix_preserved,source_event_mapping,disposition
+06,1080,50,b6p26state1,_e4ii3ujPx5P8g,Title and prompt baseline,1,9,true,Pre-paragraph baseline; dropbuild/photo timing remains unresolved,Notes pass; keep WIP
+06,1080,51,b6p26state2,_e4ii3ujPx5P8g,Adds Professor Delaware paragraph,1,9,true,First paragraph reveal; source chunk identity remains unresolved,Notes pass; keep WIP
+06,1080,52,b6p26state3,_e4ii3ujPx5P8g,Adds practical-fault paragraph,1,9,true,Second paragraph reveal; source chunk identity remains unresolved,Notes pass; keep WIP
+06,1080,53,b6p26state4,_e4ii3ujPx5P8g,Adds mutation strategy and type-safety explanation,1,9,true,Maps to later paragraph content; exact manual/automatic chunk boundaries unresolved,Notes pass; keep WIP
+06,1080,54,p26,_e4ii3ujPx5P8g,Selected full endpoint with a visible underline beneath the opening phrase,1,9,true,Distinct from output 53: live API has a separate line object p26_i1674 beneath the final phrase; exact source chunk/animation identity remains unresolved,Notes pass; preserve pending source-event reconciliation

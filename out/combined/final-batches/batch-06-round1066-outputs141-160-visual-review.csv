@@ -1,0 +1,19 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,141,b6p28round139_base,slide-141.png,Guard examples plus Original and M2/M3 panels fit; some text and panels are dense but legible.,Recovery/endpoint candidate,Source comparison needed.
+06,142,b6p28round181_baseNative,slide-142.png,"Raster composition shows explanation, Original panel, arrows, and M2 panel; blurry relative to native text.",Recovery diagnostic,Keep pending source reconciliation.
+06,143,b6p28round181_m2Native,slide-143.png,White page with only guard-condition text; most expected panels and arrows missing.,Incomplete recovery diagnostic,Keep pending source reconciliation.
+06,144,b6o33_state1,slide-144.png,Original panel and arrows visible; both mutant panels absent.,Progressive Order 33 state,No clear clipping.
+06,145,b6o33_state2,slide-145.png,M2 panel and label appear beside Original panel and arrows; readable and in bounds.,Progressive Order 33 state,No clear clipping.
+06,146,b6o33_state3,slide-146.png,"Variable-swapping explanation, examples, Original and M5 panels visible and in bounds.",Progressive Order 33 state,No clear clipping.
+06,147,b6o33_state4,slide-147.png,M5 label added; text and code panels fit.,Progressive Order 33 state,No clear clipping.
+06,148,b6o33_state5,slide-148.png,M6 panel and label visible with M5 and Original; composition fits.,Progressive Order 33 state,No clear clipping.
+06,149,b6o33_state6,slide-149.png,Variable-swapping endpoint with both mutant panels and arrow; readable and in bounds.,Order 33 endpoint,No clear clipping.
+06,150,p29,slide-150.png,"Variable-swapping endpoint shown as raster; readable, with slight softness.",Selected source endpoint,No visible overflow.
+06,151,b6o34_state1,slide-151.png,Crashing explanation and Original panel visible; text and arrows in bounds.,Progressive Order 34 state,No clear clipping.
+06,152,b6o34_state2,slide-152.png,Crashing explanation and Original panel remain; empty orange dashed M3 panel is added.,Progressive Order 34 state,No overflow.
+06,153,b6o34_state3,slide-153.png,Crashing explanation and Original panel remain; M3 code is added inside upper orange panel.,Progressive Order 34 state,No clear clipping.
+06,154,b6o34_state4,slide-154.png,Crashing explanation and Original panel remain; M3 label is added and fits at panel bottom.,Progressive Order 34 state,No clear clipping.
+06,155,b6o34_state5,slide-155.png,M3 frame/code/label remain; empty M4 frame is added below with visible separation.,Progressive Order 34 state,No panel collision in this progressive state.
+06,156,b6o34_state6,slide-156.png,M3 frame/code/label remain; M4 code is added inside lower orange panel and remains readable.,Progressive Order 34 state,No clear clipping.
+06,157,b6o34_state7,slide-157.png,M3 and M4 frames/code remain; M4 label is added at lower panel bottom. Direct full-size comparison with native Pilot page 232 confirms the stage.,Progressive Order 34 state,No visible collision or overflow.
+06,158,p30,slide-158.png,Selected static source endpoint: Original and both mutant panels/code/labels with prompt; source endpoint is distinct from the seven build states.,Selected source endpoint,No visible clipping.

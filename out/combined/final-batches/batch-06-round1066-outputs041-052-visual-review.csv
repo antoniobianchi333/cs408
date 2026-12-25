@@ -1,0 +1,13 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,41,b6p15state5,round1066-current-render/slide-041.png,Survivor-triage bullet appears and wraps within canvas; code comparison remains readable.,Progressive state.,No definite clipping.
+06,42,p15,round1066-current-render/slide-042.png,Full text and comparison panels fit; dense lower composition remains readable.,Endpoint; exact source comparison remains open.,No definite clipping.
+06,43,p24,round1066-current-render/slide-043.png,Large rotated blue takeaway card crosses and obscures the mutant code panel and label; card text is readable.,"Current output p24 matches retained API-received source render page 23 in text, Original/M1 panels, card size/angle/overlap, and crop. Older Round 654 source filename label differs (12-408st vs live-map 10-408st), so reconcile source identity.",Source-native overlap; no visual repair indicated.
+06,44,b6p25state1,round1066-current-render/slide-044.png,Struck-through title and list-node diagrams appear in bounds.,Source composition review remains open.,No definite clipping.
+06,45,b6p25state2,round1066-current-render/slide-045.png,Two linked-list examples fit and remain readable.,Progressive state.,No visible defect.
+06,46,b6p25state3,round1066-current-render/slide-046.png,First cons explanation appears; wraps within slide.,Progressive state.,No visible defect.
+06,47,b6p25state4,round1066-current-render/slide-047.png,Second cons explanation appears; text and diagrams are in bounds.,Progressive state.,No visible defect.
+06,48,b6p25state5,round1066-current-render/slide-048.png,Snoc explanation appears; text fits and diagrams remain visible.,Progressive state.,No visible defect.
+06,49,p25,round1066-current-render/slide-049.png,Two list diagrams and snoc equation are readable and in bounds.,Endpoint frame.,No visible defect.
+06,50,b6p26state1,round1066-current-render/slide-050.png,"Title, prompt, dunce-cap graphic, and portrait are readable and in bounds.",Order 30 baseline before paragraph reveals.,No definite clipping.
+06,51,b6p26state2,round1066-current-render/slide-051.png,Prompt plus first explanatory paragraph visible; text fits.,Progressive paragraph reveal.,Run fragmentation and lower-line spacing need source/event check.
+06,52,b6p26state3,round1066-current-render/slide-052.png,Prompt plus first two revealed explanatory paragraphs are visible (three bullet groups); text fits. No code panels are present.,Agrees with historical Round 942 record as a cumulative paragraph state. Exact mapping from nine source chunks to outputs 50–54 remains open.,Corrected misread: no panel collision; no visual repair indicated.

@@ -1,0 +1,6 @@
+pilot_slide_number,native_slide_id,expected_state,visual_result,observed_issue
+149,r991_o36_s1,rows 1 through 1,Fail,"Fresh API PDF page 149: mask geometry/color is wrong; first state also has mask spill below the table. Row reveal is incomplete/incorrect and not acceptable."
+150,r991_o36_s2,rows 1 through 2,Fail,"Fresh API PDF page 150: mask geometry/color is wrong; first state also has mask spill below the table. Row reveal is incomplete/incorrect and not acceptable."
+151,r991_o36_s3,rows 1 through 3,Fail,"Fresh API PDF page 151: mask geometry/color is wrong; first state also has mask spill below the table. Row reveal is incomplete/incorrect and not acceptable."
+152,r991_o36_s4,rows 1 through 4,Fail,"Fresh API PDF page 152: mask geometry/color is wrong; first state also has mask spill below the table. Row reveal is incomplete/incorrect and not acceptable."
+153,p32,complete endpoint,Pass,"Full endpoint table is visible with source artwork and cell content; this is the unchanged source endpoint."

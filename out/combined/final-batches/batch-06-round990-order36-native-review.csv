@@ -1,0 +1,5 @@
+pilot_slide_number,native_slide_id,expected_state,visual_result,observed_issue
+150,r990_o36_s1,null row only,Fail,"Fresh 120 dpi Drive API PDF page 150 shows missing table grid/cell fills and incomplete or floating text after inherited full-slide image removal; stage is not acceptable."
+151,SLIDES_API879140539_6,null and empty-array rows,Fail,"Fresh 120 dpi Drive API PDF page 151 shows missing table grid/cell fills and incomplete or floating text after inherited full-slide image removal; stage is not acceptable."
+152,SLIDES_API879140539_3,null, empty-array, and [1] rows,Fail,"Fresh 120 dpi Drive API PDF page 152 shows missing table grid/cell fills and incomplete or floating text after inherited full-slide image removal; stage is not acceptable."
+153,SLIDES_API879140539_0,all four rows,Fail,"Fresh 120 dpi Drive API PDF page 153 shows missing table grid/cell fills and incomplete or floating text after inherited full-slide image removal; stage is not acceptable."

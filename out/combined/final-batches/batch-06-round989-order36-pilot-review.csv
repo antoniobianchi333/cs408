@@ -1,0 +1,6 @@
+pilot_slide_number,native_slide_id,expected_state,visual_result,observed_issue
+150,r988_o36_s1,cumulative table rows 1–1,Fail,Fresh API PDF shows broad white bands across table; intended row reveal not established. Pilot remains diagnostic and unintegrated.
+151,r988_o36_s2,cumulative table rows 1–2,Fail,Fresh API PDF shows broad white bands across table; intended row reveal not established. Pilot remains diagnostic and unintegrated.
+152,r988_o36_s3,cumulative table rows 1–3,Fail,Fresh API PDF shows broad white bands across table; intended row reveal not established. Pilot remains diagnostic and unintegrated.
+153,r988_o36_s4,cumulative table rows 1–4,Fail,Fresh API PDF shows broad white bands across table; intended row reveal not established. Pilot remains diagnostic and unintegrated.
+154,r988_o36_s5,cumulative table rows 1–5,Fail,Fresh API PDF shows broad white bands across table; intended row reveal not established. Pilot remains diagnostic and unintegrated.

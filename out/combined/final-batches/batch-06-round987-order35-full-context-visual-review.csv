@@ -1,0 +1,6 @@
+pilot_slide,native_slide_id,expected_state,visual_review,evidence
+148,r986_order35_state1,A label,Pass,Mutant cards clean; frame and label fit.
+149,r986_order35_state2,A label + B comparison,Pass,New comparison is separated from placeholders; all in bounds.
+150,r986_order35_state3,A/B labels and B comparison,Pass,Both labels and comparison fit their cards.
+151,r986_order35_state4,prior state + A loop condition,Pass,A condition readable and clear of placeholder strokes.
+152,r986_order35_state5,complete endpoint,Pass,C code and label fit; all mutant cards clean.

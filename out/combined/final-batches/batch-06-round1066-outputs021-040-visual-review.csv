@@ -1,0 +1,21 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,21,b6p9state3,round1066-current-render/slide-021.png,Three-panel meme visible in upper region; unused black area remains below.,Progressive meme state; no source mismatch observed at this scale.,No clipping found.
+06,22,p10,round1066-current-render/slide-022.png,Three-panel meme fills most of canvas with black bands; text visible.,Source frame comparison remains open.,No clear clipping.
+06,23,b6p10state1,round1066-current-render/slide-023.png,Four-panel meme visible in bounds.,Progressive frame.,No clear clipping.
+06,24,p11,round1066-current-render/slide-024.png,Title, bullets, citations, and mutant panel visible; all remain in bounds though dense.,Endpoint frame; source comparison remains open.,No clear clipping at current scale.
+06,25,b6p11state2,round1066-current-render/slide-025.png,Title punctuation and text visible; citations and lower mutant panel remain in frame.,Progressive reveal.,No clear clipping.
+06,26,b6p12state1,round1066-current-render/slide-026.png,Coupling-effect text and original/mutant examples fit; lower panels near bottom margin.,Progressive state.,No clear clipping.
+06,27,b6p12state2,round1066-current-render/slide-027.png,Arrow annotations appear between explanation and lower mutant panels; readable and in bounds.,Progressive state.,No clear clipping.
+06,28,p12,round1066-current-render/slide-028.png,Full coupling-effect endpoint with three mutant panels visible; layout dense but readable and in bounds.,Source endpoint; exact build reconciliation open.,No clear clipping.
+06,29,b6p13state1,round1066-current-render/slide-029.png,Title and code panel visible; large open whitespace matches reveal state.,Progressive state.,No visible defect.
+06,30,b6p13state2,round1066-current-render/slide-030.png,Invalid-mutant bullet appears; text and code panel in bounds.,Progressive state.,No visible defect.
+06,31,b6p13state3,round1066-current-render/slide-031.png,Trivial-mutant bullet appears; text and code panel in bounds.,Progressive state.,No visible defect.
+06,32,b6p13state4,round1066-current-render/slide-032.png,Equivalent-mutant bullet appears; text and code panel in bounds.,Progressive state.,No visible defect.
+06,33,b6p13state5,round1066-current-render/slide-033.png,Question prompt appears left of code panel; wrapped text fits and remains readable.,Progressive state.,No visible defect.
+06,34,b6p14state1,round1066-current-render/slide-034.png,Faulty implementation example appears in code panel; code is readable and in bounds.,Progressive state.,No visible defect.
+06,35,b6p14state2,round1066-current-render/slide-035.png,Second code change appears; panel remains in bounds and readable.,Progressive state.,No visible defect.
+06,36,b6p14state3,round1066-current-render/slide-036.png,Third code change appears; panel remains in bounds and readable.,Progressive state.,No visible defect.
+06,37,b6p15state1,round1066-current-render/slide-037.png,Original and mutant comparison panels fit near bottom of otherwise sparse slide.,Progressive state.,No visible defect.
+06,38,b6p15state2,round1066-current-render/slide-038.png,Explanation bullet appears above comparison panels; wraps cleanly.,Progressive state.,No visible defect.
+06,39,b6p15state3,round1066-current-render/slide-039.png,Kill-rate explanation appears; text and panels fit.,Progressive state.,No visible defect.
+06,40,b6p15state4,round1066-current-render/slide-040.png,Mutation-score explanation appears and wraps within canvas; panels remain visible.,Progressive state.,No visible defect.

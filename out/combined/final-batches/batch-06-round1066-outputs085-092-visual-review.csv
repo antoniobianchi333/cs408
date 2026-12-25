@@ -1,0 +1,5 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,85,b6p27r414s03,slide-085.png,Original and M1 panel visible; stray orange brace remains at far right.,Malformed recovery frame,Preserve pending source reconciliation and explicit cleanup authorization.
+06,86,b6p27r414s04,slide-086.png,Original and M1/M2 panels visible; stray orange brace remains near right edge.,Malformed recovery frame,Preserve pending source reconciliation and explicit cleanup authorization.
+06,87,b6p27r414s05,slide-087.png,White slide with no visible content.,Blank diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,88,b6p27r414s06,slide-088.png,Original panel and one arrow visible; source examples and mutant panels missing.,Incomplete diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.

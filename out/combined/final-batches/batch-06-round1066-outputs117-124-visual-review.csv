@@ -1,0 +1,9 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,117,b6p27_r403_s03,slide-117.png,Original panel, arrows, and M2 panel visible; M1 panel and examples absent.,Incomplete diagnostic,Keep for reconciliation.
+06,118,b6p27_r403_s02,slide-118.png,Original panel, two arrows, and M2 panel visible; examples and M1 absent.,Incomplete diagnostic,Keep for reconciliation.
+06,119,b6p27_r403_s01,slide-119.png,Original panel, two arrows, and M2 panel visible; examples and M1 absent.,Incomplete diagnostic,Keep for reconciliation.
+06,120,b6p27_r402_s06,slide-120.png,Original panel and M1/M2 panels visible; two arrows visible; M2 label missing.,Incomplete diagnostic,Keep for reconciliation.
+06,121,b6p27_r402_s05,slide-121.png,Original and M1/M2 code panels and two arrows visible; labels and explanation absent.,Incomplete diagnostic,Keep for reconciliation.
+06,122,b6p27_r402_s04,slide-122.png,Original and M1/M2 panels with two arrows visible; labels and explanation absent.,Incomplete diagnostic,Keep for reconciliation.
+06,123,b6p27_r402_s03,slide-123.png,Original and M1/M2 panels plus two arrows visible; labels and explanation absent.,Incomplete diagnostic,Keep for reconciliation.
+06,124,b6p27_r402_s02,slide-124.png,Original and M1/M2 panels with two arrows visible; labels and explanation absent.,Incomplete diagnostic,Keep for reconciliation.

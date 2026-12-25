@@ -1,0 +1,21 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,53,b6p26state4,slide-053.png,Progressive text includes operator examples and type-safety statement; all text fits.,Progressive state,No definite clipping.
+06,54,p26,slide-054.png,Full text and source images visible; title bullets and images fit canvas.,Selected PDF endpoint,No definite clipping.
+06,55,b6p27_r434_s01,slide-055.png,Transition title and first arithmetic example visible.,Order 31 first state,No visible defect.
+06,56,b6p27_r434_s02,slide-056.png,First operator example visible; no code panels yet.,Order 31 progressive,No visible defect.
+06,57,b6p27_r434_s03,slide-057.png,Negation example appears; both examples readable and in bounds.,Order 31 progressive,No visible defect.
+06,58,b6p27_r434_s04,slide-058.png,Original code panel appears below examples; panel and text fit.,Order 31 progressive,No visible defect.
+06,59,b6p27_r434_s05,slide-059.png,Original panel displayed with ample separation from examples; readable and in bounds.,Order 31 baseline,No visible defect.
+06,60,b6p27r434base,slide-060.png,Original panel and lower arrow; visible and in bounds.,Order 31 progressive event,No visible defect.
+06,61,b6p27r420s01,slide-061.png,Second arrow appears; both arrows remain in bounds.,Order 31 progressive event,No visible defect.
+06,62,b6p27r420s02,slide-062.png,M2 label appears at lower right; readable and in bounds.,Order 31 progressive event,No visible defect.
+06,63,b6p27r420s03,slide-063.png,M1 code panel appears; composition fits though top-right area is dense.,Order 31 progressive event,No definite clipping.
+06,64,b6p27r420s04,slide-064.png,M1 label appears; panel labels and arrows visible in bounds.,Order 31 progressive event,No definite clipping.
+06,65,b6p27r420s05,slide-065.png,M2 code panel appears below M1; both panels visible, but M2 label overlaps its lower panel edge.,Order 31 endpoint candidate,Potential label/panel collision; compare exact source.
+06,66,b6p27r420s06,slide-066.png,Examples-only fragment appears with large white area; no program panels.,Crosswalk says retained diagnostic,Keep for reconciliation.
+06,67,b6p27_order31_examples_only,slide-067.png,Examples-only fragment appears with large white area; no program panels.,Crosswalk says retained diagnostic,Keep for reconciliation.
+06,68,b6p27_r399_s01,slide-068.png,Only examples visible; no Original or mutant panels.,Crosswalk says diagnostic,Keep for reconciliation.
+06,69,b6p27_r399_s02,slide-069.png,Examples-only fragment visible; no program panels.,Crosswalk says diagnostic,Keep for reconciliation.
+06,70,b6p27_r399_s03,slide-070.png,Arithmetic examples visible; no code panels.,Crosswalk says diagnostic,Keep for reconciliation.
+06,71,b6p27_r399_s04,slide-071.png,Negation example added to examples-only diagnostic; text fits.,Crosswalk says diagnostic,Keep for reconciliation.
+06,72,b6p27_r399_s05,slide-072.png,Both arithmetic examples visible; no code panels.,Crosswalk says diagnostic,Keep for reconciliation.

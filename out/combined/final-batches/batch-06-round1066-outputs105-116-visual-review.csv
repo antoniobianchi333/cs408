@@ -1,0 +1,13 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,105,b6p27r408s08,slide-105.png,Arithmetic examples, Original and mutant panels, arrows, and labels visible; composition remains legible.,Order 31 candidate endpoint; source exactness unresolved.,Keep for sequence reconciliation.
+06,106,b6p27r408s09,slide-106.png,Only closing-brace fragments appear on otherwise empty white canvas.,Malformed diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,107,b6p27r408s10,slide-107.png,Arithmetic examples and Original panel visible; small isolated brace remains at right.,Malformed recovery state,Preserve pending source reconciliation and explicit cleanup authorization.
+06,108,b6p27r408s11,slide-108.png,Original panel and two arrows visible; examples and mutant panels absent.,Incomplete diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,109,b6p27r408s12,slide-109.png,Arithmetic examples and Original panel visible; isolated brace appears at right.,Malformed diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,110,b6p27r408s13,slide-110.png,Original and M2 panels visible; examples, M1, and arrows absent.,Incomplete recovery state,Keep for reconciliation.
+06,111,b6p27r408s14,slide-111.png,Original panel, arrows, and M2 panel visible; examples and M1 absent.,Incomplete recovery state,Keep for reconciliation.
+06,112,b6p27r408s15,slide-112.png,Arithmetic examples, Original panel, and both arrows visible; mutant panels absent.,Incomplete diagnostic,Keep for reconciliation.
+06,113,b6p27r408s16,slide-113.png,White slide with no visible content.,Blank diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,114,b6p27r408s17,slide-114.png,White slide with no visible content.,Blank diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,115,b6p27r408s18,slide-115.png,White slide with no visible content.,Blank diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.
+06,116,b6p27r408s19,slide-116.png,White slide with no visible content.,Blank diagnostic,Preserve pending source reconciliation and explicit cleanup authorization.

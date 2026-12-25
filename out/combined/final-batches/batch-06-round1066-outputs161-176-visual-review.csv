@@ -1,0 +1,17 @@
+batch,output_slide,native_slide_id,review_source,visual_result,source_state_result,disposition
+06,161,b6o35_state2,slide-161.png,Second mutant excerpt appears; exercise prompt and panels remain readable.,Progressive Order 35 state,No clear clipping.
+06,162,b6o35_state3,slide-162.png,Third mutant excerpt appears; all prompt text fits.,Progressive Order 35 state,No clear clipping.
+06,163,b6o35_state4,slide-163.png,Exercise prompt and three mutant excerpts readable and in bounds.,Progressive Order 35 state,No visible defect.
+06,164,b6o35_state5,slide-164.png,Table and exercise prompt appear; title and table remain within canvas.,Progressive Order 35 state,No clear clipping.
+06,165,p31,slide-165.png,Prompt and four-row result table appear; some image text is soft but readable.,Selected source endpoint,No clipping found.
+06,166,b6o36_state1,slide-166.png,Strong-versus-weak title and initial note visible.,Progressive Order 36 state,No visible defect.
+06,167,b6o36_state2,slide-167.png,First additional bullet “Can be too strong” appears; fits.,Progressive Order 36 state,No visible defect.
+06,168,b6o36_state3,slide-168.png,Solution to compare intermediate program states appears; wrapped text remains in bounds.,Progressive Order 36 state,No visible defect.
+06,169,b6o36_state4,slide-169.png,Definition of weakly killing a mutant appears; long paragraph remains in bounds.,Progressive Order 36 state,No clear clipping.
+06,170,p32,slide-170.png,Selected endpoint adds Pro and Con bullets; all text visible and within canvas.,Selected endpoint,No visible defect.
+06,171,b6o37b_state1,slide-171.png,"First explanatory bullet, “mutants may correspond to faults but not cause observable failures,” visible.",Progressive Order 37 state,No visible defect.
+06,172,b6o37b_state2,slide-172.png,Adds “Can be too strong” bullet; clear and in bounds.,Progressive Order 37 state,No visible defect.
+06,173,b6o37b_state3,slide-173.png,Adds solution: compare intermediate program states.,Progressive Order 37 state,No clear clipping.
+06,174,b6o37b_state4,slide-174.png,Adds weak-kill definition; long wrapped text remains in bounds.,Progressive Order 37 state,No clear clipping.
+06,175,b6o37b_state5,slide-175.png,Adds Pro: more sensitive fault detection; prior statements retained.,Progressive Order 37 state,No clear clipping.
+06,176,b6o37b_state6,slide-176.png,Adds Con: requires run-time instrumentation; complete source endpoint follows at 177.,Progressive Order 37 state,No clear clipping.
