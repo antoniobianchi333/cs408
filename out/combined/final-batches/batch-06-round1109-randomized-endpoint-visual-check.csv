@@ -1,0 +1,10 @@
+output_slide,native_slide_id,kind,source_pdf_page,visual,notes
+211,p45,cover,1,"source-faithful; full-frame photo, title and quote visible",9 pt audit pending
+212,p46,static source frame,2,annotations/announcements readable and in bounds,9 pt audit pending
+213,p47,order3 endpoint candidate,3,clean recap endpoint; matches selected Fall PDF,soundtrack + one delimiter + blank preserved original suffix; 9 pt
+214,p48,order4 endpoint,4,three large annotation arrows overlap recap content exactly as in source,soundtrack references arrows; page is image-only source; 9 pt notes
+215,b6p81state1,order5 first state,5,Last Time section only; readable/in bounds,9 pt audit pending
+216,p49,order5 endpoint,5,Today heading and prompt added; readable/in bounds,9 pt audit pending
+217,p50,static source frame,6,text and source research image visible; dense source image,9 pt audit pending
+218,p51,order7 endpoint candidate,7,endpoint content and logos match source; readable/in bounds,9 pt audit pending
+219,p52,source frame,8,dense code/list composition matching source,9 pt audit pending
