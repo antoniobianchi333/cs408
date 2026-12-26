@@ -31,7 +31,7 @@ _minted*
 
 # Temporary text fragments used to split Google Docs STATUS updates.
 # Keep curated cleanup-candidate manifests and source/course .txt files tracked.
-/out/combined/final-batches/status-round*-*.txt
+/out/combined/final-batches/status-round*.txt
 /out/combined/status-content-round*.txt
 /screen_log*.txt
 

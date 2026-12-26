@@ -1,11 +1,11 @@
-**Current API and retention checkpoint — 2026-12-26 03:51 EST (America/Indiana/Indianapolis) / 2026-12-26 09:51 CET (Europe/Rome):** connected Drive/Slides access is active. Canonical Batch 6 remains 263 slides at `V0HTKBjbvhBhVQ`. Order 3 Pilot remains separate at 291 slides/revision `kBCp7cc6y5DOgw`. Fresh API export verified all nine connected Oracle marks, matching source-object bounds and row positions. Remaining Order 3 work includes exact curve/flow and endpoint mapping, cumulative membership, early state membership/typography, and the 11 state-4 hidden/off-canvas probes. Continue through the remaining Batch 6 visual/narration, independent, package, order, and acceptance checks. Drive STATUS was refreshed at 03:51 EST / 09:51 CET. Preserve every file unless it is included in an exact cleanup list approved by the user.
+**Current API and retention checkpoint — 2026-12-26 08:31 EST (America/Indiana/Indianapolis) / 2026-12-26 14:31 CET (Europe/Rome):** Drive/Slides API access is active. Canonical Batch 6 remains 263 slides at `V0HTKBjbvhBhVQ`; Order 3 Pilot is separate at 291 slides/revision `seaI4ViCB0G80Q`. Fresh API PDF pages 222–224 were visually checked at 120 dpi after minimizer bullet-size corrections; states 9–11 notes have one separator and 9 pt runs. State 11's 25 pt Source Sans Pro Bold shrinker label fits inside its outline. Source/event and endpoint geometry checks and full-batch acceptance remain open. No project files deleted.
 
 
 **Mandatory API-only access rule:** Never retrieve slide/PDF/image bytes directly from Drive. Use connected Google Drive/Slides API tools and their supported file-reference or inline-base64 receiver workflow. Do not use `curl`, `wget`, browser downloads, or direct network clients. If a transfer fails, continue with a supported API receiver/export or smaller API-backed parts; never substitute a direct downloader.
 
-**Live STATUS cadence:** Update the Google Drive `STATUS` document about hourly and after major milestones. Its first line must give current Indianapolis and Italy date/time with named zones. Preserve the ordered fields from `GOAL.md`: approvals, code-usage percentages, current work/near-term plan, complete `out/MANUALLYCONVERT.md`, then complete `out/PLAN.md`. Verify the first line and content by Docs API readback. For this large document, use safe `insertText`/replacement requests; do not use broad `deleteContentRange` because it can truncate content after 500,000 characters. Keep local plan and STATUS synchronized.
+**Live STATUS cadence:** Update the Google Drive `STATUS` document about hourly and after major milestones. Its first line must give current Indianapolis and Italy date/time with named zones. Keep the concise fields in the user-requested order: approvals, code-usage percentages, current work/near-term plan, then links to detailed local records. The user later said STATUS is too long; do not paste complete local documents there. Verify the first line and content by Docs API readback. For this large document, use safe `insertText`/replacement requests; do not use broad `deleteContentRange` because it can truncate content after 500,000 characters. Keep local plan and STATUS synchronized.
 
-**Round 1208 STATUS connector result:** Docs API readback at revision `AIABs58tIy6a2pWAvDSC5z6M5yc4Ppk099lTPkQYqUEMEiDBgK3MywsF8hjiWm5k0fLIeEGXrGOo69gP69INif1gzGfIKJdZrlCqfXtOVjE` verified first line `Last updated: 2026-12-26, 01:44 EST (America/Indiana/Indianapolis) | 2026-12-26, 07:44 CET (Europe/Rome)`. The old curve-summary range was found by exact Docs text-range lookup, but both batchUpdate `replaceAllText` and `insertText` at its fresh index returned `FAILED_PRECONDITION`. The timestamp replacement succeeded. Current findings are therefore fully recorded locally but not in the STATUS summary. Complete current `out/MANUALLYCONVERT.md` and `out/PLAN.md` contents are also not appended; keep retrying supported small guarded updates later without broad `deleteContentRange`.
+**Round 1208 STATUS connector result:** Docs API readback at revision `AIABs58tIy6a2pWAvDSC5z6M5yc4Ppk099lTPkQYqUEMEiDBgK3MywsF8hjiWm5k0fLIeEGXrGOo69gP69INif1gzGfIKJdZrlCqfXtOVjE` verified first line `Last updated: 2026-12-26, 01:44 EST (America/Indiana/Indianapolis) | 2026-12-26, 07:44 CET (Europe/Rome)`. The old curve-summary range was found by exact Docs text-range lookup, but both batchUpdate `replaceAllText` and `insertText` at its fresh index returned `FAILED_PRECONDITION`. The timestamp replacement succeeded. The later user instruction that STATUS was too long supersedes the full-copy attempt. Keep the Drive document concise and link to current local records; no full-copy append is needed.
 
 
 **Historical project checkpoint — 2026-12-25 05:08 EST / 11:02 CET:** Drive root was verified with 16 deliverable batch decks: Batches 1–5 accepted, Batch 6 active WIP, and Batches 7–16 WIP. The user-approved cleanup removed 4,875 exact listed workspace paths; the companion ledger remains. Use the top-level [README status](../../README.md#current-project-status) and [plan](../PLAN.md) for current work. Dated checkpoints below are historical evidence.
@@ -18,7 +18,7 @@ For visual inspection, use Slides API structure/notes readback and an API-export
 
 ## Live STATUS update cadence and timestamp
 
-Refresh the same Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must begin `Last updated:` and state the current local date/time in both Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`), with each time zone named. Update the times at the moment of the edit, then read the document back through the Docs API to confirm the timestamp is first and current. Follow the required field order in `GOAL.md`; include complete `out/MANUALLYCONVERT.md` and `out/PLAN.md` contents at the end of STATUS, in that order. Keep the local plan and live STATUS synchronized.
+Refresh the same Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must begin `Last updated:` and state the current local date/time in both Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`), with each time zone named. Update the times at the moment of the edit, then read the document back through the Docs API to confirm the timestamp is first and current. Use the user-requested short format: dual-zone first-line timestamp, approvals, usage, current work/next steps, and links to the full local records. Do not append complete local documents. Keep the local plan and live STATUS synchronized.
 
 ## Non-negotiable file deletion rule
 
@@ -2537,13 +2537,12 @@ the command permission flow. Before any future command escalation, first write
 the exact action and scope into the live STATUS Doc; if that Docs update is
 itself blocked, use the platform permission flow.
 
-The STATUS Doc's required order remains: permissions, current usage from the
-helper, current work/near-term plan, complete `out/MANUALLYCONVERT.md`, then
-complete `out/PLAN.md`. Use Indianapolis local time and set every character to
-Arial 8 pt, including headings and emphasis. For a full refresh, read the
-current document revision and tab ID, replace the body from index 1, apply
-`fontSize=8` plus Arial to the inserted range, then read back the content and
-styles. Do not copy shell warnings or truncated output into the plan section.
+The STATUS Doc's concise field order is permissions, current usage from the
+helper, current work/near-term plan, then links to detailed local records. The
+user's later request that STATUS was too long supersedes the historical
+full-copy instructions above. Use Indianapolis and Italy local times on the
+first line, keep text Arial 8 pt, and verify the changed text by Docs API
+readback. Do not copy shell warnings or truncated output into STATUS.
 
 ## Round 127 pilot export and framed local PDF transfer
 
