@@ -1,0 +1,236 @@
+Docs, and its parent is the designated project folder. Update this same
+document about hourly during sustained work and after major milestones. Put the
+latest update timestamp as the first line, before the STATUS title and all
+other content. Include both current Indianapolis local time
+(`America/Indiana/Indianapolis`) and Italy local time (`Europe/Rome`), with
+date, time, and timezone/DST abbreviation. Refresh both clocks at every update;
+do not append old timestamp lines. Every
+update must put these items in order: permission approvals needed (or none
+pending), the current 5-hour and weekly usage percentages from
+`codex_usage.py` (state explicitly when unavailable), current work and near-term plan, the full contents of
+`MANUALLYCONVERT.md`, and the full contents of this plan. The status Doc
+belongs in the project root and is not a pilot artifact. Set every character in the STATUS Doc,
+including its headings and final paragraph mark, to Arial 8 pt. Bold and
+italic emphasis is allowed only if it keeps the same font and size. Before any future
+permission request, first try to update this Doc with the exact blocked action
+and scope. If that write is itself blocked, use the platform approval flow;
+do not send a substitute chat approval request.
+## Branch, restart, and publishing rules
+The intended working branch is `spring+2027+bianchi`, based on
+`others/fall+2026` at commit `900304aa` (2026-11-15). At the start of each
+session, check the actual branch and worktree; do not change remotes or Git
+config. The user handles staging, commits, and pushes. Never commit or push
+unless explicitly instructed. Keep durable project docs, scripts, maps,
+manifests, and compact evidence in Git; keep rebuildable full-size PPTX/PDF/
+render files under ignored `out/.build/` and full native decks in the shared
+Drive project root.
+The root `PROMPT.md` and `out/BRANCH_AND_HANDOFF.md` were temporary machine
+handoff files. Their useful instructions were consolidated into
+[`README.md`](../README.md), this plan, the Drive guide, and the conversion
+runbook; both were retired on 2026-11-29. Recreate handoff files only when the
+project is moving to another machine, using these maintained docs and the
+current STATUS as sources. `GOAL.md` is user-owned and must not be changed
+unless the user explicitly asks.
+The main project README was moved from `out/README.md` to the repository-root
+[`README.md`](../README.md) on 2026-11-29. The user has updated `GOAL.md` and
+removed the old `out/README.md` path; keep the root README as the maintained
+navigation hub. `GOAL.md` remains user-owned and must not be edited unless the
+user explicitly asks.
+**Working branch:** `spring+2027+bianchi`, based on the newest available
+course branch, `others/fall+2026` at `900304aa` (2026-11-15). Its selected
+documentation, scripts, and compact maps are being added; generated slide
+decks and PDFs remain local and unadded because of their size.
+This is the live plan for converting the selected Fall-first course material
+and complete older-only topics into reliable, editable Google Slides. The
+2,235-slide Spring-centered collection is a comparison baseline, not the final
+source list. Update this plan after each major milestone and about hourly
+during active work. Estimates are hands-on time unless noted; revise them as
+batch size, API behavior, and review effort become measurable.
+## Goal and fixed decisions
+- Use the newest available version of each topic or artifact. Include older
+  material only as a complete topic that newer sources do not cover; record
+  its source and version in the crosswalk.
+- Topic selection is complete for all 57 candidate rows. Do not repeat or
+  broaden that analysis. Use the complete Fall source wherever Fall covers a
+  topic, and include only complete older-only topics absent from Fall. The six
+  selected older-only units are the archived concurrency-testing lab
+  introduction, Verified Distributed Systems, Semantic/Latent Concurrency Bug
+  Detection, Record and Replay, Deterministic Execution, and Static Testing
+  Tools. Their decisions are in the [selection audit](combined/older-topic-selection-audit.csv).
+  Do not append isolated older examples or criteria to Fall-covered topics.
+- Use existing full-deck PDFs first and verify that they match the selected
+  Keynote revision. Manual PDF export by the user is a last resort. The current
+  [request list](MANUALLYCONVERT.md) has one open request for a complete exact-
+  revision PDF of Input Space Partitioning source slide 37; use the documented
+  full-deck procedure and clear the entry when fulfilled.
+- Preserve original order. **Never split an original source deck or a topic.**
+  A block boundary is valid only after a complete source deck and a complete
+  topic. Keep adjacent decks together when one topic spans them; keep an
+  entire deck together when it covers several topics.
+- First identify ordered, indivisible deck/topic groups. The final upload
+  target is **16 conceptual batches**, roughly one lecture week each. Let slide
+  counts and file sizes vary to preserve source-deck and topic boundaries.
+  Never cut a deck or topic to reach an equal-size target.
+- Use the current syllabus and course sequence to place batches. Consult the
+  previous course schedule to estimate roughly one class week per batch; keep
+  a topic whole when it spans the estimated week boundary.
+- The Introduction course schedule slide is user-owned. Do not edit its
+  schedule content or let that slide block agent work; the user will make that
+  correction directly.
+- Preserve text, code, shapes, diagrams, pictures, and notes as editable
+  objects where reliable. For text-fit problems, inspect width, height, and
+  insets before reducing font size. Keep an image fallback limited to the
+  smallest element that remains unreliable; whole-slide images are a last
+  resort.
+- Set speaker-note text to 9 pt on every slide, including slides without
+  authored notes. Preserve note wording. The batch builder creates editable
+  notes pages and gives each empty body a single ordinary-space run styled to
+  9 pt. Confirm every slide by native text-size readback; do not inspect notes
+  visually.
+- **Repair route:** build reproducible source repairs in the local PPTX, then
+  import and verify the Google PDF. Once the full WIP is uploaded, make
+  confirmed visual-only fixes in that same native deck to avoid unnecessary
+  full-deck re-imports. Rebuild/reconcile locally for source-content, build,
+  order, or structural changes, or when a source-side repair is needed to
+  preserve media through import. Paired page 2 and page 68 evidence and the
+  full-batch workflow are in the
+  [conversion runbook](combined/SLIDE_CONVERSION.md#full-batch-working-deck-workflow).
+- Convert meaningful instructional animation or reveal builds into
+  sequential static slides in the original build order. Map every generated
+  slide to its source slide and build state. Keep the expanded sequence within
+  its source deck/topic group; final output count can exceed 2,235.
+- Pace Google Drive calls serially. Leave at least 5.5 seconds between
+  import, structural read, export, and fetch operations, and wait longer after
+  slow responses or rate-limit signals. Validate each block before uploading
+  the next.
+- Set the 16 contiguous conceptual batch boundaries once, using whole source
+  decks/topics and the syllabus/homework sequence. Then complete Batch 1 in
+  full—map, convert, repair, upload, read back, export, inspect every page,
+  and document—before starting Batch 2. Repeat in order through Batch 16.
+- Keep exactly 16 deliverable full-batch decks (WIP or accepted) in the shared
+  Drive root, one per batch. Put all temporary, intermediate, test, review,
+  and diagnostic decks in `Pilots`. Mark unfinished deliverables
+  `WIP - needs fixes`.
+- Aim to keep a batch PDF below 10 MB when its natural conceptual boundaries
+  allow it. Do not change conversion batch boundaries to solve export-size
+  limits. Split only temporary contiguous verification copies through Slides
+  API, export each part through Drive API, then reconcile them to the full map.
+  A standalone >10 MB transfer test is not a project gate.
+- Keep this plan, the root [README](../README.md), and the runbook aligned with
+  verified evidence. The root README must link to every relevant project
+  Markdown file, script, and artifact folder.
+## Completed and verified
+- Round 14 imports `labs/lab1-archive/slides/lab1_intro.pptx` as the native
+  Google deck [Concurrency Testing Lab Introduction Pilot Round 14](https://docs.google.com/presentation/d/1tAObwDTGc_EJ6aD4nXIceRTPjc3vF63hOPDdxFdZ0WE/edit)
+  in the Drive `Pilots` folder. The source has 28 slides, no `p:timing` parts,
+  and no speaker-note parts. Native outline readback returned exactly 28
+  sequential slides and editable text; the Google PDF also has 28 pages.
+  Every page was inspected in the Google contact sheets and compared with a
+  local LibreOffice diagnostic rendering of the original PPTX. No layout or
+  clipping issue requiring repair was found. This is an older complete
+  concurrency-testing lab topic, not Fall's current fuzzing Lab 1. See the
+  [Round 14 runbook record](combined/SLIDE_CONVERSION.md#round-14--older-concurrency-testing-lab-introduction)
+  and [older-topic decisions](combined/older-topic-selection-audit.csv).
+- Round 4 remains the full 260-slide Part 1 comparison baseline.
+- Rounds 5–11 tested image recovery, code and text fit, arrows, CFG diagrams,
+  subset relations, and font-fit repairs with small Google imports.
+- Round 11 revision 4 covers combined slides 114–116. It keeps slide 114 as
+  an unchanged control and repairs the `Program Text`, `CFG`, `true`, and
+  `false` labels on slides 115–116. Google's export matches the Round 4
+  control at 120 dpi; text and slide order checks passed. The final native
+  deck, PDF, and page map are recorded in the
+  [Round 11 runbook entry](combined/SLIDE_CONVERSION.md#round-11--cfg-label-fit-with-original-fonts).
+- The Round 11 repairs preserve the original label fonts. Removing
+  unnecessary horizontal insets and disabling wrapping solved the split
+  labels. A local LibreOffice check substituted a wider font because Bebas
+  Neue was unavailable, so LibreOffice is an optional diagnostic renderer;
+  Google's PDF is the visual acceptance render.
+- The local [pilot audit script](combined/google-slides-pilot/audit_conversion_pilot.py)
+  passed Round 11 without a Linux PDF. It checked PPTX structure, page map and
+  order, unchanged control XML, Google PDF page count and text, and
+  pixel-identical control rendering. The audit does not replace visual review.
+- Native text replacement and readback passed on a disposable Round 10 copy
+  and on the requested Round 4 deck. On a disposable copy of Round 11 rev4,
+  `updatePageElementTransform` moved an imported arrow line by 1 pt and
+  readback confirmed the move; a second guarded update restored its exact
+  original transform. An `updateLineProperties` color change was rejected
+  with `INVALID_ARGUMENT` for that imported arrow. This establishes a tested
+  position edit for that object and a failure for that style update, not
+  general editability of all line objects. See the
+  [Google API evidence](combined/GOOGLE_DRIVE_ACCESS.md#verified-native-vector-object-edit).
+- The Google API roundtrip used serial calls with at least 5.5 seconds between
+  operations. Round 11 had no rate-limit response. Its final Google PDF is
+  242,663 bytes and has three 1,024 × 768 pages.
+- On November 24, 2026, the existing 232-slide editable Part 2 (slides
+  261–492) imported successfully to the shared Drive folder as native Google
+  Slides: [Part 2 scale-validation deck](https://docs.google.com/presentation/d/1CFsmvh6YcpiNkJJye8NR0fP2c_ScFlEAXSc8Mm9Yj3k/edit).
+  A native structure readback returned exactly 232 slides with IDs `p1`
+  through `p232` in order. Google generated one PDF export, 9,478,484 bytes;
+  its returned text begins with Data-Flow Coverage Criteria and proceeds to
+  Input Space Partitioning and the later source topics. The renderer found no
+  local `workspace_path`, so this is a structural/import pass, not a visual
+  pass. Do not count Part 2 as fully verified until that PDF is locally
+  available and compared page by page. The single export did not produce a
+  rate-limit response.
+- Round 15 established an explicit LibreOffice `.key`-to-PPTX path on Linux
+  and a native Google Slides import, but the Test Anatomy result is diagnostic
+  only because of layout defects and one unmapped slide. Its 37-page Fall PDF
+  is a useful visual baseline, but predates the latest Keynote member by a
+  month. See the [Round 15 record](combined/SLIDE_CONVERSION.md#round-15--fall-test-anatomy-linux-keynote-diagnostic).
+- The nine local editable batch PowerPoints now sit directly in
+  `out/combined/`, with ranges in `editable-parts-manifest.json`. All 17
+  Google presentations formerly at the shared folder root were confirmed by
+  metadata as pilots or disposable tests and moved into its `Pilots`
+  subfolder. The shared folder root is reserved for final batches. The local
+  and Drive locations are described in the
+  [pilot folder guide](combined/google-slides-pilot/README.md).
+- All project Markdown files, every relevant conversion/repair/audit script,
+  source map, manifest, and working folder are linked from the
+  [root README](../README.md).
+- The initial source crosswalk is at
+  [source-version-crosswalk.csv](combined/source-version-crosswalk.csv). It
+  maps the 19 Fall lecture PDFs and the separate Integration Testing Bad PDF
+  to candidate current sections. Use the source-deck and older-topic audits
+  for the recorded use/exclude decisions; this crosswalk remains a page-level
+  provenance and source-map aid. **Correction from the
+  metadata audit:** the Fall PDFs (August–November 2026) postdate the
+  Spring-centered Keynote candidates (January–August 2026). Use Fall content
+  as the latest source where it covers the same material; page/build-level
+  mapping remains open. The older-topic decisions are already recorded in the
+  selection audit.
+- On 2026-11-25 the repository was switched to `spring+2027+bianchi`, based
+  on the newest source branch, `others/fall+2026` at `900304aa`. Local tracking
+  branches were created for all four pre-existing branches so `git branch`
+  lists the full set.
+- The 20 Fall source PDFs (19 numbered lectures plus the Integration Testing
+  Bad draft, 956 pages total) are stored on `others/fall+2026` under
+  `slides/f26-pdfs/`. They were extracted into `out/.build/fall-source/`
+  without changing branches. All actual page counts matched the expected
+  counts; the compact audit is
+  [fall-source-metadata.csv](combined/fall-source-metadata.csv). All 57
+  candidate rows now have recorded use/exclude outcomes; exact source/build
+  mapping and conversion remain open.
+## Historical planned work and estimates
+This older roadmap records completed planning and checkpoints; it is not the live queue. Use the ordered next work and estimates at the top of this file.
+### Historical Batch 2 queue — Round 148 checkpoint
+1. Integrate the source-matched three-state native pilot for candidate outputs
+   295–297 / Fall PDF page 35 / Keynote slide 36 into the same root WIP.
+   Estimate: 20–40 active minutes plus paced Drive calls.
+2. Continue through complete source groups in map order, applying tracked local
+   and native repairs to the same root WIP. Re-read live Drive metadata and
+   revision before each write set.
+3. Integrate all 356 mapped rows, validate local package order and source/build
+   map coverage, and verify native order, objects, and 9 pt speaker notes.
+4. Export a fresh Google PDF and inspect every page against the best available
+   exact source. Repair the page 84 poster-size issue and other confirmed
+   defects, then accept Batch 2 only after every gate passes. Start Batch 3
+   only afterward.
+These are active-time ranges; Drive pacing and any repair reruns add elapsed
+time. Batch 2 remains unaccepted until every exit condition is evidenced.
+These estimates exclude waiting time between API calls and assume each pilot
+needs no unexpected repair cycle. Confidence is lower for untested Google
+behavior and for full-deck visual review.
+| Order | Work | Estimate | Exit condition |
+| ---: | --- | --- | --- |
+| 1 | **Complete 2026-11-25.** Record content-selection outcomes for all 57 source-deck candidates and the older-only topics. | 2–4 hours · medium | Every candidate has a use/exclude decision. Six complete older-only units are selected: archived Concurrency Testing Lab Introduction, Verified Distributed Systems, Semantic/Latent Concurrency Bug Detection, Record and Replay, Deterministic Execution, and Static Testing Tools. The mixed Regression/Integration and stale Fall 2025 Review decks are excluded whole. Do not repeat selection; exact source/build mapping is a batch conversion task. See the [source-deck audit](combined/source-deck-topic-audit.csv) and [older-topic audit](combined/older-topic-selection-audit.csv). |
+| 2 | **Complete 2026-11-25.** Resolve the concurrency build around combined slides 205–206 using the latest Keynote export and the existing Round 4 Google PDF. | 45–90 min · medium | Confirmed: Keynote export pages 19–20 and Google PDF pages 205–206 show the first comic panel followed by the complete comic. Two distinct picture/crop objects preserve the ordered build; no new import is needed. See the [build audit](combined/SLIDE_CONVERSION.md#animationbuild-audit-combined-slides-205206). |

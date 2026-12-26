@@ -1,0 +1,101 @@
+===== COMPLETE PLAN — 2026-12-26 Round 1206 =====
+
+**Current Batch 6 checkpoint — 2026-12-26 00:26 EST (America/Indiana/Indianapolis) / 2026-12-26 06:26 CET (Europe/Rome):** canonical WIP remains 263 slides at Slides API revision `V0HTKBjbvhBhVQ`. Order 3 Pilot `1EPWZVpgfBdCVoSYgiPmT55ygJlIRkGeKERNSfHsbth4` has 291 slides at current revision `MuOdlRWMn9dfyA`, with states 1–11 still staged in Pilot. The fresh 291-page API PDF is `out/.build/wip-batch-06/round1205-order3-arrows-fixed/presentation.pdf` (8,597,251 bytes; SHA256 `8bb632ebc76fc873593ff5f4102f88f3e9d6e886902f251207002070ac3e22b0`). State 4 arrows and state 5/6 progressive rows/curves are visually present; a focused source/output blue-mask comparison in the connector crop is IoU 0.974 for state 6 and 0.511 for state 5. Notes 9–11 were repaired: one actual `=====`, blank original suffix, no literal backslash-n, explicit 9 pt. State 5’s curve, exact cumulative object/chunk membership and source map reconciliation remain open. Canonical is unchanged. Next resolve the curve mapping, finish the 51-chunk state audit, then proceed with remaining Batch 6 visual/narration, independent, order and package gates. Work on Batches 7–16 follows acceptance. Estimate 12–20 focused hours, best 16.
+
+
+**Batch 6 Round 947:** Corrected output 200 (`b6p67_myturn`) to supplemental Randomized Testing Keynote order 26 / source slide `2262179`, with no selected Fall PDF page; output 199 is selected page 23. The decoded Keynote audit identifies one By Paragraph event. Corrected output 201/203 selected-PDF page fields to 24/25; the selected source has 25 pages. The Round 946 output-200 selected-page attribution to page 23 was erroneous and is superseded by this correction. Next reconcile output 201–213 and the earlier Order 31–35 candidates against exact source chronology, preserving recovery files. Batch remains WIP; complete source/event review and acceptance are still required.
+
+**Batch 6 Round 945:** Exact source comparison clears output 159 and output 170 flags. Current outline identifies outputs 206–209 as duplicate Order 31 examples-only diagnostics, output 210 blank, outputs 211–212 as image-only Order 32 recoveries, and output 213 as an Order 32 Original-only recovery copy. Reconcile these with source chronology and preserved valid sequences; do not delete. Batch 6 remains WIP pending Order 31–35, full source/event mapping and acceptance.
+
+**Batch 6 Round 943:** Outputs 152–157 passed focused visual/notes checks, with image/source fidelity still to reconcile. Continue at 158 and preserve the outstanding order-event gaps. Canonical revision `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 146–151 passed focused visual and note checks, but their source playback gaps remain: six Order 34 events around output 147, five Order 35 events at output 148, and Strong versus Weak supplemental order at 149–151. Continue with output 152 and maintain event-level reconciliation; do not infer completeness from readable endpoint slides. Canonical revision `MDWy3csXYfT54Q`, acceptance open.
+
+**Batch 6 Round 943:** Outputs 140–145 are duplicate/mixed/static/incomplete recovery slides and do not add verified Order 32 events. Continue at output 146, complete visual and notes checks, and reconcile all source event chunks before deciding sequence. Canonical revision `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 134–138 received focused visual/notes checks as readable Order 32 progression; output 139 is a duplicate diagnostic and must not extend the sequence. Continue output 140 onward and reconcile source events. Order 31 chronology remains unresolved. Canonical revision `MDWy3csXYfT54Q`; acceptance open.
+
+**Batch 6 Round 943:** Outputs 128–132 are repeated incomplete Order 31 diagnostics; output 133 begins Order 32 with the Original reset. Continue at output 134 through the active API export and reconcile both event sequences against source build chunks. Notes pass one-separator/9-pt checks. Canonical revision `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 122–127 were reviewed from the current API export and remain sparse/incomplete Order 31 diagnostics; note readback confirms one separator and 9 pt. Continue at output 128 and reconcile source build events before integrating any Order 31 states. Canonical remains `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 116–121 visually inspected from the fresh API export; the states remain sparse/incomplete and exact source-event order is unresolved. Speaker notes for all six read back with one separator and 9 pt text. Continue at output 122, then reconcile Order 31 before integration. Canonical revision `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 98–115 were inspected; the Order 31 tail contains repeated/sparse/incomplete states, not a proven cumulative sequence. Speaker notes read back with one separator and 9 pt. Continue with output 116 and reconcile exact build events before integration. Canonical remains 213 slides / `MDWy3csXYfT54Q`; acceptance remains open.
+
+**Batch 6 Round 943:** Outputs 86–97 were reviewed from the fresh API PDF; they are incomplete or malformed Order 31 diagnostics, with output 97 visibly clipped. Preserve pending source build-event reconciliation. Continue at output 98 and reconcile the source chronology before selecting cumulative states. Canonical remains 213 slides at `MDWy3csXYfT54Q`; acceptance is open.
+
+**Batch 6 Round 942:** Post-edit API PDF review has advanced through output 85. Outputs 80–82 are visually legible; outputs 83–85 are incomplete/malformed diagnostic states to preserve pending exact source-event reconciliation. Continue at output 86 and resolve the Order 31 source sequence before integrating any diagnostic slides. Canonical is 213 slides at `MDWy3csXYfT54Q`; batch acceptance remains open.
+
+**Batch 6 Round 942:** Focused API-export visual review has advanced through output 67. Outputs 62–66 appear legible/in bounds; exact build chronology is still open. Output 67’s title x position was aligned with the next cumulative states and verified against a fresh API export; the title-rule crossing is also present in the selected source. Continue review at output 68 from the Round 940 fresh API export and reconcile source events. Canonical remains 213 slides at `xr4k2OgNz75pEg`; acceptance gates remain open.
+
+**Batch 6 Round 942:** Outputs 50–55 passed focused visual and notes checks from the fresh Round 940 API export; output 51 stays flagged for fragmented text runs/lower-line spacing and exact source/build reconciliation. The live deck remains 213 slides at `xr4k2OgNz75pEg`. Continue from output 56 with a fresh API-backed review, while reconciling each sequence against source event order; then finish all remaining review and acceptance gates. See [Round 942](combined/SLIDE_CONVERSION.md#batch-6-round-942--outputs-5055-visual-and-speaker-notes-review).
+
+**Batch 6 visual-review correction — Round 453 (2026-12-16):** Fresh current 200-page API export renders for outputs 12–16 were visually compared with exact selected Fall source pages 7–9. The suspected checkmark/caption collisions recorded in stale map notes are not present: results sit beside T1/T2/T3 labels as in source; output 16 retains the source-native Observe/code overlap. Updated rows 12–16 in the live source map and added a five-row evidence ledger. Source/build chronology remains open; this corrects only the visual disposition. [Round 453 ledger](combined/final-batches/batch-06-round453-outputs012-016-visual-review.csv).
+
+**Historical Batch 6 checkpoint — Round 613:** This checkpoint predates Round 615; use the current checkpoint below.
+
+
+**Batch 6 source/visual review — Rounds 463–471 (2026-12-17):** Removed the detached `)` from output 141 and duplicate bullet from 138 with revision-guarded Slides API updates; fresh current API render confirms both. Output 66’s M2 code/frame/label layout was repaired via guarded Slides API updates and verified against source Keynote page 31. Current live 200-slide revision `7ArlN5tl2a_9rg`; fresh 200-page API PDF: 7,204,917 bytes, SHA256 `e81f38a211a921c7e6a2facfc27d25f99dad1edf6fdd6dd7efe34fc20094787b`. Corrected the one-page source offset for outputs 175–180 against exact selected Fall PDF pages 10–14 and the decoded Keynote build audit. Output 178’s overlap is source-native and matches page 12; output 179 matches page 13 Generating Inputs. Outputs 144–145 still clip/overlap; outputs 80–136 remain unresolved Order 31 diagnostics. Full 200-slide source/build review, independent visual pass, notes/order/package checks, and acceptance remain open.
+
+**Superseded Round 461–464 checkpoint (2026-12-17):** Live Slides API confirms 200 slides at revision `kRr1TThN7JRXgA`, matching the map order. Fresh API renders verified repairs to output 141 (removed detached parenthesis) and output 138 (removed duplicate bullet). The current PDF is 200 pages, 7,204,899 bytes, SHA256 `cb57028d25d06d92452af82b5c6f17a29573963ddb077b1068c7978940954400`, received through the Drive API inline-base64 receiver. Round 465 corrected the one-page source offset for outputs 175–180. Output 178 matches Fall page 12; its overlap is source-native and the former page-13 mismatch/reconstruction claim is withdrawn. Outputs 144–145 have clipping/overlap defects; 143–149 remain recovery candidates. Outputs 80–136 remain unresolved Order 31 diagnostics. Full-deck visual/source review and independent/package/order gates remain open; Batch 6 is not close to acceptance.
+
+# CS 408 slide conversion plan
+
+## Historical plan checkpoint — 2026-12-25 04:59 EST / 10:59 CET
+
+The latest source audit corrections, exact cleanup result, and remaining Batch 6 acceptance work are in the first checkpoint paragraph above and the current project status in `README.md`. This earlier API-render and disk-space snapshot is historical and superseded by the connected API check at revision `V0HTKBjbvhBhVQ` and the 2026-12-25 cleanup.
+
+## Immediate next steps — Batch 6 remains WIP
+
+1. Resolve exact source membership and endpoint geometry for the state-5 Grey-Box curve and reconcile chunks 13, 18, 48 and 50 against source PPTX objects and Keynote draw events.
+2. Audit every visible object across the 11 cumulative states against all 51 chunks, update the Pilot state map, and integrate only after the full event sequence passes. States 1–3 already have distinct scripts; states 9–11 notes were repaired and verified at revision `MuOdlRWMn9dfyA`.
+3. Resolve Order 7’s intermediate states and remaining source/build gaps. Keep source builds whole and ordered; use multiple static slides for meaningful steps.
+4. Complete the full visual and narration review, independent review, native order/source-map reconciliation, and package integrity checks for all 263 canonical slides.
+5. Rename Batch 6 as accepted only after every gate in `GOAL.md` passes; then proceed through Batches 7–16 in numerical order.
+
+**Remaining-time estimate:** about 12–20 focused hours for Batch 6; current best estimate about 16 hours. Recalibrate after the Order 3 visual repair and the next grouped review. Estimate excludes serialized Drive pacing and external wait time.
+
+## Historical checkpoint — 2026-12-24 17:12 EST / 23:12 CET
+
+This checkpoint is historical and superseded by the current plan checkpoint at the top of this file.
+
+## Immediate next steps — Batch 6 remains WIP
+
+1. Continue exact source/build chronology reconciliation against the current 263-slide API order and update map evidence only from verified source states.
+2. Review remaining slide visuals and professor notes; use connected API thumbnail/export paths and supported receivers. Mark full-deck review complete only after every page has fresh, inspectable evidence.
+3. Complete an independent review and validate native slide order, source map coverage, and package integrity.
+4. Rename Batch 6 as accepted only after every gate in `GOAL.md` passes.
+5. Continue Batches 7–16 in numerical order after Batch 6 is accepted.
+
+
+## Historical checkpoint — 2026-12-24, Round 993
+
+**Live STATUS cadence:** Update the Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must be `Last updated:` followed by the current local date/time and named zone for Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`). Keep those two times synchronized with the document edit and verify the first line by reading the document back through the Docs API. The STATUS document must include the complete `out/MANUALLYCONVERT.md` and `out/PLAN.md` after the summary fields, in that order. Use Google Docs API `insertText` for this content: `deleteContentRange` truncates content after 500,000 characters in this live document.
+
+The active objective remains all 16 batches. Drive root previously verified the 16 deliverables, with Batches 1–5 accepted and 6–16 WIP. Canonical Batch 6 is `1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg`, 218 slides at revision `z7ZsMdV7PYPigA`. Round 993 integrated Order 36 as outputs 149–152, followed by full endpoint `p32` at 153. The fresh full-deck API PDF was visually inspected at 120 dpi on all five pages; notes on the four inserted states pass script/separator/9 pt readback. Orders 34–35 remain Pilot-only; Orders 33 and 37–38, tail recovery reconciliation, and full batch gates remain open. All Drive bytes were accessed through the connected API and supported receiver. No files were deleted.
+
+## Immediate next steps — Batch 6 remains WIP
+
+1. Identify why removing the apparent full-frame graphic and native text from an Order 37 Pilot slide leaves the original composition in fresh API PDF output; use native inheritance/background/placeholder readback, then a verified one-slide export.
+2. Order 38’s eight chunks now map to exact native text pairs and callout IDs in the Round 995 audit. Build the seven meaningful cumulative prefixes in a Pilot, preserve the endpoint, and verify a fresh API export against selected Fall page 33.
+3. Reconcile Order 33 and canonical recovery outputs 205–218; synchronize every source-map row to current output positions.
+4. Finish full-deck source/build mapping, notes and visual review, independent second pass, and package/order validation. Rename Batch 6 only after every acceptance gate passes.
+4. Then continue Batches 7–16 in numerical order.
+
+The focused visual screen reaches output 213, but source chronology, state integration, and the final acceptance review remain incomplete.
+
+**Round 809 access/export check:** Verified Drive root contains exactly the 16 deliverable batch presentations: 1–5 accepted, 6–16 WIP. Corrected the earlier false 404: `XgeFJOtkE8Ob1A` is the canonical revision, not the file ID. Canonical file ID is `1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg`; API outline confirms 213 slides and revision `XgeFJOtkE8Ob1A`. The Pilot PDF export remains stalled: API returns 8,041,816 bytes inline, but active receiver process `6885` has no materialized file. Continue with source/API review; do not claim visual QA.
+
+**Round 766 update:** Pilot position 147 now has a native editable M5 code box and dashed orange frame, verified in a fresh 217-page API PDF. The code stays in bounds and the method signature stays on one line; positions 146–150 retain the intended order. This is partial editability only; the surrounding slide and other frames remain raster, so nothing is integrated. See [Round 766](combined/SLIDE_CONVERSION.md#batch-6-round-766--order-33-m5-native-code-reconstruction-probe). Continue native reconstruction of Order 33 in the Pilot.
+
+**Round 773 update:** M5 code/frame/label are native on Pilot state 3 and code/frame on state 4. State 5’s M6 panel is masked with native code and label. The exact canonical label transform puts the label inside the frame, but it overlaps the final code row; panel geometry still differs from source. Order 33 remains unaccepted and unintegrated. Canonical is unchanged at 213 slides. Continue the native panel repair and wider Batch 6 audit. See [Round 766 continuation](combined/SLIDE_CONVERSION.md#batch-6-round-766--order-33-m5-native-code-reconstruction-probe).
+
+**Round 801 update:** On the Pilot, moved the M6 label from y=9,550,000 to 9,000,000 EMU. API geometry readback places its box inside the dashed frame. A new complete API PDF export started, but transfer to the workspace receiver failed; no fresh render verifies the visual result. The label’s visual QA remains pending. The partial export is preserved. Canonical remains unchanged; nothing is integrated.
+
+## Non-negotiable file deletion rule
+
+**Direct instruction, reiterated 2026-12-23:** Never delete any file unless the user explicitly requests deletion during a cleanup. First provide the exact full-path list and wait for explicit approval of those exact paths. Delete only approved paths. This covers every local and Google Drive project file, including temporary, failed, duplicate, obsolete, and superseded files. No ordinary task, cleanup proposal, or earlier approval authorizes deletion.
+
+**Reaffirmed 2026-12-23:** Never delete, trash, unlink, or remove a local or Google Drive project file unless the user explicitly requests a cleanup, is shown the exact full-path list, and separately approves those exact paths. This includes temporary, failed, empty, duplicate, obsolete, and superseded files. A request to continue work or update documentation is not deletion permission. Preserve the cleanup manifest and all unapproved files. Without both explicit cleanup request and exact-path approval, delete nothing.
+

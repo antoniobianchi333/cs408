@@ -1,0 +1,230 @@
+review. Full current Google review has not established a repaired-slide
+percentage or remaining-defect count.
+Round 39 repaired Fault/Error PDF page 24 (candidate output 130), retaining
+its title as editable text while replacing only the image region. Page 61
+(output 202) has the exact Fall wording and fitted editable body; LibreOffice's
+substituted font wraps the first bullet one line more than the reference, with
+no overlap. Page 69 (outputs 224–225) has a repaired four-state layout. Before
+Round 43, the 142 original WIP slides were aligned to 142 candidate rows; the
+companion gap map recorded the other 130 build states at 31 anchors. Round 43
+integrated all 130. The 28 algorithmic map corrections and two exact-source
+image-mask ties are source/map alignments, not visual repairs.
+Round 40 confirmed 339 native 9 pt note runs on the original 142 slides,
+including whitespace anchors on the 66 formerly empty pages. Round 46's full
+native readback at `iFundVtnBZdjXg` verified all 272 notes pages, all notes
+objects, and 689 text runs; every run is explicitly 9 pt, with 411 blank-note
+anchors and no missing or differently sized runs. The per-slide metadata is
+in [the native notes audit](combined/final-batches/batch-01-round45-native-note-audit.csv).
+Never inspect notes visually. Round 45 applied 129 actual moves and 143
+same-position no-ops to the full WIP. Round 44 sent a same-position request for Pilot
+slide `p1` at index 0, and Google accepted it. Readback at revision
+`mwVhbcO6V10VyA` confirmed the original order of all 11 Pilot slides. A fresh
+272-ID WIP readback at revision `iFundVtnBZdjXg` exactly matches the expected
+candidate sequence. Round 47's historical scan found these visual issues:
+output 2's cover overlay; output 30's wrapped title; blank screenshot on 58;
+unexplained text on 59; empty bullet markers throughout many build states;
+missing/displaced diagram components in the Introduction page 26 and
+Fault/Error pages 65 and 73 build sequences; and a wrapped Modeling
+Computations title across outputs 166–192. Output 35's arrow direction needed
+high-resolution confirmation. Output 29 was the user-owned schedule slide
+`p26` and remained untouched. This historical queue is superseded by Rounds
+49–58 and the [Batch 1 acceptance record](combined/final-batches/batch-01-acceptance.md);
+these findings do not reopen Batch 1. Batch 2 is now active as recorded in the
+current status above and its [diagnostic](combined/final-batches/batch-02-diagnostic.md).
+Round 39 adds a source repair for Fault/Error PDF page 24 (candidate output
+130), retaining the title as editable text and replacing only its image
+region. It also restores the exact Fall wording and a fitted editable body on
+Fault/Error page 61 (candidate output 202); LibreOffice's substituted font
+wraps the first bullet one line more than the reference, without overlapping
+the state cards. Fault/Error page 69's four-state layout is also repaired in
+the local candidate (outputs 224–225). The current map is
+[`batch-01-round39-expanded-map.csv`](combined/final-batches/batch-01-round39-expanded-map.csv).
+Before Round 43, the 142 original WIP slides mapped in order to 142 candidate
+rows. The tracked correspondence map preserves that pre-integration alignment;
+the companion insertion-gap map records 130 build-state rows at 31 anchors.
+Together the maps cover all 272 candidate rows, now all present in the WIP.
+A full native page-element readback, including recursively collected group
+text and object IDs, and the tracked
+[reconciler](combined/reconcile_batch01_wip_candidate.py) corrected 28
+mappings relative to the initial Round 39 alignment; exact-source visual
+review corrected two image-mask ties, for 30 total. The current gap map has
+130 `source_build_state` rows at 31 insertion anchors. Every original source PDF page is represented in the current WIP. Before
+Round 43, Introduction page 26 was at state 8/9 and Fault/Error pages 65 and
+73 were at 7/7; Round 43 inserted the missing states, including the repaired
+page 26 diagram image. The overrides are recorded in
+[`batch-01-wip-visual-alignment-overrides.json`](combined/final-batches/batch-01-wip-visual-alignment-overrides.json).
+These mappings define structural integration, not visual repairs; the
+full-page repair count is still unknown.
+Round 40 set the existing WIP's speaker-note text to 9 pt on all 142 slides.
+Native readback confirmed 339 runs at 9 pt, including an ordinary-space run
+on each of the 66 previously empty notes pages. The notes-only write changed
+the revision to `81I4pqOtZCYd2A` without changing visible slide content or
+order; as of Round 40, the Round 34 PDF was the latest slide export. The tracked
+[`speaker_notes.py`](combined/speaker_notes.py) helper and both local builders
+now add a 9 pt notes page to every slide, including slides without authored
+notes. Do not inspect notes visually. The 272-slide package check confirmed
+272 notes pages and 117 whitespace anchors; the map and slide order remain
+unchanged. The user-owned schedule is original WIP object p26; the final candidate maps it
+to output page 29. Phase one did not target it. Preserve its content and do not
+edit it.
+Round 40 and Round 41's small API pilots verified `duplicateObject` with
+child-ID mapping, grouped-object deletion, `deleteText` on an editable text
+box, and `updateSlidesPosition`. Round 42 also verified native
+`deleteTableRow`, `replaceImage` with a local image sidecar, and `createImage`
+with a local image sidecar on small pilot slides. Round 41's 11-slide pilot is at
+`1qz2QdqzzT0m5tlSm1iS2LhOUHAKenZ0UonmSPU9z7R0` (revision
+`OrbahhG7xWvjMw` at last readback). This is operation evidence; Round 43 has since integrated the structure. Round 45 final ordering and Round 46 native 9 pt speaker-note metadata verification are complete; full-batch visual verification remains open. Google Drive Allow All Tools and the session-wide LibreOffice authorization are active. Earlier sandbox failures and the 2026-11-29 02:13 UTC platform-escalated usage read are historical. At the historical Round 52 checkpoint, `python3 codex_usage.py read` succeeded through the approved command prefix at 03:14 UTC without escalation: 5-hour usage 70% remaining and weekly usage 65% remaining. The current successful usage reading is recorded at the top of this plan. No permission is pending. If the helper fails in a future run, update STATUS first, then use the real platform approval flow if the command requires it; Drive Allow All and command prefixes do not replace that flow.
+Rounds 30–34 repaired and checked selected WIP pages in place, including
+pages 42–50, 64, 70, 87–90, 123–125, 132, and 139. The Round 28 eight-slide
+pilot's native readback and page-by-page Google PDF review remain valid for the
+page 2–3 and page 27 states. See the [Round 39 update](combined/SLIDE_CONVERSION.md#round-39--source-page-24-and-page-61-repairs).
+The user set the Google Drive plugin to “Allow all tools”; no approval is
+pending, and project Drive operations remain limited to the CS 408 folder.
+Session-wide `libreoffice --headless` authorization is active. Before any
+future permission request, first attempt to update `STATUS` with the exact
+action and scope; only use the platform's actual approval flow if blocked.
+The two generated source-deck dividers initially imported blank. The local
+builder's editable text boxes lacked explicit DrawingML rectangle geometry;
+Arial itself was present. A two-slide Google pilot confirmed that explicit
+`a:prstGeom` preserves both text boxes. The same two slides now display the
+exact filenames and topics in the WIP, with centered 24 pt bold and 28 pt
+regular Arial over a solid pale-yellow `#FFF2CC` background. The generator and
+batch instructions now enforce this style.
+The Course Grading slides at output pages 24–25 were also repaired in the
+Google WIP. Their Fall PDF uses an 80 pt Source Sans Pro title and 66 pt Bebas
+Neue table text; the imported cells had been 24 pt Arial and top aligned. The
+WIP now uses the source font sizes, middle alignment, and source-matched row
+heights on page 24. A two-slide import pilot confirmed that the table font,
+size, alignment, and row heights survive a fresh PPTX import. The title face
+maps to Arial on that import, so the full WIP keeps a native Source Sans Pro
+repair. See [Round 25](combined/SLIDE_CONVERSION.md#round-25--batch-1-course-grading-table-typography).
+**Speaker notes:** set notes to 9 pt on every slide, including slides without
+authored notes. Preserve existing note wording and other properties. The
+builder creates an editable notes page with a single ordinary-space run on an
+empty body and styles every note run at 9 pt. Confirm every slide by native
+text-size readback; do not inspect notes visually.
+### Historical build and repair checkpoints
+At the Round 27 checkpoint, the 111-page baseline had a 147-page partial
+candidate after nine expansions. Introduction PDF pages 2, 3, 4, 6, 12, 15,
+17, 18, and 27 had 2,
+3, 11, 7, 2, 9, 6, 2, and 3 cumulative states. The original 37 states across
+pages 4, 6, 12, 15, 17, and 18 passed local and Google PDF review. The new
+states on pages 2–3 and 27 passed local review and the Round 28 native Google
+pilot. Page 12's explicit Arial sizes, bullet glyphs, and line breaks
+survived import while remaining editable. Page 18's source article image now
+precedes its editable headline; Google needed a 31 pt text size and a small
+vertical adjustment. Its final line width and baseline closely match the
+Fall reference; font substitution leaves it slightly shorter vertically.
+The page 6 `~24` line remains unwrapped; page 17's Google-only coarse banner
+dash was repaired with a native `DOT` outline update on all six states. The
+one-chunk All at Once builds on pages 14 and 16 stay single static slides.
+The Keynote show trees are now decoded: Introduction has 92 ordered nodes,
+62 skipped, and 30 active; Fault/Error has 108 nodes, 29 skipped, and 79
+active. Every unskipped slide matches its Fall PDF page and LibreOffice
+candidate slide in order. This resolves the earlier count mismatch and active
+slide order. The Introduction reveals on PDF pages 4, 6, 12, 15, 17, and 18 have
+11, 7, 2, 9, 6, and 2 cumulative states. All 37 states were reviewed locally
+and in separate native Google pilots. Their PDFs have 11, 7, 2, 9, 6, and 2
+pages; every page was visually checked, and the final states closely match
+the Fall references. Page 18 retains a small Google font-substitution height
+difference. Its image-first/headline-second progression has passed local and
+Google PDF review. Page 17
+needed a native Google `DOT` line-style update after import. Page 16's
+single-chunk All at Once build adds no static state. At the Round 26
+checkpoint, six earlier expansions had raised the partial candidate from 111
+to 142 pages; Round 26 added two object-build sequences and the page 14
+classification, for 145 pages total. Ten of 52 build-containing slides were
+classified and 42 remained. Round 27 then recorded 147 slides, 11 classified
+builds, and 41 remaining. Round 35 recorded 19 classified builds and 33
+remaining. Round 36 recorded 37 classified, 15 remaining, and a 228-slide
+local candidate. Round 37 completed all 52 build dispositions and produced a
+272-slide candidate awaiting full review and structural reconciliation.
+Round 16 remains the completed 38-slide diagnostic: native readback confirmed
+ordered editable slides and notes on every page; all 38 pages have close
+visual review, and the local audit passes package/order/PDF-page/text checks
+with slide 6 as the control. Slide 21's newer System test material is retained
+although it is absent from the older September PDF. The 16-batch boundary
+outline is recorded. Each final batch gets a full-slide solid pale-yellow
+(`#FFF2CC`) editable divider before every original source deck, labeled with
+its exact filename and following topic; use 24 pt bold Arial for the filename
+and 28 pt regular Arial for the topic.
+Batch 1 local source repairs cover Introduction pages 2 and 17 and Fault/Error
+pages 65, 68, 73, 74, 76, and 77; the three diagram-region crops are documented
+last resorts. The uploaded full-batch native Google deck is the live surface
+for confirmed visual-only fixes. Keep the local PPTX and maps as the
+reproducible source, and rebuild/reconcile them when content, build states,
+order, or structure changes, or when a local repair is needed to preserve the
+intended result through import.
+Introduction page 2's local repair retains the orange Fall 2026 value; its
+final two-pass native repair is readable but renders that value black. On
+Fault/Error page 68, Google-first loses the source photo, while the local-first
+36 pt label repair preserves it and keeps both labels on one line. Keynote IWA
+scans found effect markers in 32 Introduction and 37 Fault/Error slide
+records; these are locator counts, not animation counts. Structural build
+order is decoded; meaningful static expansion remains open. Use local PPTX
+repairs by default and native Google Slides edits as a per-family backup when
+import-specific defects remain or Google-first evidence is stronger. Page 17
+  supports targeted Google-native repair for import-only differences; page 4
+  and 6 paragraph pilots confirm local repairs for their editable text-build
+  families. For the uploaded full batch, repair visual-only defects in the
+  same native WIP and use a local rebuild when content or structure changes.
+  Do not repeat the closed
+57-deck content-selection analysis. See the
+[Round 16 record](combined/SLIDE_CONVERSION.md#round-16--test-anatomy-repairs-and-google-review-complete),
+[Round 17 record](combined/SLIDE_CONVERSION.md#round-17--introduction-page-17-repair-pilot),
+[Round 18 record](combined/SLIDE_CONVERSION.md#round-18--batch-1-introduction-paragraph-build-pilot),
+[Round 19 record](combined/SLIDE_CONVERSION.md#round-19--batch-1-course-grading-paragraph-build-pilot),
+[Round 20 record](combined/SLIDE_CONVERSION.md#round-20--batch-1-course-objectives-paragraph-build-pilot),
+[Round 21 record](combined/SLIDE_CONVERSION.md#round-21--batch-1-introduction-mixed-bannerquestion-build),
+[Round 22 record](combined/SLIDE_CONVERSION.md#round-22--batch-1-introduction-page-18-imageheadline-build),
+and [Batch 1 diagnostic](combined/final-batches/batch-01-diagnostic.md).
+Round 14 imported the complete 28-slide archived concurrency-
+testing lab introduction into native Google Slides. Google readback returned
+28 slides in order with native text/slide objects. All 28 Google PDF pages
+were visually reviewed against a local diagnostic render of the source PPTX.
+The source has no notes parts or timed animations. Its Google PDF is 942,081
+bytes; the source map and review PDF/contact sheets are in the pilot folder.
+This validates a small direct-PPTX import for an older complete topic; it does
+not exercise animation expansion, speaker notes, or `.key` export.
+Round 13 imported the complete Fall Lab 1 fuzzing tutorial. Its 40 source
+slides became 62 ordered static slides after expanding 8/6/11 paragraph
+builds; one AFL screenshot zoom pair is also mapped as sequential states.
+Native readback confirmed 62 slides and editable text/native objects; notes
+were confirmed on a static slide and an expanded-build slide. All 62 Google
+PDF pages were visually reviewed. The Spring Lab 2 tutorial is superseded and
+comparison-only. Slide 2 follows the handout's October 30 deadline, while the
+syllabus table says November 3; retain that conflict for resolution before
+final integration.
+Round 13's 1,017,750-byte Google PDF was rendered using one bounded connector
+fetch; no `curl` or retry loop was used. Round 12 remains a technical pilot for
+older Test Case Minimization pages; Fall is the complete selected TCM source.
+The 205–206 concurrency build remains verified in the Round 4 Google PDF.
+Part 2 (232 slides) is native Google Slides; its rev3 PDF was compared with
+rev2, where 230 pages are pixel-identical and only the repaired panels on
+slides 214 and 216 differ. Content selection for all 57 candidates is now
+recorded; page/build source mapping remains open.
+All 20 files in `slides/f26-pdfs/` and the 57 Keynote packages are present in
+the active checkout, but they are not a one-to-one set of exact-revision
+pairs. The PDF coverage audit records missing and older references. A
+956-page text-overlap audit ranks Fall PDF pages against the current
+candidate; it is triage, not a content-selection decision. A visual
+pass separated older Symbolic Execution ranges into logic/CACC, symbolic,
+concolic, and MultiNyx topics. The first-pass deck audit maps all 57 Spring
+entries to Fall candidates (44 exact basenames, 12 topic/renumbering aliases,
+and the Spring Lab 2 tutorial to Fall Lab 1/fuzzing material). All 57 entries
+now have explicit content-selection outcomes. The five final comparisons
+resolved on 2026-11-25: select the latest available Final Review deck with
+Fall schedule repairs; include complete older Verified Distributed Systems
+and Semantic/Latent Concurrency Bug Detection units; exclude the older mixed
+Regression/Integration and Fall 2025 Review decks. Slide/build maps and
+conversion remain open. Before the Round 23 full-deck upload, the November 27
+read-only Drive root listing returned only `Pilots`. At that historical
+pre-Round-23 checkpoint, the 142-slide WIP deck had just been placed in the
+root; its placement is documented in the
+[Drive guide](combined/GOOGLE_DRIVE_ACCESS.md#pilot-and-final-batch-folder-organization).
+## Required live status document
+Keep one native Google Doc titled `STATUS` directly in the CS 408 project
+Drive folder root (`16vTRNocHa1rlPN1bii_w0b8Ce90XrFbn`), above `Pilots`.
+The [live STATUS document](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit)
+was created and verified on 2026-11-27; its ID is
+`1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU`, its MIME type is native Google
