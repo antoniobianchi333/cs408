@@ -1,4 +1,9 @@
-**Current Batch 6 checkpoint — 2026-12-26 09:28 EST (America/Indiana/Indianapolis) / 2026-12-26 15:28 CET (Europe/Rome):** Canonical WIP remains 263 slides at `V0HTKBjbvhBhVQ`; separate Order 3 Pilot is 291 slides at `LmM8xANS2ltL3w`. Fresh API-export review covers cumulative states 1–11 (pages 214–224). Notes have professor soundtracks, one `=====`, and 9 pt runs. State 11’s shrinker label is restored to source-matching 44 pt and fits inside its outline, matching endpoint p47. Keep Pilot separate. Full source/build mapping, remaining visual/narration review, independent review, package/order QA, and acceptance remain open. Estimate: 12–18 focused hours.
+**Current Batch 6 checkpoint — 2026-12-26 15:01 EST (America/Indiana/Indianapolis) / 2026-12-26 21:01 CET (Europe/Rome):** Canonical WIP remains unchanged at 263 slides, revision `V0HTKBjbvhBhVQ`. Separate Order 7 Pilot has 309 slides, revision `jUNX6o_l4LMgeg`; frames are positions 218–228 and endpoint p51 is 229. A fresh API PDF was focused-rendered for pages 218–229. Text is readable and in bounds, but API/render review found progression defects: repeated states, a logo reveal missing from its frame, a logo not carried into the following frame, and multiple source events combined in the last frame. All 11 notes read back with professor scripts, exactly one `=====`, preserved original notes, and 9 pt runs. Pilot is not accepted or integrated. Reconcile and repair Order 7 before the remaining Order 3, whole-batch visual/narration, independent, order/package, and acceptance gates.
+
+
+
+
+
 
 **Batch 6 Round 947:** Corrected output 200 (`b6p67_myturn`) to supplemental Randomized Testing Keynote order 26 / source slide `2262179`, with no selected Fall PDF page; output 199 is selected page 23. The decoded Keynote audit identifies one By Paragraph event. Corrected output 201/203 selected-PDF page fields to 24/25; the selected source has 25 pages. The Round 946 output-200 selected-page attribution to page 23 was erroneous and is superseded by this correction. Next reconcile output 201–213 and the earlier Order 31–35 candidates against exact source chronology, preserving recovery files. Batch remains WIP; complete source/event review and acceptance are still required.
 
@@ -51,7 +56,7 @@ The latest source audit corrections, exact cleanup result, and remaining Batch 6
 4. Complete the full visual and narration review, independent review, native order/source-map reconciliation, and package integrity checks for all 263 canonical slides.
 5. Rename Batch 6 as accepted only after every gate in `GOAL.md` passes; then proceed through Batches 7–16 in numerical order.
 
-**Remaining-time estimate:** about 12–18 focused hours for Batch 6. Order 3 connector chunks 48–51 are mapped; states 1–11 have focused visual review, with states 4–11 checked in the current export. All 11 state notes have one separator and 9 pt runs. Exact endpoint/layout and other source/build gaps remain, followed by complete visual/narration, independent, package/order, and acceptance checks. Estimate excludes serialized Drive pacing and external wait time.
+**Remaining-time estimate:** best current range is 14–22 focused hours for Batch 6. The estimate includes rechecking Order 7’s latest logo restorations and endpoint, finishing Order 3 source/build reconciliation, completing the full visual/narration pass, independent review, order/package checks, and final acceptance. It excludes serialized Drive pacing and external wait time.
 
 ## Historical checkpoint — 2026-12-24 17:12 EST / 23:12 CET
 
