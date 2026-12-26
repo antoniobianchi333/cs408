@@ -29,6 +29,12 @@ _minted*
 # Scratch build tree: generated diagnostics, renders, and extracted inputs.
 /out/.build/
 
+# Temporary text fragments used to split Google Docs STATUS updates.
+# Keep curated cleanup-candidate manifests and source/course .txt files tracked.
+/out/combined/final-batches/status-round*-*.txt
+/out/combined/status-content-round*.txt
+/screen_log*.txt
+
 # Rendered/review PNGs are local artifacts; do not add new PNGs to Git.
 # Intentional source PNGs already tracked remain tracked.
 *.png
