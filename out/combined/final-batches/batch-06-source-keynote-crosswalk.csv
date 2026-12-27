@@ -1,8 +1,8 @@
 topic,source_pdf,source_pdf_page,candidate_keynote_order,candidate_source_slide_id,candidate_skipped_in_audit,decoded_build_events,decoded_build_chunks,text_candidate_scores_top3,crosswalk_status
-Mutation Testing,10-408st-mutation-testing.pdf,1,1,2132696,0,0,0,1:0.933; 54:0.400; 14:0.267,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
+Mutation Testing,10-408st-mutation-testing.pdf,1,1,2132696,0,0,0,1:0.933; 54:0.400; 14:0.267,"Selected Fall page 1 full-frame title artwork reviewed; exact Keynote source identity remains unassigned, and no build expansion is asserted."
 Mutation Testing,10-408st-mutation-testing.pdf,2,2,1227763,0,1,8,2:0.800; 3:0.325; 15:0.125,initial ten-page audit extract; all 8 chunks are audited; remaining full 67-page source crosswalk is not built
-Mutation Testing,10-408st-mutation-testing.pdf,3,6,3134340,0,7,7,6:0.893; 11:0.250; 5:0.214,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
-Mutation Testing,10-408st-mutation-testing.pdf,4,7,2668312,0,0,0,,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
+Mutation Testing,10-408st-mutation-testing.pdf,3,6,3134340,0,7,7,6:0.893; 11:0.250; 5:0.214,Exact selected Fall page 3 visual endpoint maps to Keynote source order 6 / ID 3134340; seven All-at-Once chunks exist. Current WIP output 4 is the completed endpoint; six preceding cumulative states are not yet mapped.
+Mutation Testing,10-408st-mutation-testing.pdf,4,7,2668312,0,0,0,,Selected Fall page 4 artwork is static. Adjacent Keynote source order 7 has zero decoded build events/chunks; no extra states indicated.
 Mutation Testing,10-408st-mutation-testing.pdf,5,10,2663592,0,10,14,54:0.424; 8:0.303; 9:0.303,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
 Mutation Testing,10-408st-mutation-testing.pdf,6,11,2752267,0,3,3,11:0.596; 13:0.404; 12:0.340,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
 Mutation Testing,10-408st-mutation-testing.pdf,7,12,3140059,0,4,14,13:0.562; 12:0.458; 11:0.375,candidate correspondence only; initial 10-page Mutation Testing extract; page-level source/build check pending
