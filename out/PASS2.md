@@ -1,5 +1,10 @@
 # Pass 2 review procedure
 
+**Current Batch 6 status — 2026-12-27 01:02 EST (America/Indiana/Indianapolis) / 2026-12-27 07:02 CET (Europe/Rome):** Canonical WIP has 263 slides at `y-7yLcaqriyUqQ`. Full API notes audit passes all 261 instructional slides after fixes to outputs 193–200, 222, and 223; original notes are preserved and all runs are 9 pt. Visual review reaches output 223. Order 31 source/event reconciliation and outputs 224–263 remain open, as do independent/package checks and acceptance. See the [Round 1338 log](combined/SLIDE_CONVERSION.md#round-1338--notes-format-repair-and-output-201-223-visual-review).
+
+**Mandatory Google Drive access — reaffirmed 2026-12-27:** Only the connected Drive/Slides API tool may retrieve Drive bytes. Never request an API-returned URL separately with a browser, shell, script, `curl`, `wget`, Python/JavaScript network client, or other downloader. The documented receiver may materialize the API response only; it must not fetch the URL itself. If API transfer fails, document the blocker and continue API-verifiable work. See the [full rule](combined/GOOGLE_DRIVE_ACCESS.md#mandatory-google-drive-byte-access-rule).
+
+
 **File deletion rule:** Outside a user-directed cleanup, delete no files. During cleanup, delete only the exact paths the user reviewed and explicitly approved. This applies to every local and Google Drive project file, including temporary, failed, duplicate, obsolete, and superseded files.
 
 **Direct reminder — 2026-12-22:** The user has repeated this requirement countless times. Never delete any file unless they specifically instruct deletion during an explicit cleanup. First provide the exact full-path list and wait for explicit approval of those paths. A cleanup list alone is not permission. Delete only approved files and preserve every other local and Drive file.

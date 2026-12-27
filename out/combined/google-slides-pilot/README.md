@@ -1,5 +1,8 @@
 # Pilot files
 
+**Mandatory Google Drive access — latest user reaffirmation, 2026-12-27:** Every Google Drive file download/retrieval must be performed by the connected Drive/Slides API itself. Never download slide, source, PDF, image, thumbnail, or other Drive bytes by another route, and never fetch an API-returned URL separately with a browser, shell, script, `curl`, `wget`, Python/JavaScript network client, or other downloader. The documented receiver may materialize only the API response; it must not fetch the URL itself. If API transfer fails, document the blocker and continue API-verifiable work. See the [full rule](../GOOGLE_DRIVE_ACCESS.md#mandatory-google-drive-byte-access-rule).
+
+
 This folder holds durable pilot documentation, source/build maps, rebuild scripts, and compact review reports. Older round logs may name local PPTX/PDF files that are absent from a fresh checkout. Keep rebuildable PPTX/PDF/render outputs and transfer scratch inside the project workspace, under ignored `out/.build/` where practical. For this slide-conversion project, never create or generate any file outside `/home/antoniob/git/cs408` or its descendants—not even a temporary file in `/tmp`; see the [workspace-only artifact policy](../../MANUALLYCONVERT.md#temporary-render-and-export-files). Google Drive `Pilots` holds all temporary/intermediate presentations, including full-batch drafts and partial batches, as well as small isolated native test decks.
 
 **Current status is maintained in the top-level [README](../../../README.md#current-project-status) and [project plan](../../PLAN.md).** This pilot-files README preserves historical pilot methods and evidence; for live batch revision, order, acceptance, and remaining work, use those current checkpoints.

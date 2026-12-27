@@ -1,5 +1,14 @@
 # Final 16-batch boundaries
 
+## Mandatory Google Drive byte-access rule
+
+**Mandatory Google Drive access — latest user reaffirmation, 2026-12-27:** Every Google Drive file download/retrieval must be performed by the connected Drive/Slides API itself. Never download slide, source, PDF, image, thumbnail, or other Drive bytes by another route, and never fetch an API-returned URL separately with a browser, shell, script, `curl`, `wget`, Python/JavaScript network client, or other downloader. The documented receiver may materialize only the API response; it must not fetch the URL itself. If API transfer fails, document the blocker and continue API-verifiable work. See the [full rule](GOOGLE_DRIVE_ACCESS.md#mandatory-google-drive-byte-access-rule).
+
+
+## Current Batch 6 visual checkpoint — 2026-12-27 01:02 EST / 07:02 CET
+
+Canonical Batch 6 has 263 slides at revision `y-7yLcaqriyUqQ`. Outputs 193–200, 222, and 223 notes have standalone separators and 9 pt runs, confirmed by API. Visual review through output 223 clears the old 142/145 clipping flags against the exact source. Order 31 source/build chronology and outputs 224–263 review remain open; full-batch acceptance gates remain open. See the [Round 1338 conversion record](SLIDE_CONVERSION.md#round-1338--notes-format-repair-and-output-201-223-visual-review) and [263-slide visual ledger](final-batches/batch-06-round1289-canonical-fullsize-visual-review.csv).
+
 ## Non-negotiable file deletion rule
 
 **Direct instruction, reiterated 2026-12-23:** Never delete any file unless the user explicitly requests deletion during a cleanup. First provide the exact full-path list and wait for explicit approval of those exact paths. Delete only approved paths. This covers every local and Google Drive project file, including temporary, failed, duplicate, obsolete, and superseded files. No ordinary task, cleanup proposal, or earlier approval authorizes deletion.
