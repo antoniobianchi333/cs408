@@ -1,0 +1,6 @@
+round,output,native_slide_id,visible_state,event_mapping,source/content_check,disposition
+1478,105,b6o36_state1,Null-input row and mutant shells,By-Row reveal starts with null case,NPE in all versions; visible row verified,Pass
+1478,106,b6o36_state2,Adds empty-array row,Next table-row reveal,Original/M_B/M_C -1; M_A AIOOBE,Pass
+1478,107,b6o36_state3,"Adds singleton [1], target 0 row",Next table-row reveal,Original/M_A -1; M_B 0; M_C AIOOBE,Pass
+1478,108,b6o36_state4,"Adds [0], target 0 row; full table",Final table-row reveal,Original 0; M_A/M_B -1; M_C AIOOBE,Pass
+1478,109,p32,Repeated full table endpoint,Selected static endpoint after staged rows,Same pixels and 161 native elements as output 108,Pass; duplicate retained

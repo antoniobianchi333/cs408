@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+81,b6p28r286_state4,27,"Order 32 reset to Original baseline before M3 reveal",Guard examples and Original code readable; in bounds,Soundtrack; 155 words; one separator; all runs 9 pt,9,No repair
+82,SLIDES_API270506718_0,27,"Order 32 state 5 adds M3 code after reset",M3 panel/code readable and in bounds,Soundtrack; 146 words; one separator; all runs 9 pt,9,No repair
+83,SLIDES_API156206953_0,27,"Order 32 state 6 adds M3 label",M3 label readable and in bounds,Soundtrack; 143 words; one separator; all runs 9 pt,9,No repair
+84,SLIDES_API377795233_0,27,"Recovery diagnostic with Original and both mutants; separate from six build events",All three panels readable; no clipping; retained diagnostic status is accurate,Soundtrack; 143 words; one separator; all runs 9 pt,9,No repair
+85,b6o33_state1,28,"Order 33 Original baseline and variable-swapping explanation",All text and Original panel readable and within canvas,Soundtrack; 74 words; one separator; all runs 9 pt,9,No repair
+86,b6o33_state2,28,"Order 33 M5 frame/code reveal represented together",M5 code readable; empty-frame reveal is intentionally not a separate output,Soundtrack; 96 words; one separator; all runs 9 pt,9,No repair
+87,b6o33_state3,28,"Order 33 adds M5 label",Label fits within orange frame,Soundtrack; 88 words; one separator; all runs 9 pt,9,No repair
+88,b6o33_state4,28,"Order 33 adds lower M6 arrow before its code panel",Arrow distinct; no collision with panels,Soundtrack; 81 words; one separator; all runs 9 pt,9,No repair
+89,b6o33_state5,28,"Order 33 adds M6 code and label",Both mutant panels readable and in bounds,Soundtrack; 76 words; one separator; all runs 9 pt,9,No repair
+90,p29,28,"Selected source endpoint shows complete Original/M5/M6 composition",Complete composition readable; no overflow; known endpoint duplicate retained for source fidelity,Soundtrack; 146 words; one separator; all runs 9 pt,9,No repair
+91,b6o34_state1,29,"Order 34 Original baseline and crash-pattern explanation",Text and Original panel readable and in bounds,Soundtrack; 99 words; one separator; all runs 9 pt,9,No repair
+92,b6o34_state2,29,"Order 34 adds empty M3 frame",Empty frame is a deliberate progressive state; frame fits,Soundtrack; 84 words; one separator; all runs 9 pt,9,No repair
+93,b6o34_state3,29,"Order 34 adds M3 code in upper frame",Code readable and inside frame,Soundtrack; 86 words; one separator; all runs 9 pt,9,No repair
+94,b6o34_state4,29,"Order 34 adds M3 label",Label fits; code remains readable,Soundtrack; 90 words; one separator; all runs 9 pt,9,No repair
+95,b6o34_state5,29,"Order 34 adds empty M4 frame",Empty lower frame matches staged reveal; no interference,Soundtrack; 84 words; one separator; all runs 9 pt,9,No repair
+96,b6o34_state6,29,"Order 34 adds M4 code to lower frame",Code readable and within frame/canvas,Soundtrack; 97 words; one separator; all runs 9 pt,9,No repair

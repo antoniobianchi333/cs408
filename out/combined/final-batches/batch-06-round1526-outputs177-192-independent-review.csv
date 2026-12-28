@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+177,b6r1341_o15_state02,15,Order 15 state 2/7: recursive construction recipe added.,Readable/in bounds; construction recipe enters.,Soundtrack; 98 words; one separator; all runs 9 pt,9,No repair
+178,b6r1341_o15_state03,15,Order 15 state 3/7: tree constructors defined as internal node or leaf.,Readable/in bounds; constructor alternatives clear.,Soundtrack; 96 words; one separator; all runs 9 pt,9,No repair
+179,b6r1341_o15_state04,15,Order 15 state 4/7: internal-node constructor included.,Readable/in bounds; internal-node bullet legible.,Soundtrack; 97 words; one separator; all runs 9 pt,9,No repair
+180,b6r1341_o15_state05,15,Order 15 state 5/7: leaf constructor included.,Readable/in bounds; leaf bullet legible.,Soundtrack; 82 words; one separator; all runs 9 pt,9,No repair
+181,b6r1341_o15_observe_reveal,15,Order 15 state 6/7: recursive coin-choice generator added.,Readable/in bounds; generator code fully visible.,Soundtrack; 102 words; one separator; all runs 9 pt,9,No repair
+182,p59,15,Selected Fall PDF p15 endpoint: complete Strategies explanation and generator.,Readable/in bounds; selected endpoint complete.,Soundtrack; 127 words; one separator; all runs 9 pt,9,No repair
+183,p60,16,Selected Fall PDF p16 endpoint: Observe callout about distribution of generated values.,Readable/in bounds; card and diagram fit.,Soundtrack; 93 words; one separator; all runs 9 pt,9,No repair
+184,p61,17,Selected Fall PDF p17 endpoint: valid filtered-input examples.,Readable/in bounds; selected endpoint content legible.,Soundtrack; 99 words; one separator; all runs 9 pt,9,No repair
+185,p62,18,Selected Fall PDF p18 endpoint: precondition filtering and test examples.,"Readable/in bounds; title, prose, code fit.",Soundtrack; 116 words; one separator; all runs 9 pt,9,No repair
+186,p63,19,Selected Fall PDF p19 endpoint: filtering-efficiency table.,Readable/in bounds; complete table legible.,Soundtrack; 103 words; one separator; all runs 9 pt,9,No repair
+187,b6_order20_question_only_final,20,Order 20 question-only frame after the p19 table and before p20 endpoint; card stays on canvas.,Question card overlaps table as in source; readable and in bounds.,Soundtrack; 92 words; one separator; all runs 9 pt,9,No repair
+188,p64,20,Selected Fall PDF p20 endpoint: table plus question and answer cards.,Question and Answer cards overlap lower table as in source; readable and in bounds.,Soundtrack; 106 words; one separator; all runs 9 pt,9,No repair
+189,p65,21,Selected Fall PDF p21 endpoint: custom valid-input generator.,Readable/in bounds; generator code visible.,Soundtrack; 105 words; one separator; all runs 9 pt,9,No repair
+190,p66,22,Selected Fall PDF p22 endpoint: recap of valid and structured input generation.,Readable/in bounds; recap and diagrams fit.,Soundtrack; 92 words; one separator; all runs 9 pt,9,No repair
+191,p67,23,"Selected Fall PDF p23 endpoint: exercise prompt, hints, and generator pattern.","Readable/in bounds; exercise prompt, hints, code fit.",Soundtrack; 109 words; one separator; all runs 9 pt,9,No repair
+192,b6p67_myturn,23,Supplemental My Turn solution for the binary-search-tree generator exercise.,Readable/in bounds; supplemental solution code legible.,Soundtrack; 87 words; one separator; all runs 9 pt,9,No repair

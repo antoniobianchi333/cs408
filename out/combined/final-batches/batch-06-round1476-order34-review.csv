@@ -1,0 +1,9 @@
+round,output,native_slide_id,order,source_page,visible_state,build_event_mapping,visual_review,disposition
+1476,91,b6o34_state1,34,29,"Original baseline, two arrows, crash-pattern explanation",pre-build state,Readable and in bounds,Pass
+1476,92,b6o34_state2,34,29,Empty M3 frame appears,Event 1: M3 frame wipe,Frame contained,Pass
+1476,93,b6o34_state3,34,29,M3 code appears,Event 2: M3 code reveal,Code fits,Pass
+1476,94,b6o34_state4,34,29,M3 label appears,Event 3: M3 label reveal,Label fits,Pass
+1476,95,b6o34_state5,34,29,Empty M4 frame appears while M3 remains,Event 4: M4 frame wipe,Both panels separated,Pass
+1476,96,b6o34_state6,34,29,M4 code appears,Event 5: M4 code reveal,Code fits,Pass
+1476,97,b6o34_state7,34,29,M4 label appears with Original and M3/M4 panels,Event 6: M4 label reveal; final cumulative build state,Legible and in bounds,Pass
+1476,98,p30,34,29,Selected static endpoint,Selected source endpoint after six build states,Full endpoint readable and in bounds,Pass

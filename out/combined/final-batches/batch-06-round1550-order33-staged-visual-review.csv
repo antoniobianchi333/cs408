@@ -1,0 +1,7 @@
+output,pilot_slide_id,expected_stage,api_native_elements,image_elements,visual_result,speaker_notes_words,separator_count,notes_font_pt,review_status
+85,b6o33_native_state1,Original plus upper/M5 arrow,48,0,"Fresh API PDF render: title, single blue rule, explanation and Original code readable; Original label clear of panel border; arrow visible; all content in bounds.",87,1,9,"Pass after 350000 EMU upward label correction"
+86,b6o33_native_state2,M5 code/frame added,79,0,"Fresh API PDF render: M5 panel and modified comparison visible; readable and in bounds; label not yet shown.",86,1,9,"Pass"
+87,b6o33_native_state3,M5 label added,80,0,"Fresh API PDF render: Mutant M5 label visible with code; readable and in bounds.",72,1,9,"Pass"
+88,b6o33_native_state4,Lower/M6 arrow added,82,0,"Fresh API PDF render: M5 panel and both arrows visible; readable and in bounds.",76,1,9,"Pass"
+89,b6o33_native_state5,M6 code/frame/label added,114,0,"Fresh API PDF render: M5 and M6 panels and labels visible; readable and in bounds.",82,1,9,"Pass"
+90,b6o33_native_probe,Selected source endpoint,112,0,"Fresh API PDF render: selected complete endpoint, both mutants and arrows, readable and in bounds; Original label clear of border.",146,1,9,"Pass; retained endpoint"

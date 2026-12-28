@@ -1,0 +1,87 @@
+output,native_slide_id,reviewed_content,current_render_result,notes_record
+110,b6o37b_state1,Order 37 baseline: note on mutants that do not cause observable failures,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+111,b6o37b_state2,Order 37 adds “can be too strong”,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+112,b6o37b_state3,Order 37 adds intermediate program-state comparison solution,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+113,b6o37b_state4,Order 37 adds the weak-kill definition,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+114,b6o37b_state5,Order 37 adds the Pro statement,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+115,b6o37b_state6,Order 37 adds the Con statement and completes the cumulative state,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+116,p33,Order 37 selected static endpoint,Readable and within slide bounds; matches documented endpoint,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1504
+117,p34,Order 38 selected endpoint before its cumulative reveal copies,Readable and within slide bounds; endpoint-then-states matches Round 1013/1481 correction,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+118,b6o38c_state1,Order 38 state 1/8: strong versus weak relationship/code panels,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+119,b6o38c_state2,Order 38 state 2/8: reachability answer,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+120,b6o38c_state3,Order 38 state 3/8: infection heading,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+121,b6o38c_state4,Order 38 state 4/8: infection condition,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+122,b6o38c_state5,Order 38 state 5/8: propagation heading,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+123,b6o38c_state6,Order 38 state 6/8: propagation condition,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+124,b6o38c_state7,Order 38 state 7/8: first input/result example,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+125,b6o38c_state8,Order 38 state 8/8: second example and completed frame,Readable and within slide bounds; matches documented state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1497/1505
+126,p35,Mutation Testing++ workflow diagram,Labels and arrows visible and in bounds; source-like composition,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+127,p36,Mutation testing meme about 100 percent kill rate,Image and caption visible within frame,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+128,p37,Randomized-testing section title and quotation,Title/rule centered and legible; within bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+129,p38,Randomized-testing cover photograph and quotation,Photograph and caption readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+130,p39,Game Plan announcements,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+131,p40,Automated Testing recap with Today/Last Time arrows,Readable/in bounds; arrows overlap diagram as source composition,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+132,p41,Last Time Game Plan state,Embedded screenshot fits and is legible at slide scale; in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+133,p42,Completed Game Plan endpoint,Title and announcements readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+134,p43,Automated Testing overview,Text and workflow diagram readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+135,p44,Editable divider before randomized-testing source,Intentionally blank/title-divider state; in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+136,p45,Randomized Testing title/photo/quotation cover,Photo and title/caption readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+137,p46,Game Plan announcements,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1486/1504
+138,p47,Automated Testing recap endpoint,Readable/in bounds; matches selected source page,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1485/1504
+139,p48,Automated Testing recap with Today/Last Time arrows,Readable/in bounds; source-native overlaps are retained,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1485/1504
+140,b6p81state1,Game Plan state before Today additions,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+141,p49,Completed Game Plan,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+142,p50,Automated Testing overview,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+143,SLIDES_API1768887950_300,Order 7 PBT definition baseline,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+144,SLIDES_API1768887950_270,Order 7 framework lead,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+145,SLIDES_API1768887950_240,Order 7 Python/Hypothesis entry,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+146,SLIDES_API1768887950_210,Order 7 JavaScript/fast-check entry,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+147,SLIDES_API1768887950_180,Order 7 fast-check logo reveal,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+148,SLIDES_API1768887950_150,Order 7 Haskell/QuickCheck entry,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+149,SLIDES_API1768887950_120,Order 7 QuickCheck logo reveal,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+150,SLIDES_API1768887950_90,Order 7 Java/jqwik entry,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+151,SLIDES_API1768887950_60,Order 7 dragonfly image reveal,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+152,SLIDES_API1768887950_30,Order 7 Rust/proptest entry,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+153,SLIDES_API1768887950_0,Order 7 proptest logo reveal,Readable/in bounds; cumulative source state matches ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+154,p51,Order 7 complete PBT framework endpoint,All list items/logos visible/in bounds; checked as complete endpoint,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1484/1504
+155,p52,Hypothesis PBT for Python endpoint,Code, title and explanation visible/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+156,SLIDES_API1786966942_0,Order 9 compute example baseline,Readable/in bounds; matches source reveal state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+157,SLIDES_API1786966942_62,Order 9 paired coverage arrows/checks,Readable/in bounds; matches source reveal state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+158,SLIDES_API1786966942_124,Order 9 all-use coverage result,Readable/in bounds; matches source reveal state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+159,SLIDES_API1786966942_186,Order 9 PIT survivor result,Readable/in bounds; matches source reveal state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+160,SLIDES_API1786966942_248,Order 9 question card reveal,Readable/in bounds; matches source reveal state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+161,p53,Order 9 complete Hypothesis Properties endpoint,Readable/in bounds; matches source endpoint,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1504
+162,SLIDES_API11269375_0,Order 10 coverage example initial state,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+163,SLIDES_API11269375_31,Order 10 coverage result progression,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+164,SLIDES_API11269375_62,Order 10 coverage result progression,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+165,SLIDES_API11269375_93,Order 10 coverage result progression,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+166,SLIDES_API11269375_124,Order 10 coverage result progression,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+167,SLIDES_API11269375_155,Order 10 coverage result progression,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+168,SLIDES_API11269375_186,Order 10 final reveal state,Readable/in bounds; cumulative marks match the state map,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+169,p54,Order 10 complete endpoint,Readable/in bounds; cumulative marks and question/answer cards remain in canvas,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+170,b6r478_order11_question,Order 11 question-only reveal,Readable/in bounds; matches documented question-only state,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+171,p55,Hypothesis Properties 2.0 question-and-answer endpoint,Readable/in bounds; source-native card proximity retained,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+172,p56,Hypothesis permutation-property endpoint,Readable/in bounds; code and key idea visible; source-native crowding remains inside bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+173,p57,Generating Inputs endpoint,Readable/in bounds; selected source screenshot collage visible,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+174,p58,Generating Structured Inputs endpoint,Readable/in bounds; example and Q/A cards visible,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1491-1492/1505
+175,b6r1341_o15_state00,Order 15 title-only baseline,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+176,b6r1341_o15_state01,Order 15 structured-input motivation,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+177,b6r1341_o15_state02,Order 15 recursive-construction recipe,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+178,b6r1341_o15_state03,Order 15 binary-tree constructors,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+179,b6r1341_o15_state04,Order 15 internal-node option,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+180,b6r1341_o15_state05,Order 15 leaf option,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+181,b6r1341_o15_observe_reveal,Order 15 recursive coin-choice generator,Readable/in bounds; stage matches source ledger,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+182,p59,Order 15 selected endpoint,Code and tree diagram readable/in bounds; endpoint matches source composition,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+183,p60,Hypothesis Strategies observation callout,Readable/in bounds; matches selected source treatment,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+184,p61,Filtered-input examples,Readable/in bounds; embedded code and screenshot stay within canvas,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+185,p62,Valid-input filtering first precondition state,Readable/in bounds; stage matches source,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+186,p63,Distribution table of sorted-tree yield,Readable/in bounds; table cells and labels stay within canvas,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+187,b6_order20_question_only_final,Order 20 question-only state after distribution table,Readable/in bounds; stage matches source; allowed panel overlap preserved,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+188,p64,Selected page-20 distribution endpoint and Q/A cards,Readable/in bounds; table and cards visible,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+189,p65,Custom positive-input generator solution,Code readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+190,p66,Structured-input recap,Readable/in bounds; diagrams and text fit within canvas,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+191,p67,Your Turn BST-generator prompt,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+192,b6p67_myturn,Supplemental BST-generator solution,Readable/in bounds,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+193,p68,Hypothesis Shrinking endpoint,Readable/in bounds; question/answer cards visible,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+194,p69,Final Recap endpoint,Readable/in bounds; dense but all text remains on slide,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505
+195,b6_order45_final_midterm,Supplemental midterm-prep recap variant,Readable/in bounds; final bullet is visible within slide,Existing API notes audit: Soundtrack, one =====, 9 pt; see rounds 1487-1490/1505

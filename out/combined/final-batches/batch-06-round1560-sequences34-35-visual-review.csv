@@ -1,0 +1,15 @@
+output,slide_id,sequence,stage,visual_findings,notes_check,review_status
+91,b6o34_state1,34,Original and insertion locations,"Readable baseline; arrows and both empty marked areas visible; within canvas.","Stage-matched Soundtrack; one separator.",Pass
+92,b6o34_state2,34,M3 frame,"Upper dashed frame appears; lower baseline unchanged; within canvas.","Stage-matched Soundtrack; one separator.",Pass
+93,b6o34_state3,34,M3 code,"M3 code is legible in the upper panel; no label yet.","Stage-matched Soundtrack; one separator.",Pass
+94,b6o34_state4,34,M3 label,"Moved upward 300000 EMU; fresh API PDF render confirms clear of the lower dashed frame border.","Stage-matched Soundtrack; one separator.",Pass after post-edit render
+95,b6o34_state5,34,M4 frame,"Second dashed frame appears below M3; no collision apparent.","Stage-matched Soundtrack; one separator.",Pass
+96,b6o34_state6,34,M4 code,"M4 conditional assertion code is readable within the lower panel.","Stage-matched Soundtrack; one separator.",Pass
+97,b6o34_state7,34,M4 label,"Moved upward 300000 EMU; fresh API PDF render confirms clear of the lower dashed frame border.","Stage-matched Soundtrack; one separator.",Pass after post-edit render
+98,p30,34,Selected endpoint,"Complete original plus M3 and M4 composition; readable and within canvas.","Complete endpoint Soundtrack; one separator.",Pass
+99,b6o35_state1,35,Question and mutant A label,"Prompt and original code readable; A label appears with its code hidden.","Stage-matched Soundtrack; one separator.",Pass
+100,b6o35_state2,35,Mutant B change,"B code mutation is visible; panels remain distinct.","Stage-matched Soundtrack; one separator.",Pass
+101,b6o35_state3,35,Mutant B label,"B label visible; no apparent collision or overflow.","Stage-matched Soundtrack; one separator.",Pass
+102,b6o35_state4,35,Mutant A loop condition,"A loop condition revealed and readable in its panel.","Stage-matched Soundtrack; one separator.",Pass
+103,b6o35_state5,35,Mutant C decrement loop,"C code and label fit; other panels and prompt remain visible.","Stage-matched Soundtrack; one separator.",Pass
+104,p31,35,Selected endpoint,"Complete three-mutant prompt is readable and within canvas.","Complete endpoint Soundtrack; one separator.",Pass

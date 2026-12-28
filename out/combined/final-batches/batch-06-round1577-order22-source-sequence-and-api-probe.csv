@@ -1,0 +1,7 @@
+evidence_id,source,verified_finding,disposition
+1,round954 build ledger + round1388 object map,"Serialized By Paragraph chunk sequence maps to Original code (shape 378), M1 marks (389), M2 marks (390), M3 code/label (387); each has automatic companion chunk.","Four source reveal events; do not interpret slide_build_order as chronology"
+2,selected Fall PDF page 17,"Completed Original and all three mutant panels/results are visible; no explanatory callouts.","Treat canonical output 36 as completed no-callout endpoint after the four source reveal events"
+3,selected Fall PDF page 18,"Same complete composition plus two explanatory callouts.","Canonical output 37 is callout endpoint"
+4,canonical live Slides API outline,"195 slides at revision oFNZaA00L6WkxQ; outputs 36–37 are p18/p19 and each currently a single image.","No canonical change; four pre-endpoint cumulative reveal states are absent"
+5,Pilot live Slides API outline/readback,"Pilot duplicate o22r1577_probe1 created from the 204-slide deck at Kp1Ae0aiwG9stA with 100 fresh element IDs; provisional pre-reveal mask then applied and read back at WIeoMn8_BQbvHA with 66 elements.","Provisional mask is not render-verified; resolve exact event/result object groups and render before accepting"
+6,local source page renders,"Exact checked-in selected PDF pages 17–18 rendered at 120 dpi and inspected.","No Drive bytes fetched outside connected APIs; no files deleted"

@@ -1,0 +1,92 @@
+output,slide_id,sequence,visual_review,notes_api_review,status
+105,b6o36_state1,36,"Null input row, headings, and mutant panels readable; composition in bounds.","Soundtrack; one separator; 72 words; 9 pt.",Pass
+106,b6o36_state2,36,"Empty-array row reveal is legible and remains within table.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+107,b6o36_state3,36,"Single-element non-match row reveal is legible.","Soundtrack; one separator; 88 words; 9 pt.",Pass
+108,b6o36_state4,36,"Final boundary row reveal is legible; table remains in bounds.","Soundtrack; one separator; 87 words; 9 pt.",Pass
+109,p32,36,"Complete four-row result table and code examples are readable at full slide size.","Soundtrack; one separator; 145 words; 9 pt.",Pass
+110,b6o37b_state1,37,"Strong-versus-weak title and opening point are readable.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+111,b6o37b_state2,37,"Second explanatory bullet appears without overlap.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+112,b6o37b_state3,37,"Intermediate-state comparison reveals cleanly.","Soundtrack; one separator; 79 words; 9 pt.",Pass
+113,b6o37b_state4,37,"Weak mutation definition fits and remains readable.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+114,b6o37b_state5,37,"Pro/con explanation reveals in sequence; no spill observed.","Soundtrack; one separator; 81 words; 9 pt.",Pass
+115,b6o37b_state6,37,"Final instrumentation point fits within slide.","Soundtrack; one separator; 84 words; 9 pt.",Pass
+116,p33,37,"Complete strong/weak comparison and diagram are legible.","Soundtrack; one separator; 120 words; 9 pt.",Pass
+117,p34,38,"Reachability, infection, propagation examples and code fit; endpoint clear.","Soundtrack; one separator; 119 words; 9 pt.",Pass
+118,b6o38c_state1,38,"Opening reachability reveal is legible.","Soundtrack; one separator; 80 words; 9 pt.",Pass
+119,b6o38c_state2,38,"Equal/unequal input explanation remains in bounds.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+120,b6o38c_state3,38,"Infection reveal and program states are legible.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+121,b6o38c_state4,38,"Error-state explanation fits the content area.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+122,b6o38c_state5,38,"Propagation condition reveal is readable.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+123,b6o38c_state6,38,"A=8, B=2 example reveal fits.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+124,b6o38c_state7,38,"A=5, B=7 example reveal fits.","Soundtrack; one separator; 86 words; 9 pt.",Pass
+125,b6o38c_state8,38,"Final condition summary is readable and in bounds.","Soundtrack; one separator; 92 words; 9 pt.",Pass
+126,p35,39,"Mutation-testing pipeline diagram is legible and within slide boundaries.","Soundtrack; one separator; 121 words; 9 pt.",Pass
+127,p36,40,"Meme image is centered and wholly in bounds.","Soundtrack; one separator; 90 words; 9 pt.",Pass
+128,p37,41,"Completed pipeline diagram and labels fit; lines/arrows remain visible.","Soundtrack; one separator; 121 words; 9 pt.",Pass
+129,p38,42,"Mutation tool screenshot remains readable at presentation scale; image is centered.","Soundtrack; one separator; 81 words; 9 pt.",Pass
+130,p39,42,"Mutation-operator list readable; no clipping observed.","Soundtrack; one separator; 133 words; 9 pt.",Pass
+131,p40,42,"Terminal test output and Spring Boot mark fully in frame.","Soundtrack; one separator; 119 words; 9 pt.",Pass
+132,p41,42,"Mutation-testing tools page title and selected evidence are in bounds.","Soundtrack; one separator; 77 words; 9 pt.",Pass
+133,p42,43,"Mutation-testing definition, pros/cons, and process diagram fit in bounds.","Soundtrack; one separator; 182 words; 9 pt.",Pass
+134,p43,44,"Recap text fully visible and readable; no clipping observed.","Soundtrack; one separator; 111 words; 9 pt.",Pass
+135,p44,45,"Transition divider is correctly sparse and in bounds.","Soundtrack; one separator; 71 words; 9 pt.",Pass
+136,p45,45,"Randomized-testing photo and title are centered; caption readable.","Soundtrack; one separator; 90 words; 9 pt.",Pass
+137,p46,45,"Announcements list fits without overflow.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+138,p47,46,"Automated-testing recap and diagram fit within the slide.","Soundtrack; one separator; 126 words; 9 pt.",Pass
+139,p48,46,"Game-plan recap text fits; title and bullets clear.","Soundtrack; one separator; 137 words; 9 pt.",Pass
+140,b6p81state1,47,"First recap state is readable and in bounds.","Soundtrack; one separator; 72 words; 9 pt.",Pass
+141,p49,47,"Full recap slide reads cleanly; no overflow observed.","Soundtrack; one separator; 164 words; 9 pt.",Pass
+142,p50,48,"Random-testing historical context and paper image fit in bounds.","Soundtrack; one separator; 85 words; 9 pt.",Pass
+143,SLIDES_API1768887950_300,49,"Property intro title and lead bullet legible.","Soundtrack; one separator; 104 words; 9 pt.",Pass
+144,SLIDES_API1768887950_270,49,"Framework bullet reveal fits in text area.","Soundtrack; one separator; 89 words; 9 pt.",Pass
+145,SLIDES_API1768887950_240,49,"Python/Hypothesis example is visible and in bounds.","Soundtrack; one separator; 80 words; 9 pt.",Pass
+146,SLIDES_API1768887950_210,49,"JavaScript/fast-check text reveal fits.","Soundtrack; one separator; 76 words; 9 pt.",Pass
+147,SLIDES_API1768887950_180,49,"fast-check logo reveal is within slide bounds.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+148,SLIDES_API1768887950_150,49,"QuickCheck bullet is legible over the decorative background.","Soundtrack; one separator; 79 words; 9 pt.",Pass
+149,SLIDES_API1768887950_120,49,"QuickCheck logo is visible and in bounds.","Soundtrack; one separator; 74 words; 9 pt.",Pass
+150,SLIDES_API1768887950_90,49,"jqwik bullet fits within the list.","Soundtrack; one separator; 74 words; 9 pt.",Pass
+151,SLIDES_API1768887950_60,49,"Dragonfly graphic appears without obscuring the framework text.","Soundtrack; one separator; 74 words; 9 pt.",Pass
+152,SLIDES_API1768887950_30,49,"Rust/proptest reveal fits the list.","Soundtrack; one separator; 73 words; 9 pt.",Pass
+153,SLIDES_API1768887950_0,49,"Complete framework list and logos fit within canvas.","Soundtrack; one separator; 83 words; 9 pt.",Pass
+154,p51,50,"PBT summary, examples, and framework graphic are readable and in bounds.","Soundtrack; one separator; 97 words; 9 pt.",Pass
+155,p52,51,"Property example code remains in bounds.","Slides 155–176 in order 51; soundtrack and 9 pt readback verified.",Pass
+156,SLIDES_API1786966942_0,51,"Progressive output/coverage reveal; text remains in bounds.","Soundtrack and 9 pt readback verified.",Pass
+157,SLIDES_API1786966942_62,51,"Progressive output/coverage reveal; text remains in bounds.","Soundtrack and 9 pt readback verified.",Pass
+158,SLIDES_API1786966942_124,51,"Progressive output/coverage reveal; text remains in bounds.","Soundtrack and 9 pt readback verified.",Pass
+159,SLIDES_API1786966942_186,51,"Progressive mutation-survival reveal; text remains in bounds.","Soundtrack and 9 pt readback verified.",Pass
+160,SLIDES_API1786966942_248,51,"Question-callout reveal; no overflow observed.","Soundtrack and 9 pt readback verified.",Pass
+161,p53,51,"Completed property-example slide; code and bullets visible.","Soundtrack and 9 pt readback verified.",Pass
+162,SLIDES_API11269375_0,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+163,SLIDES_API11269375_31,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+164,SLIDES_API11269375_62,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+165,SLIDES_API11269375_93,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+166,SLIDES_API11269375_124,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+167,SLIDES_API11269375_155,52,"Progressive code/reversal reveal; panels stay in bounds.","Soundtrack and 9 pt readback verified.",Pass
+168,SLIDES_API11269375_186,52,"Final code/reversal state; content in bounds.","Soundtrack and 9 pt readback verified.",Pass
+169,p54,52,"Selected example endpoint is legible and within canvas.","Soundtrack and 9 pt readback verified.",Pass
+170,b6r478_order11_question,53,"Question slide is sparse and readable.","Soundtrack and 9 pt readback verified.",Pass
+171,p55,54,"Mutation tool/example transition is in bounds.","Soundtrack and 9 pt readback verified.",Pass
+172,p56,54,"Source example graphic is centered and contained.","Soundtrack and 9 pt readback verified.",Pass
+173,p57,54,"Example screenshot is legible and in frame.","Soundtrack and 9 pt readback verified.",Pass
+174,p58,54,"Example endpoint content is within bounds.","Soundtrack and 9 pt readback verified.",Pass
+175,b6r1341_o15_state00,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+176,b6r1341_o15_state01,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+177,b6r1341_o15_state02,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+178,b6r1341_o15_state03,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+179,b6r1341_o15_state04,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+180,b6r1341_o15_state05,55,"Progressive recap state remains readable.","Soundtrack and 9 pt readback verified.",Pass
+181,b6r1341_o15_observe_reveal,55,"Observe callout reveal stays in bounds.","Soundtrack and 9 pt readback verified.",Pass
+182,p59,55,"Complete recap endpoint is readable.","Soundtrack and 9 pt readback verified.",Pass
+183,p60,56,"Course transition slide is in bounds.","Soundtrack and 9 pt readback verified.",Pass
+184,p61,56,"Divider/intro content is centered and contained.","Soundtrack and 9 pt readback verified.",Pass
+185,p62,56,"Property-based title content fits the slide.","Soundtrack and 9 pt readback verified.",Pass
+186,p63,56,"Property-based title/summary content fits.","Soundtrack and 9 pt readback verified.",Pass
+187,b6_order20_question_only_final,57,"Question-only state remains sparse and legible.","Soundtrack and 9 pt readback verified.",Pass
+188,p64,57,"Answer/explanation endpoint is readable.","Soundtrack and 9 pt readback verified.",Pass
+189,p65,58,"Code example is in bounds.","Soundtrack and 9 pt readback verified.",Pass
+190,p66,58,"Code and explanatory content fit.","Soundtrack and 9 pt readback verified.",Pass
+191,p67,58,"Code example remains legible.","Soundtrack and 9 pt readback verified.",Pass
+192,b6p67_myturn,59,"My Turn prompt and sample content are contained.","Soundtrack and 9 pt readback verified.",Pass
+193,p68,60,"Wrap-up content remains within bounds.","Soundtrack and 9 pt readback verified.",Pass
+194,p69,60,"Wrap-up endpoint is legible and contained.","Soundtrack and 9 pt readback verified.",Pass
+195,b6_order45_final_midterm,61,"Administrative announcement content is in bounds.","Slide 195 notes readback reviewed; no Soundtrack requirement.",Pass

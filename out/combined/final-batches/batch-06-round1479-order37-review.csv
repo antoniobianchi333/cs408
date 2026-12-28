@@ -1,0 +1,8 @@
+round,output,native_slide_id,order,source_page,visible_state,event_mapping,visual_review,disposition
+1479,110,b6o37b_state1,37,32,Opening note: mutants may correspond to faults but not observable failures,Pre-build state,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,111,b6o37b_state2,37,32,Adds: can be too strong,By-Paragraph reveal 1,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,112,b6o37b_state3,37,32,Adds solution to compare intermediate program states,By-Paragraph reveal 2,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,113,b6o37b_state4,37,32,Adds definition of weak killing,By-Paragraph reveal 3,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,114,b6o37b_state5,37,32,Adds Pro: more sensitive fault detection,By-Paragraph reveal 4,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,115,b6o37b_state6,37,32,Adds Con: requires run-time instrumentation,By-Paragraph reveal 5,"Text readable, no overflow; cumulative state remains in bounds",Pass
+1479,116,p33,37,32,Selected static endpoint repeats full explanation,Selected static endpoint,"Text readable, no overflow; cumulative state remains in bounds",Pass

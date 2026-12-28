@@ -1,0 +1,11 @@
+batch,output,slide_id,render_file,source_file,source_page,content_check,visual_check,decision
+06,34,p16,slide-034.png,10-408st-mutation-testing.pdf,15,Order 20 endpoint with question coupling effect empirical paragraph citations and mutant example,Read at 80 dpi; citation markers correspond to source p15 and layout fits,No visible defect
+06,35,p17,slide-035.png,10-408st-mutation-testing.pdf,16,Order 21 key hypothesis callout over completed Order 20 frame,Callout overlaps prior text as on source p16; readable and source-consistent,No visible defect
+06,36,p18,slide-036.png,10-408st-mutation-testing.pdf,17,Order 22 baseline frame,Current slide is a single full-slide image; four intermediate states absent from canonical,Unresolved sequence gap
+06,37,p19,slide-037.png,10-408st-mutation-testing.pdf,18,Order 22 endpoint frame,Complete endpoint legible and in bounds; current slide is a single full-slide image,Unresolved sequence gap
+06,38,p20,slide-038.png,10-408st-mutation-testing.pdf,19,Order 24 baseline code,Code panel legible and in bounds,No visible defect
+06,39,b6p20a,slide-039.png,10-408st-mutation-testing.pdf,19,Order 24 first progressive text state,Text legible and in bounds,No visible defect
+06,40,b6p20b,slide-040.png,10-408st-mutation-testing.pdf,19,Order 24 second progressive text state,Text legible and in bounds,No visible defect
+06,41,b6p20c,slide-041.png,10-408st-mutation-testing.pdf,19,Order 24 third progressive text state,Text legible and in bounds,No visible defect
+06,42,b6p20,slide-042.png,10-408st-mutation-testing.pdf,19,Order 24 endpoint content,Text legible and in bounds,No visible defect
+06,43,b6p20,slide-043.png,10-408st-mutation-testing.pdf,19,Order 24 retained endpoint repeat,Readable endpoint repeat; retained diagnostic/duplicate,No visual defect; sequence role separate

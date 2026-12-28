@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+113,b6o37b_state4,32,"Order 37 adds weak-kill definition",Definition readable and within canvas,Soundtrack; 94 words; one separator; all runs 9 pt,9,No repair
+114,b6o37b_state5,32,"Order 37 adds pro: more sensitive fault detection",Text readable and in bounds,Soundtrack; 79 words; one separator; all runs 9 pt,9,No repair
+115,b6o37b_state6,32,"Order 37 adds con: runtime instrumentation",Text readable and in bounds,Soundtrack; 83 words; one separator; all runs 9 pt,9,No repair
+116,p33,32,"Selected endpoint repeats full cumulative explanation",Complete text readable; no overflow,Soundtrack; 133 words; one separator; all runs 9 pt,9,No repair
+117,p34,33,"Order 38 selected complete endpoint preceding progressive copies",Original/Mutant code, reachability, infection, propagation, and examples readable; source layout retained,Soundtrack; 172 words; one separator; all runs 9 pt,9,No repair
+118,b6o38c_state1,33,"Order 38 progressive state 1 strong-kill relation with code",Text and code readable and in bounds,Soundtrack; 85 words; one separator; all runs 9 pt,9,No repair
+119,b6o38c_state2,33,"Order 38 adds reachability answer",Cumulative content readable,Soundtrack; 91 words; one separator; all runs 9 pt,9,No repair
+120,b6o38c_state3,33,"Order 38 adds infection heading",Cumulative content readable,Soundtrack; 86 words; one separator; all runs 9 pt,9,No repair
+121,b6o38c_state4,33,"Order 38 adds infection condition",Condition readable; no collision,Soundtrack; 87 words; one separator; all runs 9 pt,9,No repair
+122,b6o38c_state5,33,"Order 38 adds propagation heading",Cumulative content readable,Soundtrack; 85 words; one separator; all runs 9 pt,9,No repair
+123,b6o38c_state6,33,"Order 38 adds propagation condition",Condition readable; no collision,Soundtrack; 80 words; one separator; all runs 9 pt,9,No repair
+124,b6o38c_state7,33,"Order 38 adds first input/result example",Example readable and within canvas,Soundtrack; 80 words; one separator; all runs 9 pt,9,No repair
+125,b6o38c_state8,33,"Order 38 adds second example and completes cumulative frame",Both examples readable and in bounds,Soundtrack; 98 words; one separator; all runs 9 pt,9,No repair
+126,p35,34,"Selected Mutation Testing++ workflow endpoint",Boxes and connectors are visible; the low return curves and left-edge original-program label align with source-page composition,Soundtrack; 131 words; one separator; all runs 9 pt,9,No repair
+127,p36,35,"Selected meme endpoint",Image is legible within black bars and canvas,Soundtrack; 82 words; one separator; all runs 9 pt,9,No repair
+128,p37,1,"Selected cover/title endpoint",Title and quotation frame readable; no overflow,Soundtrack; 122 words; one separator; all runs 9 pt,9,No repair

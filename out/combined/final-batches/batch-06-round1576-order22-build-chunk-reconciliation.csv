@@ -1,0 +1,9 @@
+source_slide,build_chunk_order,slide_build_order,build_id,drawable_id,delivery,chunk_automatic,source_object_pptx,output_event,interpretation
+22,1,4,3190218,3190219,By Paragraph,false,378,unresolved,Serialized chunk 1 maps to source code object; Round 1458 visually verifies Original code as first cumulative reveal
+22,2,4,3190218,3190219,By Paragraph,true,378,unresolved,Automatic companion chunk for Original code; not used as playback order; chunk sequence + mapped object establish event order
+22,3,3,3197405,3197413,By Paragraph,false,389,unresolved,Serialized chunk 3 maps to M1 result marks; Round 1458 visually verifies M1 as second cumulative reveal
+22,4,3,3197405,3197413,By Paragraph,true,389,unresolved,Automatic companion chunk for M1 results; not used as playback order; chunk sequence + mapped object establish event order
+22,5,2,3197571,3197572,By Paragraph,false,390,unresolved,Serialized chunk 5 maps to M2 result marks; Round 1458 visually verifies M2 as third cumulative reveal
+22,6,2,3197571,3197572,By Paragraph,true,390,unresolved,Automatic companion chunk for M2 results; not used as playback order; chunk sequence + mapped object establish event order
+22,7,1,3197647,3197658,By Paragraph,false,387,unresolved,Serialized chunk 7 maps to M3 code/label; Round 1458 visually verifies this as the fourth cumulative reveal
+22,8,1,3197647,3197658,By Paragraph,true,387,unresolved,Automatic companion chunk for M3 code/label; not used as playback order; chunk sequence + mapped object establish event order

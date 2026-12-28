@@ -1,0 +1,12 @@
+output,native_slide_id,order,visible_state,source_comparison,status
+99,b6o35_state1,35,"Your Turn prompt, Original code, three empty mutant frames",Pre-build state from selected Fall source page 30,"Fresh API export inspected; text and code are in bounds"
+100,b6o35_state2,35,"M_A loop-bound condition appears",First decoded M_A code reveal,"Fresh API export inspected; text and panel are in bounds"
+101,b6o35_state3,35,"M_B label appears",M_B label reveal after its code state,"Fresh API export inspected; label legible and in bounds"
+102,b6o35_state4,35,"M_C reverse-loop condition appears",M_C code reveal,"Fresh API export inspected; text and panel are in bounds"
+103,b6o35_state5,35,"M_C label appears",M_C label reveal,"Fresh API export inspected; label legible and in bounds"
+104,p31,35,"Selected static endpoint with all mutant definitions",Full source endpoint after staged states,"Fresh API export inspected; all content legible and in bounds"
+105,b6o36_state1,36,"Null-input row and mutant shells",First table-row reveal; all versions produce NPE,"Fresh API export inspected; values readable and table within bounds"
+106,b6o36_state2,36,"Adds empty-array row",Second table-row reveal: Original/M_B/M_C -1; M_A AIOOBE,"Fresh API export inspected; values readable and table within bounds"
+107,b6o36_state3,36,"Adds singleton [1], target 0 row",Third table-row reveal: Original/M_A -1; M_B 0; M_C AIOOBE,"Fresh API export inspected; values readable and table within bounds"
+108,b6o36_state4,36,"Adds [0], target 0 row; full table",Fourth row reveal: Original 0; M_A/M_B -1; M_C 0,"Fresh API export inspected; values readable and table within bounds"
+109,p32,36,"Repeated full table endpoint",Selected static endpoint after staged rows; pixel-identical to 108 per prior review,"Fresh API export inspected; complete table legible and in bounds; duplicate retained"

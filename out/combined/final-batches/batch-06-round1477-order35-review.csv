@@ -1,0 +1,7 @@
+round,output,native_slide_id,order,source_page,visible_state,build_event_mapping,visual_review,disposition
+1477,99,b6o35_state1,35,30,"Your Turn prompt, Original code, three empty mutant frames",pre-build state,Prompt legible; code/frame content stays in bounds,Pass
+1477,100,b6o35_state2,35,30,M_A loop-bound condition appears,Event 1: M_A code reveal,Legible and in bounds,Pass
+1477,101,b6o35_state3,35,30,M_B label appears,Event 2: M_B label reveal,Label visible and in bounds,Pass
+1477,102,b6o35_state4,35,30,M_C reverse-loop condition appears,Event 3: M_C code reveal,Legible and in bounds,Pass
+1477,103,b6o35_state5,35,30,M_C label appears,Event 4: M_C label reveal,Label visible and in bounds,Pass
+1477,104,p31,35,30,Selected static endpoint with all mutant definitions,Event 5: selected static endpoint,Readable and in bounds,Pass

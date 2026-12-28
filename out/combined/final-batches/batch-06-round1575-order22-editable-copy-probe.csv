@@ -1,0 +1,5 @@
+pilot_slide,pilot_position,page_elements,expected_event,api_membership_result,notes_state,render_verification,disposition
+o22r1575_state1,46,23,Original comp code,Original code visible; endpoint mutant groups and marks absent,Endpoint soundtrack restored at 9 pt,Fresh 204-page API PDF SHA256 2532ced55a86affa8b330d04cbfd78ff327dc79edf25839428da715437823270; page 46 rendered and inspected,Readable baseline; not an intermediate state
+o22r1575_state2,45,34,M1 result marks,Original code visible; mutant panels remain blank; T1/T2 PASS appear only at far right,Endpoint soundtrack restored at 9 pt,Same fresh API PDF; page 45 rendered and inspected,Incorrect cumulative state
+o22r1575_state3,44,36,M2 result marks,Original code visible; mutant panels blank; only T1/T2 PASS labels appear,Endpoint soundtrack restored at 9 pt,Same fresh API PDF; page 44 rendered and inspected,Incorrect cumulative state
+o22r1575_state4,43,36,M3 code and label,Original code visible; mutant panels blank; PASS labels appear but M3 code/label absent,Endpoint soundtrack restored at 9 pt,Same fresh API PDF; page 43 rendered and inspected,Incorrect cumulative state

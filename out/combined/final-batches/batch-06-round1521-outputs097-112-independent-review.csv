@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+97,b6o34_state7,29,"Order 34 cumulative endpoint with M3/M4 and labels",Panels and labels readable; frames in bounds,Soundtrack; 91 words; one separator; all runs 9 pt,9,No repair
+98,p30,29,"Selected source static endpoint following Order 34",Complete composition readable; source endpoint fits canvas,Soundtrack; 122 words; one separator; all runs 9 pt,9,No repair
+99,b6o35_state1,30,"Order 35 Your Turn baseline with original and empty mutant frames",Prompt and code readable; empty frames intentionally staged,Soundtrack; 78 words; one separator; all runs 9 pt,9,No repair
+100,b6o35_state2,30,"Order 35 adds M_A loop-bound condition",Changed condition readable in frame,Soundtrack; 79 words; one separator; all runs 9 pt,9,No repair
+101,b6o35_state3,30,"Order 35 adds M_B label",Label legible and within frame,Soundtrack; 79 words; one separator; all runs 9 pt,9,No repair
+102,b6o35_state4,30,"Order 35 adds M_C reverse-loop condition",Changed condition readable and in bounds,Soundtrack; 79 words; one separator; all runs 9 pt,9,No repair
+103,b6o35_state5,30,"Order 35 adds M_C label",Label readable; all three mutant frames fit,Soundtrack; 79 words; one separator; all runs 9 pt,9,No repair
+104,p31,30,"Selected endpoint with all three mutant definitions",All definitions and prompt fit; no overflow,Soundtrack; 226 words; one separator; all runs 9 pt,9,No repair
+105,b6o36_state1,31,"Order 36 table header and null-input row",Table readable; selected emphasis outline intentional,Soundtrack; 90 words; one separator; all runs 9 pt,9,No repair
+106,b6o36_state2,31,"Order 36 adds empty-array row",New row visible; no text collision,Soundtrack; 82 words; one separator; all runs 9 pt,9,No repair
+107,b6o36_state3,31,"Order 36 adds singleton-array row",New row values legible and aligned,Soundtrack; 78 words; one separator; all runs 9 pt,9,No repair
+108,b6o36_state4,31,"Order 36 complete four-row table",All cells readable and aligned; within canvas,Soundtrack; 82 words; one separator; all runs 9 pt,9,No repair
+109,p32,31,"Static selected endpoint duplicates complete table at output 108",Pixel-identical duplicate,Soundtrack; 180 words; one separator; all runs 9 pt,9,Retain for now; package duplicate policy unresolved
+110,b6o37b_state1,32,"Order 37 adds opening statement about mutants without observable failures",Text readable and within canvas,Soundtrack; 93 words; one separator; all runs 9 pt,9,No repair
+111,b6o37b_state2,32,"Order 37 adds strong test may be too strong statement",Cumulative text readable; no overflow,Soundtrack; 94 words; one separator; all runs 9 pt,9,No repair
+112,b6o37b_state3,32,"Order 37 adds solution to compare intermediate states",Cumulative text readable and fits canvas,Soundtrack; 85 words; one separator; all runs 9 pt,9,No repair

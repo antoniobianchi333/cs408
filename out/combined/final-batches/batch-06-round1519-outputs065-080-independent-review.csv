@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+65,b6p27_r434_s01,26,"Order 31 paragraph state 1: opening operator explanation; matches staged content",Readable and within canvas; no overflow or collision,Soundtrack; 144 words; one separator; all runs 9 pt,9,No repair
+66,b6p27_r434_s02,26,"Order 31 paragraph state 2 adds absolute-value heading",Readable and within canvas; cumulative placement retained,Soundtrack; 146 words; one separator; all runs 9 pt,9,No repair
+67,b6p27_r434_s03,26,"Order 31 paragraph state 3 adds absolute-value formula",Formula legible; no clipping,Soundtrack; 142 words; one separator; all runs 9 pt,9,No repair
+68,b6p27_r434_s04,26,"Order 31 paragraph state 4 adds negation heading",Readable and cumulative; no collision,Soundtrack; 145 words; one separator; all runs 9 pt,9,No repair
+69,b6p27_r434_s05,26,"Order 31 paragraph state 5 completes both examples",Both formulas legible; no clipping,Soundtrack; 146 words; one separator; all runs 9 pt,9,No repair
+70,b6p27r434base,26,"Order 31 Original-code baseline follows explanation states",Code and Original label readable; border encloses panel,Soundtrack; 143 words; one separator; all runs 9 pt,9,No repair
+71,b6p27r420s01,26,"Order 31 playback state 2/7 adds lower arrow",Arrow distinct; baseline panel readable/in bounds,Soundtrack; 156 words; one separator; all runs 9 pt,9,No repair
+72,b6p27r420s02,26,"Order 31 playback state 3/7 adds upper arrow",Both arrows distinct; no overlap with code panel,Soundtrack; 166 words; one separator; all runs 9 pt,9,No repair
+73,b6p27r420s03,26,"Order 31 playback state 4/7 adds M2 label before lower panel",Label placement intentional for source stage; all elements readable,Soundtrack; 147 words; one separator; all runs 9 pt,9,No repair
+74,b6p27r420s04,26,"Order 31 playback state 5/7 adds M1 panel/code",Panel, code and arrows readable and within bounds,Soundtrack; 157 words; one separator; all runs 9 pt,9,No repair
+75,b6p27r420s05,26,"Order 31 playback state 6/7 adds M1 label",Both labels readable; staged M2 label remains below future panel,Soundtrack; 143 words; one separator; all runs 9 pt,9,No repair
+76,b6p27r420s06,26,"Order 31 playback state 7/7 endpoint with both panels",Both panels readable; M2 label within lower panel,Soundtrack; 146 words; one separator; all runs 9 pt,9,No repair
+77,p27,26,"Selected source page 26 complete static endpoint",Readable complete frame; source title/rule intersection retained,Soundtrack; 207 words; one separator; all runs 9 pt,9,No repair
+78,b6p28r286_state1,27,"Order 32 guard-condition slide; Original baseline without mutant panel",Readable; all four guard examples and Original code in bounds,Soundtrack; 145 words; one separator; all runs 9 pt,9,No repair
+79,b6p28r286_state2,27,"Order 32 adds M2 code panel while label has not appeared",M2 panel readable and in bounds; staged label omission matches sequence,Soundtrack; 145 words; one separator; all runs 9 pt,9,No repair
+80,p28,27,"Order 32 adds M2 label to code panel",Code, label, arrows and Original panel readable/in bounds,Soundtrack; 139 words; one separator; all runs 9 pt,9,No repair

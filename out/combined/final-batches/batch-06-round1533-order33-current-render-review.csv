@@ -1,0 +1,7 @@
+output,native_slide_id,visible_state,source_comparison,status
+85,b6o33_state1,"Original program and Variable Swapping explanation; no mutant panels","Matches the pre-build composition on selected Fall page 28","Fresh full-deck API render inspected; legible and in bounds"
+86,b6o33_state2,"M5 code panel and orange frame; no M5 label","Source event 1 is an entering M5 frame wipe; next event adds M5 code. These are represented together in this static frame.","Fresh full-deck API render inspected; legible and in bounds; combined reveal retained"
+87,b6o33_state3,"M5 code and label in orange frame","Matches M5 label reveal after the combined frame/code state","Fresh full-deck API render inspected; legible and in bounds"
+88,b6o33_state4,"M5 panel retained and lower arrow visible; M6 panel absent","Matches lower M6 arrow reveal","Fresh full-deck API render inspected; arrow visible, legible, and in bounds"
+89,b6o33_state5,"Original, M5, and M6 panels/code and labels visible","Matches final M6 code/label reveal","Fresh full-deck API render inspected; panels and labels legible and in bounds"
+90,p29,"Full static endpoint repeats the complete composition","Matches selected Fall source endpoint page 28","Fresh full-deck API render inspected; endpoint legible and in bounds; duplicate endpoint retained"

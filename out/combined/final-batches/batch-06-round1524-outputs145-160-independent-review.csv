@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+145,SLIDES_API1768887950_240,7,Order 7 property-based testing cumulative frame 3/12: Python/Hypothesis,PBT line readable; background image intentional; no overflow,Soundtrack; 81 words; one separator; all runs 9 pt,9,No repair
+146,SLIDES_API1768887950_210,7,Order 7 cumulative frame 4/12: JavaScript/fast-check entry,Text is legible over source image,Soundtrack; 77 words; one separator; all runs 9 pt,9,No repair
+147,SLIDES_API1768887950_180,7,Order 7 frame 5/12: fast-check logo appears,Logo and list remain readable,Soundtrack; 84 words; one separator; all runs 9 pt,9,No repair
+148,SLIDES_API1768887950_150,7,Order 7 frame 6/12: Haskell/QuickCheck entry,List and previous logo fit,Soundtrack; 80 words; one separator; all runs 9 pt,9,No repair
+149,SLIDES_API1768887950_120,7,Order 7 frame 7/12: QuickCheck logo appears,Logo visible; no collision,Soundtrack; 75 words; one separator; all runs 9 pt,9,No repair
+150,SLIDES_API1768887950_90,7,Order 7 frame 8/12: Java/jqwik entry,List remains readable,Soundtrack; 75 words; one separator; all runs 9 pt,9,No repair
+151,SLIDES_API1768887950_60,7,Order 7 frame 9/12: dragonfly image appears,Image visible; does not cover text,Soundtrack; 74 words; one separator; all runs 9 pt,9,No repair
+152,SLIDES_API1768887950_30,7,Order 7 frame 10/12: Rust/proptest entry,List readable and in bounds,Soundtrack; 78 words; one separator; all runs 9 pt,9,No repair
+153,SLIDES_API1768887950_0,7,Order 7 frame 11/12: proptest logo appears,Logos and text remain distinct,Soundtrack; 84 words; one separator; all runs 9 pt,9,No repair
+154,p51,7,"Order 7 complete static PBT endpoint, frame 12/12",Complete framework list fits; source endpoint verified,Soundtrack; 98 words; one separator; all runs 9 pt,9,No repair
+155,p52,8,Hypothesis for Python endpoint,Code and explanation legible; lower text near lower canvas but visible,Soundtrack; 118 words; one separator; all runs 9 pt,9,No repair
+156,SLIDES_API1786966942_0,9,Order 9 initial compute example,Code panel readable and in bounds,Soundtrack; 78 words; one separator; all runs 9 pt,9,No repair
+157,SLIDES_API1786966942_62,9,Order 9 paired coverage arrows/checks appear,Arrows and checks fit next to panel,Soundtrack; 80 words; one separator; all runs 9 pt,9,No repair
+158,SLIDES_API1786966942_124,9,Order 9 all-use coverage result appears,Cumulative text readable,Soundtrack; 74 words; one separator; all runs 9 pt,9,No repair
+159,SLIDES_API1786966942_186,9,Order 9 PIT survivor result appears,"Canonical current render omitted the PIT line present in the selected source. In separate Order 9 Pilot, moved PIT line and bullet upward together; fresh 195-page Drive API PDF render (7,104,024 bytes, SHA256 067bd5dd1c026bdc5d1d955c058ab297524d1024a59a2046f6aa46208a85524d), page 159 at 120 dpi, shows both cleanly on their own row beneath all-use coverage.",Soundtrack; 75 words; one separator; all runs 9 pt,9,Pilot repair passed fresh API render; canonical unchanged pending broader integration/acceptance
+160,SLIDES_API1786966942_248,9,Order 9 Question card appears,Card readable; no collision with code or result text,Soundtrack; 87 words; one separator; all runs 9 pt,9,No repair

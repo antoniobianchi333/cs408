@@ -1,0 +1,9 @@
+output,native_slide_id,visible_state,source_comparison,status
+91,b6p30_state1,"Original code and explanation with two arrows; mutant panels absent","Pre-build state before Order 34 M3 and M4 reveals","Fresh full-deck API render inspected; text and arrows legible and in bounds"
+92,b6p30_state2,"Empty upper/right M3 frame appears","Source event 1 is M3 frame wipe; reconciliation maps target drawable 2916085 to converted-source frame 536","Fresh full-deck API render inspected; empty frame visible and in bounds"
+93,b6p30_state3,"M3 code appears inside upper/right frame","Source event 2 adds M3 code; reconciliation maps drawable 2916096 to converted-source object 532","Fresh full-deck API render inspected; code fits in frame and is legible"
+94,b6p30_state4,"M3 label appears","Source event 3 adds M3 label; reconciliation maps drawable 2916128 to converted-source label 535","Fresh full-deck API render inspected; label fits and is legible"
+95,b6p30_state5,"Empty lower/right M4 frame appears","Source event 4 is M4 frame wipe; reconciliation maps target drawable 2916104 to converted-source frame 537","Fresh full-deck API render inspected; empty frame visible and in bounds"
+96,b6p30_state6,"M4 code appears inside lower/right frame","Source event 5 adds M4 code; reconciliation maps drawable 2916129 to converted-source object 533","Fresh full-deck API render inspected; code fits in frame and is legible"
+97,b6p30_state7,"M4 label appears","Source event 6 adds M4 label; reconciliation maps drawable 2916098 to converted-source label 534","Fresh full-deck API render inspected; label fits and is legible"
+98,p30,"Complete static endpoint with Original, M3 and M4 code, labels and arrows","Selected Fall source endpoint page 29","Fresh full-deck API render inspected; all content legible and within bounds"

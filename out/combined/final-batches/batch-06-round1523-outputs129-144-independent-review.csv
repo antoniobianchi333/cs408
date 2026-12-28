@@ -1,0 +1,17 @@
+output,native_slide_id,source_page,source_comparison,visual_review,speaker_notes_api,notes_font_pt,disposition
+129,p38,2,"Mutation Testing Tools cover from selected randomized deck",Title and image centered/readable; within canvas,Soundtrack; 82 words; one separator; all runs 9 pt,9,No repair
+130,p39,3,"Automated Testing recap endpoint",Text readable; lower diagram edge near canvas is source composition and visible,Soundtrack; 134 words; one separator; all runs 9 pt,9,No repair
+131,p40,4,"Recap with Today/Last Time arrows; source-native crowded annotation",Dense annotations match source; text remains legible and in canvas,Soundtrack; 119 words; one separator; all runs 9 pt,9,No repair
+132,p41,5,"Last Time plan before Today reveal",Title/list readable and within canvas,Soundtrack; 78 words; one separator; all runs 9 pt,9,No repair
+133,p42,5,"Game Plan final Today reveal",Both sections readable; no collision,Soundtrack; 183 words; one separator; all runs 9 pt,9,No repair
+134,p43,6,"Automated Testing overview endpoint",Text readable; diagram fits,Soundtrack; 112 words; one separator; all runs 9 pt,9,No repair
+135,p44,,"Editable section divider",Centered divider readable,Soundtrack; 72 words; one separator; all runs 9 pt,9,No repair
+136,p45,1,"Randomized Testing title/photo/quotation cover",Image and quote readable; within canvas,Soundtrack; 91 words; one separator; all runs 9 pt,9,No repair
+137,p46,2,"Game Plan announcements",Text readable and in bounds,Soundtrack; 84 words; one separator; all runs 9 pt,9,No repair
+138,p47,3,"Automated Testing recap endpoint",Text and diagram fit; source layout retained,Soundtrack; 127 words; one separator; all runs 9 pt,9,No repair
+139,p48,4,"Recap with arrows; source-native crowded annotation",Annotation cluster matches source; no conversion-only collision,Soundtrack; 138 words; one separator; all runs 9 pt,9,No repair
+140,b6p81state1,5,"Last Time Game Plan state before Today content",Text readable and within canvas,Soundtrack; 73 words; one separator; all runs 9 pt,9,No repair
+141,p49,5,"Completed Game Plan endpoint",Today and Last Time sections readable; no overflow,Soundtrack; 165 words; one separator; all runs 9 pt,9,No repair
+142,p50,6,"Automated Testing overview",Text and lower diagram readable; within canvas,Soundtrack; 86 words; one separator; all runs 9 pt,9,No repair
+143,SLIDES_API1768887950_300,7,"Keynote source slide 7 cumulative frame 1/12: PBT definition",Definition readable; no collision,Soundtrack; 105 words; one separator; all runs 9 pt,9,No repair
+144,SLIDES_API1768887950_270,7,"Keynote source slide 7 cumulative frame 2/12: framework lead",Framework lead is legible; visual not clipped,Soundtrack; 90 words; one separator; all runs 9 pt,9,No repair
