@@ -1,0 +1,6 @@
+output,native_id,source_pdf_page,visible_state,source_check,result
+105,b6o36_state1,31,Null-input row and mutant shells,Matches exact selected Fall page 31 table frame; null input yields NPE in all versions.,Pass
+106,b6o36_state2,31,Adds empty-array row,Original returns -1; M_A raises AIOOBE; M_B and M_C return -1.,Pass
+107,b6o36_state3,31,"Adds singleton [1], target 0 row",Original returns -1; M_A returns -1; M_B returns 0; M_C raises AIOOBE.,Pass
+108,b6o36_state4,31,"Adds [0], target 0 row",Original returns 0; M_A returns -1; M_B returns -1; M_C raises AIOOBE.,Pass
+109,p32,31,Repeated full table endpoint,PNG identical to output 108; native text/object values match; full table is present.,Pass as retained duplicate; not blank

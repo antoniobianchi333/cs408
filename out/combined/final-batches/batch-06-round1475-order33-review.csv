@@ -1,0 +1,7 @@
+round,output,native_slide_id,order,source_page,visible_state,build_event_mapping,visual_review,disposition
+1475,85,b6o33_state1,33,28,Original baseline with variable-swapping explanation,pre-build state,Readable; all content in bounds,Pass
+1475,86,b6o33_state2,33,28,M5 code visible inside orange frame,M5 frame wipe and code reveal represented together; no separate blank-frame slide,Readable; code and frame fit,Pass with combined reveal
+1475,87,b6o33_state3,33,28,M5 label appears,M5 label reveal,Readable; label inside frame,Pass
+1475,88,b6o33_state4,33,28,Lower M6 arrow appears; M6 panel absent,M6 frame/arrow wipe,Readable; arrow in bounds,Pass
+1475,89,b6o33_state5,33,28,M6 code and label appear with Original and M5,M6 code/label group,Readable; panels and labels in bounds,Pass
+1475,90,p29,33,28,Complete static endpoint; same composition as output 89,Selected Fall endpoint; duplicates final build composition,Readable; full endpoint in bounds,Pass; duplicate retained

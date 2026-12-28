@@ -1,0 +1,8 @@
+output,native_slide_id,source_order,chunk_order,visible_state,result
+78,b6p28r286_state1,32,1,"Keynote order 32 / source ID 2901608 / selected Fall page 27; state 1 after M3-panel wipe: Original program and guard-condition explanation, no mutant panel.",Source sequence matched; legible/in bounds.
+79,b6p28r286_state2,32,2,Keynote order 32 / source ID 2901608 / selected Fall page 27; state 2: M2 code panel appears (`if (x <= y)`).,Source sequence matched; legible/in bounds.
+80,p28,32,3,Keynote order 32 / source ID 2901608 / selected Fall page 27; state 3: M2 label appears with its code panel.,Source sequence matched; legible/in bounds.
+81,b6p28r286_state4,32,4,"Keynote order 32 / source ID 2901608 / selected Fall page 27; state 4: M2 code panel is wiped, returning to Original-only baseline.",Source sequence matched; legible/in bounds.
+82,SLIDES_API270506718_0,32,5,Keynote order 32 / source ID 2901608 / selected Fall page 27; state 5: M3 code panel appears (`if (x > y)`) after reset.,Source sequence matched; legible/in bounds.
+83,SLIDES_API156206953_0,32,6,Keynote order 32 / source ID 2901608 / selected Fall page 27; state 6: M3 label appears with its code panel.,Source sequence matched; legible/in bounds.
+84,SLIDES_API377795233_0,diagnostic,,Recovery/diagnostic composite after Order 32; contains Original and both mutant panels. Not one of the six decoded Order 32 states; retain pending later source identity.,Excluded from six source states; preserve pending source identity.

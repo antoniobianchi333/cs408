@@ -1,0 +1,8 @@
+output,finding
+65–69,Five cumulative explanatory-text states; individually readable and in bounds.
+70–72,"Original baseline, then lower/M2 arrow, then upper/M1 arrow; readable and in bounds."
+73,M2 label appears in its future panel location before panel reveal; matches event order and does not overlap current content.
+74,M1 code/panel is added; M2 label remains clear at its future panel location.
+75,"M1 label is added; M2 label remains in its future panel position, clear of visible content."
+76,"M2 code/panel appears; label aligns lower-right, clear of line 10 and border; matches source endpoint placement."
+77,Complete selected endpoint is readable and matches source composition; no M2 label collision.
