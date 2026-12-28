@@ -1019,6 +1019,68 @@ and deck IDs returned by imports; do not inventory unrelated Drive content.
 
 ## Download the Google-rendered PDF
 
+### Receiver lifetime and timeout findings — 2026-12-28
+
+The project-hosted `slides-stdin-receiver.pl` is intentionally a blocking
+TTY protocol endpoint. After it prints `SLIDES_BRIDGE_READY`, it waits for
+sequenced `D` records and a final `C` or abort `A` record. It has no internal
+wall-clock timeout. EOF, invalid framing, byte-count/hash mismatch, or
+explicit abort exits with an error; successful `C` verifies byte count and
+SHA-256 before publishing the output. Therefore a receiver can remain asleep
+if its caller is interrupted after startup but before the protocol completes.
+This is a possible orphan-process mechanism, not evidence that such a process
+caused the app-server CPU observed on 2026-12-28.
+
+**Quota/loop hypothesis follow-up:** The sequence “a retry/poll loop exhausted
+Docs quota” and the reverse sequence “quota errors triggered a repeated
+retry/poll loop” are both possible in principle. The evidence collected here
+does not establish either sequence. The STATUS Docs API read returned one
+HTTP 429 with `ReadRequestsPerMinutePerProject` quota metadata; no repeated
+Docs read loop was started by this session. A subsequent lightweight Slides
+API metadata read succeeded at the active WIP revision, which argues against
+a blanket Drive/Slides outage but does not establish Docs service health.
+The available process snapshot is a single point in time and contains no API
+request history, call counts, retry backoff, or parent/child timing sufficient
+to connect the CPU process to Docs quota. Do not infer that one incident
+caused the other. For future connector/receiver work, record start/end time,
+attempt number, API result, and whether any retry or poll is scheduled; use a
+finite attempt/deadline budget and backoff on 429/5xx. Never immediately loop
+on a quota response. If call-level telemetry is unavailable, retain that as
+an explicit unknown rather than attributing the cause.
+
+The user reported that this had not happened during many days of prior work.
+At investigation time, the historical htop excerpt showed a Codex app-server
+at 414% CPU and several receiver/base64 commands dated Dec 25–26. A fresh
+process check in this session found none of the listed PIDs alive; the user
+then said they believed they had already killed them. No process was killed
+by this session. The htop snapshot cannot establish which process caused the
+CPU spike or whether old receiver entries were still active when first seen.
+
+**Required handling for future API transfers:** use the official Slides
+export/render helper and its framed receiver as documented. Keep one transfer
+active at a time. Once a receiver reports ready, send all frames and `C`
+promptly; do not wait for the receiver before sending data. Add a caller-side
+finite deadline to orchestration, covering connector export, receiver startup,
+frame transfer, commit marker, and process exit. A reasonable initial deadline
+is 120 seconds for startup plus transfer, with a separate 120-second allowance
+for the connected export call; choose a larger explicit limit only when the
+known payload and throughput justify it. On deadline, report the handle and
+last protocol state, send protocol abort `A` if the TTY session is still
+available, close its input, then wait briefly for normal exit. Do not start a
+second export/receiver until the first process has exited or its state has
+been confirmed to the user. Never use an unbounded poll loop, and never kill
+unrelated Codex/app-server processes. After completion, record receiver exit
+status, committed bytes, and SHA-256. If helper control does not expose a
+safe deadline/abort hook, do not improvise process management; document the
+limitation and use the existing API-verifiable workflow.
+
+The source helper currently has no built-in timeout, and no receiver was
+started by this investigation. The available `exec_command` interface does
+support finite `yield_time_ms` but this is only an observation window, not a
+termination deadline. A process can continue after an observation timeout.
+Any future timeout implementation must distinguish those two concepts and
+must not claim that a yielded command was terminated.
+
 ### Connected PDF helper recovery for missing mounts
 
 The Slides helper's streamed `include_base64: false` result can contain a `file_uri` without a mounted `workspace_path`. If so, use the documented bounded `include_base64: true` compatibility path through the connected Drive tool. Some connector responses include both the base64 PDF and a stale `file_uri`; remove the stale `file_uri`/`download_url` fields from the in-memory connector result before passing it to the official helper so its validated base64 receiver handles the PDF. Never fetch signed references with shell tools.
