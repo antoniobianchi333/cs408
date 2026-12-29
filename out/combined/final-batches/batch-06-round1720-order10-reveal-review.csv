@@ -1,0 +1,9 @@
+output_slide,native_slide_id,source_keynote_order,source_keynote_id,source_pdf_page,state,visual_result,speaker_notes_result
+6,r1720_o10_s1,10,2663592,5,Big Idea only,Title and one main bullet visible; no overflow or overlap.,"Stage-specific 88-word Soundtrack; one separator, exact original note suffix, 9 pt."
+7,r1720_o10_s2,10,2663592,5,Adds Today statement,Both main bullets visible; later artwork/examples hidden; text in bounds.,"Stage-specific 83-word Soundtrack; one separator, exact original note suffix, 9 pt."
+8,r1720_o10_s3,10,2663592,5,"Adds arrows, can, and mutant collage",Corrected full-width artwork band matches source position and complete crop; text/art in bounds.,"Stage-specific 85-word Soundtrack; one separator, exact original note suffix, 9 pt."
+9,r1720_o10_s4,10,2663592,5,Adds buggy program under test,Artwork retained; first nested example appears; later bullets hidden.,"Stage-specific 88-word Soundtrack; one separator, exact original note suffix, 9 pt."
+10,r1720_o10_s5,10,2663592,5,Adds invalid inputs,Two nested examples visible; later joke hidden; all in bounds.,"Stage-specific 85-word Soundtrack; one separator, exact original note suffix, 9 pt."
+11,r1720_o10_s6,10,2663592,5,Adds holiday-toy joke before strike,All text and artwork visible; joke has no strike line yet.,"Stage-specific 83-word Soundtrack; one separator, exact original note suffix, 9 pt."
+12,r1720_o10_s7,10,2663592,5,Adds orange strike line,Orange line appears across the joke after text reveal; legible and in bounds.,"Stage-specific 85-word Soundtrack; one separator, exact original note suffix, 9 pt."
+13,p6,10,2663592,5,Complete selected static endpoint,Complete source artwork and orange strike line; title/body remain native; no clipping.,Original source note retained verbatim after one separator; all runs 9 pt.

@@ -1,0 +1,10 @@
+output_slide,native_slide_id,visual_result_120dpi,remaining_verification
+34,p16,Prior Order 20 endpoint; included as context.,Source/event and notes checks remain open.
+35,p17,Prior Order 21 callout; readable and within slide bounds.,Source/event and notes checks remain open.
+36,SLIDES_API1634936374_0,"Order 22 baseline before Original code reveal; all three mutant panels visible without result marks. Elements remain within bounds.",Current API notes readback has Soundtrack, one separator, and 9 pt text; exact source suffix check remains.
+37,SLIDES_API1634936374_103,"Order 22 state 2 adds Original code only; no mutant results yet. Elements remain within bounds.",Current API notes readback has Soundtrack, one separator, and 9 pt text; exact source suffix check remains.
+38,SLIDES_API1634936374_206,"Order 22 state 3 adds M1 PASS results after Original code; M2/M3 result pairs remain hidden. Elements remain within bounds.",Current API notes readback has Soundtrack, one separator, and 9 pt text; exact source suffix check remains.
+39,SLIDES_API1634936374_309,"Order 22 state 4 adds M2 PASS results; M3 code/results remain hidden until endpoint p18. Elements remain within bounds.",Current API notes readback has Soundtrack, one separator, and 9 pt text; exact source suffix check remains.
+40,p18,Selected page 17 complete no-callout endpoint follows all four states; readable and within bounds.,Selected-source equality and notes audit remain open.
+41,p19,Selected page 18 endpoint with two explanation callouts follows p18; readable and within bounds.,Callout positions/source equality and notes audit remain open.
+42,b6p20state1,Next Order 20 title/code state begins after Order 22 endpoints.,Source chronology and notes audit remain open.
