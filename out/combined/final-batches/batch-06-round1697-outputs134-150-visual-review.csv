@@ -1,0 +1,18 @@
+output_slide,native_slide_id,source_pdf_page,visual_result,source_or_build_check,open_issue
+134,p39,38,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current 110 dpi render: Mutation Testing endpoint; bullets and workflow readable/contained, matches page 38.",
+135,p40,39,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: Spring Boot log screenshot fills its frame; source text is inherently small, no added clipping.",
+136,p41,40,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: Major framework screenshot/heading contained; matches page 40.,
+137,p42,41,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: mutation pros/cons and workflow readable/contained; matches page 41.,
+138,p43,42,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: recap text readable/in bounds; matches page 42.,
+139,p44,,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: centered randomized-testing section divider inside pale-yellow field; intentional, no clipping.",
+140,p45,1,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: cover image and title/quote cards fully visible; matches randomized page 1.,
+141,p46,2,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: announcement list readable/in bounds; matches page 2.,
+142,p47,3,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: automated-testing ingredients and diagram readable/in bounds; matches page 3.,
+143,p48,4,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: Today/Last Time arrows intentionally overlay diagram/text as source annotations; all remain in bounds; matches page 4.,
+144,b6p81state1,,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: Last Time-only Game Plan staged state; content readable/in bounds; exact chunk crosswalk remains separate.,Exact reveal crosswalk remains tracked separately
+145,p49,5,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: Game Plan endpoint text readable/in bounds; matches page 5.,
+146,p50,6,legible; no conversion-only clipping/overflow observed at 110 dpi,Round 1697 exact-current render: automation-history bullets/article image contained; source matches page 6.,
+147,SLIDES_API1768887950_300,7,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: PBT baseline, legible and contained; pale background is source-native.",
+148,SLIDES_API1768887950_270,7,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: framework heading reveal on source-native pale background, readable/in bounds.",
+149,SLIDES_API1768887950_240,7,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: Python/Hypothesis reveal, readable/in bounds.",
+150,SLIDES_API1768887950_210,7,legible; no conversion-only clipping/overflow observed at 110 dpi,"Round 1697 exact-current render: JavaScript/fast-check reveal, readable/in bounds.",

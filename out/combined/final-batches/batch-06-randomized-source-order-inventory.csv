@@ -1,11 +1,11 @@
 source_order,source_slide_id,selected_fall_page,skipped,decoded_events,decoded_chunks,current_output_candidates,evidence_status
 1,2132696,1,0,0,0,211,Mapped from current WIP map and focused review
 2,1227763,2,0,1,7,212,Mapped from current WIP map and focused review
-3,2137805,3,0,47,51,213,"Live output 213 (p47) is the selected recap endpoint. Output 214 (p48) is source order 4 and must not be included. The decoded source has 51 chunks: 12 marked manual and 39 automatic; cumulative intermediate states still need mapping."
+3,2137805,3,0,47,51,213,Live output 213 (p47) is the selected recap endpoint. Output 214 (p48) is source order 4 and must not be included. The decoded source has 51 chunks: 12 marked manual and 39 automatic; cumulative intermediate states still need mapping.
 4,2139201,4,0,3,3,215-216,Mapped from current WIP map and focused review
 5,1720828,5,0,1,2,215-216,Mapped from current WIP map and focused review
 6,2209768,6,0,0,0,217,Mapped from current WIP map and focused review
-7,2143528,7,0,5,12,218,"Live output 218 (p51) is the page-7 overview endpoint. Decoded source has 12 chunks: four initial manual paragraph chunks on one object and eight automatic follow-on chunks across that object and three additions. Intermediate states still need mapping."
+7,2143528,7,0,5,12,147–157; endpoint 158,"Round 1681 reconciles all 12 chunks in playback order to 12 cumulative frames: outputs 147–157 add framework lead, Python, fast-check text/logo, Haskell/QuickCheck text/logo, Java/jqwik, dragonfly, Rust/proptest, and proptest logo; output 158 is the complete “… and many more” endpoint. Fresh API render/object counts and Round 1486 visual/event crosswalk agree."
 8,2143526,8,0,1,9,219,Mapped from current WIP map and focused review
 9,2157760,9,0,7,10,220-225,Mapped from current WIP map and focused review
 10,2176462,10,0,7,7,226-233,Mapped from current WIP map and focused review
@@ -43,4 +43,4 @@ source_order,source_slide_id,selected_fall_page,skipped,decoded_events,decoded_c
 42,1879182,,1,1,5,SKIPPED,Decoded source audit marks this order skipped; no current output expected
 43,1879172,,1,6,12,SKIPPED,Decoded source audit marks this order skipped; no current output expected
 44,1960151,,1,5,11,SKIPPED,Decoded source audit marks this order skipped; no current output expected
-45,1962841,,0,1,9,252-253,Live API outline matches source page 25 recap at output 252; output 253 adds the final “But mostly midterm prep” reveal. Confirmed current order 45 endpoint and final reveal mapping.
+45,1962841,,0,1,9,198–199,Round 1660 fresh canonical API PDF: output 198 is selected Fall page-25 recap; output 199 is the final source Order 45 By Paragraph reveal adding “But mostly midterm prep”. Both readable/in bounds at 120 dpi; exact build chunk 10 is the added paragraph. API speaker notes retained at 9 pt with one separator.

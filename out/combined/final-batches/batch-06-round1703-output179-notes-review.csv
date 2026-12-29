@@ -1,0 +1,2 @@
+output_slide,native_slide_id,api_revision,slide_content,soundtrack_whitespace_tokens,delimiter_count,text_run_count,run_font_pt,original_suffix,review_result
+179,b6r1341_o15_state00,jlr8D-C8zL9rnQ,"Title-only: Hypothesis: Strategies",47,1,4,9,blank,"Replaced premature structured-input/tree-generator narration with a short transition into generated inputs; fresh API readback confirms text, delimiter, suffix, and font runs."

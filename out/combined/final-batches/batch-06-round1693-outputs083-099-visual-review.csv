@@ -1,0 +1,18 @@
+output_slide,native_slide_id,source_pdf_page,visual_result,source_or_build_check,open_issue
+83,b6r1541_order32_s1,27,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi API-export render: M2 code panel; readable/in bounds, matches Order 32 source page 27.",
+84,b6r1541_order32_s2,27,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi API-export render: M2 code and label; readable/in bounds.,
+85,b6r1541_order32_s3,27,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi API-export render: Original-only reset between M2 and M3; readable/in bounds.,
+86,b6r1541_order32_s4,27,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi API-export render: M3 code panel; readable/in bounds.,
+87,b6r1541_order32_s5,27,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi API-export render: M3 code and label; readable/in bounds.,
+88,b6r1541_order32_s6,27,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current render is legible/in bounds; composite contains Original and both mutant panels, not one of the six decoded Order 32 states; source identity remains open.",Output 88 source identity remains unresolved
+89,b6o33_native_state1,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: Order 33 baseline, readable/in bounds.",
+90,b6o33_native_state2,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: M5 code reveal, readable/in bounds.",
+91,b6o33_native_state3,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: M5 label, readable/in bounds.",
+92,b6o33_native_state4,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: M6 arrow, readable/in bounds.",
+93,b6o33_native_state5,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: M6 code and label, readable/in bounds.",
+94,p29,28,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: full Order 33 endpoint; matches selected source page 28, readable/in bounds.",
+95,b6o34_state1,29,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi render: Order 34 M3 empty frame with explanatory content; readable/in bounds.,
+96,b6o34_state2,29,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi render: Order 34 M3 code reveal; readable/in bounds.,
+97,b6o34_state3,29,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi render: Original baseline added beside M3; readable/in bounds.,
+98,b6o34_state4,29,legible; no observed overflow or clipping at 120 dpi,Round 1693 exact-current 120 dpi render: M3 reset to empty frame; readable/in bounds.,
+99,b6o34_state5,29,legible; no observed overflow or clipping at 120 dpi,"Round 1693 exact-current 120 dpi render: M3 code endpoint; matches selected source page 29, readable/in bounds.",

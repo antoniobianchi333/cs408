@@ -1,0 +1,16 @@
+output_slide,native_slide_id,source_pdf_page,visual_result,source_or_build_check,open_issue
+185,b6r1341_o15_observe_reveal,15,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current 110 dpi render: final recursive-construction text reveal before static endpoint; readable/in bounds.,
+186,p59,15,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: complete Hypothesis Strategies code/tree endpoint; legible and contained.,
+187,p60,16,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: valid-input discussion and examples with Observe card; card is contained and readable.,
+188,p61,17,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: filtered-input examples and Random API screenshot; readable/in bounds.,
+189,p62,18,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: valid-input precondition state; readable/in bounds.,
+190,p63,19,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: efficiency/distribution table; labels and values readable/in bounds.,
+191,b6_order20_question_only_final,20,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: question-only valid structured-data state; source-positioned card overlaps text/table but is contained.,Source-positioned callout overlap
+192,p64,20,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: answer endpoint; source-positioned card overlaps table by design and remains contained.,Source-positioned callout overlap
+193,p65,21,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: custom-generator solution and code; readable/in bounds.,
+194,p66,22,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: randomized-testing recap; text/diagrams contained and readable.,
+195,p67,23,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: BST generator prompt; legible and contained.,
+196,b6p67_myturn,,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: My Turn BST answer; 13 pt code remains readable at full-size and inside dashed frame.,
+197,p68,24,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: shrinking question/answer cards overlap underlying diagram by source design; all remain in bounds.,Source-positioned callout overlap
+198,p69,25,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: recap endpoint; readable/in bounds.,
+199,b6_order45_final_midterm,25,legible; no conversion-only overflow observed at 110 dpi,Round 1700 exact-current render: final By Paragraph reveal adds midterm-prep bullet; readable/in bounds.,

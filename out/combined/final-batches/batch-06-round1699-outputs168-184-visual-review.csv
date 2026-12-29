@@ -1,0 +1,18 @@
+output_slide,native_slide_id,source_pdf_page,visual_result,source_or_build_check,open_issue
+168,SLIDES_API11269375_62,16,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current 110 dpi render: compute property example with checks; readable/in bounds.,
+169,SLIDES_API11269375_93,17,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: additional generated-input/example state; readable/in bounds.,
+170,SLIDES_API11269375_124,18,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: initial valid-input precondition state; readable/in bounds.,
+171,SLIDES_API11269375_155,19,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: filtering efficiency/distribution table endpoint; labels/code readable.,
+172,SLIDES_API11269375_186,20,legible; no conversion-only overflow observed at 110 dpi,"Round 1699 exact-current render: question-only example state; question card overlaps code frame by authored design, all text remains readable.",Authored question-card overlap
+173,p54,20,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: question and answer endpoint; card/frame overlap remains readable.,
+174,b6r478_order11_question,11,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: mystery-function question state; redaction bars/labels and question card contained.,
+175,p55,11,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: mystery-function answer endpoint; readable/in bounds.,
+176,p56,12,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: structured input examples; diagram and question/answer cards contained.,
+177,p57,13,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: Game Plan state with Last Time section; readable/in bounds.,
+178,p58,14,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: structured-input endpoint with tree and answer card; readable/in bounds.,
+179,b6r1341_o15_state00,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: Order 15 title-only baseline; centered title and no overflow.,
+180,b6r1341_o15_state01,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: initial strategy explanation; readable/in bounds.,
+181,b6r1341_o15_state02,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: construction recipe paragraph; readable/in bounds.,
+182,b6r1341_o15_state03,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: binary-tree example lead; readable/in bounds.,
+183,b6r1341_o15_state04,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: internal-node constructor bullet; readable/in bounds.,
+184,b6r1341_o15_state05,15,legible; no conversion-only overflow observed at 110 dpi,Round 1699 exact-current render: leaf bullet begins; intentionally incomplete cumulative reveal; readable/in bounds.,

@@ -1,4 +1,16 @@
-**Current Batch 6 checkpoint — 2026-12-28 11:56 EST / 2026-12-28 17:56 CET (America/Indiana/Indianapolis / Europe/Rome):** Canonical WIP has 195 slides at `oFNZaA00L6WkxQ`. Outputs 91–195 have current API-render visual evidence. Order 35 outputs 99–104 are reconciled to source chunks; outputs 100–103 have corrected Soundtracks, verified by live Slides API readback for stage match, one separator, and 9 pt. Order 33 remains Pilot-only and unintegrated. Whole-batch chronology, independent review, post-integration package validation, and acceptance remain open. All Drive bytes continue to be retrieved through the connected API. No files were deleted.
+**Live API check — 2026-12-29 02:52 EST / 08:52 CET:** One connected Drive search succeeded, and one native Slides outline read returned all 199 slides at revision `jlr8D-C8zL9rnQ`. One Docs text read of STATUS also succeeded; it reported its previous update at 02:17 EST / 08:17 CET. These calls show the sampled Drive, Slides, and Docs paths are currently reachable, not their remaining quota. The prior Docs read 429 remains direct evidence of a rate-limited request window; no timestamped request trace links it to the reported CPU event. A waiting receiver consumes no Drive quota because it only reads framed stdin; a caller retry loop could consume API quota, and a faulty 429 handler could cause sustained CPU, but neither process behavior is established by the historical `htop` snapshot. Current process inspection shows no active receiver/export workload. Keep transfers single-attempt, deadline-bounded, and log API response status plus receiver byte count/exit; on 429, stop that attempt and wait before any separately authorized retry. No process action, slide mutation, or file deletion occurred.
+
+**Live API check — 2026-12-29 01:34 EST / 07:34 CET:** One native Slides API `get_slide` call for Batch 6 output `p5` succeeded at revision `2OKl0EwfNsrorA`, returning its page elements and notes. One connected Docs API text read of STATUS also succeeded; STATUS reported its last update at 01:13 EST / 07:13 CET and the same 199-slide revision. These single successful calls show the sampled Slides and Docs paths are reachable after the earlier quota refusals. They do not measure quota headroom or establish whether repeated requests consumed quota, a 429 activated a retry loop, or the CPU and quota incidents were unrelated. No automatic retry, process action, slide change, or file deletion occurred.
+
+**Live quota observation — 2026-12-29 00:00 EST / 06:00 CET:** A single connected Drive search succeeded and returned the canonical Batch 6 WIP metadata. A single connected Slides outline read then succeeded for the same presentation at revision `yoh84lKDNlNUjw` (199 slides). A separate single Docs text read of the canonical STATUS returned HTTP 429 `RESOURCE_EXHAUSTED` for `docs.googleapis.com/read_requests`, quota `ReadRequestsPerMinutePerProject`, maximum 12,000 requests/minute. The response gives `window_start_time=1798520411` (2026-12-29 05:00:11 UTC / 00:00:11 EST / 06:00:11 CET). This is direct evidence of an active Docs read-quota refusal at that instant, while Drive search and Slides outline still worked. It does not show that all Drive API calls are blocked, establish current quota headroom, or determine whether a request loop caused quota exhaustion, a 429 triggered faulty retry handling, or CPU/quota events were unrelated. Each check was called once; there was no retry loop or process management. Keep STATUS read attempts sparse and do not automatically retry 429s. The live STATUS was not changed during this check.
+
+**Live quota recovery check — 2026-12-29 00:18 EST / 06:18 CET:** After the 00:00 Docs read 429, one fresh Docs API text read of STATUS succeeded; one fresh Slides API presentation read also succeeded for the 199-slide Batch 6 WIP, revision `yoh84lKDNlNUjw`. The STATUS was updated at this time and read back successfully. This confirms those API paths are reachable now, not that quota headroom is healthy. Combined with the 00:00 result, this is consistent with a quota-window refusal that later cleared. It still cannot distinguish (a) repeated Docs requests causing quota exhaustion, (b) a 429 provoking faulty retry/error handling, or (c) separate quota and CPU events. The process excerpt supplied by the user has no API request timestamps or attributable parent/child CPU evidence; receiver processes wait on stdin and do not call Drive. No retry loop or process management occurred in this check. Continue with sparse, single, timestamped API calls and bounded transfer receivers; do not automatically retry 429 responses.
+
+**Live quota observation — 2026-12-28 21:01 EST / 2026-12-29 03:01 CET:** A single connected Google Slides outline read of Batch 6 succeeded at revision `Z8XSCjO6PJm8-A` with 199 slides. In the same check, one Google Docs API read of the Drive STATUS document returned HTTP 429 `RESOURCE_EXHAUSTED` for `docs.googleapis.com/read_requests`, quota `ReadRequestsPerMinutePerProject`, maximum 12,000 requests/minute. The error metadata gave `window_start_time=1798509611` (2026-12-29 02:00:11 UTC). This is direct evidence the Docs read quota was exhausted for that request window, while Slides outline access still worked. It is not evidence of Drive-wide quota exhaustion, and does not establish whether a loop caused quota exhaustion, a quota response caused a loop, or the events were unrelated. The two calls were made once each; no retry loop was run. A later sparse Docs read succeeded at 21:06 EST, after which the concise STATUS was updated and read back successfully at revision `AIABs5_0tq4jjBGsvANlkQf9l0cLr_d7LTXl0nPnvpsXXihtTImgAX6DkxdswTuk-MyfE6CgUk2NKiha9E6u-T8nPVAENKUQpqp5fiV2dmE`. The recovery confirms the 429 was transient; it does not measure current quota headroom or establish causal order with the CPU report. Keep using sparse, timestamped single attempts and do not automatically retry 429s.
+
+**Live recovery check — 2026-12-28 21:31 EST / 2026-12-29 03:31 CET:** One connected Docs API read of the canonical STATUS succeeded and returned its actual latest revision and four concise paragraphs. A single Slides API outline read also succeeded for the canonical Batch 6: 199 slides at `Z8XSCjO6PJm8-A`. This confirms both APIs were reachable at that time; it does not reveal remaining quota or explain the earlier 429/CPU episode. The user reports this kind of process incident had not occurred during many days of prior work. That history is relevant context but does not distinguish a new retry-loop bug from an unusual quota event or unrelated high-CPU task. No retry was run and no process was managed.
+
+**Current Batch 6 checkpoint — 2026-12-28 20:12 EST / 2026-12-29 02:12 CET (America/Indiana/Indianapolis / Europe/Rome):** Canonical WIP `1qSruKTfKCtJw63vk9K5AHqnebrgeGjGvgO8C3Vvroxo` has 199 slides at revision `3pDk3yKHY7oCrw`. Order 11 callouts on outputs 174–175 were repaired and visually confirmed in a fresh 199-page Slides API PDF. A single export and finite-deadline receiver completed normally; this does not establish quota headroom or causal order for the earlier 429/CPU episode. Source/build chronology, tail findings, remaining whole-deck review, package checks, independent review, and acceptance remain open. All Drive bytes continue to come through the connected API. No files were deleted. See Round 1630 in `SLIDE_CONVERSION.md`.
 
 **Historical Batch 6 checkpoint — 2026-12-27 11:03 EST (America/Indiana/Indianapolis) / 2026-12-27 17:03 CET (Europe/Rome):** Live WIP: 174 slides, revision `YrcX0nfDSJa6Nw`; current API PDF 174 pages, 7,062,040 bytes, SHA256 `eb1463672aef2d6a8d7e329113a5525a7343c0491f7025bcda2684af4125e89c`, rendered at 120 dpi. Outputs 24–27 full-size checked against selected Fall pages 15–18. Selected page references assigned for mutation outputs 2–124/pages 1–42 and randomized outputs 126–174/pages 1–25. These references identify static endpoints; repeated reveal slides share endpoint pages and still require Keynote event chronology review. Notes audit 174/174, 172 instructional Soundtrack+separator at 9 pt, two blank admin. Working estimate 12/174 (6.9%), range 10–18 (5.7–10.3%). Batch 6 remains WIP; full-size visual/narration review, chronology, independent/package checks and acceptance remain open.
 
@@ -1033,28 +1045,44 @@ caused the app-server CPU observed on 2026-12-28.
 
 **Quota/loop hypothesis follow-up:** The sequence “a retry/poll loop exhausted
 Docs quota” and the reverse sequence “quota errors triggered a repeated
-retry/poll loop” are both possible in principle. The evidence collected here
-does not establish either sequence. The STATUS Docs API read returned one
-HTTP 429 with `ReadRequestsPerMinutePerProject` quota metadata; no repeated
-Docs read loop was started by this session. A subsequent lightweight Slides
-API metadata read succeeded at the active WIP revision, which argues against
-a blanket Drive/Slides outage but does not establish Docs service health.
-The available process snapshot is a single point in time and contains no API
-request history, call counts, retry backoff, or parent/child timing sufficient
-to connect the CPU process to Docs quota. Do not infer that one incident
-caused the other. For future connector/receiver work, record start/end time,
-attempt number, API result, and whether any retry or poll is scheduled; use a
-finite attempt/deadline budget and backoff on 429/5xx. Never immediately loop
-on a quota response. If call-level telemetry is unavailable, retain that as
-an explicit unknown rather than attributing the cause.
+retry/poll loop” are both possible in principle. The earlier STATUS Docs API
+read returned one HTTP 429 with `ReadRequestsPerMinutePerProject` metadata.
+On 2026-12-28 follow-up, a full native Slides API metadata read of canonical
+Batch 6 succeeded (195 slide IDs, revision `Nc9xL0whuzGaKg`), and a fresh
+STATUS Docs text read also succeeded. This shows that the earlier 429 was not
+a persistent blanket Drive/Slides/Docs outage; it does not establish the
+earlier quota's cause, current quota headroom, or a reset time. No repeated
+Docs read loop was started by this session.
+
+The process snapshot is a single point in time and contains no API request
+history, call counts, retry backoff, or parent/child timing sufficient to
+connect the CPU process to Docs quota. The historical `htop` excerpt showed a
+Codex app-server at 414% CPU and several receiver/base64 commands dated Dec
+25–26; it cannot attribute that CPU to a receiver or a specific API call. The
+user later reported killing the old processes. The process view available to
+this session is sandbox-scoped and cannot confirm the host process tree from
+the `htop` excerpt. Therefore neither
+“loop caused quota” nor “quota caused loop” is established; an independent
+cause or coincident events also fit the evidence. A blocked receiver waits
+for input but does not itself retry Drive API requests, so quota feedback
+would require a repeated caller/helper API retry.
+
+For future connector/receiver work, record start/end time, attempt number,
+API result (including status and quota reason), and whether a retry or poll is
+scheduled. Use one transfer at a time and a finite attempt/deadline budget.
+Honor `Retry-After` when supplied; otherwise use bounded exponential backoff
+with jitter and a strict retry cap for 429/5xx. Never immediately loop on a
+quota response. If call-level telemetry is unavailable, retain that as an
+explicit unknown rather than attributing the cause.
 
 The user reported that this had not happened during many days of prior work.
 At investigation time, the historical htop excerpt showed a Codex app-server
-at 414% CPU and several receiver/base64 commands dated Dec 25–26. A fresh
-process check in this session found none of the listed PIDs alive; the user
-then said they believed they had already killed them. No process was killed
-by this session. The htop snapshot cannot establish which process caused the
-CPU spike or whether old receiver entries were still active when first seen.
+at 414% CPU and several receiver/base64 commands dated Dec 25–26. The user
+then said they believed they had already killed them. The sandbox-scoped
+process view in this session cannot establish whether the listed host PIDs
+were still active; no process was killed by this session. The htop snapshot
+cannot establish which process caused the CPU spike or whether old receiver
+entries were still active when first seen.
 
 **Required handling for future API transfers:** use the official Slides
 export/render helper and its framed receiver as documented. Keep one transfer
@@ -1080,6 +1108,42 @@ support finite `yield_time_ms` but this is only an observation window, not a
 termination deadline. A process can continue after an observation timeout.
 Any future timeout implementation must distinguish those two concepts and
 must not claim that a yielded command was terminated.
+
+**Updated causal assessment — 2026-12-28 17:52 EST / 23:52 CET:** The
+user's proposed feedback sequence is plausible: a caller/helper that retries
+or polls too aggressively after an API error can consume request quota, and
+repeated quota failures can in turn keep a faulty retry loop active. The
+reverse sequence is also plausible: excessive requests can first trigger a
+429, after which an unbounded retry loop spins. The available records do not
+contain timestamped request attempts, retry decisions, quota counters, or
+process ancestry linking the two. The 414% CPU app-server entry therefore
+supports a runaway orchestration/process hypothesis but does not prove a
+Google API loop; the receiver entries in that snapshot were shown sleeping,
+and a receiver waiting for framed input cannot make API calls itself. An
+unrelated CPU-heavy app-server task plus a separate transient 429 also fits.
+
+The latest live check in this session succeeded through the connected Slides
+API: canonical Batch 6 `1qSruKTfKCtJw63vk9K5AHqnebrgeGjGvgO8C3Vvroxo` returned
+199 slides at revision `ewbWa8qfOez9cw`. This rules out a current blanket
+Slides API outage, but a successful read does not measure quota headroom or
+disprove a prior transient quota event. The local process listing available
+to this session showed no receiver/export task; it is not a host-wide process
+inventory. Root cause and event order remain unknown. Preserve this as a
+hypothesis, and capture timestamped API status/reason, attempt number,
+caller/receiver PID and parent PID, protocol state, and process exit status
+on the next occurrence. Keep one in-flight transfer, enforce the documented
+finite deadline, and use bounded backoff/retries.
+
+**Distinguish the observed 429s:** project history includes one earlier
+Slides `batchUpdate` 429 with explicit `WriteRequestsPerMinutePerProject`
+metadata and a 600 writes/minute limit (Round 133 above). The later STATUS
+Docs read 429 carried `ReadRequestsPerMinutePerProject` metadata. Both prove
+that quota-limited responses have occurred in this project, but they are
+different API methods and different quota classes. Neither response was
+captured alongside the user's later high-CPU process snapshot, and neither
+provides evidence that this episode's CPU loop caused or followed a quota
+limit. So quota involvement is credible, while this episode's causal order
+and even whether its 429 was quota-related remain unverified.
 
 ### Connected PDF helper recovery for missing mounts
 
@@ -2737,3 +2801,168 @@ The canonical full-batch deck ID was checked against the current project record 
 # File deletion requires an explicit cleanup approval
 
 **Never delete, trash, unlink, or remove any local or Google Drive file unless the user explicitly requests a cleanup, receives the exact full-path manifest, and separately approves deletion of those exact paths.** This applies to every project file, including temporary, failed, empty, duplicate, obsolete, and superseded files. A cleanup proposal or manifest alone is not approval. Delete only paths the user approved; otherwise preserve every file. This rule also applies to Drive copies created for API exports or testing.
+
+## Quota and runaway-process causal order — 2026-12-28 follow-up
+
+The two proposed causal orders are both technically plausible:
+
+1. A request-producing retry loop can consume the project's request quota,
+   start receiving 429 responses, and keep running if its retry policy has no
+   stop condition or backoff.
+2. A quota response can trigger a defective retry/error-handling loop, which
+   then continues consuming CPU and may generate additional requests.
+
+The available evidence does not establish either order. Earlier records show
+both a Slides write-quota 429 (`WriteRequestsPerMinutePerProject`, 600/min)
+and a separate Docs read-quota 429 (`ReadRequestsPerMinutePerProject`), but
+they do not provide a timestamped request trace aligned to the user's process
+snapshot. The snapshot's 414% CPU process was the Codex app-server; it does
+not identify which child or API caller used CPU. The listed PDF receiver
+processes wait for input and do not issue Google API requests themselves.
+
+A fresh connected Slides API metadata read on 2026-12-28 succeeded for Batch
+6 at revision `BlcqoHiQ6Njp0w` and returned 199 slide IDs. This rules out a
+blanket current Slides API outage, but one successful read does not show quota
+headroom and cannot rule out a brief earlier quota window. No quota counters,
+429 response, receiver process, or API request loop was observed in this
+fresh probe. Root cause and causal order remain unknown.
+
+To distinguish the hypotheses on a recurrence, log one operation per line
+with timestamp, API action, response status/reason, attempt number, and
+elapsed time; cap retries and total elapsed time; use exponential backoff with
+jitter only for retryable responses; stop immediately on a non-retryable
+error; and give each export receiver a finite deadline. Correlate this trace
+with process ancestry and CPU sampling. Do not run parallel export/retry
+workers. A 429 should produce a delayed, bounded retry or a stop, never a
+tight loop. Keep the raw response and process evidence in the workspace.
+
+**2026-12-28 follow-up:** A metadata-only read of canonical Batch 6 succeeded
+at revision `BlcqoHiQ6Njp0w` and returned 199 slide IDs. A workspace process
+snapshot showed no active export receiver or API worker; it is not a
+host-wide inventory. This confirms current reachability only. It provides no
+quota counters and cannot resolve causal order. An API retry loop causing
+quota, a quota error triggering a defective loop, and unrelated CPU/quota
+events all remain consistent with the evidence.
+
+**2026-12-28/29 bounded-transfer follow-up:** After a revision-guarded Order
+11 repair, one canonical PDF export was fetched through the connected Drive
+API (199 pages, 6,588,886 bytes). The official framed receiver ran under a
+180-second deadline, committed the expected bytes and SHA256, and exited
+normally; the resulting PDF was inspected. This did not reproduce the
+reported stuck receiver. The transfer did not run an automated retry loop.
+It confirms successful API reachability and transfer, not quota headroom or
+the causal order of earlier CPU and 429 events. Keep receiver deadlines,
+single in-flight exports, attempt/status/timing logging, and bounded backoff
+for retryable 429 responses.
+
+**2026-12-28/29 quota-first versus loop-first follow-up:** The user's two
+causal orders remain plausible, and the evidence still cannot rank them. The
+documented 429s are from different operations and quotas: one Slides
+`batchUpdate` write (`WriteRequestsPerMinutePerProject`) and one Docs read
+(`ReadRequestsPerMinutePerProject`). No event timestamps or request-attempt
+trace tie either 429 to the 414% app-server CPU snapshot. Thus the evidence
+does not show that the 429s were produced by a loop involved in that CPU
+event, nor that either 429 triggered it. The process excerpt demonstrates a
+high-CPU app-server and long-lived receiver/helper children; it does not show
+their CPU attribution, parent/child API activity, retry counts, or event
+ordering. Receivers waiting for framed data do not independently make Drive
+requests. A request loop exhausting quota, a 429 error path spinning, and
+separate CPU and quota incidents all remain consistent with what is known.
+
+A new native Slides outline read on 2026-12-28/29 succeeded for the canonical
+Batch 6 deck at revision `3pDk3yKHY7oCrw` and returned all 199 slides. This
+confirms API reachability at that time only; it does not measure quota
+headroom or test the historical CPU incident. Round 1630's single bounded
+export completed normally, while Round 1633's successive Pilot PDF exports
+returned byte-identical payloads despite changed native geometry. The latter
+is evidence of stale export output/cache behavior, not by itself evidence of
+quota exhaustion or a retry loop. No automatic API retry loop was used in
+these checks.
+
+For the next occurrence, preserve synchronized timestamps for each API
+request/response and receiver start/exit, the attempt number and elapsed time,
+process ancestry, and per-process CPU samples. A minimal distinguishing
+record is: request timestamp/action/status/reason, retry decision and delay,
+receiver PID/start/deadline/exit status, and app-server/child PID CPU. Without
+that correlation, causal direction must remain unassigned. Continue one
+in-flight export at a time, hard receiver deadlines, and bounded backoff; do
+not reproduce the suspected loop as a test.
+
+**2026-12-28/29 live check after the user's quota-first/loop-first question:**
+At 2026-12-28 22:07 Indianapolis / 2026-12-29 04:07 Italy, a fresh
+Google Slides API outline read of canonical Batch 6 succeeded, returned all
+199 slides, and reported revision `Z8XSCjO6PJm8-A`. The read produced no 429
+or quota-reason error. This verifies API reachability for that request only;
+it does not reveal remaining quota or whether quota was exhausted during the
+earlier CPU episode. The current workspace process snapshot contained only
+the inspection command and no receiver/export worker; because it is a
+workspace-scoped view, it cannot establish host-wide process state or explain
+the user's earlier snapshot. No process was started or managed for this
+check. The two causal orders remain equally unproven: a request loop could
+consume quota, or a quota/error path could trigger a loop; separate incidents
+also fit. The earlier 414% app-server sample and waiting receiver children
+still do not tie a specific API retry loop to the CPU use. Preserve this
+uncertainty unless timestamped request/retry logs and process attribution
+become available.
+
+**2026-12-29 feedback-loop hypothesis:** The user proposed a combined causal
+chain: repeated requests may first have exhausted quota, after which repeated
+429 handling could have kept the same worker busy; alternatively, an initial
+429 may have triggered a defective retry loop that then generated further
+requests. Both are plausible feedback-loop shapes and fit the recorded Docs
+read-quota 429 plus the historical high-CPU app-server snapshot. The evidence
+does not establish that the high-CPU process made Docs calls, that its child
+receivers were API callers, or the order of the events. Receiver processes
+waiting for framed stdin cannot create quota-consuming API traffic by
+themselves. The recorded successful Slides reads and later Docs read show
+recovery/reachability, not the earlier cause or remaining quota. Do not
+reproduce either loop; on a future incident capture synchronized API attempt,
+status, retry-delay, PID/parent, CPU, and receiver start/deadline/exit records.
+
+**2026-12-28/29 subsequent live check:** At 2026-12-28 22:42 Indianapolis /
+2026-12-29 04:42 Italy, a fresh metadata/outline read of canonical Batch 6
+through the connected Slides API succeeded, returned 199 slide IDs, and
+reported unchanged revision `u3VfNs8V_uJi8w` (modified time
+2026-12-29T03:29:18.593Z). It returned no 429 or quota-reason error. A
+workspace-scoped process snapshot showed only the inspection command and no
+receiver/export worker; it cannot establish host-wide process state. This
+checks current API reachability only, not remaining quota or historical
+causation. Both user-proposed directions remain plausible: a request loop
+could consume quota, or a quota/error response could activate a defective
+retry path; unrelated CPU and quota incidents also fit. The current evidence
+still lacks synchronized request/retry records and process-level attribution.
+No process was started, stopped, or managed for this check.
+**2026-12-28/29 causal-order follow-up — 23:14 EST / 05:14 CET:** Round 1638
+records a real Docs API read-quota exhaustion (`ReadRequestsPerMinutePerProject`)
+for one request window, while the Slides outline read in that check succeeded.
+A new connected Slides outline read also succeeded for all 199 Batch 6 slides
+at revision `tFryjTA41_O4ew`. This supports a Docs-read quota incident, not a
+blanket Drive API outage, and does not measure current quota headroom. It still
+cannot establish whether a Docs retry loop consumed quota or a 429 response
+activated a defective loop; both sequences and unrelated high CPU remain
+possible because there is no synchronized request/retry and process timeline.
+Source inspection confirms the official receiver blocks on stdin without its
+own deadline, but it does not call Google APIs. A caller-side deadline is
+therefore required to prevent an interrupted transfer from leaving a receiver
+waiting. No retry loop or receiver was run during this check, and no process
+was started/stopped/managed. No Drive file was changed or deleted.
+
+**2026-12-29 01:51 EST / 07:51 CET sampled recovery check:** One connected
+Drive API fetch of the native STATUS Doc succeeded and returned its text; one
+connected Slides API outline read succeeded for the canonical 199-slide
+Batch 6 WIP at revision `2OKl0EwfNsrorA`. The STATUS metadata reports last
+modified `2026-12-29T06:14:58.990Z` (01:14 EST / 07:14 CET), and its text
+records that same last-update time. Neither current request returned a 429.
+This is evidence these sampled read paths were reachable at 01:51, not a
+quota-headroom measurement or proof of recovery for every Drive API method.
+It also cannot associate the earlier Docs read-quota refusal with the
+historical 414% app-server CPU sample. A prior request loop causing quota, a
+429-triggered faulty loop, and unrelated incidents remain unranked because
+there is no synchronized request/retry/process timeline. No retry,
+receiver, process management, or file mutation occurred.
+**Follow-up quota/loop evidence — 2026-12-29 02:12 EST / 08:12 CET:** One connected Google Slides outline call for the canonical Batch 6 WIP succeeded: 199 slides, revision `2OKl0EwfNsrorA`. This establishes that this Slides read path is reachable at this time; it does not expose quota headroom or rule out a recent/ongoing rate limit on another API method. The available quota error evidence is a Docs API `read_requests` 429 at 00:00 EST, followed by successful Docs and Slides calls at 00:18 EST and later successful sparse checks. Thus a Docs read-quota window refusal did occur and then cleared for sampled requests, while sampled Slides reads succeeded during the documented 00:00 incident. It was not a blanket Drive API outage.
+
+The user's two proposed causal orders both remain plausible: (1) an excessive Docs/API request loop may have consumed the quota and then kept retrying, or (2) a first quota response may have triggered faulty retry/error handling that amplified requests. A third explanation is that quota exhaustion and high CPU were unrelated. The supplied process snapshot showed the Codex app-server at 414% CPU and several long-lived transfer receiver children, but is a single unsynchronized snapshot: it contains no API attempt timestamps, retry counts, request IDs, rate-limit response times, or attributable per-process CPU history. Receiver processes wait for API-produced bytes on stdin; they do not issue Drive requests themselves. The excerpt therefore cannot establish either causal direction or identify which operation used CPU. The historical nature of the sample also means the live successful call cannot test the former state.
+
+To distinguish these explanations, a future occurrence needs one synchronized, bounded observation record: timestamped API operation and outcome (especially 429/5xx), retry attempt/count and backoff, request/operation ID where exposed, and process/PID/parent plus CPU deltas over the same interval. A single successful API call afterward only establishes reachability then. Until such evidence exists, treat the feedback loop as a credible hypothesis, not a finding. Keep API reads sparse, never retry a 429 automatically, and give response receivers explicit size limits and finite deadlines. Do not start a diagnostic loop or manually manage processes just to test the hypothesis. No slide or Drive file was changed or deleted for this check.
+

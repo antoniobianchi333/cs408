@@ -1,0 +1,18 @@
+output_slide,native_slide_id,source_pdf_page,visual_result,source_or_build_check,open_issue
+117,b6o37b_state4,32,legible; no observed clipping or overflow at 110 dpi,"Round 1696 exact-current 110 dpi render: weak-kill definition added; matches cumulative source sequence, readable/in bounds.",
+118,b6o37b_state5,32,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: Pro statement added; readable/in bounds.,
+119,b6o37b_state6,32,legible; no observed clipping or overflow at 110 dpi,"Round 1696 exact-current 110 dpi render: Con statement added; complete Order 37 explanation endpoint, readable/in bounds.",
+120,p33,32,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: selected static page 32 endpoint; complete explanation and examples readable/in bounds.,
+121,p34,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: Order 38 example baseline; readable/in bounds.,
+122,b6o38c_state1,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: reachability question reveal; readable/in bounds.,
+123,b6o38c_state2,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: reachability answer reveal; readable/in bounds.,
+124,b6o38c_state3,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: infection question reveal; readable/in bounds.,
+125,b6o38c_state4,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: infection answer reveal; readable/in bounds.,
+126,b6o38c_state5,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: propagation question reveal; readable/in bounds.,
+127,b6o38c_state6,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: propagation answer reveal; readable/in bounds.,
+128,b6o38c_state7,33,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: first example reveal; readable/in bounds.,
+129,b6o38c_state8,33,legible; no observed clipping or overflow at 110 dpi,"Round 1696 exact-current 110 dpi render: second example and complete Strong-versus-Weak endpoint; matches selected source page 33, readable/in bounds.",
+130,p35,34,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: Mutation Testing++ diagram; connectors/labels legible and contained.,
+131,p36,35,legible; no observed clipping or overflow at 110 dpi,"Round 1696 exact-current 110 dpi render: meme image fully contained, text legible.",
+132,p37,36,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: Mutation Testing++ endpoint with Ultra-Killer additions; diagram contained and readable.,
+133,p38,37,legible; no observed clipping or overflow at 110 dpi,Round 1696 exact-current 110 dpi render: Mutation Testing Tools/PIT page; content contained and readable; inspect source date/provenance separately if acceptance requires it.,PIT page provenance/date remains an acceptance check

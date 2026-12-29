@@ -1,4 +1,44 @@
-**Current Batch 6 checkpoint — 2026-12-28 15:49 EST / 2026-12-28 21:49 CET (America/Indiana/Indianapolis / Europe/Rome):** Active root WIP is `1qSruKTfKCtJw63vk9K5AHqnebrgeGjGvgO8C3Vvroxo`, 195 slides at `Nc9xL0whuzGaKg`; Order 33 outputs 85–89 are native stages. Outputs 85–100 passed focused fresh API-render review after reconciling the two label transforms and four newer Order 35 scripts. All 195 notes match the prior WIP. Prior WIP is preserved in `Pilots`. Order 22 and whole-batch source/build reconciliation, independent review, package checks and acceptance remain open. No files deleted. See [Round 1586/1590 ledger](final-batches/batch-06-round1586-order33-aligned-candidate.csv).
+### Batch 6 Round 1664 — outputs 15–16 source and notes review
+
+Reviewed the current post-repair API export at 160 dpi and compared outputs 15–16 with exact local Fall PDF page 8. Output 15 is the complete results baseline; output 16 adds the Observe callout. The callout is readable and within the slide. Its overlap with the question/results is source-authored and matches the selected source composition, so no geometry repair was made.
+
+Fresh Slides API notes readback at revision `yoh84lKDNlNUjw` confirms both have professor-ready Soundtrack text, exactly one `=====`, and 9 pt runs; the original-note suffix after the delimiter is blank. Their Order 13 / source ID `2781519` sequence still needs the source build object's inclusion and chronology disposition, and whole-Batch-6 review/acceptance remain open. Updated source map and [Round 1662–1664 review ledger](final-batches/batch-06-round1662-outputs012-013-current-render-review.csv). No slide or file was deleted.
+
+### Batch 6 Round 1663 — Order 12 premature-result repair
+
+A fresh 160 dpi render and native Slides API readback showed two actual reveal-state defects: output 11 exposed all nine result icons before the result build, and output 12 exposed M3’s three result icons before the M3 state. Applied one revision-guarded Slides API update at revision `tFryjTA41_O4ew`, deleting only those twelve premature image objects from outputs 11–12. No slide or presentation files were deleted.
+
+Fresh API outline confirms 199 slides at revision `yoh84lKDNlNUjw`. Fresh 199-page Google PDF, retrieved through Drive API and materialized via the official framed receiver: 6,599,273 bytes, SHA256 `a2b0b1edf7bd455f2bac2fd960d25c3c83db70728c6a4d55fbc833a6a5ca9eb9`. At 160 dpi, output 11 has no result marks; output 12 has M1/M2 only; output 13 adds M3; output 14 is the complete endpoint. Result labels and icons are readable and in bounds. Existing Soundtrack/`=====`/original notes were not changed; prior API notes audit remains applicable.
+
+The [199-row source map](final-batches/batch-06-wip-source-map.csv), [Round 1662–1663 focused render ledger](final-batches/batch-06-round1662-outputs012-013-current-render-review.csv), and opening Round 323 screening rows now record current state. Selected source mapping for outputs 11–14 is Keynote slide 12 / Fall PDF page 7. The decoded source has four build objects and fourteen chunks; its chunk-to-visible-frame boundaries still need full reconciliation against the simplified cumulative sequence. Batch 6 remains WIP pending full-deck review and acceptance.
+
+### Batch 6 Round 1706 — fresh Drive quota reachability check
+
+At 02:52 EST / 08:52 CET on 2026-12-29, one Drive search succeeded, one
+canonical Slides outline read returned all 199 slides at revision
+`jlr8D-C8zL9rnQ`, and one STATUS Docs text read succeeded (STATUS had last
+been updated at 02:17 EST / 08:17 CET). These calls show current reachability,
+not remaining quota. The documented Docs `ReadRequestsPerMinutePerProject`
+429 proves one Docs request window was rate limited, but no timestamped
+request trace correlates it with the reported CPU event. A waiting receiver
+only consumes stdin and cannot itself call Drive; a request-producing retry
+loop could consume quota, while defective 429 handling could contribute CPU,
+but the available process excerpt establishes neither. Current process
+inspection showed no active receiver/export worker. No automatic retry or
+process action occurred. See the detailed result and bounded-transfer
+procedure in [Drive access notes](GOOGLE_DRIVE_ACCESS.md#quota-versus-loop-hypothesis-check--2026-12-28-follow-up).
+
+### Batch 6 Round 1662 — opening outputs 11–14 source-map and visual correction
+
+Rendered canonical API PDF revision `tFryjTA41_O4ew` before repair, outputs 11–14, at 160 dpi and compared the pages. This pre-repair export showed result icons appearing prematurely on outputs 11–12. It also confirmed outputs 12–14 were visually distinct and labels/captions readable. The old Round 323 collision finding predates the Round 431 glyph correction and was not present in this pre-repair render. Round 1663 below records the post-repair state.
+
+Source cross-check corrected a more important map error: outputs 11–14 are build states for Keynote slide 12 / source ID `3140059`, whose selected static source is page 7 of `10-408st-mutation-testing.pdf`. Map rows 11–13 had incorrectly drifted to pages 10–12. The source page 7 matches the current endpoint composition; the prior Round 428/480 source review likewise compares these states with page 7. Corrected the source map and marked the stale Round 323 icon-collision claims as superseded in the opening screening ledger. The Round 1373 exact sequence review establishes output roles: output 11 baseline, 12 M1/M2 results, 13 adds M3, and 14 endpoint. The decoded source ledger records four build objects and fourteen chunks; reconcile every manual/automatic chunk against the simplified static sequence during the broader source-event audit. Round 1663’s native correction and fresh render verify the visible output states. Pre-repair render paths and per-output findings are in [Round 1662 review](final-batches/batch-06-round1662-outputs012-013-current-render-review.csv). No slide mutation or file deletion occurred.
+
+### Batch 6 Round 1638 — live Docs read-quota observation
+
+At 2026-12-28 21:01 EST / 2026-12-29 03:01 CET, one connected Slides outline read succeeded for all 199 canonical slides at revision `Z8XSCjO6PJm8-A`; one connected Docs read of STATUS returned HTTP 429 `RESOURCE_EXHAUSTED` for `ReadRequestsPerMinutePerProject` (12,000 requests/minute, `window_start_time=1798509611`). This confirms the Docs read quota was exhausted for that request window, not that all Drive APIs were unavailable. The observation does not identify causal order with the high-CPU snapshot: a request loop may have consumed quota, a quota response may have entered a defective loop, or the events may be unrelated. Only one attempt of each API call was made in this check; no retry loop was run. A later sparse Docs read succeeded at 21:06 EST, then the concise STATUS was updated and API-readback verified at revision `AIABs5_0tq4jjBGsvANlkQf9l0cLr_d7LTXl0nPnvpsXXihtTImgAX6DkxdswTuk-MyfE6CgUk2NKiha9E6u-T8nPVAENKUQpqp5fiV2dmE`. The transient recovery does not measure quota headroom or link the 429 to the CPU snapshot. Evidence and retry guidance are recorded in [Google Drive access notes](GOOGLE_DRIVE_ACCESS.md#live-quota-observation--2026-12-28-2101-est--2026-12-29-0301-cet). No slide mutations or file deletions occurred.
+
+**Current Batch 6 checkpoint — 2026-12-28 23:07 EST / 2026-12-29 05:07 CET (America/Indiana/Indianapolis / Europe/Rome):** Canonical WIP has 199 slides at `tFryjTA41_O4ew`. Round 1659 repaired output 197’s measured Question/Answer polygons and centered editable 48 pt text; fresh API PDF and 120 dpi render confirm the repair. The 199-row map matches live API ID/order exactly. Outputs 191–192 remain verified from Round 1653. Whole-deck source/build, visual/narration, independent review, package checks, and acceptance remain open. Quota headroom and earlier CPU/quota cause order remain unknown; see [Drive evidence](GOOGLE_DRIVE_ACCESS.md#quota-and-runaway-process-causal-order--2026-12-28-follow-up). No files deleted.
 
 ### Batch 6 Round 1546–1547 — Order 33 native explanation reconstruction
 
@@ -6315,3 +6355,1544 @@ Copied the retained 201-slide Order 33 Pilot `11U44Qm4n1XsahT8x-W8kXUwSuhZDlzvfQ
 
 The five native stage compositions were rendered from the connected Drive API and individually reviewed. Round 1590 reconciled two Order 34 label transforms and four Order 35 soundtrack differences; a fresh 195-page API PDF was received (6,364,514 bytes, SHA256 `c7d855cffd7b643cd660185dd24ff56c6caf5b67421414e4688f521a58d0ff03`) and outputs 85–100 were inspected. Slide-object comparison now finds only the intended native Order 33 objects and the two native M3 labels at 92 and 95; all 195 note pages match active WIP. The candidate was promoted to the sole root WIP as `CS408 Batch 6 - WIP - needs fixes`, ID `1qSruKTfKCtJw63vk9K5AHqnebrgeGjGvgO8C3Vvroxo`, revision `Nc9xL0whuzGaKg`; outputs 85–89 are native editable stages, output 90 is `p29`, and total count is 195. Previous root WIP `1fErRLjpQAyMW9o0qCh_SMxo8BI0vyICf0Q3h7duV67g` is preserved in `Pilots` as `CS408 Batch 6 - prior WIP - preserve original`. Source-map rows 85–90 were synced to the new active IDs/revision. Drive reads, writes and PDF bytes used the connected API. No Drive or local files were deleted. Order 22 and broader whole-batch reconciliation, independent review, package checks and acceptance remain open.
 
+### Batch 6 Round 1591 — Order 22 result-object correction and fresh reconstruction
+
+Re-audited the serialized Order 22 source chunks and Round 1388 PPTX object map. The four source events are Original code (object 378), M1 result marks (389), M2 result marks (390), then M3 code/label (387). Slides API endpoint `p19` has four PASS groups: Original at indices 67/78, M1 at 91/92, M2 at 93/94, and M3 at 95/96. The M3 PASS pair is static in the endpoint; only M1 and M2 PASS pairs are reveal events. This corrects the Round 1581–1583 interpretation.
+
+Fresh copies were created from intact `p19` in isolated Pilot `1cIeonLnzJqcXdVkl4YWg6khROBl4zDPV-OSuL8B6C9A` and staged at positions 36–39. Using exact per-slide object IDs, the pre state now retains Original and M3 static PASS pairs and hides M1/M2 pairs; the Original-code state does the same while adding the Original code block; the M1 state adds only the M1 pair; the M2 state retains M1 and adds M2. The active root WIP remains untouched. The earlier Round 1581 candidates remain diagnostics and the prior Round 1581 prose claiming they passed is superseded by this correction. A fresh export/render of these four new states is still required before integration; no Order 22 state is accepted. Local source map row details also remain under reconciliation after CSV quoting recovery. No files were deleted.
+
+### Batch 6 Round 1592 — quota-versus-transfer-loop investigation
+
+**Round 1591 candidate membership claim withdrawn by Round 1593:** Fresh current Pilot API reads show the four copies do not have the stated cumulative memberships. The pre copy has Original code plus PASS groups in Original and M3; the alleged Original-code copy has only Original PASS; the alleged M1 copy has Original and left-mutant PASS; the alleged M2 copy has Original, M1, M2 and M3 PASS. The readback also confirms M3 code/label remains in all four. Therefore the Round 1591 sentence claiming those states were correctly staged is invalid evidence.
+
+### Batch 6 Round 1596 — Order 22 Pilot render and notes verification
+
+In Pilot `1cIeonLnzJqcXdVkl4YWg6khROBl4zDPV-OSuL8B6C9A`, four duplicates of intact endpoint `p19` are staged immediately before its selected static endpoint at positions 51–54. Fresh Slides API `get_slide` reads confirm source object membership: state 1 contains neither Original code nor M1/M2 result marks; state 2 adds Original code; state 3 adds M1 PASS; state 4 adds M2 PASS. The dashed M3 frame and its two PASS labels are static in all four, while M3 code/label remains absent until the static endpoint. M1/M2 mutant panels and code remain visible in the source composition. All four pages were inspected from the fresh API-exported 236-page PDF, 6,575,791 bytes, SHA256 `742e4f7dee5d4c42c7a498b2586fa87cc4c280300fe2a256779889e2fceb4fdb`. The render confirms the intended progressive states and no clipping/overlap. Replaced inherited endpoint notes with stage-specific narration (141, 92, 113, and 109 words), preserving the original blank suffix below one `=====`; fresh API readback confirms all note runs are 9 pt. These editable states are verified in the Pilot but not integrated into canonical Batch 6; source-map rows and broader Batch 6 evidence are not yet reconciled. No files were deleted.
+
+**Canonical integration attempt, not accepted:** Duplicating `p19` in canonical produced IDs with a common generated prefix and differing object-number ranges. An initial lookup/deletion method assumed offset translation and removed the wrong source-object roles. Those eight diagnostic slides were removed; API outline returned to 195 slides. A later clean set was mapped by element indices. The script removed original and M3 code/labels but also mistakenly removed M1 PASS from states 1 and 2 because indices were read after prior deletes shifted the array. Live API readback caught this before rendering; none of these copies is accepted. The four current copies remain before Order 20 and the deck has 203 slides at `DekwwyKJ8m917g`. Rebuild all four from intact `p19`, snapshot one source-index-to-duplicate-ID mapping before any deletes, and construct the delete request lists from that immutable snapshot. Verify exact text membership and notes before moving the four copies into positions 38–41. Do not infer the copied ID by arithmetic or recalculate array indices after mutations.
+
+### Batch 6 Round 1600 — source-map repair and outputs 42–65 visual review
+
+Fresh API outline confirms the canonical WIP remains 199 slides at revision `B_S51AMX3V9qwg`. Fixed the source-map regression by restoring original source filename/page/topic/build-state fields by native slide ID, preserving all four Round 1598 rows, and correcting Order 24's source references: outputs 42–46 are progressive states for selected Fall PDF page 19; output 47 is the completed selected page 19 endpoint; outputs 48–50 are selected pages 20–22. CSV structure is 199 rows, 199 unique IDs, contiguous output positions 1–199, and one API revision. Inspected fresh API-PDF pages 42–65 at 90 dpi, with output 64 checked again at 160 dpi. Order 24's title and cumulative paragraphs are readable and in bounds. Outputs 48–53 show the cons/snoc diagrams and cumulative explanation; the final equation/list remains within the canvas. Outputs 54–56 show the Interesting Mutants prompt and its incremental wording; output 64's cone and professor photo are both visible source media, and their small but legible presentation is in bounds at 160 dpi. Outputs 57–65 were also visually screened; the complete cons/snoc explanation and mutation prompts fit. Read native speaker notes for outputs 42–65 through the Slides API: each has one `=====`, a professor-ready Soundtrack, and existing original-note suffix. No slide content changed and no files were deleted. Whole-deck source/build audit and review continue.
+
+### Batch 6 Round 1602 — feedback-loop hypothesis and live API recheck
+
+The proposed sequence is plausible in either direction: a rapid retry/poll
+loop can consume request quota; an initial 429 can also keep a broken retry
+loop running. The evidence does not establish which came first. The historic
+414% CPU app-server entry supports a runaway process/orchestration possibility
+but does not identify an API caller; receiver processes shown waiting for
+framed input do not retry API calls themselves. An unrelated app-server CPU
+task plus a separate transient Docs 429 is also consistent with the record.
+No timestamped attempt history, quota counters, or PID ancestry is available
+to link the observations.
+
+Fresh connected Slides API outline read succeeded for canonical Batch 6 at
+revision `B_S51AMX3V9qwg`, returning all 199 slides. This rules out a current
+blanket Slides outage, but does not show quota headroom or explain the earlier
+429. The local process check available here did not show a receiver/export
+task; it was not a host-wide process inventory. Root cause and causal order
+remain unknown. Added these limits and the next-incident evidence checklist
+to [Google Drive access notes](GOOGLE_DRIVE_ACCESS.md#download-the-google-rendered-pdf).
+No slide content was changed and no file was deleted.
+
+**Quota evidence distinction:** the project has recorded an earlier Slides
+write 429 with explicit `WriteRequestsPerMinutePerProject` (600/minute)
+metadata and a separate STATUS Docs read 429 with
+`ReadRequestsPerMinutePerProject` metadata. Those confirm quota responses
+have occurred in this project. Neither is timestamp-linked to the reported
+high-CPU process snapshot; the latter snapshot also cannot attribute CPU to
+the API caller. The newer successful Batch 6 outline read does not reveal
+remaining quota. Therefore quota use in a retry loop is plausible, but it is
+not established that the CPU event and a quota response were part of the same
+incident, or which would have happened first. No process was manually killed.
+
+### Batch 6 Round 1606 — outputs 131–146 visual/source and notes review
+
+Rendered outputs 131–146 at 120 dpi from the retained current Slides API PDF
+and inspected all 16 pages. Cross-checked the live Slides outline text and
+the selected local source PDFs. Outputs 131–138 are Mutation Testing source
+pages 35–42 (the prior map incorrectly labeled outputs 132–138 as randomized
+pages); output 139 is the Randomized and Property-Based Testing section
+divider, and outputs 140–146 match that deck's source pages 1–6 with output
+144 as the Last Time state and output 145 adding the Today question. Updated
+the source filenames, page references, topics, and build descriptions. The
+visuals are readable and inside the canvas. The Major framework screenshot
+and Spring Boot log (outputs 135–136) contain small text inherent to their
+source screenshots; output 143's two blue arrows cross recap annotation text,
+matching the source composition. These are recorded as source-native
+readability/layout limits, not newly introduced overflows. Live notes
+readback at revision `ewbWa8qfOez9cw` confirms all 16 have professor
+Soundtracks, exactly one `=====`, and the prior note suffix retained. The
+full source map validates at 199 rows, 199 unique slide IDs, contiguous
+positions 1–199, and the current API revision. No slide content was changed
+and no files were deleted.
+
+### Batch 6 Round 1607 — outputs 147–162 visual review
+
+Inspected outputs 147–162 at 120 dpi from the current API-exported PDF. The
+PBT framework list builds cumulatively through Python/Hypothesis,
+JavaScript/fast-check, Haskell/QuickCheck, Java/jqwik, and Rust/proptest;
+visible text remains readable and in bounds. The fast-check logo crowds the
+JavaScript line in stages 150–152, matching source placement. Output 156's
+Hypothesis code and explanatory bullets fit. Output 157's arrows/checks and
+blue key-idea callout are legible. Output 158's question/answer panels cover
+some code in the two mystery-function examples as in the source, while the
+question and response stay readable. Output 160 uses small documentation
+screenshots; source-native limitation. Output 161's tree and question/answer
+callouts fit. Output 162's recursive generator code is dense but legible and
+within the frame. Updated live-map review statuses for all 16 outputs. A
+current API notes readback at revision `ewbWa8qfOez9cw` verified one
+`=====` separator, a Soundtrack, and the original suffix on all 16 notes.
+No slide content was changed; no files were deleted.
+
+### Batch 6 Round 1608 — outputs 163–178 visual and source/build review
+
+Inspected current API-PDF outputs 163–178 at 120 dpi and compared each with
+fresh Slides API outline text, speaker notes, and selected Fall source pages.
+The map's old source/build assignments were substantially stale; corrected
+all 32 rows from 147–178. Outputs 147–158 are the twelve cumulative Order 7
+framework-list frames (PBT definition through “… and many more”). Outputs
+159–165 are the Hypothesis Python example and Order 9 coverage/PIT/question
+sequence through its endpoint. Outputs 166–173 show Order 10's implicit
+no-crash property, arrows, pass/fail marks, and endpoint. Outputs 174–175 are
+Order 11's question and answer states; 176–178 cover the permutation-property
+example, integer generation, and structured-input prompt. The sequence is
+legible and contained. The fast-check logo crowds its JavaScript label in
+150–152 as source-placed. Output 174's question card appears much smaller
+than the endpoint's corresponding card; it is still readable at 120 dpi, so
+record it for whole-deck consistency review. Fresh notes readback confirms
+all 32 notes have Soundtrack text, one separator, and preserved prior suffix.
+Updated map rows 147–178. Map integrity remains 199 unique ordered IDs at
+revision `ewbWa8qfOez9cw`. No slide content was changed; no files were
+deleted.
+
+### Batch 6 Round 1695 — outputs 100–116 current visual/source review
+
+Rendered current canonical API-export outputs 100–116 at 110 dpi and checked
+each image against the selected Mutation Testing Fall PDF pages 29–32. Outputs
+100–102 complete Order 34's M3/M4 composition and endpoint. Outputs 103–108
+are the Your Turn exercise, from baseline through mutant reveals and the
+complete page-30 endpoint. Outputs 109–113 stage the four-row results table;
+the full table is legible and within the slide. Outputs 114–116 introduce
+Strong versus Weak and its first three cumulative explanation states. The
+apparent omission on output 116 is intentional: outputs 117–120 continue the
+build and reach the complete endpoint. No conversion-only clipping, overflow,
+or abnormal font-size issue was found in this range. The per-slide results are
+in the [Round 1695 ledger](final-batches/batch-06-round1695-outputs100-116-visual-review.csv).
+No slide content changed.
+
+### Batch 6 Round 1700 — outputs 185–199 current visual/source review
+
+Rendered the final 15 slides of the current 199-slide canonical API export at
+110 dpi. Outputs 185–186 complete the Hypothesis Strategies text/build and
+static endpoint. Outputs 187–193 cover valid-input discussion, filtering,
+question/answer cards, and the custom-generator solution. Outputs 194–199
+cover the recap, BST exercise/answer, shrinking cards, and final midterm-prep
+reveal. The 13 pt My Turn code remains readable and inside its frame. The
+question/answer cards on outputs 191–192 and 197 overlap underlying text or
+the table by design and remain contained. No conversion-only overflow or
+clipping was found. Per-slide findings are in the
+[Round 1700 ledger](final-batches/batch-06-round1700-outputs185-199-visual-review.csv).
+This closes the current whole-deck visual screen for outputs 1–199 only;
+source/event reconciliation, notes audit, package checks, independent review,
+and acceptance remain open. No slide content changed.
+
+### Batch 6 Round 1699 — outputs 168–184 current visual/source review
+
+Rendered current canonical API-export outputs 168–184 at 110 dpi and checked
+their visible states against mapped selected pages and build records. Outputs
+168–171 show property examples and the distribution endpoint. Outputs 172–175
+show question/answer states for two examples; output 172's question card
+overlaps the code frame by authored design, and the text remains readable.
+Outputs 176–178 cover structured input and the Game Plan transition. Outputs
+179–184 begin the Hypothesis Strategies sequence from title through the leaf
+bullet reveal. No conversion-only clipping or overflow was observed. Results
+are in the [Round 1699 ledger](final-batches/batch-06-round1699-outputs168-184-visual-review.csv).
+No slide content changed.
+
+### Batch 6 Round 1697 — outputs 134–150 current visual/source review
+
+Rendered current canonical API-export outputs 134–150 at 110 dpi and checked
+the static mutation pages against selected Fall PDF pages 38–42 and the
+randomized-testing pages against pages 1–7. Outputs 134–138 match the
+Mutation Testing ending pages. Output 139 is the intended pale-yellow section
+divider. Outputs 140–146 match the randomized-testing cover, announcements,
+automated-testing recap, Game Plan, and history pages. Output 143's Today and
+Last Time arrows overlap the recap diagram and text by design, as in its
+source page. Output 144 is a Last Time-only build state. Outputs 147–150 are
+the first four cumulative PBT states; the faded background is source-native
+and text is readable. No conversion-only overflow/clipping was found. The
+[Round 1697 ledger](final-batches/batch-06-round1697-outputs134-150-visual-review.csv)
+records each slide. No slide content changed.
+
+### Batch 6 Round 1696 — outputs 117–133 current visual/source review
+
+Rendered current canonical API-export outputs 117–133 at 110 dpi and
+individually inspected them against the selected Mutation Testing Fall PDF
+pages 32–35. Outputs 117–120 complete the Strong-versus-Weak cumulative
+explanation, resolving output 116 as an intentional intermediate state.
+Outputs 121–129 stage the worked example and reach its complete page-33
+endpoint. Outputs 130 and 132 show the Mutation Testing++ workflow and its
+Ultra-Killer additions; output 131's meme remains fully contained. Output 133
+shows the PIT tools page with readable, contained content. No conversion-only
+clipping or overflow was observed. PIT page provenance/date remains an
+acceptance-level source check. Per-output results are recorded in the
+[Round 1696 ledger](final-batches/batch-06-round1696-outputs117-133-visual-review.csv).
+No slide content changed.
+
+### Batch 6 Round 1603 — outputs 114–130 current-render and notes review
+
+Rendered API-exported PDF pages 114–130 locally at 120 dpi and inspected each
+page. Outputs 114–120 form the Strong-versus-Weak text buildup; output 120 is
+complete and readable. Its earlier retained 90-dpi JPEG rendered white despite
+being a valid 1280×960 image, while a fresh 120-dpi render of the same PDF is
+complete and matches selected source PDF page 32. Outputs 121–129 show the
+complete min/mutant example and cumulative reachability, infection,
+propagation, and input-result states; the raster text in the endpoint is
+soft but legible. Output 130's Mutation Testing++ flowchart is readable and
+within bounds. A fresh Slides API outline and full note read at revision
+`B_S51AMX3V9qwg` confirms IDs/order 114–130 and one `=====` plus a Soundtrack
+and original suffix on every note. Corrected the map's stale/duplicated
+Order 38 progression descriptions on outputs 122–129 and replaced this
+range's obsolete 72-dpi review statuses with current 120-dpi findings.
+
+**Render-resolution correction:** an initial 90-dpi image made output 119's
+title appear clipped. A new 120-dpi render of the current API PDF shows the
+full title with top margin; the same title is also intact in fresh output 120.
+API geometry matches the neighboring states. A revision-guarded 6.5-point
+position probe did not persist (subsequent API readback returned the original
+transform, and the next API PDF hash matched the earlier canonical PDF), so
+it was reverted by the live state and no slide mutation remains. Treat the
+apparent crop as a low-resolution render artifact, not a confirmed slide
+defect. No files were deleted.
+
+### Batch 6 Round 1598 — Order 22 integrated into canonical WIP and rendered
+
+Recreated four duplicates directly from canonical `p19`. Before any delete request, each copy's full 100-element API array was snapshotted; delete targets were selected from those immutable arrays by source index. This preserved the Original function except on the pre-reveal frame, retained the static M3 dashed frame and PASS marks, hid M3 code/label and both callouts, and revealed M1 then M2 PASS cumulatively. The exact state counts are 76, 82, 84 and 86 elements; API text-position checks confirm Original present only in states 2–4, M1 PASS only in 3–4 and M2 PASS only in 4. Stage-specific Soundtracks read back at 9 pt with one separator. Positioned outputs 38–41 after unchanged p18/p19. A fresh API PDF (199 pages, 6,385,023 bytes, SHA256 `6fa2bef7f959dc9f27ba95f960fe173fc9a4527e087b1878ebcd179b7ad2febe`) was rendered and inspected at 120 dpi; outputs 38–41 show the intended progression, readable code, persistent M3 frame/results, and no clipping or overlap. Output 42 remains the next original `b6p20state1` slide. The 199-row source map is synchronized by slide ID and position; rows 42+ remain subject to source-context verification. Wider whole-deck source/visual reconciliation remains open. No files were deleted.
+
+### Batch 6 Round 1593 — current Order 22 Pilot export and staging audit
+
+Read the current 208-slide Order 22 Pilot through the connected Slides API at revision `gid4kwlOieHNZQ`. A first API PDF response was handed to the receiver with an incorrect byte count derived from rounded metadata and was rejected; no final PDF was published by that attempt. A second bounded `include_base64:true` Drive API export was framed through the documented receiver and committed successfully: 6,433,306 bytes, SHA256 `9a567bc65cf5ae809b80117e3bad249576250a2a8a90dc05cf10c34f931222ef`. Fresh render of pages 37–40 shows the prior candidates are invalid: output 37 shows Original and mutant code including M3; output 38 shows only Original PASS; output 39 shows Original and M1 PASS; output 40 shows Original, M1, M2 and M3 PASS. Fresh API readbacks show M3 code/label remains in the prior four copies. None is accepted or integrated. Reconstructed additional diagnostic copies by duplicating `p19` and applying revision-guarded element deletes. Their subsequent `get_slide` calls returned identical PASS memberships across several copies despite successful writes, while full-presentation readbacks partially reflected the writes. Treat the connector readback inconsistency as unresolved; no candidate state is certified. Root WIP was not changed. No files were deleted.
+
+**Round 1591 candidate membership claim withdrawn by Round 1593:** Fresh current Pilot API reads show the four copies do not have the stated cumulative memberships. The pre copy has Original code plus PASS groups in Original and M3; the alleged Original-code copy has only Original PASS; the alleged M1 copy has Original and left-mutant PASS; the alleged M2 copy has Original, M1, M2 and M3 PASS. The readback also confirms M3 code/label remains in all four. Therefore the Round 1591 sentence claiming those states were correctly staged is invalid evidence.
+
+Checked the quota/loop hypothesis against the previously observed Docs HTTP 429, the historical process excerpt, current process state, and fresh connected API calls. The canonical Batch 6 native Slides API metadata read succeeded for all 195 slide IDs at revision `Nc9xL0whuzGaKg`; a fresh STATUS Docs text read also succeeded. Thus there is no blanket current Drive/Slides/Docs outage, but the successful calls do not establish prior quota cause or current headroom. Current `ps` showed no active receiver/export workload or high-CPU child. The user-provided historical `htop` excerpt showed a Codex app-server at 414% CPU and several older receiver/base64 commands, but it cannot attribute CPU to a receiver or identify request timing/retry counts. No process was manually killed by this session. Evidence does not distinguish “retry loop caused quota” from “quota response caused a loop”; a blocked receiver waits for input and cannot itself create API retries. Added the dated evidence and a one-transfer, finite-deadline, bounded-backoff logging procedure to [Google Drive access notes](GOOGLE_DRIVE_ACCESS.md#quota-versus-loop-hypothesis-check--2026-12-28). Order 22 reconstruction remains unrendered and unaccepted; canonical was not changed. No files were deleted.
+
+### Batch 6 Round 1593 — current Order 22 Pilot export and staging audit
+
+Read the current 208-slide Order 22 Pilot through the connected Slides API at revision `gid4kwlOieHNZQ`. A first API PDF response was handed to the receiver with an incorrect byte count derived from rounded metadata and was rejected; no final PDF was published by that attempt. A second bounded `include_base64:true` Drive API export was framed through the documented receiver and committed successfully: 6,433,306 bytes, SHA256 `9a567bc65cf5ae809b80117e3bad249576250a2a8a90dc05cf10c34f931222ef`. The receiver completed cleanly. Fresh render of exact pages 37–40 shows the copies are invalid: output 37 shows Original code and all mutant code, including M3; output 38 shows Original PASS only; output 39 shows Original and M1 PASS; output 40 shows Original, M1, M2 and M3 PASS. Fresh per-slide API membership confirms M3 code/label remains on all four. None is accepted; do not integrate them. The source chronology remains Original code, M1 PASS, M2 PASS, then M3 code/label. Reconstruct the baseline and cumulative states from a clean endpoint with element IDs resolved by text, geometry, and API readback. Canonical root WIP was not changed; no files were deleted.
+
+### Batch 6 Round 1609 — quota causal-order follow-up
+
+Rechecked the quota hypothesis after the user proposed both possible causal
+orders. A fresh connected Slides API metadata read succeeded for the canonical
+199-slide WIP at revision `ewbWa8qfOez9cw`; it confirms current API reachability,
+not quota headroom. Existing evidence includes a Slides write-quota 429 and a
+separate Docs read-quota 429, neither correlated by timestamp to the reported
+414% CPU Codex app-server snapshot. Both “request loop exhausted quota” and
+“quota response triggered a defective loop” remain plausible; neither is
+established. The waiting PDF receiver processes shown in the snapshot do not
+call the API. The access runbook now records the causal alternatives and
+finite-deadline, capped-retry evidence procedure. No slide mutation or file
+deletion occurred.
+
+### Batch 6 Round 1609 — outputs 179–199 visual and source/build review
+
+Reviewed outputs 179–199 from the exact-current 199-page PDF received through
+the Google Drive API at 96 dpi, with source pages 15, 16, and 25 rendered from
+the selected local Fall PDFs for comparison. Outputs 179–185 show the six
+cumulative Order 15 text reveals (structured inputs, Recipe, tree example,
+internal node, leaf, recursive choice); output 186 is the selected complete
+Hypothesis Strategies frame with generator code, tree, and observation card.
+These are legible, in bounds, and correctly ordered. Outputs 188–193 progress
+through valid-input generation, filtering, the inefficiency table, question/
+answer reveal, and custom generator; 194 is the recap, 195 is the Your Turn
+prompt, 196 the supplemental My Turn BST solution, 197 the shrinking example,
+198 the intentionally blank spacer, and 199 the final midterm-prep recap.
+Visible embedded API reference screenshots and native code are small at
+full-slide scale, matching their source role; no added overflow or clipping was
+found. Corrected source-map rows 179–186, the final Order 45 row 199, and the
+randomized-source order inventory to match the rendered content. No canonical
+slide edits or file deletions were made. Continue the remaining whole-deck
+source/build reconciliation and acceptance checks.
+
+### Batch 6 Round 1610 — outputs 1–16 visual/source screen
+
+Screened outputs 1–16 from the exact-current API-received 199-page PDF at 80
+dpi, then reviewed representative pages at 120 dpi and compared output 5 with
+selected Mutation Testing PDF pages 3–5. Outputs 1–4 are the divider, title,
+Game Plan, and Mutants definition/diagram. Output 5 is a full-slide illustrated
+mutation-themed image that is present in the native API slide (`p5_i101`);
+the selected Fall PDF page 4 is blank. This is a source/provenance mismatch,
+not a clipping or placement defect. Outputs 6–16 present the next source page
+and cumulative min/mutant states; their text, code panels, labels, and results
+are visible and within bounds at 120 dpi. Exact source-frame provenance for
+output 5 remains to reconcile. No slide edits or file deletions were made.
+
+### Batch 6 Round 1611 — output 28 confirmed image-size defect
+
+Inspected output 28 (`p12`) in the exact-current API PDF and compared it with
+selected Fall Mutation Testing page 19. The source page is a full-slide
+composition with four meme panels. The WIP currently renders only the two
+left panels in the upper-left quarter of the canvas, with a large black
+remainder. Native Slides API `get_slide` confirms the slide has a single image
+object (`b6_output20_order16_static_frame`) and a background shape; the image
+was not fetched from its API-returned URL. This is a confirmed major visual
+repair candidate. Before editing, map the image’s source bytes to an
+API-received local source artifact and verify its full-slide crop and
+aspect-ratio transform; then replace/recreate it through the Slides API,
+export the canonical deck again, and inspect output 28. No slide mutation or
+file deletion occurred. The checked-in source map snapshot has 195 rows while
+the current live API deck has 199 slides; restore/reconcile the final four live
+ID mappings separately before claiming whole-deck map completeness.
+
+### Batch 6 Round 1612 — source-map state correction
+
+A later local audit found that the tracked Batch 6 source map contains 195
+rows, while a fresh native Slides API read confirms 199 live slide IDs at
+revision `ewbWa8qfOez9cw`. A prior local map restoration came from the
+195-row `git show HEAD` version, so its output positions after inserted slides
+are not authoritative. Earlier Round 1609 notes about a validated 199-row map
+were incorrect and are superseded. The visual review still establishes that
+outputs 179–199 render legibly and in bounds, but source assignments must be
+reconstructed against all 199 live IDs before source/build acceptance. Output
+28 is separately confirmed as a major image-scale defect against selected
+Fall page 19. No Slides API mutation was made. Continue by rebuilding a
+199-row map from the live outline plus per-slide content/source evidence, then
+repair and verify output 28 through an API-backed image replacement.
+
+**Round 1613 continuation:** Reconstructed the tracked WIP map from its
+195-row version plus the four live Order 22 states confirmed by current
+Slides API order, restoring 199 rows with 199 unique IDs and contiguous
+positions. Then corrected source/build fields for outputs 179–186 and 199,
+identified output 191 as the Order 20 question-only reveal, and corrected the
+page offsets for outputs 187–195. The map now carries the current revision
+`ewbWa8qfOez9cw`. Prior Round 1609 claims that this data had already been
+verified were too early; the present rows are based on the live ordered IDs
+and rendered text/content, and broader per-slide source audit remains open.
+Output 28 remains a confirmed major crop/scale defect; API replacement and
+post-fix export/review remain pending. No slide content or files were deleted.
+
+### Batch 6 Round 1614 — output 28 image repair verified
+
+Replaced output 28 (`p12`) image `b6_output20_order16_static_frame` with the
+selected Fall Mutation Testing page 19 PNG rendered from the local source PDF.
+The native Slides API `replaceImage` write was revision-guarded at
+`ewbWa8qfOez9cw` and succeeded at revision `BlcqoHiQ6Njp0w`. A fresh complete
+199-page PDF was retrieved using the Drive API and materialized by the
+bounded, 1 MiB framed receiver in `out/.build/wip-batch-06/round1613-postfix-verify/`;
+its size is 6,588,897 bytes and SHA256 is
+`6a59fab18b3571aa210d2a2a86674b2322b3a567bd7facaa533e854ab028bd2b`. At 120
+dpi, output 28 now shows the full four-panel composition rather than the
+upper-left two-panel fragment; headline, bullets, and code remain readable and
+inside the slide. Updated the output-28 map revision/status. No files were
+deleted. The remaining source/build, full visual/notes, independent, package,
+and acceptance gates remain open.
+
+### Batch 6 Round 1615 — quota causal-order update and outputs 65–80 screen
+
+Rechecked the two causal explanations for the historic CPU/quota episode.
+Both remain plausible: an API retry loop could consume quota, or a 429 could
+trigger defective retry/error handling. The available records do not establish
+which came first; the 414% app-server snapshot and historical quota responses
+are not timestamp-correlated. Fresh Slides API access confirms current reach,
+not quota headroom. Updated the access note to the live canonical revision
+`BlcqoHiQ6Njp0w`.
+
+Inspected outputs 65–80 from the exact-current 199-page PDF received through
+the connected Drive API, at 500-pixel contact scale. Outputs 65–68 show the
+cumulative Interesting Mutants explanation; outputs 69–74 begin the Inserting
+Operators example; outputs 75–80 stage the Original panel, arrows, M2 label,
+M1 panel/label, and M2 panel in the recorded sequence. Text, code, and
+illustrations appear within slide bounds and legible at overview scale. This
+is a visual screen, not source-frame or full-size typography certification;
+source/build reconciliation and any fine-detail checks remain open. The
+199-page export remains at
+`out/.build/wip-batch-06/round1613-postfix-verify/presentation.pdf`.
+No slide edits or file deletions were made.
+
+### Batch 6 Round 1616 — outputs 81–96 and current source-map reconstruction
+
+Inspected outputs 81–96 from the exact-current API-received 199-page PDF.
+Outputs 81–88 continue the Order 31 endpoint and Order 32 sequence; outputs
+89–90 show Order 33; outputs 91–94 introduce Order 34; outputs 95–96 begin
+Order 34's next cumulative state sequence. Focused inspection resolved a
+possible false alarm: output 96 is intentionally the empty M3 frame state;
+output 97 adds M3 code. Current API order and native element membership
+confirm that staged sequence.
+
+The full-size comparison found a real visual-scale issue in Order 34: staged
+outputs 95–101 use much smaller code/text than the selected complete endpoint
+at output 102. Their API elements and intended progression exist, but this
+scale difference requires repair/review before acceptance. Outputs 95–101
+are flagged in the map; no slide mutation has yet been made.
+
+Rebuilt the tracked source map from the latest native Slides API order at
+revision `BlcqoHiQ6Njp0w`, joining prior rows by stable native slide ID and
+restoring the four Order 22 rows that were absent from the stale 195-row
+snapshot. Validation confirms 199 rows, 199 unique IDs, and contiguous output
+positions 1–199. Order 22 positions 38–41 now match the four live slide IDs;
+the Order 34 review flags are attached to the live outputs 95–101. CSV
+integrity and whitespace checks passed. No slides or files were deleted.
+
+### Batch 6 Round 1617 — outputs 97–112 visual screen
+
+Screened outputs 97–112 from the same exact-current API PDF at 500-pixel
+contact scale, with 900–1200-pixel focused views on the exercise and table.
+Outputs 97–101 continue Order 34's visible cumulative M3/M4 panel sequence;
+the same code/text scale issue flagged for outputs 95–101 remains. Output 102
+is the legible, complete endpoint. Outputs 103–108 show the `Your Turn`
+exercise and successive mutant code/label states; the prompt and displayed
+code stay within bounds. Outputs 109–112 reveal the test table rows
+incrementally; the final four-row table, legend, Original code and mutant
+panels are readable and contained in output 112. This screen does not close
+the separate Order 34 repair finding or full source/build audit. No slide
+edits or file deletions were made.
+
+### Batch 6 Round 1618 — outputs 113–128 screen and Order 38 source correction
+
+Screened outputs 113–128 in the current API PDF and checked the complete
+Order 38 endpoint at output 129 at 900-pixel scale. Outputs 113–120 show the
+end of the `Your Turn` table exercise and the full Strong-versus-Weak
+explanation. Outputs 121–128 progress through the Original/Mutant strong-kill
+example, reachability, infection, propagation, and test cases. Content is
+legible and within slide bounds; the dense paired-code example remains small
+but readable in the focused endpoint view.
+
+Corrected a source-map crosswalk error: outputs 122–129 (`b6o38c_state1`
+through `b6o38c_state8`, then `p35`) are Keynote Order 38, source ID
+`2692294`, selected Fall page 33. The previous map incorrectly labeled the
+first five states as Order 37/page 32 and assigned later states to a shifted
+order. Corrected all eight staged-state descriptions and retained the
+selected endpoint at output 130 as Fall page 34. The displayed sequence
+supports the corrected grouping. No slide content changed and no files were
+deleted.
+
+### Batch 6 Round 1619 — outputs 129–144 visual/source screen
+
+Screened outputs 129–144 from the current API export at 500-pixel contact
+scale. Outputs 129–131 finish Mutation Testing++ with the source-native
+workflow diagram and 100% kill-rate meme. Outputs 132–140 cross into the
+Randomized and Property-Based Testing source: the deck title, announcements,
+automated-testing recap, recap arrows, and testing-tool/framework pages are
+visible and in bounds. Outputs 141–144 stage the Order 9 compute example,
+coverage checks, all-use result, and question card. Content is legible at
+overview scale; source-frame timing and selected endpoint comparisons remain
+open for this region.
+
+The review cross-check exposed a stale source-map field in output 132: its
+title slide is the Randomized Testing deck cover, not a Mutation Testing page.
+Reconciled source filename/page/topic/build descriptions for outputs 131–144
+against the live ordered API IDs and rendered content, then refreshed their
+current revision and review status. The map still has 199 unique IDs and
+contiguous positions. No Slides API writes or file deletions occurred.
+
+### Batch 6 Round 1620 — outputs 145–160 API-PDF screen
+
+Inspected outputs 145–160 from the exact-current 199-page API PDF. Outputs
+145–146 close the Order 9 question and its complete selected Hypothesis
+endpoint. Outputs 147–154 show Order 10's implicit-oracle frame and cumulative
+arrows/check marks, followed by the question/answer and permutation examples.
+Outputs 158–160 continue through generated/structured-input material into the
+Order 15 compute baseline. Contact and focused renders show readable text and
+code, with content in bounds. Source/event notes for the groups are consistent
+with the live IDs and visible states; no slide edits or file deletions were
+made.
+
+### Batch 6 Round 1621 — outputs 161–176 visual screen
+
+Screened outputs 161–176 from the current API PDF. Outputs 161–166 reveal the
+compute example, old-unit coverage results, PIT survivors, and question/answer
+card. Outputs 167–176 continue through Hypothesis strategies, valid-input
+filtering, a question/answer, recap, and the tree-generator `Your Turn` prompt.
+The code and prose are legible, and the frames stay in bounds. The visible
+content matches the live map's assigned source/page descriptions in this
+range; no slide writes or file deletions occurred.
+
+### Batch 6 Round 1623 — outputs 129–146 authoritative boundary correction
+
+Re-read the current 199-slide WIP outline through the connected Slides API at
+revision `BlcqoHiQ6Njp0w`, rendered pages 129–146 from the API-received PDF,
+and checked the exact selected Mutation Testing PDF pages 34–42. The prior
+Round 1619 source/page assignments in this window were wrong from output 132
+through the Randomized deck divider: outputs 132–138 are Mutation Testing
+PDF pages 36–42; output 139 is the generated pale-yellow Randomized deck
+divider; output 140 is Randomized PDF page 1. Outputs 141–143 are Randomized
+PDF pages 2–4. Output 144 is the separate Keynote Order 5 Last Time-only
+state; 145 is selected Randomized PDF page 5's Last Time+Today endpoint; 146
+is selected PDF page 6. Corrected the source filename, page, topic/build
+description, and current visual finding for outputs 132–146 in the 199-row
+source map. Native slide IDs remain unique and positions contiguous 1–199.
+The corrected visual screen finds all content readable and in bounds; source
+screenshot text is small where it is small in the source, and the arrows on
+output 143 cross annotation text as in the source. Detailed row evidence is
+in [Round 1623 boundary review](final-batches/batch-06-round1623-boundary-source-map-review.csv).
+
+This correction invalidates the Round 1619 prose that described outputs
+132–140 as Randomized pages 1–8, and the Round 1621 assertion that outputs
+161–176 agreed with the source map: source fields in both ranges were not
+independently reconciled at the time. Round 1620's broad visual observations
+remain visual-only. API outline/render and source/build reconciliation
+continue across the full deck. No slide writes or file deletions occurred.
+
+Continued in the same received export through outputs 147–160. The live API
+outline IDs, rendered cumulative reveals, selected source-page ordering, and
+existing Order 7/9 source ledgers agree. Output 147 is the PBT definition;
+148 adds the framework lead; 149–157 reveal frameworks and logos through
+Rust/proptest; 158 is the selected page 7 endpoint; 159 is selected page 8;
+160 begins the Order 9 compute sequence. All inspected text, code, logos,
+and images are readable and in bounds. The map records these current
+findings. This confirms the prior Round 1621 visual observations for the
+inspected 147–160 subset only, not the unreviewed remainder of 161–176.
+
+### Batch 6 Round 1626 — tail source-map correction and Order 11 geometry recheck
+
+Read the live 199-slide Slides outline at revision `BlcqoHiQ6Njp0w`, checked
+the selected Randomized Testing PDF pages 13–25, reviewed retained current
+API-PDF images, and inspected native objects for the Order 11 question state
+and endpoint. Corrected source-map rows 177–199: the previous map had major
+tail attribution drift, including assigning the page-13 Generating Inputs
+slide to a BST supplemental answer and assigning the Order 15 cumulative
+strategy states to Mutation Testing page 9. The corrected rows now map the
+outline sequence to Randomized PDF pages 13–25, Order 15 reveals, the Order
+20 question state, the BST answer, and the final midterm-prep reveal. The
+corrected 199-row CSV has 199 unique IDs and contiguous positions.
+
+Order 11 geometry needs one more evidence pass before mutation. The selected
+PPTX crosswalk has source card text bounds for the question and answer. Yet
+The fresh exact-revision Drive API PDF (199 pages, 6,588,897 bytes, SHA256
+`6a59fab18b3571aa210d2a2a86674b2322b3a567bd7facaa533e854ab028bd2b`) now
+confirms both output 174 and output 175 have question cards clipped at the
+lower-left; output 175's Answer card is also at the lower edge. This matches
+live native question text fragments at y=8.26M–8.86M EMU, and answer text at
+y=8.34M EMU. The previous retained output-175 screenshot was stale/misleading.
+The mismatch is a confirmed native geometry defect; map records were updated.
+The deck was not yet edited because source card backgrounds and fragments
+need exact object-level linkage before a safe transform group can be applied.
+
+Screened outputs 177–199 against selected Fall PDF pages 13–25 and the live
+Slides outline. The prior map's tail attribution was materially wrong: rows
+177–199 are corrected to the Randomized Testing section, Orders 15/20/45,
+selected pages 13–25, and the supplemental BST answer. The sequence has an
+apparent duplicate selected page 15 endpoint after the Order 15 Observe
+reveal; output 188 is a composite of page-17 precondition code and strategy
+heading/media; output 191/192 callouts are narrow strips over the page-20
+table; output 197 callouts are small at the bottom. Text and code remain
+readable at the screened scale, but exact source chronology and card geometry
+remain open. Per-slide overview differences and findings are recorded in
+[Round 1627 outputs 177–199 source review](final-batches/batch-06-round1627-outputs177-199-source-review.csv).
+No Slides mutation or file deletion occurred in this round.
+
+### Batch 6 Round 1625 — quota causal-order check
+
+Checked the user's two possible causal orders against the documented 429s,
+the historical process excerpt, and a fresh Slides API metadata read. Both
+remain plausible: a request-producing retry loop could exhaust quota, or a
+429 could trigger a defective loop. A third explanation also remains
+possible: the CPU spike and quota responses were unrelated. The earlier
+Slides write 429 names `WriteRequestsPerMinutePerProject`; a separate Docs
+read 429 names `ReadRequestsPerMinutePerProject`. Neither has a timestamped
+request trace that can be correlated with the reported 414% Codex app-server
+CPU. The visible receiver processes wait for framed bytes and are not
+themselves API requesters.
+
+Fresh Slides API metadata read succeeded for canonical Batch 6 at revision
+`BlcqoHiQ6Njp0w`, returning 199 ordered slide IDs. A current workspace
+process snapshot showed no active receiver/export worker; it is not a
+host-wide process inventory. The API success confirms reachability, not
+remaining quota. Causal order remains unknown; no retry loop was run, no
+slide was changed, and no file was deleted.
+
+### Batch 6 Round 1630 — Order 11 callout repair and bounded API export
+
+Created a retained Order 11 Pilot in Drive `Pilots` (Round 1628) and used its
+API-rendered pages 174–175 to establish source-mapped callout transforms.
+The question-only state was repaired first, but the next canonical render
+showed the endpoint had separate card objects and still retained the old
+placement. A second revision-guarded API write repaired the endpoint question
+and answer cards. Fresh Slides API reads confirm question-state backgrounds
+and four text fragments, endpoint question/background/fragments, and endpoint
+answer/background are at the selected source positions and carry readable
+text styles.
+
+The fresh canonical PDF was retrieved through the Drive API: 199 pages,
+6,588,886 bytes, SHA256
+`78b6f16aa406b4d0ed27941a4690cbed55892d871bd40e8582441b03acf599c2`. The
+official receiver ran with a 180-second timeout and committed successfully.
+Focused renders of outputs 174 and 175 show both question cards restored over
+the code panels; output 175's Answer card is also restored. Placement and
+source overlap match the selected Fall source page. This transfer did not
+reproduce the prior stuck receiver or establish quota headroom. Canonical is
+now revision `3pDk3yKHY7oCrw`; no file was deleted. Whole-deck acceptance and
+other open tail findings remain outstanding.
+
+### Batch 6 Round 1633 — Order 20 Pilot export-cache finding
+
+Created two fresh Drive `Pilots` copies after applying source-sized Order 20
+card backgrounds, text transforms, and 30 pt question/answer text in the
+first Pilot. A fresh copy API readback confirmed the transform and style
+changes. However, successive Drive API PDF exports of the second copy
+returned the same 6,588,913-byte payload and SHA256
+`269f48937d9a06224ca98c9e1dcff898ae38bd6d5e1516361d4d09e26dc5fc2c` before
+and after another revision-guarded transform write; its rendered page 192
+still shows the old oversized card and low text. The third copy's first PDF
+also matches that same byte-identical payload. This is stale-export evidence
+for these copies, not verification of the current Pilot transforms. Do not
+apply the Order 20 prototype to canonical based on those renders. Canonical
+remains at `3pDk3yKHY7oCrw`; output 191/192 still need a fresh, revision-current
+render or another authoritative visual method. All temporary Pilot decks
+remain in Drive `Pilots`; no files were deleted.
+
+### Batch 6 Round 1634 — quota causal-order evidence review
+
+Revisited the user's two causal orders against the documented API errors,
+historical process excerpt, receiver behavior, Round 1630 bounded export, and
+Round 1633 identical Pilot PDF payloads. The only recorded 429 details name
+different operations and quotas: a Slides write (`WriteRequestsPerMinutePerProject`)
+and a Docs read (`ReadRequestsPerMinutePerProject`). The workspace has no
+timestamped attempt trace connecting either response to the high-CPU app-server
+snapshot. Therefore a request-producing retry loop causing quota, a 429
+error-handling path triggering a loop, and unrelated CPU/quota events all
+remain plausible. The process excerpt does not attribute CPU or API activity
+to a listed child; receivers awaiting framed input do not make Drive API calls.
+
+A fresh connected Slides outline read succeeded for all 199 canonical slides
+at revision `3pDk3yKHY7oCrw`. This confirms present reachability only. It does
+not measure quota headroom or explain the prior incident. The Round 1633
+byte-identical exports after changed Pilot geometry are stale-export evidence,
+not evidence of quota exhaustion. No retry loop was run.
+
+Also re-opened the retained Round 1630 exact-revision render and fresh Slides
+API objects for outputs 185–188. Round 1627's ledger incorrectly called
+output 186 a duplicate of output 185. API text and renders show output 185 is
+the final recursive-construction text reveal (despite its inherited object
+ID suffix `observe_reveal`); it has no visible Observe card. Output 186 adds
+the title, complete generator code, and tree diagram, so these are distinct
+stages. Output 187 is the selected page-16 valid-input discussion with the
+large Observe card, which overlaps lower content as in the selected source.
+Updated the tail ledger, randomized source-order inventory, and source-map
+rows 183–187 to remove the false duplicate claim and record the page-15/page-16
+distinction. Original Keynote event chronology and exact notes remain open.
+Output 188's heading, valid-input explanation, two code examples, and Random
+API screenshot also match selected page 17; the prior “composite” flag was
+not an unintended slide mixture. Updated the tail ledger and source map to
+record this source match and keep detailed legibility and notes checks open.
+Batch 6 remains WIP; no slide was changed and no file was deleted.
+
+### Batch 6 Round 1645 — Order 20 card-boundary correction
+
+The Round 1644 visual conclusion was wrong: the displayed files were
+misidentified during comparison. Reopened the three explicit paths
+`source-20.png`, `canonical-191.png`, and `canonical-192.png` from the retained
+1707x1280 renders. The selected source page has a large Question card over the
+lower-right table/text and a separate Answer card near the bottom-right.
+Output 191 has only the Question card, much smaller at lower-left; output 192
+has the same small Question card plus a small Answer card, also low/left.
+Their positions and scales visibly do not match the source. Thus outputs
+191–192 have a confirmed conversion geometry defect. Prior Round 1642 and
+1642 and 1644 claims that source and canonical card bounds match are withdrawn. No
+canonical mutation occurred. The exact source polygon bounds and mapping into
+Slides transforms still need to be measured from the selected source page;
+repair only after that mapping is grounded, then verify a fresh Slides API
+export. Local file identity and visual comparison have not yet been made
+machine-auditable, so do not infer exact transform values from this finding.
+
+### Batch 6 Round 1637 — outputs 191–199 full-size tail review
+
+Rendered outputs 191–199 from the retained exact-revision 199-page Drive API
+PDF at 120 dpi and inspected every page. Outputs 191–192 have a visible card
+scale/position mismatch against selected source page 20: their Question cards
+are much smaller and lower-left; output 192's Answer card is also smaller and
+lower-left. The exact source geometry mapping remains unmeasured. Round 1644's
+initial contrary claim resulted from misidentifying the displayed image files
+and is withdrawn. Round 1633's Pilot exports remained byte-identical despite
+changed native geometry and are not current verification evidence.
+
+### Batch 6 Round 1652 — measured source bounds and Pilot transform trials
+
+Inspected the selected source PDF page 20 as vector SVG at 1024×768 pt. The
+Question polygon is `575.602563×222.812217 pt`, transform matrix
+`[0.997122, -0.0758068; 0.0758068, 0.997122]`, translation
+`(412.3077, 372.2838) pt`; its axis-aligned rendered bounds are approximately
+`(404.473, 331.027)` to `(994.539, 592.074) pt`. The Answer polygon is
+`338.456144×91.127016 pt`, with the same rotation matrix, translation
+`(615.6605, 654.2495) pt`, and rendered bounds approximately
+`(607.668, 628.894)` to `(961.273, 718.801) pt`. Existing Round 354/1165
+crosswalk independently records the same source object dimensions, rotated
+bounds, and center. API-exported Pilot pages confirmed the original transforms
+were substantially undersized and left-shifted.
+
+Created a fresh 199-slide repair copy in Drive `Pilots`:
+`1dBa5_4qyccFlwx8wWrqSx0UCdOgCiTL9Abm20gyKFhw`, revision after trials
+`ynAUEo0TQj5Qlw`. Three source-derived background transform variants were
+tested and exported via Drive API; they either rendered the Question panel far
+too large or at a wrong location because Slides affine fields do not map
+directly to SVG matrix coefficients. A final text-position probe kept the
+polygon in the source-size range but left the Question text hidden/misplaced.
+These trials are rejected. The API PDF from the last trial was 6,588,962
+bytes, SHA256 `6be24361f8231e3c701a04ab47c99533e9876c7cd37b2d8f4dc8791f5e29a884`;
+focused pages 191–192 were rendered at 120 dpi and inspected. Pilot remains
+diagnostic; canonical Batch 6 is unchanged. Derive the Slides affine matrix
+from the exact source mapping and map each text line’s rotated baseline before
+another write. Preserve this Pilot and all exports; no file was deleted.
+
+Outputs 193–199 were reviewed for readability and bounds. The custom positive
+integer generator code on 193 is legible; output 194 recap, output 195 BST
+prompt/code, output 196 supplemental BST solution, output 197 shrinking
+diagram/callouts, and outputs 198–199 recaps fit within the slide frame. Their
+current soundtracks were read through Slides API and match the visible topics;
+each has one `=====`, with note text at 9 pt. Output 191–192 notes likewise
+have one separator and 9 pt runs. Updated source-map rows 191–192 and the tail
+ledger. Canonical remains 199 slides at `Z8XSCjO6PJm8-A`; Round 1636's output
+187 notes repair remains at the preceding revision and is still present. The
+current map records historical revision IDs for earlier unchanged slides.
+Batch 6 remains WIP; no file was deleted.
+
+### Batch 6 Round 1636 — outputs 187–190 visual and narration review
+
+Rendered outputs 187–190 from the retained current 199-page Drive API PDF at
+150 dpi and compared them with exact selected Randomized Testing PDF pages
+16–19. Output 187's large Observe card crosses lower generator code and part
+of the tree drawing, but the same overlap is present in source page 16; the
+card text and code remain legible at this scale. Its previous soundtrack
+incorrectly described a construction-recipe callout. Replaced it with a
+professor-ready explanation of the leaf/node constructors, increasing
+stop probability as depth grows, and how generator distribution affects
+testing. Fresh Slides API readback at revision `Z8XSCjO6PJm8-A` confirms the
+new script, one `=====`, and every note run at 9 pt.
+
+Outputs 188–190 were visually compared to pages 17–19. Output 188's mixed
+heading, text, two code examples, and screenshot are source-matched. Output
+189's filtering example and screenshot match page 18; the screenshot is small
+but appears at source scale. Output 190's efficiency explanation and table
+match page 19; the source itself includes the long heading/text and table
+placement. No additional geometry change was made. Updated the Round 1627
+review ledger and source-map row 187. Canonical Batch 6 is now revision
+`Z8XSCjO6PJm8-A`, still 199 slides and WIP. No file was deleted.
+
+### Batch 6 Round 1635 — outputs 185–188 source-composition correction
+
+Re-read canonical Slides API elements at revision `3pDk3yKHY7oCrw` and
+inspected exact-current PDF outputs 185–188. Compared output 188 (`p61`) with
+selected Randomized Testing PDF page 17 rendered locally from the project
+source. Both contain the Hypothesis Strategies heading, valid-input
+explanation, two code examples, and the Random API screenshot in the same
+composition. The prior label “composite” described these coexisting source
+elements as if they came from unrelated pages; withdraw that defect. Retain
+the composition and leave detailed font/legibility and notes review open.
+
+The same fresh API readback and render confirm output 185 contains the final
+recursive-construction text reveal but no visible Observe card. Output 186
+adds the title, complete generator code, and binary-tree diagram; it is a
+distinct selected static endpoint, not a duplicate. Output 187's Observe
+card overlaps lower content in the same way as selected source page 16.
+Updated the Round 1627 tail ledger and rows 183–188 of the current source map
+to reflect these findings. The map still has 199 rows with 199 distinct slide
+IDs and positions; edited rows 183–188 cite `3pDk3yKHY7oCrw`, while other rows
+retain their recorded historical revisions. No slide content changed and no
+file was deleted. Batch 6 remains WIP.
+
+### Batch 6 Round 1624 — outputs 161–176 source comparison and callout defect
+
+Rendered outputs 161–176 from the current Drive-API-received 199-page PDF at
+115 dpi and inspected outputs 165, 174, and 175 at 220 dpi. Cross-checked the
+live Slides API outline at revision `BlcqoHiQ6Njp0w`, native elements for the
+question-only state and endpoint, selected Randomized PDF pages 9–12, and the
+decoded Keynote build/drawable maps. Stable IDs and chronology match: Order 9
+states at 160–164 then page 9 endpoint 165; Order 10 states 166–172 then page
+10 endpoint 173; Order 11 question-only state 174 then page 11 endpoint 175;
+page 12 endpoint 176. The previous Round 1621 map-agreement assertion is
+partly confirmed for this range, with a concrete layout exception.
+
+Outputs 161–165 and 166–173 are readable and in bounds; the callouts on
+selected page 9 intentionally overlap the compute code as in source. Output
+174's question card is displaced to the lower-left and partly off-slide.
+Output 175's question card is likewise off-slide and its answer card sits at
+bottom-center. Exact source page 11 places both cards over the two code
+panels. Native API readback shows the question-only state uses four separate
+13 pt text fragments plus card-fill/outline shapes; the endpoint has the
+same undersized transforms for question and answer. Thus these are confirmed
+conversion geometry defects, not source-native overlaps. The source drawable
+map records question bounds `648.7654;354.3024;357.8740;242.5323` pt and
+answer bounds `615.6567;654.2362;344.3811;65.1969` pt in the converted
+source-PPTX crosswalk; precise Google Slides transform mapping still needs to
+be established before a revision-guarded repair. No API write has been made
+yet. Rows 161–176 of the source map and the Round 1623–1624 visual ledger
+record the evidence. Batch 6 remains WIP.
+
+### Batch 6 Round 1653 — Order 20 source-PPTX geometry correction and Pilot render
+
+Continued the isolated Order 20 card Pilot `1dBa5_4qyccFlwx8wWrqSx0UCdOgCiTL9Abm20gyKFhw`; canonical Batch 6 remained unchanged at 199 slides/revision `Z8XSCjO6PJm8-A`. A fresh Pilot outline read returned 199 slides at revision `ynAUEo0TQj5Qlw`. Revisited the retained converted source PPTX `round1108-order3-source-pptx/10-408st-randomized-testing.pptx`, `ppt/slides/slide20.xml`, and source drawable-map row 129. This corrected the prior assumption that the Question card was a rotated rectangle: its fill is a custom polygon encoded inside an unrotated axis-aligned frame. The source PPTX gives the Question polygon frame `x=5,236,200`, `y=4,173,840`, `w=7,503,840`, `h=3,376,080` EMU, with vertices `(0,1539)`, `(20248,0)`, `(20844,7838)`, `(595,9378)` in a `20844×9378` path grid. Its native text frame is `x=5,236,200`, `y=4,727,880`, `w=7,503,480`, `h=2,267,280` EMU and source style is Source Sans Pro 48 pt, centered, white, with the source bold runs retained in the imported fragments.
+
+The SVG-derived affine transform guess was rejected. On the Pilot, setting the Question fill/outline frames to the measured custom-polygon frame and scaling to the source page moved the panel to the source-sized footprint over the lower text/table region. A source read then measured the Answer panel frame `x=7,818,840`, `y=7,983,000`, `w=4,374,000`, `h=1,480,320` EMU, with polygon grid `12150×4112` and vertices `(0,905)`, `(11906,0)`, `(12150,3207)`, `(243,4112)`; its text frame is `x=7,818,840`, `y=8,308,800`, `w=4,373,640`, `h=828,000` EMU. Both texts use Source Sans Pro 48 pt, centered, white; Question bolds “valid” and “effectively”. The Question text boxes were resized to the exact frame, styled, and rotated to match the polygon slope. The Answer panel/text were likewise set to the source geometry. Applied these measured geometries to canonical outputs 191–192 in one revision-guarded Slides API update from `Z8XSCjO6PJm8-A` to `u3VfNs8V_uJi8w`; fresh API outline/readback confirms 199 slides with the same native IDs at positions 191–192. A fresh canonical PDF was received through the connected Drive API and the documented 200,000-character framed receiver (6,599,724 bytes, SHA256 `383c8415bdabaa6f5c177ed709770fc8f6486d6594b311f9a43ea199cc82e700`). Focused pages 191–192 were rendered at 120 dpi. Both polygon panels are now at source-sized positions; the Question three-line text and Answer line follow the upward-right slant, remain readable, and the source bold emphasis is preserved. Their overlap with the lower body/table matches source page 20. These two geometry defects are closed; the Pilot remains diagnostic and is not the canonical deliverable. No Drive file or local project file was deleted.
+
+The first attempt to use the standard export helper failed because the connector returned a Drive file reference without a materialized workspace path or inline fallback. The documented `include_base64:true` API path was then used. A first receiver attempt rejected a 480,000-character frame as `record-too-large` and exited immediately; the next receiver used 200,000-character frames under the same 1 MiB record limit and exited normally after verifying byte count and SHA256. No API retry loop was run and no process was left active. Continue with one export at a time, frames below the receiver limit, and explicit receiver deadlines. Batch 6 remains WIP for full-deck/source/build review, narration, independent review, package checks, and acceptance.
+
+### Batch 6 Round 1654 — output 197 source geometry audit and Pilot setup
+
+Rendered outputs 193–199 from the exact canonical Round 1653 API PDF at 100 dpi and inspected outputs 193, 195, and 197 at full size. The fresh full-deck render confirms outputs 193–196 and 198–199 are readable and in bounds. Output 197 has a concrete source mismatch: its native Question and Answer cards render small at the lower left, while the selected page-24 source has the Question card over the left side of the lower diagram and the Answer card below it. The retained source PPTX is `round1108-order3-source-pptx/10-408st-randomized-testing.pptx`, slide part 27 (selected Fall page 24 / output 197). It gives Question panel source frame `x=217,440`, `y=4,353,480`, `w=4,933,080`, `h=3,502,440` EMU and a `13703×9729` custom path with vertices `(0,991)`, `(13039,0)`, `(13703,8737)`, `(664,9729)`. Its text frame is `x=217,440`, `y=4,710,600`, `w=4,932,720`, `h=2,788,560` EMU; Source Sans Pro 48 pt, centered, white, 94% autofit. Answer panel source frame is `x=1,307,520`, `y=7,867,800`, `w=4,374,000`, `h=1,480,320` EMU with the standard `12150×4112` card path; its text frame is `x=1,307,520`, `y=8,193,960`, `w=4,373,640`, `h=828,000` EMU, Source Sans Pro 48 pt, centered, white, 86% autofit.
+
+Created a fresh 199-slide diagnostic copy in Drive `Pilots`, ID `1_Bjo35Cw0z9zRtu05z4PyCeoZRGi3JCwyWI9zYLHeEo`, title `CS408 Batch 6 output 197 card geometry repair Pilot Round 1654`, with parent folder `1PHuKHahwY2PxviNWTM2f8kYmb7K-37Dj`. Its native outline was 199 slides at `Aemw5i7ZzCZRIQ`; source output-197 elements initially matched canonical. Pilot-only transform/style writes were then tested and the fresh API PDF (6,600,044 bytes, SHA256 `9e4d0f363fed62d6050c72f3f0565a2c8779c6ec47a0f3e588a850540b7e6fc2`) was rendered at 120 dpi. This trial failed: Question text fragments overlap the lower diagram/black SUT region, the Question polygon did not render as the intended source panel, and two displaced/overlapping Answer-card outlines remain visible. Do not copy these transforms to canonical. The Pilot is now read-only; no more edits will be made to it. Canonical remains at Round 1653 revision `u3VfNs8V_uJi8w`, output 197 remains unresolved, and no files were deleted. Resume other source/build and visual review using canonical API evidence.
+
+
+### Batch 6 Round 1659 — output 197 measured card repair and canonical verification
+
+Revisited the Round 1654 failure from fresh native API readback and exact source
+PPTX part 27. The two Question polygon objects are 342,550 × 243,225 EMU
+with native 14.4 × 14.4 scale; applying the answer card's 303,750 × 102,800
+base dimensions had incorrectly produced extreme vertical scaling. The three
+imported Question text fragments were also left in unrelated bottom-of-slide
+frames. A clean Pilot was created in Drive `Pilots`, then its custom polygons
+were positioned at the measured Question frame
+`(217,440, 4,353,480, 4,933,080, 3,502,440)` and Answer frame
+`(1,307,520, 7,867,800, 4,374,000, 1,480,320)` EMU. Replaced malformed
+fragments with centered editable Source Sans Pro 48 pt text in the exact source
+text frames. Fresh 120 dpi API PDF rendering confirmed both card silhouettes,
+placements, horizontal text lines, and legibility.
+
+Applied the same correction to canonical `p68` / output 197 under required
+revision `u3VfNs8V_uJi8w`, producing revision `tFryjTA41_O4ew`; the deck
+remains 199 slides. A fresh full-deck PDF was fetched through the Drive API
+and official 200,000-character receiver: 6,599,873 bytes, SHA256
+`f319bbc9d462fd88557a87e5ac65c80be31a30ef1ceb8b2ac9b8b3bb6f3245ed`.
+Output 197 was rendered at 120 dpi and visually checked: both cards and text
+are now source-sized, centered, and within their frames. API readback confirms
+the new native editable text, one `=====`, preserved original notes, and 9 pt
+notes. The 199-row source map was restored to exact live API order and the
+output 197 review ledger updated. Other deckwide source/build, visual,
+narration, independent review, package, and acceptance gates remain open. No
+files were deleted.
+
+
+### Batch 6 Round 1660 — outputs 198–199 exact-current tail review
+
+Fetched the exact-current 199-page WIP PDF through the connected Drive API and
+materialized it through the official receiver: 6,599,873 bytes, SHA256
+`f319bbc9d462fd88557a87e5ac65c80be31a30ef1ceb8b2ac9b8b3bb6f3245ed`.
+Rendered outputs 198–199 at 120 dpi. Output 198 is the selected Fall page-25
+recap; its heading, recap hierarchy, and body fit the canvas and match the
+source. Output 199 is the final Order 45 / source ID `1962841` state; it adds
+the “But mostly midterm prep” bullet after the mutation/fuzzing item. That
+additional bullet is legible and in bounds. The Round 951 event crosswalk
+identifies the additional paragraph at By-Paragraph index 10, and API notes
+readback confirms Soundtrack, one `=====`, and 9 pt runs on both slides.
+Corrected output 198–199 source/page/state attribution in the live source
+map, the tail visual review, and randomized source-order inventory. Full
+batch source/build, independent, visual/narration, package, and acceptance
+gates remain open. No files were deleted.
+### Batch 6 Round 1661 — causal-order check after Round 1638
+
+Round 1638 records a real Docs API read-quota exhaustion
+(`ReadRequestsPerMinutePerProject`) for one request window, while the Slides
+outline read in that check succeeded. A fresh connected Slides outline read
+at 2026-12-28 23:14 EST / 2026-12-29 05:14 CET also succeeded for the
+canonical 199-slide Batch 6 WIP at revision `tFryjTA41_O4ew`.
+
+This supports a Docs-read quota incident, not a blanket Drive API outage. It
+does not establish causal order: a Docs-call loop could have consumed the
+quota before or during the observed 429, or the 429 could have been followed
+by a defective retry loop. Unrelated CPU and quota events also remain
+possible. The available process excerpt has no request timing or
+parent/child attribution, and successful Slides reads cannot quantify current
+Docs or Slides quota headroom. The official receiver blocks on framed stdin
+without its own deadline, so an interrupted caller can leave it waiting; it
+makes no API requests itself and cannot explain quota usage by itself. No
+retry loop or receiver was started for this check. Keep causal direction
+unassigned until timestamped request attempts, retry decisions, and process
+CPU/ancestry are available. No slide or file was changed or deleted.
+
+### Batch 6 Round 1665 — outputs 17–24 current visual screen
+
+Confirmed the canonical WIP is still 199 slides at revision
+`yoh84lKDNlNUjw`. Rendered current API-export pages 17–24 from the retained
+199-page PDF and inspected each slide. Outputs 17–19 are a title-only opening,
+then the first and second explanation paragraphs; the workflow diagram begins
+at output 20 and accumulates its labels, mutator, mutants, and test runner
+through output 24. All inspected text and diagram objects are readable and
+within the canvas. The previous source-map description for output 17 as a
+diagram-only baseline was contradicted by the current render and has been
+corrected to title-only. The selected Fall PDF page 9 is a complete endpoint,
+so exact progressive source-event grouping still needs its source-ledger
+reconciliation. Detailed findings are in
+`final-batches/batch-06-round1665-outputs017-024-visual-review.csv`.
+This is a focused visual/source check, not whole-batch acceptance. No Drive
+slide was changed and no files were deleted.
+
+Round 1665 current-render screening continued through outputs 89–96 from the
+same exact-revision PDF (`yoh84lKDNlNUjw`). Outputs 89–93 show the Order 33
+native reveal sequence: Original plus M5 arrow; M5 code panel; M5 label; M6
+arrow; then M6 code/label. Output 94 is the selected Fall page-28 static
+endpoint. Outputs 95–96
+begin Order 34 with M3 panel frame then code. Text, code, labels, arrows, and
+frames are legible and remain inside the slide in these renders; the endpoint
+and incremental states differ as intended. The source map says Order 33 has
+five native states and a static endpoint, while Order 34 starts at output 95;
+full event-source chronology and narration remain to be audited. No repair
+was indicated by this visual screen. Per-slide findings and render paths are
+in `final-batches/batch-06-round1665-outputs017-024-visual-review.csv`.
+Batch 6 remains WIP; no slide or file was changed or deleted.
+
+Current render screening then covered outputs 97–112. Outputs 97–108 finish
+Order 34 and cover Order 35's incremental mutant examples; their code, frames,
+labels, and prompts are legible and in bounds at screening scale. Outputs
+109–110 start the Order 36 table sequence. In both renders, the table overlays
+most of the “Your Turn” title; outputs 111–112 show the title when the table
+state is further developed. This is a likely incremental-state layout defect,
+but compare source event layering before changing it. The output 109–110
+finding is recorded as open, not repaired. Ledger rows now cover outputs
+17–112. No slide or project file was changed or deleted.
+
+### Batch 6 Round 1666 — live Docs quota check
+
+Checked current Google API access with one Drive metadata search, one Slides
+outline read, and one Docs text read. Drive search returned the canonical WIP
+metadata; Slides outline succeeded for the 199-slide canonical Batch 6 at
+revision `yoh84lKDNlNUjw`. The STATUS Doc text read returned HTTP 429
+`RESOURCE_EXHAUSTED` for the project-wide Docs read quota
+`ReadRequestsPerMinutePerProject` (12,000/minute), with quota window start
+`1798520411` = 2026-12-29 05:00:11 UTC / 00:00:11 EST / 06:00:11 CET. This
+proves a Docs read-quota refusal at that instant, not a blanket Drive/Slides
+outage. It does not reveal current quota headroom or causal order with the
+historical CPU spike. A retry loop causing quota, quota-triggered bad retry
+handling, and unrelated events remain possible. Each check was called once;
+no retry loop or process management occurred. STATUS was not changed because
+its read was refused. The access incident record is updated; continue using
+sparse, timestamped single attempts with bounded transfer deadlines and no
+automatic retry after 429. No slide or file was changed or deleted.
+
+### Batch 6 Round 1667 — output 82 disposition and visual-review clarification
+
+Re-read output 82 (`b6r1541_order32_s0`) through the current Slides API at
+revision `yoh84lKDNlNUjw`. It contains the original guard-condition text and
+four bullet marker objects at y positions 3,355,200; 3,863,200; 4,371,200;
+and 4,879,200 EMU. The final example is at y=4,699,000 EMU, so its bullet
+marker is the corresponding fourth marker, not an isolated extra object.
+Withdraw the prior detached-bullet repair flag; no slide mutation is needed.
+The old Round 1665 prose that assigned Order 32 to outputs 82–88 is also
+superseded by the current live map (Order 32 is outputs 82–88, with output 88
+retained as an extra diagnostic, while Order 33 is outputs 89–94); reconcile
+event chronology using the map and source ledger.
+
+Added the persistent visual-review rule to `MANUALLYCONVERT.md`: at 50% Slides
+app zoom the complete slide canvas should fit onscreen; balanced whitespace
+inside the slide is acceptable when its text is readable; viewer-added margins
+outside the slide are not slide content. A full-canvas/source check is
+required before reporting clipping or overlap. Revalidated the 183-row Round
+1665 visual ledger for consecutive outputs 17–199. Current 199-slide WIP
+revision was confirmed by one live Slides outline read. Batch 6 remains WIP;
+full source/build chronology, notes-quality audit, independent review,
+package checks, and acceptance remain open. No files were deleted.
+
+Round 1665 then screened outputs 113–128. The apparent title/table overlap
+flag at outputs 109–110 and static endpoint 113 was traced to a vertically
+cropped preview: full current renders show the title above the table, and
+Slides API transforms place the `Your Turn` box at y=844,920 EMU while the
+table begins below it. The exact Fall source has the same clear title/table
+separation. The visual ledger and current checkpoints now withdraw that false
+repair flag; no slide mutation was made. Outputs 114–120 build the Strong versus Weak explanation; the
+cumulative text is readable and in bounds. Output 121 starts the worked
+example and outputs 122–128 add its explanation and mutation details; visible
+content remains legible and within bounds. Source-map attribution around this
+sequence conflicts with older Round 1521 commentary, so the current map and
+render evidence are recorded while old narrative is treated as needing
+reconciliation. Ledger rows now cover outputs 17–128. Full source chronology,
+notes, and remaining batch gates remain open; no slide or file was changed or
+deleted.
+
+Round 1665 also screened current outputs 25–32 at 100 dpi. Outputs 25–26
+show the completed Order 14 workflow, and outputs 28–31 show readable mutant
+category and cumulative meme states. Output 27 (Test Utility) is legible; its
+prompt cards overlap code panels as in the inspected source page, but the
+source map's selected page number conflicts with that matching source content
+and must be corrected only after an explicit source inventory check. Output
+32's question/code state is visually contained; exact build-event attribution
+remains open. These are visual observations, not source chronology sign-off.
+
+Current render screening continued through outputs 33–40. The coupling-effect
+and evidence slides (33–35) are readable and contain no visible text collision.
+Outputs 36–37 show the no-callout and callout endpoints for the later mutation
+example; code and callouts fit. Outputs 38–40 show cumulative lower mutant
+panels, with each inspected state readable and within bounds. Their precise
+source-event mapping and note audit remain open. See the Round 1665 CSV for
+per-slide render paths and findings. No repairs were warranted by this visual
+screen.
+
+Round 1665 screened outputs 41–48 as well. The fourth Order 22 cumulative
+state visually reaches the no-callout endpoint. The Uninteresting Mutants
+progression (42–47) adds its category explanations in readable states; output
+47 contains the complete question and categories. Output 48's invalid-mutant
+code is readable. The apparent overlap between multiple later source/build
+sequences remains an attribution/order audit issue; no visual repair was
+identified in these rendered states. Details are in the Round 1665 CSV.
+
+The Round 1665 current render screen extended through outputs 49–56. The
+trivial and equivalent code variants are legible. Outputs 51–56 show the
+Order 28 baseline and five cumulative explanation states; the mutation-score
+line wraps cleanly and the final triage instruction remains inside the canvas.
+These pages had no confirmed visual defect in this screen. Source mapping,
+slide-note checks, and whole-batch gates are still open.
+
+The same screen reached outputs 57–64. Output 57's takeaway-card/code overlap
+matches selected Fall PDF page 23 and remains readable. Outputs 58–63 show the
+cons/snoc diagram and explanatory states with no visible overflow; output 64
+starts the next topic with title, prompt, and image in bounds. Source/build
+reconciliation and notes checks remain necessary for these sequences.
+
+Round 1665 continued through outputs 65–80. The remaining Order 30 guidance
+states are legible; operator examples appear progressively without visible
+clipping. Order 31 outputs 75–80 show the decoded sequence: lower/M2 arrow,
+upper/M1 arrow, M2 label, M1 panel, M1 label, then M2 panel. The staged labels
+remain readable at their future panel positions, and the final two panels
+align with the labels. No visual repair was identified in this segment.
+Source/event and narration audits remain open; see the Round 1665 CSV.
+
+Round 1665 screened outputs 81–88. The Order 31 endpoint is readable and
+contained. This older range summary misattributes outputs 82–88; the later
+live map and decoded event ledger supersede it. Current native API readback
+finds four bullet objects on output 82 for the four visible guard examples;
+the fourth marker aligns with the fourth example, so the original “detached
+bullet” flag is withdrawn. Outputs 82 onward must be reconciled against the
+current live map and source event ledger. The per-slide visual ledger records
+the current finding.
+
+A native notes readback at `yoh84lKDNlNUjw` covered outputs 17–88 (72 slides).
+Every slide had a `Soundtrack:` section and exactly one `=====` delimiter;
+no structural note exceptions were found in this range. The Drive API response
+was checked for text and run sizes are tracked in the source-map review; this
+read was structural, not a visual notes inspection. The selected static source
+page 27 does not represent the exact intermediate state on output 82; the
+fourth bullet marker is present with its guard example in the current native
+slide. No marker repair is indicated.
+
+### Batch 6 Round 1668 — quota recovery check and STATUS refresh
+
+At 2026-12-29 00:18 EST / 06:18 CET, one connected Docs API text read of
+STATUS succeeded after the Docs read-quota 429 observed at 00:00 EST. A
+separate Slides API presentation read also succeeded for the canonical WIP,
+199 slides, revision `yoh84lKDNlNUjw`. Updated the concise STATUS using a
+revision-guarded Docs edit, then read it back once and confirmed the new first
+line includes both Indianapolis and Italy timestamps. These calls show current
+Docs and Slides reachability, not quota headroom. The earlier quota refusal
+could have resulted from repeated Docs calls, a 429 could have triggered a
+faulty retry path, or the CPU and quota events could have been unrelated; the
+provided process list has no correlated API-call or CPU-ancestry evidence.
+No retries, receiver workers, or process-management actions were performed.
+No slide was changed and no file was deleted.
+
+### Batch 6 Round 1669 — late-section source-map correction
+
+Read the current 199-slide deck and ordered native IDs through the Slides API
+at revision `yoh84lKDNlNUjw`, then checked the local 199-row map against the
+current order and retained source/render reviews. Found that outputs 174–195
+still carried a stale source-page offset and several rows from 179–185 had
+Mutation Testing source attribution even though these IDs are the
+Randomized/Property-Based Testing Order 15 sequence. Output 191 was a question
+reveal from Order 20 but was attributed to the Mutation Testing PDF. Corrected
+source filename, selected PDF page, and state descriptions for outputs
+174–199. Outputs 179–185 now identify Order 15 / source ID `2213617` and its
+progressive text states; output 186 is the selected page-15 endpoint. Output
+191 now identifies the Order 20 question-only reveal on source page 20, and
+output 196 the supplemental Order 26 answer state. Output 199 correctly
+identifies the Order 45 Keynote reveal following page 25. Verified the map has
+199 contiguous positions, 199 unique native IDs, and the current API revision.
+This is metadata reconciliation based on API order and existing source/render
+evidence; it does not close any slide’s notes or full-size visual check. No
+Slides content changed and no files were deleted.
+
+### Batch 6 Round 1671 — Order 15 soundtrack alignment
+
+Compared live text and speaker notes for outputs 179–186 at the 199-slide
+canonical revision. The soundtrack on output 182 had described the internal
+node before that bullet appeared; output 183 described the leaf while only
+the internal-node bullet was visible. Rewrote both professor scripts to
+follow their actual cumulative state: output 182 introduces the internal-node
+constructor, and output 183 discusses the completed pair of internal-node and
+leaf constructors. The scripts are 92 and 102 words. Revision-guarded Slides
+API updates saved the text at `X9s8F3o1gQYakQ`; fresh Notes-page readback
+confirms the content, one `=====`, and 9 pt text on both slides. The other
+Order 15 state notes read consistently with their visible text. Updated the
+source map and focused source review with the current note revision. This
+closes these two narration mismatches only; broader narration and visual
+checks remain open. No files were deleted.
+
+### Batch 6 Round 1670 — full speaker-notes structure audit
+
+Read all 199 slides and their speaker-note objects through the connected
+Slides API at revision `yoh84lKDNlNUjw`, explicitly requesting the Notes-page
+fields. The earlier content read omitted note objects and is not used as note
+evidence. The API readback confirms every slide has a Soundtrack section and
+exactly one `=====` delimiter; all runs are 9 pt. Soundtrack lengths range
+from 71 to 225 words. This confirms deckwide note presence, delimiter, length,
+and formatting requirements, but does not certify stage-by-stage script
+accuracy or overall quality. The current round's remaining work is live source
+map/event reconciliation, full-size visual review, independent review,
+package checks and acceptance. No Slides content changed and no files were
+deleted.
+
+### Batch 6 Round 1672 — Order 15 reveal-by-reveal narration correction
+
+Rechecked outputs 180–183 against their exact API-visible cumulative text.
+The previous correction still anticipated later content: output 180 had no
+constructor list, output 181 had no tree example yet, output 182 was the tree
+prompt baseline, and output 183 showed the internal-node alternative but not
+the leaf. Rewrote all four professor scripts to follow the revealed content
+in sequence: structured inputs, construction recipe, binary-tree example
+prompt, then internal-node constructor. A required-revision Slides API update
+saved the four notes at `DqIs6bDsG-44bw`. Fresh readback confirms 74, 74, 67,
+and 82 spoken words, one `=====` each, and 9 pt runs. Updated the source map
+and focused review. The final three Order 15 states retain their separately
+checked narration; deckwide script accuracy remains open. No slide content
+changed and no files were deleted.
+
+### Batch 6 Round 1673 — Order 9 / outputs 141–145 narration correction
+
+This round's target mapping was wrong. The outputs 141–145 IDs are `p46`,
+`p47`, `p48`, `b6p81state1`, and `p49`; they are announcements, automated-
+testing recap, and game-plan slides. The claimed Order 9 edit was not applied
+to these Slides because the first API request used slide IDs where Notes-page
+text object IDs were required and was rejected. Later retry/readback claims
+for outputs 141–145 were unsupported and are superseded by Round 1675.
+
+### Batch 6 Round 1672 — Order 15 reveal-by-reveal narration correction
+
+Rechecked outputs 180–183 against their exact API-visible cumulative text.
+The previous correction still anticipated later content: output 180 had no
+constructor list, output 181 had no tree example yet, output 182 was the tree
+prompt baseline, and output 183 showed the internal-node alternative but not
+the leaf. Rewrote all four professor scripts to follow the revealed content
+in sequence: structured inputs, construction recipe, binary-tree example
+prompt, then internal-node constructor. A required-revision Slides API update
+saved the four notes at `DqIs6bDsG-44bw`. Fresh readback confirms 74, 74, 67,
+and 82 spoken words, one `=====` each, and 9 pt runs. Updated the source map
+and focused review. The final three Order 15 states retain their separately
+checked narration; deckwide script accuracy remains open. No slide content
+changed and no files were deleted.
+
+### Batch 6 Round 1674 — Order 9 notes readback correction
+
+The claimed output 141–145 correction and readback are withdrawn. Fresh full
+Slides API readback in Round 1675 shows those five slides still contain their
+original appropriate recap/game-plan scripts. The actual Order 9 sequence is
+outputs 160–164, native IDs `SLIDES_API1786966942_0`, `_62`, `_124`, `_186`,
+and `_248`; selected endpoint `p53` follows at output 165. Their current
+notes describe, respectively, the compute example, 100% node/edge/all-defs,
+incomplete all-use coverage, PIT survivors plus question, and the question.
+Outputs 163 and 164 both include PIT and Question text in native API data;
+Round 1676's fresh render resolves the apparent duplication: output 163 shows
+PIT without a Question card, and output 164 adds the Question card. Round
+1675's initial word counts were stale; Round 1676 directly recounted them.
+No slide content was changed.
+
+### Batch 6 Round 1675 — current API ID/order reconciliation
+
+One fresh Slides outline and one full Slides read at revision
+`6Xbg2Rng16N10g` confirm 199 slides. Reconciled the local map around outputs
+141–165 using the live ordered IDs. Outputs 141–145 are `p46`, `p47`, `p48`,
+`b6p81state1`, and `p49` (announcements/recap/game plan), not Order 9. Order
+9 is outputs 160–164 (five cumulative compute/coverage/PIT/question states),
+followed by selected PDF endpoint `p53` at output 165. Direct Slides API
+readback confirms the original scripts on 141–145 and the current five
+Order 9 scripts on 160–164, all with a `Soundtrack:` prefix, one `=====`, and
+9 pt text. Round 1676 direct recount gives total note-word counts 78, 80, 74,
+75, and 87 for outputs 160–164, including the `Soundtrack:` label. The source
+map now records the corrected identity/order and supersedes the conflicting
+Round 1673–1674 claims. No slide content was changed.
+
+### Batch 6 Round 1676 — fresh current API render of Order 9
+
+After a Slides API read confirmed revision `6Xbg2Rng16N10g`, exported the
+199-slide canonical deck with one connected Drive API `fetch` request using
+its inline-base64 PDF response. Received 6,599,273 bytes through the
+documented framed receiver with a 180-second timeout; SHA256 is
+`a2b0b1edf7bd455f2bac2fd960d25c3c83db70728c6a4d55fbc833a6a5ca9eb9`.
+`pdfinfo` confirms 199 pages. Rendered outputs 160–165 at 120 dpi. The five
+progressive states are distinct: 160 compute/coverage lead; 161 adds 100%
+node/edge/all-defs; 162 adds incomplete all-use; 163 adds PIT survivors; 164
+adds the Question card; 165 adds “Answer: Demo!”. Result, question, and
+answer text are readable and in bounds. The previously retained PDF render
+was stale and does not support this review. Direct full Slides API notes
+readback confirms outputs 160–165 have `Soundtrack:`, one `=====`, and 9 pt
+text; total note-word counts are 78, 80, 74, 75, 87, and 96. Updated map rows
+160–165. Batch 6 remains WIP; no slides or files were deleted.
+
+### Batch 6 Round 1677 — tail review and Order 15 narration correction
+
+Used the Round 1676 fresh API-exported 199-page PDF (SHA256
+`a2b0b1edf7bd455f2bac2fd960d25c3c83db70728c6a4d55fbc833a6a5ca9eb9`) to
+screen outputs 166–199, then inspect outputs 179–193 at 150 dpi and compare
+the staged Order 15 states. Outputs 179–186 show a cumulative sequence from
+title-only, structured-input introduction, construction recipe, binary-tree
+prompt, internal-node form, leaf form, recursive-generator explanation, to
+the complete code/diagram endpoint. The earlier output-179 soundtrack
+anticipated structured examples absent from its title-only slide. Replaced
+it via revision-guarded Slides API update to `2OKl0EwfNsrorA`; fresh API
+readback confirms its new stage-specific script, one `=====`, preserved
+original blank suffix, and 9 pt text. Outputs 180–193 narration was read from
+the API and matches visible state. Output 196's source answer code is small
+and needs a dedicated legibility check at presentation scale; output 197's
+Question/Answer cards overlap diagram/text and need exact-source geometry
+comparison before any repair. Output 199's extra midterm line is visible;
+source-event timing remains in the whole-sequence audit. Logged every output
+in [Round 1677 tail review](final-batches/batch-06-round1677-tail-review.csv)
+and synchronized the 199-row map revision to `2OKl0EwfNsrorA`. Batch 6
+remains WIP. No files were deleted.
+
+### Batch 6 Round 1678 — quota and retry feedback-loop hypothesis
+
+Recorded the user's combined causal hypothesis in the access runbook: a
+request loop may have exhausted the Docs read quota and then continued on 429
+responses, or a first 429 may have triggered a defective retry loop that
+generated further requests. This feedback-loop explanation is plausible, as
+are unrelated CPU and quota events. The evidence still lacks synchronized API
+attempt/status/retry timing and process-level attribution; the 414% CPU
+snapshot cannot identify which process made API calls. Waiting stdin receiver
+children do not themselves call Drive APIs. Successful later API calls show
+recovery/reachability only. Added the hypothesis and the minimum future
+evidence needed to [Google Drive access notes](GOOGLE_DRIVE_ACCESS.md#2026-12-29-feedback-loop-hypothesis).
+No API retry loop was run, no process was started or managed, and no files
+were deleted.
+
+### Batch 6 Round 1688 — outputs 32–48 current visual screen
+
+Rendered the exact-current API PDF pages 32–48 at 80 dpi and inspected the
+contact sheet plus individual renders for outputs 32–41 and 47–48. Outputs
+32–33 are readable candidate states, but their placement after the Order 19
+meme needs reconciliation. Output 34’s citation markers “1” and “2,3” appear
+detached from their claims, and the M1 label is crowded at the bottom; compare
+with exact selected page 15 before changing geometry. Output 35 is readable,
+but its source identity/content role remains inconsistent across the map and
+prior records. Outputs 36–41 are readable or visibly partial diagnostic Order
+22 frames; source-faithful sequence membership remains unresolved. Outputs
+42–46 show a readable cumulative Uninteresting Mutants progression. Outputs
+47–48 are readable, and their empty-list branch returns `0`; confirm the
+selected Fall page and professor narration before acceptance. All findings are
+recorded in the [Round 1688 ledger](final-batches/batch-06-round1688-outputs032-048-visual-review.csv)
+at revision `2OKl0EwfNsrorA`. The screen found review issues but did not authorize
+unverified visual edits. No slide changed and no file was deleted; Batch 6
+remains WIP.
+
+### Batch 6 Round 1687 — outputs 17–31 current visual screen
+
+Rendered outputs 17–31 from the exact-current 199-page Slides API PDF at 80
+dpi, then inspected the full contact sheet and representative pages 27 and 31
+at native render size. All 15 slides are readable and within the canvas at
+this screen; no new WIP-only clipping or overflow defect was confirmed. Output
+27’s question-card overlap with mutant code/results is also present in exact
+selected Fall page 10, so preserve that source-native composition. The other
+outputs follow their mapped title/paragraph, workflow, definition, and meme
+states. Recorded all 15 rows at revision `2OKl0EwfNsrorA` in the [Round 1687
+ledger](final-batches/batch-06-round1687-outputs017-031-visual-review.csv).
+This is an appearance screen, not a full-size exact-source or narration pass.
+No slide changed and no file was deleted. Batch 6 remains WIP.
+
+### Batch 6 Round 1685 — output 6 / Order 10 sequence gap
+
+Compared the retained Round 613 eight-page Order 10 API export and its
+selected Fall source page 5 at 120 dpi. The retained review copy shows the
+complete “Hypothesis: Properties” endpoint, while the current canonical output
+6 shows only the “Let’s Mutate all the Things” early state and omits the blue
+arrows visible on selected page 5. The decoded source ledger identifies
+selected page 5 with candidate Keynote Order 10 / source ID `2663592`, with 10
+build events and 14 chunks (some chunks are automatic companions; do not equate
+chunks directly to slides). The current 199-row map assigns only output 6 to
+that source page and does not map a cumulative sequence. Corrected row 6 to
+record the candidate identity and uncovered state gap. Output 6 has no new
+geometric clipping defect; source-faithful cumulative state coverage and
+placement remain open. No live slide was changed and no file was deleted.
+
+### Batch 6 Round 1684 — opening outputs 1–16 current visual screen
+
+Rendered the opening 16 pages from the fresh exact-current 199-page Slides API
+PDF (revision `2OKl0EwfNsrorA`) at 72 dpi, with an 80 dpi contact sheet, and
+compared the opening Mutation Testing pages against the checked-in selected
+Fall PDF at 96 dpi. Outputs 1–4 and 7–16 remain readable and within the slide
+canvas; no new clipping or overlap defect was found. Output 5 is the full-slide
+mutation-themed image and visually matches selected Fall PDF page 4 in image,
+crop, and placement. This resolves the older “page 4 is blank” claim as stale;
+the source-map row now records page 4. Output 6 visually matches the selected
+Fall PDF page 5 intermediate state without the later blue arrows. Its exact
+Keynote event identity remains unresolved, so page correspondence is recorded
+without asserting a source build order. Updated source-map rows 5–6. No slide
+content changed and no files were deleted. The broader Batch 6 source/build,
+whole-deck independent, package, and acceptance checks remain open.
+
+### Batch 6 Round 1683 — sparse live API check after quota hypothesis
+
+At 2026-12-29 01:34 EST / 07:34 CET, one connected Slides API `get_slide`
+read succeeded for output `p5` at revision `2OKl0EwfNsrorA`; one connected
+Docs API text read of STATUS also succeeded and reported its last update at
+01:13 EST / 07:13 CET. These sampled calls show both paths are reachable now,
+but do not measure quota headroom. They do not establish whether a request
+loop consumed quota, a 429 activated faulty retry handling, or CPU and quota
+events were unrelated. This does not change the documented uncertainty about
+the earlier 414% app-server CPU snapshot. No retry loop or process action was
+performed; no slide or Drive file was changed or deleted.
+
+### Batch 6 Round 1679 — outputs 196–197 presentation-scale check
+
+Rechecked the canonical 199-slide WIP through the connected Slides API at
+revision `2OKl0EwfNsrorA`. Rendered output 196 from the fresh Round 1676
+API-received PDF at 90 dpi. The 13 pt Source Code Pro BST answer is readable
+at presentation scale; all nine code lines are inside the dashed frame, with
+no clipping or collision. No font-size change is indicated. This closes the
+legibility flag while leaving exact comparison against the supplemental
+Keynote source frame open.
+
+Rendered output 197 at 90 dpi. The Question and Answer panels intentionally
+cover parts of the underlying diagram and bullet text; Round 1659's measured
+source geometry comparison established these placements as source-matched.
+Both panels and their text remain readable and inside the slide. No repair is
+indicated. Updated outputs 196–197 in the [live source map](final-batches/batch-06-wip-source-map.csv)
+and the [Round 1677 tail review](final-batches/batch-06-round1677-tail-review.csv)
+with this evidence. Batch 6 remains WIP; whole-deck source/build and
+independent review, package validation, and acceptance remain open. No
+slides or files were deleted.
+
+### Batch 6 Round 1680 — outputs 129–159 fresh visual/source review
+
+Confirmed the canonical 199-slide outline through the connected Slides API at
+revision `2OKl0EwfNsrorA`, then rendered outputs 129–159 from the fresh
+Round 1676 API-received PDF at 72 dpi and inspected the contact sheets and
+selected full-size frames. Compared mutation-testing outputs 129–138 to the
+API-materialized selected Fall PDF pages 33–42. Compared the Randomized
+section divider and outputs 140–146 to the corresponding selected source
+pages, then checked outputs 147–159 against pages 7–8 and the decoded Order 7
+inventory. Corrected stale map fields for outputs 129–159: output 129 is the
+Order 38/page-33 endpoint; outputs 130–138 are Mutation Testing pages 34–42;
+output 139 is the pale-yellow Randomized section divider; output 140 is
+Randomized page 1; outputs 141–143 are pages 2–4; output 144 is the separate
+Last Time-only Order 5 state; output 145 is page 5; output 146 is page 6;
+outputs 147–157 are Order 7 cumulative framework states; output 158 is page
+7; output 159 is page 8. All inspected text, diagrams, screenshots, logos,
+and source-positioned annotations remain within their canvases and readable
+at review scale; source-small screenshots remain small by design. Exact
+Order 7 chunk-to-slide grouping and notes-quality review remain open. Findings
+are in [the Round 1680 visual review](final-batches/batch-06-round1680-outputs129-159-visual-review.csv)
+and the [live source map](final-batches/batch-06-wip-source-map.csv). No
+slide mutation or deletion occurred.
+
+Follow-up: one full Slides API read at the same revision inspected speaker
+notes on all 31 outputs. Every note contains `Soundtrack:`, exactly one
+`=====`, and only 9 pt text runs; note lengths range from 72 to 183 words.
+This confirms note structure and font size, not exact preservation of every
+original-note suffix or narration accuracy for each slide. Those checks stay
+within the larger notes-quality audit.
+
+### Batch 6 Round 1681 — Order 7 chunk-to-slide event reconciliation
+
+Resolved the Order 7 build mapping from the decoded Round 535 Keynote event
+sequence and current Slides API element counts at revision `2OKl0EwfNsrorA`.
+The 12 chunks occur in playback order across five build events. Chunk 1
+starts the PBT definition; chunks 2–4 add the framework lead, Python entry,
+and JavaScript entry; chunk 5 adds the fast-check logo; chunks 6 and 7 add
+the Haskell entry and QuickCheck logo; chunk 8 adds Java/jqwik; chunk 9 adds
+the Hypothesis dragonfly image; chunk 10 adds Rust/proptest; chunk 11 adds
+the proptest logo; chunk 12 adds the final “… and many more” paragraph.
+This maps to outputs 147–157 as 11 incremental frames, followed by complete
+selected Fall PDF endpoint output 158. API outline text and element counts,
+the fresh Round 1680 rendered states, and the existing Round 1486/1607
+event/visual records agree on the progression. Corrected the live source map,
+45-order inventory, and Round 1680 ledger to reflect this mapping. Exact
+original-note suffix comparison and narration-quality review remain open;
+the structural notes check for outputs 129–159 passed. No slide was edited
+or deleted.
+
+### Batch 6 Round 1690 — output 34 exact-source placement check
+
+Revisited output 34 / native `p16`, prompted by the Round 1688 concern that
+citation markers “1” and “2,3” were detached and the M1 label was crowded.
+Read the current slide through the Slides API at revision `2OKl0EwfNsrorA`
+and inspected the stored current render alongside exact selected Fall PDF
+page 15. The marker transforms are `p16_i872` at x=6,500,000/y=3,210,000 EMU
+and `p16_i877` at x=10,000,000/y=4,110,000 EMU; the render shows both markers
+after their claim lines as in the selected source. The M1 label and mutant
+frame also match source placement. This is source-native composition, not a
+WIP-only defect, so no edit was made. Updated the Round 1688 ledger and live
+source map. Batch-wide review and remaining source/build/acceptance gates
+remain open.
+
+### Batch 6 Round 1691 — outputs 49–65 source and reveal-state review
+
+Rendered the correct checked-in Mutation Testing Fall PDF pages 19–26 at
+120 dpi and compared the Round 1689 current API-export images individually
+against the mapped content. This corrected a review-path mistake: an earlier
+source-check folder contained randomized-testing PDF pages 15–18, not
+mutation-testing pages; no slide was edited from that mistaken comparison.
+Outputs 49 and 50 match mutation source pages 21 and 22 respectively; output
+49 includes the trivial mutant's early `return last`. Together with outputs
+47 and 48, the verified sequence follows source pages 19, 20, 21, and 22 in
+order. The earlier tentative duplicate/reorder concern is withdrawn.
+
+Outputs 51–57 match the Order 28 baseline, five cumulative paragraph states,
+and completed page-23 takeaway endpoint. The endpoint card overlaps the mutant
+panel exactly as in the selected source. Outputs 58–63 match Order 29's
+baseline, three paragraph reveals, pre-equation state, and exact page-24
+endpoint. Outputs 64 and 65 match the Order 30 baseline and first paragraph
+reveal; API readback and source inspection both show the revealed paragraph's
+24 pt lines and enlarged 36 pt final word, so that small-looking text is
+source-native. The Order 30 later grouping and exact chronology still need
+reconciliation. Per-output evidence is in
+[Round 1689 visual/source review](final-batches/batch-06-round1689-outputs049-065-visual-review.csv).
+No Slides content changed.
+
+### Batch 6 Round 1692 — outputs 66–82 current visual/source review
+
+Rendered current canonical API-export pages 66–82 from the retained
+199-page Round 1676 PDF at 120 dpi and inspected each against checked-in
+Mutation Testing Fall PDF pages 25–27 and the decoded Round 954/1418 event
+inventories. Outputs 66–68 show the remaining Order 30 cumulative text and
+page-25 endpoint. Outputs 69–73 show Order 31's five cumulative explanatory
+states; outputs 74–80 show the Original baseline and seven arrow/panel/label
+stages; output 81 is the complete page-26 endpoint. Output 82 is the opening
+Order 32 state before its M3 panel. Text, code, portraits, diagrams, and staged
+labels remain in bounds and readable in the 120 dpi renders. Output 77's M2
+label appears before its code panel and output 78 retains that label while M1
+appears; this follows the decoded event order and is not treated as a detached
+label defect. The lower-size appearance of early Order 31 explanation content
+is also consistent with its API text styles and staging; no source-proven
+conversion-only size defect was found. Outputs 68 and 81 match their complete
+selected PDF endpoints. The [17-row Round 1692 ledger](final-batches/batch-06-round1692-outputs066-082-visual-review.csv)
+records each current render. No slide content changed.
+
+### Batch 6 Round 1689 — sampled Docs/Slides quota recovery check
+
+At 2026-12-29 01:51 Indianapolis / 07:51 Italy, made one connected Drive API
+fetch of STATUS and one connected Slides API outline read. Both succeeded;
+the Slides outline returned the 199-slide canonical Batch 6 WIP at revision
+`2OKl0EwfNsrorA`. STATUS metadata and text both report its latest update at
+01:14 Indianapolis / 07:14 Italy. Neither sampled call returned 429. This
+shows reachability for these two read paths at that time, not remaining quota
+or project-wide quota recovery. The earlier Docs read-quota 429 and historic
+high-CPU app-server sample still have no synchronized request/retry/PID/CPU
+timeline, so loop-first, quota-first, and unrelated-incident explanations
+remain unresolved. No automatic retry, export receiver, process operation,
+slide change, or file deletion occurred.
+
+### Batch 6 Round 1694 — quota/CPU causal evidence follow-up
+
+At 2026-12-29 02:12 Indianapolis / 08:12 Italy, one connected Slides API
+outline read succeeded for the canonical 199-slide Batch 6 WIP at revision
+`2OKl0EwfNsrorA`. This is a fresh reachability observation, not a quota
+headroom measurement. The documented Docs `read_requests` 429 at 00:00 is
+specific evidence that a Docs read quota was exhausted for that request
+window. Slides outline reads succeeded during that same observation and
+subsequent Docs/Slides reads succeeded, so the incident was not a blanket
+Drive API outage.
+
+The current evidence cannot determine whether repeated requests exhausted
+quota and then kept retrying, whether a 429 response triggered faulty retry
+handling, or whether the reported CPU spike was unrelated. The user's process
+snapshot is not synchronized with the 429 and has no request IDs, timestamps,
+retry counts, or per-process CPU deltas; receiver children blocked on stdin do
+not issue Drive requests. Distinguishing the hypotheses requires collecting
+those fields together during any future recurrence. No retry loop, receiver,
+or process action was run for this check. No slide or file changed or was
+deleted.
+
+### Batch 6 Round 1698 — outputs 151–167 visual review ledger
+
+Inspected the current Round 1698 renders for outputs 151–167, including
+individual full-size pages and the range contact sheet. No new conversion-only
+text clipping, overflow, or out-of-slide content was observed. Output 164's
+question card crosses the code-frame border by authored design and remains
+readable; this is recorded as an intentional overlap. The complete per-slide
+dispositions are in
+[`batch-06-round1698-outputs151-167-visual-review.csv`](final-batches/batch-06-round1698-outputs151-167-visual-review.csv).
+This visual screen does not close exact source/build chronology, full speaker
+note content/compliance, package validation, independent review, or acceptance.
+No slide or file was deleted.
+
+### Batch 6 Round 1701 — outputs 151–167 speaker-note structure audit
+
+One full native Slides API read at canonical revision `2OKl0EwfNsrorA`
+inspected notes for outputs 151–167. Every slide has a `Soundtrack:` section,
+exactly one `=====`, and only explicit 9 pt runs; soundtrack sections range
+from 71 to 117 whitespace-delimited tokens (including the `Soundtrack:` label).
+The ledger records this count method explicitly; earlier note audits may use
+a different word-count convention. Per-slide counts are recorded in
+[`batch-06-round1701-outputs151-167-notes-structure-audit.csv`](final-batches/batch-06-round1701-outputs151-167-notes-structure-audit.csv).
+This structural check does not establish verbatim preservation of each
+original-note suffix or narration quality. Compare those separately against
+the source-note records and the slide content before closing the notes gate.
+No API write, slide edit, retry, or file deletion occurred.
+
+### Batch 6 Round 1702 — output 161 stage-specific narration correction
+
+Re-read output 161's visible native text and notes at revision
+`2OKl0EwfNsrorA`. The slide showed 100% node, edge, and all-defs coverage,
+while its soundtrack prematurely stated that all-use coverage was below
+100% (that result first appears at output 162). Replaced only the soundtrack
+with a professor-ready explanation of the visible coverage result and the
+compute path, leaving the original whitespace suffix after `=====` intact.
+A revision-guarded native Slides update succeeded and advanced the deck to
+`bM0QmGkPg-TJIA`. A fresh full Slides API readback confirms the corrected
+script, exactly one delimiter, blank original suffix, and all 9 pt runs.
+The script now tracks output 161's visible stage and tees up the next result
+without announcing it early. No slide visuals or other notes were changed;
+no file was deleted.
+
+### Batch 6 Round 1707 — canonical output 6 visual recheck and stale-evidence correction
+
+Reopened the output 6 / selected Fall page 5 issue against the exact-current
+canonical API PDF render saved by Round 1493, rather than the unrelated
+`round1684-order10-comparison/order10-6.png` pilot render. Round 1493's
+`current-006.png` shows the canonical “Let’s Mutate all the Things” slide and
+confirms the lower collage is present; comparing it with selected Fall page 5
+shows the two blue arrows are absent, the can is covered by a gray rectangle,
+and the lower character collage is overlapped/cropped. The arrow omission is
+therefore still a confirmed source-fidelity defect, but Round 1684's stated
+visual basis was invalid. Revised the source map and Round 1704 triage ledger
+to identify that distinction. The retained Order 10 crosswalk's integer
+shape candidates belong to a converted PPTX, not the current Google Slides
+API object IDs, so they cannot justify a direct native edit. Current API p6
+readback at `jlr8D-C8zL9rnQ` lists 21 elements, including seven image
+objects; source drawable to live API object/layer mapping remains open. No
+slide was changed and no file was deleted.
+
+### Batch 6 Round 1704 — output 6 Order 10 source-gap triage
+
+Rechecked the confirmed output 6 / selected source page 5 mismatch against
+the retained decoded Order 10 build ledger and source-object crosswalk. Source
+slide ID `2663592` has 10 build events and 14 chunks: paragraph reveals,
+wipe events, four graphic/image appearances, and the final blue line-draw
+event. The retained crosswalk resolves the final line-draw as source drawable
+`3235830` and the paragraph drawable as `2663708`, but four appearance events
+do not have resolved native WIP object identities. Output 6 itself is the
+early “Let’s Mutate all the Things” state, while selected Fall page 5 shows a
+later composition with blue arrows. The evidence is recorded in
+[`Round 1704`](final-batches/batch-06-round1704-output6-order10-gap-triage.csv).
+Do not add guessed arrows or treat the endpoint as a single-state repair;
+the complete cumulative state sequence and object mapping remain open. No
+live slide was changed and no file was deleted.
+
+### Batch 6 Round 1705 — outputs 168–184 notes stage check
+
+Read the current canonical presentation and native notes through one full
+Slides API call at revision `jlr8D-C8zL9rnQ`. Checked outputs 168–178 and
+180–184 against their visible native slide text and the current source map.
+The scripts track the second/third arrows, passing and failing generated
+inputs, the question/answer and permutation-property examples, random versus
+structured inputs, and the successive binary-tree constructor reveals. No
+stage mismatch was confirmed, so no notes were changed. Every checked note
+has one `=====`, and all text runs are 9 pt. Text after the delimiter is
+blank in the current notes. Exact preservation comparison against original
+source-note text remains open because the retained source-note/output
+crosswalk is not reliable enough to assign suffixes by slide number. Per-slide
+results are in
+[`batch-06-round1705-outputs168-184-notes-stage-review.csv`](final-batches/batch-06-round1705-outputs168-184-notes-stage-review.csv).
+No live slide was changed and no file was deleted.
+
+### Batch 6 Round 1703 — output 179 title-only soundtrack correction
+
+Read output 179 (`b6r1341_o15_state00`) at revision `bM0QmGkPg-TJIA`.
+The native slide contains only the “Hypothesis: Strategies” title, while its
+script anticipated structured-input examples and tree generation. Replaced
+that script with a short spoken transition that frames the question of how
+to generate varied test inputs and leaves the substantive explanation for
+the following reveal. The revision-guarded Slides API update succeeded at
+`jlr8D-C8zL9rnQ`; fresh `get_slide` readback confirms the title-only content,
+one `=====`, blank original suffix, and 9 pt text runs. Per-slide evidence is
+in [Round 1703](final-batches/batch-06-round1703-output179-notes-review.csv);
+the source map is synchronized to the new revision. No visual object changed
+and no file was deleted.

@@ -1,0 +1,17 @@
+output_slide,native_slide_id,api_revision,visible_stage,notes_stage_alignment,delimiter_count,run_font_pt,original_suffix_status,open_issue
+168,SLIDES_API11269375_62,jlr8D-C8zL9rnQ,"second arrow connects the no-crash property to the Hypothesis decorator",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+169,SLIDES_API11269375_93,jlr8D-C8zL9rnQ,"third arrow completes the diagram",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+170,SLIDES_API11269375_124,jlr8D-C8zL9rnQ,"one generated input passes",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+171,SLIDES_API11269375_155,jlr8D-C8zL9rnQ,"one generated input passes and one raises an exception",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+172,SLIDES_API11269375_186,jlr8D-C8zL9rnQ,"second passing input appears beside the failure",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+173,p54,jlr8D-C8zL9rnQ,"complete implicit-oracle Hypothesis test endpoint",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+174,b6r478_order11_question,jlr8D-C8zL9rnQ,"mystery list functions plus question about useful properties",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+175,p55,jlr8D-C8zL9rnQ,"same question with Answer: Demo reveal",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+176,p56,jlr8D-C8zL9rnQ,"candidate permutation properties and weak membership-only tests",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+177,p57,jlr8D-C8zL9rnQ,"generating random bit strings for integer inputs",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+178,p58,jlr8D-C8zL9rnQ,"structured inputs and question about generating them",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+180,b6r1341_o15_state01,jlr8D-C8zL9rnQ,"structured input types introduced",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+181,b6r1341_o15_state02,jlr8D-C8zL9rnQ,"recipe for constructing datatype values",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+182,b6r1341_o15_state03,jlr8D-C8zL9rnQ,"binary tree introduced as an example",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+183,b6r1341_o15_state04,jlr8D-C8zL9rnQ,"internal-node constructor shown",PASS,1,9,"blank in current API notes; exact source-suffix comparison open",
+184,b6r1341_o15_state05,jlr8D-C8zL9rnQ,"internal node and leaf constructors both shown",PASS,1,9,"blank in current API notes; exact source-suffix comparison open"
