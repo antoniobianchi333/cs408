@@ -1,3 +1,57 @@
+### Batch 6 Round 1864 — Order 4 reveal sequence audit
+
+The current canonical API outline is revision `pZ9feLxfhV2J0g` with 222 slides. Output 161 / `p48` is one full-slide image (`b6_r361_p48_reuploaded_source_page`), and its fresh 120 dpi frame is the selected randomized PDF page 4 with the three annotations already visible. The source Keynote audit for slide order 4 identifies three manual `All at Once` pop-in events: build event 1 adds `Last Time` (drawable 2143953; source PPTX arrow/label shapes 325/326), event 2 adds `Also Today!` (drawable 2144149; shapes 329/330), and event 3 adds `Today!` (drawable 2143943; shapes 327/328). The source-audit row order is not the event chronology; the mapped reveal sequence is Last Time, Also Today, Today. Thus the current slide preserves the final appearance but has no intermediate reveal frames. To represent these reveals, add three cumulative frames after output 160 and retain the page-4 endpoint after them; the current `p48` endpoint will then shift from output 161 to 164. No canonical Slides edits were made in Round 1864. The focused event map is [Round 1864 Order 4 event audit](final-batches/batch-06-round1864-order4-event-audit.csv); the source/build inventory and current 222-row map remain WIP pending integration, full visual and notes audits, package/order checks, and acceptance.
+
+### Batch 6 Round 1863 — Order 3 integration and fresh visual repair
+
+At 2026-12-30 09:15 EST / 2026-12-30 15:15 CET, the canonical Slides API outline confirms 222 slides at final revision `pZ9feLxfhV2J0g`. Integrated the 11 cumulative native states from the retained Order 3 Pilot at outputs 149–159 and retained the selected page-3 recap endpoint `p47` at output 160. Source state/chunk mapping: manual pauses 1, 2, 4, 5, 12, 17, 22, 23, 44, 45, and 47 are represented at their corresponding cumulative states; automatic chunks through 47 are included in the following state, with chunks 48–51 retained at the selected endpoint.
+
+A first fresh API PDF render showed the Black-Box and Grey-Box panels had lost their source solid fills during reconstruction. Restored the 17 relevant fill properties with a revision-guarded Slides API update. A second fresh 222-page API export (6,576,567 bytes; SHA256 `b68fbf5d91a376da09c8e6d9b44460bcd976f5f82cd5fbdf12793cd5915c609c`) was received through the documented 480,000-character framed receiver, rendered at 120 dpi, and visually checked across outputs 149–160. The panels now render black/gray with contrasting labels; all text and diagram elements are legible and inside the slide. Blue curve arrows near the left margin were compared with the native source and confirmed intentional, so they were left unchanged. Output 160 is the selected full-recap endpoint and follows state 11 correctly.
+
+API readback confirms the 11 new states each have a stage-specific Soundtrack, one `=====`, and 9 pt notes. Updated the local WIP map to 222 contiguous rows and unique live IDs, and the Order 3 inventory now lists outputs 149–159 plus endpoint 160. Batch 6 remains WIP: verify original note suffix preservation deck-wide; finish source/build and independent full-deck visual/notes review; then do package/order QA and acceptance. No files were deleted.
+
+### Batch 6 Round 1860 — Order 15 right-edge fit repair and precise Batch 6 checkpoint
+
+At 2026-12-30 07:10 EST / 13:10 CET, a fresh Slides API outline confirmed
+canonical WIP ID `1qSruKTfKCtJw63vk9K5AHqnebrgeGjGvgO8C3Vvroxo` has 211 slides
+at revision `rkrzMTcRRNdeyg`. Focused inspection of outputs 191–205 showed
+the Order 15 internal-node line in outputs 195–196 ran almost to the right
+edge. A direct comparison to selected Randomized Testing source PDF page 15
+confirmed materially more source margin. Updated only the line's font size
+from 33 pt to 30.5 pt in both states using a revision-guarded Slides API batch
+update. No other formatting or slide content changed.
+
+The 211-page current PDF was fetched from the connected Drive API and its
+inline bytes were received with the documented Slides stdin receiver into
+`out/.build/wip-batch-06/round1860-postfix-export-render/presentation.pdf`
+(6,536,255 bytes; SHA256
+`aa5b48b16881d7161200070d18a85ff2d1190edf70b8db87793806ca5a45c1d0`).
+Pages 195–196 were rendered at 120 dpi and individually inspected. Both lines
+are now fully visible, readable, and have a clear right margin. The export
+also showed the adjacent leaf text remains readable and in bounds.
+
+Corrected two stale local map references: Order 16's baseline is output 198
+(not 193), and Order 20's answer endpoint is output 204 (not 199). The
+211-row source map has 211 unique IDs; rows 195, 196, 199, and 203 carry the
+post-edit revision, while the other rows retain the preceding revision for
+unchanged slides. Order 3 remains a substantial open build item: 47 decoded
+events and 51 chunks map only to canonical endpoint 149; its 11-state native
+Pilot is not integrated. Orders 2, 4–5, 12–27 and the rest of the deck still
+need the explicitly listed source-event/chunk reconciliation. Batch-wide
+original-note comparison, independent review, package/order QA, and
+acceptance remain open. No files were deleted.
+
+### Batch 6 Rounds 1857–1858 — Orders 8–11 current review
+
+At 2026-12-30 06:36 EST / 2026-12-30 12:36 CET (America/Indiana/Indianapolis / Europe/Rome), canonical Batch 6 is 211 slides at Slides API revision `BmhNkfhHGrToQQ`. Order 8’s five cumulative frames are integrated at outputs 166–170, before complete endpoint `p52` at 171. Its nine source chunks map to source text object 350 (drawable 2143553): chunk 1 defines PBT; 2 adds the framework heading; 3–5 are whitespace-only; 6 introduces Hypothesis; 7 says it generates inputs; 8 adds strategies; 9 adds shrinking. The cumulative frame groups are 1; 1–2; 1–2+6; 1–2+6–7; and 1–2+6–8, followed by the complete endpoint. The five stage-specific notes were written and verified through Slides API: one `Soundtrack:` section, one `=====`, the blank endpoint-note suffix, and 9 pt runs. Source-package slide 8 has no imported notes page, so exact original-note comparison remains open.
+
+The fresh canonical Slides API export was 211 pages (6,536,203 bytes; SHA256 `de88f351ecc8d7b1b25d273de5041dec94722f8af17060102a34391e6f2c090c`). Current pages 166–195 were rendered at 120 dpi and inspected. Order 9 occupies outputs 172–176, followed by question/answer endpoint `p53` at 177. Its 10 source chunks reconcile to title/intro text, four all-at-once code/diagram reveals, two metrics paragraphs, then Question and Answer callouts. The PIT line’s low position matches the selected source and stays readable/in bounds. The question and answer cards are legible and in bounds.
+
+Order 10 occupies outputs 178–184 with endpoint `p54` at 185. Seven cumulative results progress from a no-crash test/Key Idea baseline through arrows and check/X outcomes. All seven frames and endpoint match selected page 10, with text, code, and result marks readable/in bounds. Seven stage notes were checked through Slides API at revision `BmhNkfhHGrToQQ`; each has a professor Soundtrack, one separator, and all runs 9 pt. Order 11 is question-only output 186 followed by full answer endpoint `p55` at 187. Both match the selected page-11 composition; their notes likewise contain stage-appropriate professor narration, one separator, and 9 pt text.
+
+The fresh PDF already included Orders 9–11; it predates only Order 8’s speaker-note update, which does not affect slide pixels. Source map now has 211 unique ordered IDs at the current native revision, and the Order 8–11 inventory rows are corrected. No files were deleted. Batch 6 remains WIP: wider source/build reconciliation, source-note comparison, independent full-batch review, package/order QA, and acceptance remain open.
+
+
 ### Batch 6 Round 1852 — live randomized source-map and build coverage correction
 
 At 2026-12-30 04:24 EST / 10:24 CET, the connected Slides API outline confirmed 206 slides at revision `8pVNf-IyPZaAiQ`. Rechecked current API PDF pages 145–206 against exact local selected randomized Fall PDF pages and the decoded source build audit. Corrected stale page/source assignments for outputs 152–153 and 180, 182–185, 194–206; corrected the source deck/topic on supplemental randomized slides 198 and 203. Output 149 (`p47`) is the selected page-3 Automated Testing recap endpoint; its 47-event/51-chunk source order still needs complete output mapping.
@@ -5296,7 +5350,8 @@ The corrected API-only transfer path fetched the live PDF with `include_base64: 
 
 ### Batch 6 Round 392–397 — repair 4/5 paragraph state
 
-Fresh API element reads showed output 54's slide-local text objects included the 1/5–3/5 additions, but two additional inherited objects were accidentally present and required removal; that initial removal also removed the negation heading because object IDs had changed after the copy edit. Output 54's source title, intro, absolute-value heading and formula remain; the negation heading was recreated as a native Arial 22 pt text box at the exact source geometry (x=2019300 EMU, y=4394200 EMU, scale 2.9633 × 0.2117). A text entry mistake inserted literal backslash-n characters, then the two characters were removed. Current API readback at revision `s0YQYtWsow7Z_g` confirms the heading text exactly `Negating a value:\n` (with API newline terminator) and only that text object at output 54. The latest 124-page export is 6,854,038 bytes, SHA256 `8e8259e8042032e8042bbeff21873b0d31054b63625d254f744a69a8106f94a5`; page 54 visibly shows the title, first four paragraph items, and negation heading; page 55 visibly includes the fifth formula. Both pages are readable, in bounds and correctly distinct. Note API object readback indicates the formula on output 55 is inherited rather than a newly mapped editable element, so native object-state reconciliation remains open. Output 4, remaining order-31 arrow/code reveals, and the independent full-deck gates remain open.
+Fresh API element reads showed output 54's slide-local text objects included the 1/5–3/5 additions, but two additional inherited objects were accidentally present and required removal; that initial removal also removed the negation heading because object IDs had changed after the copy edit. Output 54's source title, intro, absolute-value heading and formula remain; the negation heading was recreated as a native Arial 22 pt text box at the exact source geometry (x=2019300 EMU, y=4394200 EMU, scale 2.9633 × 0.2117). A text entry mistake inserted literal backslash-n characters, then the two characters were removed. Current API readback at revision `s0YQYtWsow7Z_g` confirms the heading text exactly `Negating a value:
+` (with API newline terminator) and only that text object at output 54. The latest 124-page export is 6,854,038 bytes, SHA256 `8e8259e8042032e8042bbeff21873b0d31054b63625d254f744a69a8106f94a5`; page 54 visibly shows the title, first four paragraph items, and negation heading; page 55 visibly includes the fifth formula. Both pages are readable, in bounds and correctly distinct. Note API object readback indicates the formula on output 55 is inherited rather than a newly mapped editable element, so native object-state reconciliation remains open. Output 4, remaining order-31 arrow/code reveals, and the independent full-deck gates remain open.
 
 Round 397 verifies the live 4/5 and 5/5 paragraph render difference. The deck remains WIP pending source-faithful native object reconciliation and all remaining Batch 6 acceptance checks; the overall 16-batch goal remains active.
 
@@ -8528,7 +8583,7 @@ build chronology, preservation of original note suffixes, Order 31 Pilot bullet
 sizing, independent review, package QA, and acceptance remain open. No
 canonical slide content changed and no files were deleted.
 
-### Batch 6 Rounds 1853–1854 — Order 8 cumulative reveal pilot
+### Batch 6 Rounds 1853–1857 — Order 8 cumulative reveal pilot and exact chunk map
 
 Source Order 8 (`10-408st-randomized-testing.key`, slide ID `2143526`, selected
 Fall PDF page 8) has one By Paragraph event with nine chunks, IDs
@@ -8548,23 +8603,40 @@ IDs; a fresh slide read supplied the valid IDs, and the corrected revision-
 guarded batch succeeded. No retry loop was used.
 
 Exported the Pilot PDF using the connected Drive API and received its returned
-base64 bytes through the documented framed stdin receiver, with a finite
-five-second marker deadline. The receiver committed 6,539,529 bytes; SHA256 is
+base64 bytes through the documented framed stdin receiver, with finite
+five-second marker deadlines. The initial 6,539,529-byte API PDF had SHA256
 `c2cab1cb932b1a48d347c7fd121789ba20b8f9aa6cdcbabeffd2396016807324`. Pages
-166–172 were rendered at 120 dpi and individually inspected. Text accumulates
-in readable, in-bounds states. The complete final state cloned the selected
-endpoint exactly; removed that redundant Pilot slide through the Slides API.
-The Pilot now has four partial frames at positions 166–170 and the selected
-endpoint `p52` at 171, 211 slides total, revision `eh7G54NCEWqFlQ`.
+166–172 were rendered at 120 dpi and individually inspected. Text accumulated
+in readable, in-bounds states. The sixth clone exactly duplicated the
+selected endpoint, so it was removed through the Slides API. A fresh post-edit
+211-page API PDF was received (6,536,229 bytes; SHA256
+`c1cfd70488f62a431851ab9bb5b8ea4f69934662cd35605cd8e5f0613473545d`). Its
+pages 166–171 were rerendered at 120 dpi and individually inspected. The Pilot
+now has five partial frames at positions 166–170 and selected endpoint `p52`
+at position 171, 211 slides total, revision `eh7G54NCEWqFlQ`.
 
-This is measurable Pilot progress, not a completed source build. The nine
-source chunks are not yet mapped exactly to the five partial frames plus the
-selected endpoint. In particular, source paragraph structure in the imported
-PPTX includes two paragraphs within the first PBT bullet and grouped nested
-Hypothesis bullets; the current grouping does not yet prove each native chunk
-boundary. Do not integrate into canonical until that mapping and the source
-frame count are reconciled. Order 3/output 149 and Order 9/output 172 remain
-separate open source/build tasks. Full source/build sweep, original-note
-preservation, narration quality, independent review, package/order QA, and
-acceptance remain open. Updated the randomized source-order inventory and
-current source-map output-166 note. No project files were deleted.
+Round 1857 resolved the exact chunk boundaries without changing the Pilot or
+canonical deck. Source chunk IDs 2160045–2160053 all target drawable 2143553,
+which maps to the nine-paragraph explanatory textbox (PPTX shape 350). The
+ordered mapping is: chunk 1 PBT definition; chunk 2 framework-availability
+heading; chunks 3–5 whitespace-only paragraphs; chunk 6 Hypothesis
+introduction; chunk 7 generated-input statement; chunk 8 strategies statement;
+chunk 9 shrinking statement. The five Pilot frames therefore represent the
+visible states 1, 1–2, 1–2+6, 1–2+6–7, and 1–2+6–8, followed by the complete
+endpoint at 171 containing all nine paragraphs. Native API element text on
+each Pilot frame confirms these cumulative groups; the selected Fall source
+PDF page 8 and fresh 120 dpi Pilot rendering were inspected. No visible
+instructional content is missing from the staged sequence.
+
+The five frames still need to be inserted into the canonical WIP and given
+final source-specific narration before this build is complete. The first
+revision-guarded canonical edit was rejected atomically because its
+updateSlidesPosition list was not in the API's current presentation order;
+there is no evidence of partial writes. Refresh canonical revision/order and
+retry with staged slides ordered before p52. Verify the resulting 211-slide
+canonical deck by Slides API readback and a fresh full PDF export. Do not
+remove the five Pilot frames; keep the Pilot in the verified Pilots folder.
+Order 3/output 149 and Order 9/output 172 remain separate source/build tasks.
+Full source/build sweep, original-note preservation, narration quality,
+independent review, package/order QA, and batch acceptance remain open. No
+project files were deleted.
