@@ -1,3 +1,428 @@
+### Batch 6 Round 1852 — live randomized source-map and build coverage correction
+
+At 2026-12-30 04:24 EST / 10:24 CET, the connected Slides API outline confirmed 206 slides at revision `8pVNf-IyPZaAiQ`. Rechecked current API PDF pages 145–206 against exact local selected randomized Fall PDF pages and the decoded source build audit. Corrected stale page/source assignments for outputs 152–153 and 180, 182–185, 194–206; corrected the source deck/topic on supplemental randomized slides 198 and 203. Output 149 (`p47`) is the selected page-3 Automated Testing recap endpoint; its 47-event/51-chunk source order still needs complete output mapping.
+
+Resolved the output offset error in Order 7: its cumulative states 1–11 are outputs 154–164, and output 165 (`p51`) is state 12 with the final “… and many more” line. The previous inventory pointer to outputs 147–157 / endpoint 158 was stale and is superseded. Output 166 (`p52`) is the complete selected page-8 Hypothesis: PBT for Python endpoint. Its source Order 8 has nine By-Paragraph chunks, with no intermediate frame currently mapped between outputs 165 and 166; state coverage remains open. Outputs 167–171 are Order 9 pre-answer states, followed by the complete page-9 answer endpoint at 172. Wrote the [Round 1852 reconciliation ledger](final-batches/batch-06-round1852-randomized-map-correction.csv), updated the live source map and randomized order inventory, and corrected this section’s stale Order 7 locator in the Round 1681 historical entry. No slide content changed and no files were deleted.
+
+### Batch 6 Round 1850 — output 88 source endpoint reconciliation
+
+At 2026-12-30 03:40 EST / 09:40 CET, the live Google Slides API confirms 206
+slides at revision `8pVNf-IyPZaAiQ`. Compared output 88 (`p27`) with output
+87, the selected local Fall PDF page 26, and the exact decoded Keynote order-31
+build-event audit. The Keynote source slide has five By Paragraph text reveals
+followed by seven All at Once drawable events. Outputs 81–87 are those seven
+cumulative playback states in order: Original code, lower/M2 arrow, upper/M1
+arrow, M2 label, M1 code, M1 label, then M2 code. Output 88 is the complete
+selected Fall page-26 endpoint after those events, not an unidentified
+diagnostic. Its current API render is legible and in bounds. Output 88 is not
+pixel-identical to output 87; its M2 panel's final code line sits near the
+lower frame edge, consistent with the selected endpoint composition. Keep
+output 88 as the explicit selected static endpoint.
+
+Updated output 88 in the current source map and added the
+[focused reconciliation ledger](final-batches/batch-06-round1850-output88-reconciliation.csv)
+and [current render review](final-batches/batch-06-round1850-outputs087-088-current-review.csv).
+The endpoint-versus-diagnostic question is resolved. Round 1850 also reconciles
+outputs 119/120 and 126/127 as final cumulative states followed by selected
+static endpoints; these intentional endpoint duplicates are retained.
+Round 1851 corrects output 42 to Order 21 and updates the randomized output 149/166/172 source-page roles; intermediate-build coverage for those regions remains open. The map-wide sweep is not complete. Source-note preservation comparison, narration-quality audit, independent review, package/order QA, and acceptance remain open. Drive STATUS was refreshed and read back through Docs API at 03:40 EST / 09:40 CET. No slide content changed and no files were deleted.
+
+### Batch 6 Round 1849 — outputs 119–136 current visual, notes, and map reconciliation
+
+At 2026-12-30 03:00 EST / 09:00 CET, the canonical Google Slides API confirms
+206 slides at revision `8pVNf-IyPZaAiQ`. Reused the current 206-page API PDF
+`out/.build/wip-batch-06/round1848-current-api.pdf` (SHA256
+`f411de06e02b1144fd85facf58d9cad85977d5194333e8a93b30446fc5616eb6`) and
+inspected outputs 119–136 at 120 dpi. Outputs 119 and 120 render to identical
+PNG bytes (SHA256
+`b72080e118bccfc17a51244d06ed0e9be057d11f2961bb0e02049597eec84f51`): both
+show the complete “Your Turn” table. Corrected output 120’s source-map
+description, which had incorrectly called it an initial Strong-versus-Weak
+frame; it is the selected page-31 complete endpoint. Keep both positions until
+the original Keynote/source-event chronology establishes whether this is an
+intended duplicate endpoint or a retained build state.
+
+Outputs 121–127 are the Strong-versus-Weak cumulative text states and selected
+page-32 endpoint. Outputs 126 and 127 also render pixel-identically: the full
+six-point list appears both in Order 37 state 6 and in the selected endpoint.
+Their output order/source relationship remains flagged for reconciliation;
+this is not a visual defect. Output 128 is the separate page-33 code/test
+example, readable and in bounds. Outputs 129–136 are Order 38’s eight
+cumulative example states; all are legible, contained, and ordered from the
+baseline through reachability, infection, propagation, examples, and the
+endpoint. The endpoint’s dense text and two code panels fit on the slide.
+No visual defect requiring repair was confirmed in outputs 119–136. Continued
+the same current-render pass through outputs 137–206. The workflow diagrams,
+progressive code/build examples, input strategy material, BST exercise,
+shrinking prompt, and closing recap are legible and within the slide canvas.
+The output-204 question and answer cards overlap recap text and the diagram,
+but a direct comparison with selected source PDF page 24 confirms the same
+overlap is source-native. Keep it unchanged. Outputs 76–206 (131 slides) now
+have current-render visual coverage; no new layout defect was confirmed in
+that range. Outputs 1–75 remain to check against the current render.
+
+Direct current Slides API notes-page readback confirms all 18 slides have a
+stage-specific Soundtrack, exactly one `=====`, a blank suffix, and only 9 pt
+runs. Outputs 121–127 scripts range from 78 to 132 words; outputs 128–136
+range from 74 to 164 words. The checked map entries retain the current slide
+IDs, order, source pages, and revision. Source/event reconciliation for
+outputs 119/120 and 126/127 remains open. These results confirm the focused
+repair set in outputs 76–95 has no remaining visual issue in the latest API
+render; the whole 206-slide visual/source audit, exact original-note
+preservation comparison, independent review, package QA, and acceptance are
+still open. The same direct notes-page readback for outputs 153–206 confirms
+each has one Soundtrack, exactly one `=====`, blank suffix, and only 9 pt
+runs; script lengths are 50–129 words. The output-204 question and answer
+cards obscure recap text on both the current WIP and selected source. No
+slide content changed. A Drive STATUS text read returned Docs API HTTP 429
+`RATE_LIMITED`; it was not retried. The last verified Drive STATUS timestamp
+is 2026-12-30 02:52 EST / 08:52 CET. No files were deleted.
+
+### Batch 6 Round 1849 continuation — outputs 1–206 visual recheck
+
+At 2026-12-30 03:12 EST / 09:12 CET, the local copy of the current API PDF
+still hashes to `f411de06e02b1144fd85facf58d9cad85977d5194333e8a93b30446fc5616eb6`
+(6,522,391 bytes); its export is confirmed by the live Slides API revision
+`8pVNf-IyPZaAiQ`, 206 slides. Screened outputs 1–75 from that export in
+five-page full-size and fifteen-page contact-sheet groups. No newly found
+conversion-only overflow, clipping, or text collision appeared. Outputs
+23, 34, and 64 have overlays that obscure underlying content, matching
+selected source pages. Output 64’s takeaway partly covers M1 code in both
+the current WIP and exact source page 23; retain it under source-fidelity
+rules unless the project explicitly calls for improving source composition.
+Outputs 76–206 had already been screened from this same current API export;
+no new layout defect was confirmed in the full 206-slide visual pass.
+
+Output 204 was inspected full-size and compared to selected source PDF page
+24: the question and answer cards overlap recap text and the testing diagram
+in both. This is source-native, not a conversion-only defect. The focused
+known repair set in outputs 76–95 appears visually cleared. Outputs 119/120
+and 126/127 remain exact rendered duplicate pairs needing source/build
+chronology decisions; output 88’s endpoint-versus-diagnostic role also
+remains open. Direct current Slides API notes readback for outputs 153–206
+confirms nonempty Soundtracks, one `=====`, blank suffix, and only 9 pt runs.
+This structural note check does not establish exact original-source-note
+preservation or whether every script is semantically ideal. Batch 6 remains
+WIP; independent review, package QA, source/build reconciliation and
+acceptance remain open.
+
+The Drive STATUS Doc read returned HTTP 429 `RATE_LIMITED` for
+`docs.googleapis.com/read_requests`; it was not retried. The last verified
+Drive STATUS timestamp is 2026-12-30 02:52 EST / 08:52 CET. No Slide changes
+or file deletions occurred during this continuation.
+
+### Batch 6 Round 1823 — output 78 measured native body repair and API render
+
+At 2026-12-29 23:36 EST / 2026-12-30 05:36 CET, the live Slides API confirmed
+206 slides at revision `tzeVDBfPmyarmg`. Repaired output 78 (`b6p27_r434_s03`)
+in place using native text and marker elements. The selected Fall PDF page 26
+provides the visual reference: the main explanation and absolute-value heading
+are 36 pt Source Sans Pro, the equation is 30 pt Source Code Pro, and the three
+bullet levels begin at x=79, 99 and 127 pt. A fresh current-revision API PDF
+was retrieved through the documented Slides API receiver: 206 pages, 6,521,568
+bytes, SHA256
+`0d22f4f352115e5a5ac1b34c7e794e9b97213834ead113240ffccbe477bb4177`. Its
+output 78 page was rendered at 120 dpi and visually compared with source page
+26; body text and bullet markers align to the source positions, remain legible,
+and have no unintended collisions. No notes were changed. The source map has
+206 rows/unique IDs and matches the new revision. Remaining confirmed
+body-layout repairs are outputs 76–77 and 79–87 (11 slides, 5.3% of 206).
+Output 88 still needs source-sequence disposition. Whole-deck source/build and
+visual review, exact original-note equality, independent review, package QA,
+and acceptance remain open. No files were deleted.
+
+### Batch 6 Round 1825 — output 76 source-matched body and marker repair
+
+At 2026-12-30 00:03 EST / 06:03 CET, inspected outputs 76–77 via the Slides
+API at revision `8p99lsyWwYtk_g`. Output 76 contains the same opening paragraph
+as output 78. Matched output 76’s paragraph transform to the source-verified
+transform on output 78 (`scaleX=3.501`, `scaleY=0.2159`, `translateX=1222375`,
+`translateY=2139099` EMU). Updated its bullet marker from 22 pt Arial to 36 pt
+Source Sans Pro and matched its transform to output 78’s top-level marker
+(`scaleX=0.508`, `scaleY=0.1524`, `translateX=917575`, `translateY=2097344`
+EMU). The revision-guarded API write returned revision `1u7E8r7TWU1JrQ`; direct
+API readback confirms font family, size, transform, and unchanged paragraph
+text. Outline still has 206 ordered slides. A fresh API PDF (6,521,571 bytes,
+SHA256 `1479bbba3c8d7ff4399fbec1ccb7fc7ffdecc07cb5ed93b2341706c043e3b736`)
+was rendered at 120 dpi for outputs 76–77. Output 76 now matches the selected
+page-26 source opening paragraph and marker positions and is readable/in
+bounds. Output 77 remains unresolved: its two native paragraphs carry visible
+bullet formatting but source requires only the outer marker on paragraph one
+and the nested marker on paragraph two. Next repair its paragraph bullet
+hierarchy. Confirmed body-layout repairs remaining: outputs 77 and 79–87 (10
+slides, 4.9% of 206). Output 88 source-sequence disposition, outputs 119–120
+chronology, original-note equality, full-deck audits, package QA, and
+acceptance remain open. No files were deleted.
+
+### Batch 6 Rounds 1826–1827 — output 77 bullet cleanup and spacing check
+
+At 2026-12-30 00:12 EST / 06:12 CET, inspected output 77 at live revision
+`1u7E8r7TWU1JrQ`. It showed two native bullet paragraphs whose large glyphs
+were joined visually to the text. Compared with selected Fall PDF page 26, the
+source state requires the body text only; both bullets were removed through
+the Slides API. Reset both paragraph indents and line spacing to source values,
+then set paragraph two to 104% to match source line positions. API readback at
+revision `nfgske6RdPuYKg` confirms the bullets are absent, both text runs remain
+36 pt Source Sans Pro, and paragraph two has 104% line spacing. A fresh PDF
+fetch returned the same bytes/SHA256 as the immediately preceding export
+(`b077bfd692bb7f16bf58168a4457d3caba0bfba64731411227c55a6eff4c5482`), so the
+spacing change was not visually verified; do not count output 77 as fixed.
+The API readback confirms that the 36 pt Source Sans Pro text remains, its
+container transform is `scaleX=3.7`, `scaleY=2.275`, `translateX=952560`,
+`translateY=2139055` EMU, and paragraph two is at 104%. It does not establish
+the new render: three API-fetched PDFs are byte-identical at SHA256
+`b077bfd692bb7f16bf58168a4457d3caba0bfba64731411227c55a6eff4c5482`, and
+their page 77 still has the two source bullet marks missing from current native
+readback. The API fetch can return inline bytes, but two helper attempts did
+not materialize its file reference and an inline retry's bulk raster timed out
+after partial output. Focused local rendering of the API-fetched PDF confirmed
+the stale view. Thus text x alignment and new vertical spacing remain
+unverified; output 77 is still open. Current body-repair count remains ten:
+outputs 77 and 79–87. No files were deleted.
+
+### Batch 6 Rounds 1830–1832 — API export inconsistency on output 77
+
+At 2026-12-30 00:09 EST / 06:09 CET, the live Slides API continued to report
+206 slides at `nfgske6RdPuYKg`. Output 77's native readback had both bullet
+paragraphs removed, retained its two 36 pt Source Sans Pro runs, and showed
+paragraph-two spacing at 104%. A fresh Drive PDF fetch returned 6,521,442
+bytes. Its SHA256 (`b077bfd692bb7f16bf58168a4457d3caba0bfba64731411227c55a6eff4c5482`)
+matched both earlier PDFs, and its page 77 visibly contains the older source
+state with two bullets. The documented helper first failed to find a mounted
+`workspace_path`; a compatibility retry requested inline API bytes. That
+retry materialized the same PDF through the documented receiver and verified
+206 pages, but full-deck `pdftoppm` timed out after partial PNG output. A
+focused render of pages 77–80 succeeded and confirmed the stale bullet state.
+The source page 26 was rendered locally from the already-present source file;
+the output image shows both bullets in the source, while the live slide
+readback and PDF do not agree. No further slide changes were made in this
+round. Output 77 remains unresolved, the current body-layout repair count is
+ten (77, 79–87), and the Drive PDF path must be refreshed or invalidated before
+visual verification. No files were deleted.
+
+### Batch 6 Round 1834 — output 79 source typography and bullet geometry
+
+At 2026-12-30 00:18 EST / 06:18 CET, the live Slides API confirmed 206 slides
+at revision `Ioa3SdL8UVAZ0w`. Output 79 is Order 31 paragraph reveal 4/5,
+showing the opening explanation, absolute-value heading and equation, and
+negation heading. The selected Fall PDF page 26 gives body baselines and marker
+positions: opening at x=103/y=182.743 pt with marker x=79/y=179.455; nested
+heading at x=119/y=227.743 with marker x=99/y=224.455; equation at
+x=151/y=273.285 with marker x=127/y=270.129; negation heading at
+x=119/y=313.248 with marker x=99/y=309.960. Using output 78's source-verified
+editable exemplar, updated output 79's four body text styles and transforms
+and aligned its preexisting marker to the first source position. Duplicated
+that native marker three times and set the four marker transforms to the
+measured source locations. Current Slides API readback confirms 36 pt Source
+Sans Pro headings, 30 pt Source Code Pro equation, and four 36 pt Source Sans
+Pro markers with the transforms above. The edit is native and revision guarded.
+Visual verification remains open because fresh Drive PDF responses are still
+byte-identical to the stale `b077bfd...` export from before the output 79 edit;
+the helper's focused/full render path has not yet yielded a current PDF. The
+source map now has 206 unique IDs and all revision fields normalized to
+`Ioa3SdL8UVAZ0w`. Output 77 remains unresolved, and the current screen has ten
+confirmed layout repairs open (77, 79–87), pending visual confirmation of 79.
+No notes changed and no files were deleted.
+
+### Batch 6 Round 1848 — output 88 endpoint body and marker repair
+
+At 2026-12-30 01:33 EST / 07:33 CET, the live Slides API confirms 206 slides at
+revision `8pVNf-IyPZaAiQ`. Output 88 (native slide `p27`) had a smaller 22 pt
+Arial/20 pt Courier body at the left, with only two visible bullets; its
+endpoint role after Order 31's seven reveal states remains unresolved. A
+revision-guarded native update aligned its five text rows to the selected
+source page 26: Source Sans Pro 36 pt headings at the same transforms as
+output 87, Source Code Pro 30 pt equations at matching source transforms, and
+five Source Sans Pro 36 pt markers at the source's outer/nested positions.
+The existing two marker objects were adjusted and the three missing marker
+objects added; no object or slide was deleted.
+
+A fresh 6,522,391-byte PDF was fetched through the connected Drive API, received
+by the documented workspace receiver, and SHA256-verified as
+`f411de06e02b1144fd85facf58d9cad85977d5194333e8a93b30446fc5616eb6`. The
+206-page PDF's output 88 was rendered at 120 dpi. The five-line explanation,
+five nested bullets, Original/M1/M2 code panels, two arrows, and labels are
+legible and inside the slide. Output 88's exact retained-endpoint versus
+diagnostic role still needs source/build reconciliation.
+
+Outputs 80–87 were also rechecked against source page 26: rows and markers now
+match the source geometry and typography, while outputs 81–87 preserve the
+progressive Original/M1/M2 panel and arrow sequence. Outputs 89–95 were
+visually checked as the six cumulative Order 32 states; all are readable and
+in bounds. Outputs 119–120 chronology, whole-deck source/build and visual
+review, exact original-note preservation, independent review, package QA and
+acceptance remain open. No files were deleted.
+
+### Historical Batch 6 Rounds 1842–1846 — outputs 77–87 (superseded by Rounds 1847–1848)
+
+At 2026-12-30 00:58 EST / 06:58 CET, the live Slides API confirmed 206 slides
+at revision `UcuGW01jyYmU9A`. A fresh 6,521,770-byte API PDF was received by the
+documented bounded stdin receiver and had SHA256
+`127a3c5061d1a53d6362400d7ae31e4dbae4d5deeed8f19e794996961b8fa674`. Its 206
+pages were focused-rendered at 120 dpi. Output 77’s two 36 pt Source Sans Pro
+text lines now align to x=103/119 pt, and its two editable bullet glyph boxes
+match output 78’s verified outer/nested marker geometry at x=79/99 pt. The
+render confirms visible source-positioned markers and aligned text. Output 79
+also remains visually source-matched from Round 1836.
+
+Output 80 initially read back at 22 pt Arial/Courier New, with two bullet
+objects and 22 pt body text, while the preceding output 79 is the source-matched
+36/36/30 pt exemplar with four marker levels. Rebuilt output 80’s editable
+explanation, two equations, and five marker glyphs to the exact selected source
+page-26 typography and transforms. API readback confirmed all five marker
+positions, 36 pt Source Sans Pro headings, 30 pt Source Code Pro equations,
+and exact text with single spaces around each arrow. A later fresh API PDF was
+6,520,877 bytes, SHA256
+`a46b31aec8237f3e0715acdd918c5cfdb53196f2ed8f947e3dcfa74d5a0f2693`, and its
+120 dpi output-80 render visually matched the source page in line position,
+spacing, typography, and bullet nesting. The map was synchronized to the
+current 206 slide IDs in API order and revision `UcuGW01jyYmU9A`.
+
+At that historical checkpoint, Rounds 1845–1846 had applied source-sized 36 pt Source Sans Pro explanatory text,
+30 pt Source Code Pro equations, measured page-26 transforms, and five marker
+positions to outputs 81–87 while retaining their source code panels and arrows.
+The fresh API render shows output 81’s negation heading and equation about
+46 pt below the selected source position. It also shows extra bullet glyphs
+on lines that are not yet visible in this baseline state. Outputs 82–87 need
+source-state-specific marker staging checked against their precise reveal
+events before they can clear. Therefore the seven-slide focus (81–87) is still
+open. Output 88’s retained diagnostic/source endpoint disposition, outputs
+119–120 chronology, full visual/source review, exact original-note
+preservation, independent review, package QA, and acceptance remain open. No
+speaker notes were changed; no files were deleted. Round 1847 subsequently
+corrected and visually verified outputs 80–87, and Round 1848 repaired and
+verified output 88; see the current entries above.
+
+### Batch 6 Round 1836 — fresh export and output 77 marker reconstruction
+
+At 2026-12-30 00:28 EST / 06:28 CET, a Drive API PDF fetch returned a new
+6,521,661-byte file, SHA256
+`3aa8aea79cc618855c16cf662486feb2b844eee49ab7b8a9613a52957e99a017`, modified
+2026-12-30T05:26:22Z. It has 206 pages and differs from the stale Round 1832
+hash. Focused pages 77–80 were rendered at 120 dpi. Output 79 now visually
+matches the selected source page 26 body hierarchy: headings 36 pt Source Sans
+Pro, equation 30 pt Source Code Pro, and four bullet markers at source
+positions. Output 77 still shows only two text lines and no markers in that
+PDF because its API edit occurred after the export. Current native API readback
+at `s515GBwwkcNK_g` now reports separate one-line text boxes at source
+x=103/119 pt and two black marker shapes at x=79/99 pt; output 77 needs another
+fresh API render for visual verification. Output 79 can be counted as fixed;
+the current focused repair count is nine slides (77 and 80–87), pending a
+source-map/ledger refresh to the latest deck revision. No notes changed and no
+files were deleted.
+
+### Batch 6 Round 1835 — output 77 horizontal alignment and editable marker probe
+
+At 2026-12-30 00:20 EST / 06:20 CET, the live Slides API confirmed 206 slides
+at `Ioa3SdL8UVAZ0w`. Source page 26 shows the opening line at x=103 pt and
+absolute-value heading at x=119 pt, with bullets at x=79 and x=99 pt. Output
+77's API readback had no bullet objects or native list markers and its combined
+body box transform produced an x≈81.75 pt starting position. A revision-guarded
+native edit moved that box's horizontal transform to `translateX=1222375` EMU,
+matching the source opening x and output 78. A duplicate of the body text box
+was created as a separate-object probe. Readback at `GnFzQEVK_a5isA` confirms
+both boxes currently contain both text lines; the duplicate has not yet been
+trimmed, so this is not a completed repair. The next edit must preserve the
+opening line only in the first text box, the nested heading only in the second,
+and add the two measured marker objects; then obtain a current-revision API
+render. No screenshot/visual claim is made. Output 77 remains counted among
+the ten current-window repair slides. No files were deleted.
+
+### Batch 6 Round 1822 — outputs 76–95 current render and count correction
+
+At 2026-12-29 22:51 EST / 2026-12-30 04:51 CET, the live Slides API confirmed the canonical WIP at 206 slides, revision `8LigSoEOxRJOaA`. A fresh 206-page API export at `out/.build/wip-batch-06/round1822-canonical-order32/final.pdf` is 6,521,435 bytes (SHA256 `c153e1f8a5bee743330836f663e88f45367c02e69426cdb21a8205e3934ee6dd`). Inspected outputs 76–95 from that export. Outputs 76–87 have source-sized, centered 67 pt titles with source frame geometry; their body typography, placement, and bullet hierarchy are still open. Output 88 remains an unresolved source/build disposition, not a confirmed visual defect. Outputs 89–95 now have 36 pt Source Sans Pro headings, 30 pt Source Code Pro guard examples, and four restored source-aligned bullet markers. The fresh render confirms the seven cumulative states are readable and in bounds. The earlier claim that outputs 89–95 still needed typography work is superseded.
+
+This changed the evidence-based count to 12 confirmed body-repair slides (outputs 76–87, 5.8% of 206), plus output 88 with source disposition unresolved. It was a confirmed floor rather than an estimate of every possible issue in the deck. Round 1823 subsequently repaired output 78; Rounds 1825–1847 repaired outputs 76–77 and 79–87. Round 1849 current API visual review found no new layout issue across outputs 1–206; the prior 11 confirmed body-layout repairs are visually cleared. The [Round 1822 ledger](final-batches/batch-06-round1822-outputs076-095-current-review.csv) records outputs 89–95, and Round 1823 updates that ledger for output 78. Outputs 119–120 still need chronology resolution; exact original-note preservation, full source/build and visual audit, independent review, package QA, and acceptance remain open. No slides or files were deleted.
+
+### Batch 6 Round 1769 — outputs 121–128
+
+At 2026-12-29 17:58 EST / 2026-12-29 23:58 CET, reviewed outputs 121–128 from the current Slides API export (revision `5sS9UBh9rU3w6Q`, SHA256 `38d23434a246a8e6c5cc486673ac317762830a0bee497d48a61c8b78a5e64935`) and compared them with selected Mutation Testing source PDF pages 32–33. Outputs 121–126 are all six cumulative Order 37 text states; output 127 is the complete page 32 text endpoint, and output 128 is the page 33 example. Text and examples are readable and within the slide canvas, with no new confirmed visual defect. Current API notes on all eight have one professor Soundtrack, exactly one `=====`, and 9 pt runs. See the [Round 1769 ledger](final-batches/batch-06-round1769-outputs121-128-current-review.csv).
+
+### Batch 6 Round 1768 — outputs 113–120
+
+At 2026-12-29 17:56 EST / 2026-12-29 23:56 CET, individually screened outputs 113–120 from the current Slides API PDF (revision `5sS9UBh9rU3w6Q`, SHA256 `38d23434a246a8e6c5cc486673ac317762830a0bee497d48a61c8b78a5e64935`), then compared them with selected source pages 30–31. Outputs 113–115 complete Order 35 and its source endpoint. Outputs 116–119 show the four cumulative Order 36 table reveals; output 120 is the selected source endpoint. Text and table content are readable and in bounds. A pixel comparison shows outputs 119 and 120 are identical; the pair is flagged for source/event chronology reconciliation, not counted as a confirmed visual defect. Current API notes on all eight have one professor Soundtrack, one `=====`, and only 9 pt runs. See the [Round 1768 ledger](final-batches/batch-06-round1768-outputs113-120-current-review.csv). No canonical slides changed and no files were deleted.
+
+### Batch 6 Round 1768 — outputs 105–112
+
+At 2026-12-29 17:52 EST / 2026-12-29 23:52 CET, individually reviewed outputs 105–112 from the current Slides API PDF (revision `5sS9UBh9rU3w6Q`, SHA256 `38d23434a246a8e6c5cc486673ac317762830a0bee497d48a61c8b78a5e64935`). Outputs 105–109 complete Order 34 and its selected source page 29 endpoint; outputs 110–112 begin Order 35. Text, labels, code panels, and frames are readable and in bounds; no additional source-based issue was confirmed. Direct current API notes readback confirms one professor Soundtrack, one `=====`, and 9 pt runs on all eight slides. See the [Round 1768 ledger](final-batches/batch-06-round1768-outputs105-112-current-review.csv). Canonical content did not change and no files were deleted.
+
+### Batch 6 Round 1767 — outputs 97–104 and Order 31 Pilot typography trial
+
+At 2026-12-29 17:45 EST / 23:45 CET, a fresh 206-page PDF from the connected Slides API (revision `5sS9UBh9rU3w6Q`, SHA256 `38d23434a246a8e6c5cc486673ac317762830a0bee497d48a61c8b78a5e64935`) was screened at 120 dpi. Outputs 97–104 were individually inspected: Order 33 states 2–5 and the start of Order 34 states 1–3 are readable and within bounds; this pass found no new confirmed defect. Current notes API readback for all eight shows a professor Soundtrack, exactly one `=====`, and 9 pt text runs. Evidence: [Round 1767 ledger](final-batches/batch-06-round1767-outputs097-104-current-review.csv).
+
+A retained Order 31 Pilot body trial now matches the selected source paragraph sizes (36/36/30/36/30 pt), indentation levels, and approximate line spacing. Its native bullet markers still render larger and shift relative to source, so the trial is not a complete repair and has not been integrated. The canonical WIP remains 206 slides at `5sS9UBh9rU3w6Q`; the 20 confirmed issues remain outputs 76–95, and 185 slides remain outside the current review window. No canonical slide changed and no files were deleted. Continue with outputs 105–112, then resolve the Order 31 bullet treatment and compare original speaker-note suffixes.
+
+
+### Batch 6 Round 1763 — outputs 89–96 current visual screen
+
+At 2026-12-29 16:49 EST / 22:49 CET, the live Slides outline remains 206 slides at revision `5sS9UBh9rU3w6Q`. Outputs 89–96 were rendered from the retained 206-page Drive API PDF and all eight pages inspected. Outputs 89–95 are Order 32's baseline and six cumulative reveal events: guard examples, Original, M2 arrow/code/label, then M3 arrow/code/label. All elements are readable/in bounds; guard-example text is 18 pt compared with 30 pt on selected Fall page 27, a source-based typography issue. Output 96 is Order 33 state 1/5 with Variable Swapping and the Original baseline; it is readable/in bounds. Current notes on 89–95 have one Soundtrack, one separator, 9 pt runs, 84–94 soundtrack words, and 395-character original-note suffixes; exact equality remains open. Outputs 76–95 are 20 confirmed issues among 206 slides (about 9.7% minimum); the other 185 remain outside this current visual pass. The [Round 1763 ledger](final-batches/batch-06-round1763-outputs089-096-current-review.csv) records each output. Batch 6 remains WIP; no canonical slide changed and no files were deleted.
+
+### Batch 6 Round 1763 — outputs 89–96 current visual screen
+
+At 2026-12-29 16:49 EST / 22:49 CET, the live Slides outline remains 206 slides at revision `5sS9UBh9rU3w6Q`. Rendered outputs 89–96 from the retained 206-page Drive API PDF and inspected all eight pages. Outputs 89–95 are Order 32's baseline plus six cumulative reveal events: guard examples, Original, M2 arrow/code/label, then M3 arrow/code/label. Every visible element is readable and in bounds; the guard-example text is 18 pt while selected Fall page 27 uses 30 pt, a clear size mismatch to fix. Output 96 is Order 33 state 1/5 with the Variable Swapping explanation and Original baseline; it is readable and in bounds. The map IDs match live slide order; 21 of its revision fields are current and 185 are prior-review evidence. Current notes on outputs 89–95 have one Soundtrack, one separator, 9 pt runs, 84–94 soundtrack words, and 395-character original-note suffixes; exact equality remains open. The [Round 1763 ledger](final-batches/batch-06-round1763-outputs089-096-current-review.csv) records each output. Batch 6 remains WIP; no canonical slide changed and no files were deleted.
+
+### Batch 6 Round 1762 — Order 31 API notes audit and Pilot disposition
+
+At 2026-12-29 16:35 EST / 22:35 CET, live Slides API readback still reports the canonical WIP at 206 slides, revision `5sS9UBh9rU3w6Q`. Current notes for outputs 76–88 each have exactly one `Soundtrack`, exactly one `=====`, and only 9 pt runs; soundtrack lengths range from 73 to 138 words. Original-note suffixes are 432–434 characters, but exact equality against each original speaker note has not been checked. Thus note structure is verified, while preservation is not yet proved. The current source comparison and 38d2… API PDF establish cumulative visible content on all 13 outputs and the measured body size/placement and bullet hierarchy defects described in Round 1761. Pilot API readback shows its standalone body-trial slide has one native bullet per paragraph, but its paragraph indents/spacing differ from source; a fresh render of that Pilot slide has not been established here. It is not a verified repair and has not been integrated. Next perform a controlled typography/native-bullet trial in a retained Pilot, verify by current Drive API export, and only then consider a guarded canonical update. No canonical slide changed; no files were deleted. Whole-deck source/build, note/source, independent review, package QA, and acceptance remain open.
+
+### Batch 6 Round 1761 — Order 31 current text and layout correction
+
+At 2026-12-29 16:24 EST / 22:24 CET (America/Indiana/Indianapolis / Europe/Rome), the live Slides API reports the canonical WIP at 206 slides, revision `5sS9UBh9rU3w6Q`. Output 77's current API text and bullet metadata contain the opening explanation and absolute-value heading; the missing-text claim in Round 1753 is withdrawn. The local PDF at `out/.build/wip-batch-06/round1753-order31-review/restored206.pdf` was saved at 15:21 and is consistent with current API text on outputs 77–79; its SHA256 is `38d23434a246a8e6c5cc486673ac317762830a0bee497d48a61c8b78a5e64935`. Freshly rendered pages 76–88 from that PDF show cumulative text throughout. Compared with selected Fall source page 26: output 76 body is 22 pt and starts too far right; output 77's 36 pt native bullets are oversized and collide with the 36 pt text; outputs 78–88 use 22 pt body text, and their separate bullet markers/indent hierarchy and body placement differ from source. The heading/rule and code panels/arrows match in the current PDF. Direct API note structure was read on output 76–88, but the scripts' fit/word counts and original suffix still need current-revision audit. Pilot typography tests remain unintegrated. No canonical slide changed in this check. Next repair the measured body typography, positioning and bullet hierarchy across outputs 76–88 in a Pilot, then export through Drive API and verify every state before canonical integration. Whole-deck source/build, source-note, independent review, package QA, and acceptance remain open. No files were deleted.
+
+### Batch 6 Round 1753 — outputs 76–88 review (corrected by Round 1761)
+
+At 2026-12-29 12:47 EST / 18:47 CET, this review was initially associated with revision `OFHw3rtR-5vEUw` and PDF SHA256 `4e4dfae1e1ea163b8788beeb3179c5a409fa79e70683c9c21d94966b3bad37fb`. Round 1761 established that those PDF bytes and the newer `restored206.pdf` need to be treated separately: the 4e4d… screenshots were stale/inconsistent, while the 38d2… 206-page PDF agrees with current API text. Round 1761's clean render and source comparison replace the missing-text claims below.
+
+Round 1761 preserves the source-layout measurements below and confirms the geometry mismatch from a fresh render of the 38d2… PDF. Source PDF body marker positions are x≈79, 99, and 127 pt by nesting level. Source PPTX slide 31 has one body text box at x=952560, y=2273040, cx=11099880, cy=6824880 EMU, with 90000/90000/45000/45000 EMU insets. Its five paragraph sizes are 36/36/30/36/30 pt; indents are 465840/718560/1000800 EMU. The source OOXML bullet glyph is empty, so the selected PDF is the visual authority. Outputs 76–88 retain cumulative text; the mismatches concern body size and placement/bullet styling as specified above. Outputs 81–87 follow the decoded event order. Notes structure was read at the current revision for outputs 76–88, confirming one Soundtrack, one `=====`, and 9 pt runs; detailed source-suffix equality and script fit still need audit. Evidence: [Round 1753 ledger](final-batches/batch-06-round1753-outputs076-088-current-review.csv), [Round 980 Pilot ledger](final-batches/batch-06-round980-order31-outputs055-066-review.csv), decoded build audit, and [source map](final-batches/batch-06-wip-source-map.csv). Batch 6 remains WIP; whole-deck source/build reconciliation, independent review, package QA, and acceptance remain open. No files were deleted.
+
+Source geometry cross-check: retained source conversion `round1388-order22-source-pptx/10-408st-mutation-testing.pptx`, `ppt/slides/slide31.xml`, contains one native body text box at `x=952560`, `y=2273040`, `cx=11099880`, `cy=6824880` EMU. Its left/right/top/bottom insets are 90000/90000/45000/45000 EMU. It has five paragraphs at 36, 36, 30, 36, and 30 pt; indent level 0 uses `marL=465840`, level 1 `marL=718560`, and level 2 `marL=1000800` EMU. The source PPTX represents these paragraphs with empty `buChar` glyphs, so actual bullet appearance/markers must be confirmed in the selected PDF rendering rather than inferred from the OOXML glyph field. This now gives the exact source text frame and typography; it does not yet prove that one Google Slides text box can reproduce per-stage visibility/paragraph formatting, nor has any repair been written.
+
+Round 1761 confirmed that screenshots used here were stale/inconsistent, but the local 38d2… PDF was rendered and source-compared. Text is cumulative on outputs 76–88; body typography/placement and bullet differences remain. No Slides API update was made during Round 1753 or Round 1761.
+
+### Batch 6 Round 1752 — outputs 65–75 current API visual/source and notes review
+
+**Round 1753 corrections:** The top current-render review supersedes earlier claims that outputs 76–80 are cumulative and that bullet glyph hierarchy was established by the source OOXML. Only outputs 77–78 omit preceding text in the current render; 76, 79, and 80 show their expected cumulative body states. The source OOXML bullet glyph is empty, while selected PDF page 26 visibly has bullets; match the PDF. The seven code/annotation event order remains verified. Do not rebuild or reorder these slides; repair body geometry and stage visibility against the source PDF.
+
+At 2026-12-29 11:07 EST / 17:07 CET (America/Indiana/Indianapolis / Europe/Rome), reviewed outputs 65–75 from the current 206-page Slides API PDF (revision `OFHw3rtR-5vEUw`, SHA256 `4e4dfae1e1ea163b8788beeb3179c5a409fa79e70683c9c21d94966b3bad37fb`). Outputs 65–70 are Order 29: two manual diagram reveals, three manual paragraph reveals, and an automatic All-at-Once completed expression/list. Output 66 adds the second diagram; the explanatory paragraphs begin at output 67. This corrects the stale map descriptions. Outputs 71–74 are the four cumulative Order 30 states: the opening question, Professor Delaware paragraph, effective-tests paragraph, and final grouped operator/type-safety guidance. The automatic drop-build of the professor image occurs after the Delaware paragraph. The nine source chunks are accounted for across those states. Output 75 is the selected Fall page 25 endpoint with the cone positioned on the professor image; it is not a missing ninth state. All 11 frames were inspected at presentation scale and are readable and in bounds.
+
+Direct Slides API notes-page readback confirms each has a professor Soundtrack, exactly one `=====`, blank original-note suffix, and 9 pt text runs; scripts range from 78 to 117 words. Updated the map descriptions and review evidence for outputs 65–75. The 206-row map still has 206 unique IDs and one live API revision. No live slide content changed and no files were deleted. Remaining Batch 6 work includes whole-deck source/build reconciliation, source-note comparison, independent review, package QA, and acceptance. Evidence: [Round 1752 ledger](final-batches/batch-06-round1752-outputs065-075-current-review.csv) and [current map](final-batches/batch-06-wip-source-map.csv).
+
+### Batch 6 Round 1750 — outputs 49–54 current API visual and notes review
+
+Inspected outputs 49–54 from the retained current 206-page API PDF at 120 dpi and compared the complete endpoint with selected Fall Mutation Testing page 19. Outputs 49–53 are the Order 24 baseline plus four cumulative category/prompt reveals; output 54 is the complete selected page endpoint. The sequence is readable and in bounds, and the text additions appear in the expected progression. Direct current Slides API notes readback confirms Soundtrack text, exactly one `=====`, the 460-character original-note suffix on all six, and only 9 pt runs; Soundtrack lengths range from 75 to 118 words. Corrected stale map output 54 from selected page 27 to page 19; source/event chronology remains open. Evidence: [Round 1750 ledger](final-batches/batch-06-round1750-outputs049-054-current-review.csv); the map remains 206 ordered unique IDs at the current revision. No slide content changed and no files were deleted.
+
+### Batch 6 Round 1748 — outputs 34–42 current API review and source-map correction
+
+Reviewed current API PDF outputs 34–42 at 110 dpi and compared them with the exact selected local Mutation Testing PDF pages. The live Slides API outline confirms these positions and IDs at revision `OFHw3rtR-5vEUw`. Corrected the current source map: output 34 is selected page 10; outputs 35–38 are selected pages 11–14; outputs 39–41 are the three cumulative Order 20 states on page 15; and output 42 is the Order 21 hypothesis-callout endpoint on page 16. The previous map had shifted several source pages and assigned these Order 20 states to stale positions. The blue prompt cards on output 34 and the blue hypothesis arrow on output 42 overlap the code/bullet content, but the exact selected source pages contain the same overlaps; they are source-authored compositions. Outputs 35–38 match the source meme frames, including intentional black canvas. Outputs 39–41 show the correct cumulative question, Coupling Effect/citation 1, and empirical finding/citations 2–3 progression. No slide content changed. Current Slides API notes readback for all nine slides confirms professor Soundtrack, exactly one `=====`, blank suffix, and only 9 pt runs; scripts range from 80 to 156 whitespace-delimited words. Evidence: [Round 1748 ledger](final-batches/batch-06-round1748-outputs034-042-current-review.csv); the corrected map remains 206 contiguous rows with 206 unique IDs at the current revision. Source-keynote chronology and whole-batch acceptance remain open. No files were deleted.
+
+### Batch 6 Round 1747 — outputs 43–48 current API source/build recheck
+
+Compared outputs 43–48 from the current 206-page Slides API export at revision `OFHw3rtR-5vEUw` with selected Mutation Testing PDF pages 17–18 and the decoded Order 22 build/object crosswalk. Outputs 43–46 are four cumulative states: (43) pre-Original with static Original and M3 PASS groups; (44) adds Original code; (45) adds M1 PASS; (46) adds M2 PASS. The M3 code/results appear in completed selected endpoint output 47, page 17. This matches the serialized event order: Original code, M1 marks, M2 marks, M3 code. Output 47 is a full-frame source page 17 image; output 48 is a full-frame source page 18 image with the two explanatory callouts. The prior map's source pages 25/26 for outputs 47/48 were incorrect; corrected to 17/18. No slide content changed. Output 43’s source composition includes static green PASS groups before the corresponding narrative reveals; this is intentional source state established by the decoded object map, not a missing repair. Notes format was previously read back on outputs 43–46; source suffix preservation still requires audit. Evidence: [Round 1747 ledger](final-batches/batch-06-round1747-order22-review.csv). The current map remains 206 ordered rows and IDs; other Batch 6 source/build, independent review, package and acceptance gates remain open. No files deleted.
+
+### Batch 6 Round 1746 — outputs 181–206 source-map correction
+
+Re-read the live 206-slide presentation at revision `OFHw3rtR-5vEUw` and compared the outline text with the selected local Randomized Testing PDF page text. Corrected the tail map and Round 1745 ledger: output 182 is the Order 11 answer/demo endpoint on page 11 (not page 12); output 183 maps to page 12; outputs 184–185 map to pages 13–14; the Order 15 reveals 186–192 and endpoint 193 map to page 15; output 194 maps to page 16; outputs 195–202 map to pages 17–24; output 203 is the supplemental Randomized Testing Keynote Order 26 BST answer and has no selected Fall PDF page; output 204 is Hypothesis Shrinking on page 24; outputs 205–206 are Recap page 25. Corrected the prior erroneous Mutation Testing attributions and source-page offsets. The 206-row source map still has 206 unique slide IDs; Batch 6 remains WIP and full event/frame reconciliation, independent review, package QA, and acceptance remain open. No Slides API edits or file deletions.
+
+### Batch 6 Round 1745 — outputs 141–206 current API visual and notes review
+
+The live Slides API confirms the 206-slide WIP at revision `OFHw3rtR-5vEUw`. The current full-deck API PDF (6,519,889 bytes; SHA256 `4e4dfae1e1ea163b8788beeb3179c5a409fa79e70683c9c21d94966b3bad37fb`) was rendered locally at 144 dpi for outputs 161–206. Outputs 141–160 were rendered at high resolution in Round 1744. Outputs 141–206 were visually checked for clipping, overflow, abnormal font scaling, and text/graphic collisions. Output 141’s stale full-slide overlay was removed with a revision-guarded API update; fresh API export confirms the full two-column mutator list is readable and in bounds. Output 142’s terminal screenshot is cropped at the right edge exactly as on selected source page 39; its source raster is soft but readable at large view. Output 149’s diagram remains readable. Output 150 is an image-only recap whose Today/Last Time/Also Today arrows visibly obscure key recap text; selected source page 4 has the same collisions, so this is a source-faithful overlap and was not edited. The dense question/answer covers on output 204 also overlap source recap content as in selected page 24. No other newly confirmed visual defect was found across outputs 141–206.
+
+Direct Slides API notes-page readback for outputs 161–206 confirms one professor-ready Soundtrack, one `=====`, blank text after the separator, and 9 pt text runs on each slide; spoken scripts range from 50 to 128 words. This pass did not recheck suffix preservation against original source notes. Results for outputs 161–206 are recorded in [Round 1745 ledger](final-batches/batch-06-round1745-outputs161-206-review.csv); earlier outputs 141–160 findings remain in the [Round 1744 ledger](final-batches/batch-06-round1744-outputs141-160-review.csv). The source map identifies all 206 live slide IDs at the current revision. Whole-deck source/build reconciliation, original-note suffix audit, independent review, package QA, and acceptance remain open. No files were deleted.
+
+### Batch 6 Round 1743 — outputs 121–140 current API review
+
+The live Slides API confirms 206 slides at revision `u-4XkVoQ3O5_Sg`. Inspected outputs 121–140 from the exact-current Round 1742 API PDF and compared the Strong-versus-Weak and Mutation Testing endpoint compositions with selected source PDF pages 32–37. All 20 slides are legible and within the canvas. In particular, the historical “rightmost Coverage Report label clipped at slide edge” note for output 140 is cleared by the current render; do not carry it forward as an active visual defect. Fresh Slides API notes-page readback confirms one professor-ready Soundtrack section, exactly one `=====`, a blank original-note suffix, and only 9 pt runs on each slide; scripts range from 77 to 170 spoken words. Per-output findings are in the [Round 1743 ledger](final-batches/batch-06-round1743-outputs121-140-review.csv). Updated the matching source-map rows and current checkpoint files. This focused pass does not resolve the remaining source/build follow-ups or certify Batch 6: continue at output 141, then complete independent full-deck review, package QA, and acceptance. No files were deleted.
+
+[Round 1743 outputs 121–140 current API review](#batch-6-round-1743--outputs-121140-current-api-review)
+
+### Batch 6 Round 1742 — outputs 97–120 API visual and notes review; Order 34 typography repair
+
+At 2026-12-29 08:02 EST / 14:02 CET, the canonical Slides API confirmed 206 slides at revision `u-4XkVoQ3O5_Sg`. The exact-current full-deck PDF is 6,601,603 bytes, SHA256 `dfdb3925e6296e977801a21c52497d1ede588d78c293c5511979aaac9ab582fb`. Individually inspected outputs 97–120 at 120 dpi: Order 33’s M5/M6 progression (97–100), its selected endpoint (101), Order 34’s staged M3/M4 panels (102–108) and selected endpoint (109), Order 35’s staged indexOf mutants (110–114) and selected endpoint (115), and Order 36’s four cumulative table states (116–119) and endpoint (120). The text, code, labels, arrows, frames, and table are readable and remain inside the slide canvas.
+
+Order 34 had undersized code and labels in its seven staged states compared with the selected endpoint. Applied guarded native typography updates on outputs 102–108: title 45 pt, prompt 26 pt, examples 20/18 pt, Original code 16 pt, M3/M4 code 14 pt, and labels 14 pt. Fresh PDF inspection confirms both labels fit on one line and panel content remains in bounds. Output 109 is unchanged. No narration or speaker-note content changed.
+
+Fresh notes-page readback at the same revision confirms outputs 97–120 each have a professor-ready Soundtrack, exactly one `=====`, blank original-note suffixes, and 9 pt runs; scripts range from 75 to 224 words. Updated the 206-row map and created the [Round 1742 ledger](final-batches/batch-06-round1742-outputs097-120-review.csv). The complete visual/source/narration audit, independent review, package checks, and acceptance remain open; this focused span does not certify Batch 6. No files were deleted. The API export, focused renders, and source comparison used for this review are retained under `out/.build/wip-batch-06/round1742-final-order34-review/`.
+
 ### Batch 6 Round 1733 — output 35 image repair and current-sequence visual reconciliation
 
 At 2026-12-29 06:36 EST / 12:36 CET (America/Indiana/Indianapolis / Europe/Rome), the canonical Slides API reported 206 slides at revision `-QRIgHzVTJG8dA`. Replaced the image on output 35 / native slide `p12` through a revision-guarded Slides API `replaceImage`, using the retained API-rendered two-panel Order 16 frame from the Round 1289 review. A fresh 206-page PDF was fetched through Drive API and materialized through the documented receiver (6,601,758 bytes; SHA256 `c100c500e5adad5038a40d8a4cb0db78b738c71d0fc45273bfc1db5b2aff92db`). Rendered pages 35–38 at 1600 px: the sequence now shows the intended two-panel p12, four-panel p13, three-panel p14, and four-panel p15 frames. The retained current full-deck p15 evidence from Round 1687 also shows no arrows; the older Round 1516 and Round 272 “two arrows” claims are stale and must not be carried forward. Outputs 39–42 retain the previously verified T3 fit repair.
@@ -7755,8 +8180,10 @@ and JavaScript entry; chunk 5 adds the fast-check logo; chunks 6 and 7 add
 the Haskell entry and QuickCheck logo; chunk 8 adds Java/jqwik; chunk 9 adds
 the Hypothesis dragonfly image; chunk 10 adds Rust/proptest; chunk 11 adds
 the proptest logo; chunk 12 adds the final “… and many more” paragraph.
-This maps to outputs 147–157 as 11 incremental frames, followed by complete
-selected Fall PDF endpoint output 158. API outline text and element counts,
+Current 206-slide API map reconciliation (Round 1852) locates the same 11
+incremental frames at outputs 154–164, followed by complete selected Fall PDF
+endpoint output 165. The former outputs 147–157 / endpoint 158 pointer was a
+stale locator from an earlier deck order and is superseded. API outline text and element counts,
 the fresh Round 1680 rendered states, and the existing Round 1486/1607
 event/visual records agree on the progression. Corrected the live source map,
 45-order inventory, and Round 1680 ledger to reflect this mapping. Exact
@@ -8008,3 +8435,136 @@ one `=====`, blank original suffix, and 9 pt text runs. Per-slide evidence is
 in [Round 1703](final-batches/batch-06-round1703-output179-notes-review.csv);
 the source map is synchronized to the new revision. No visual object changed
 and no file was deleted.
+### Batch 6 Round 1743 — outputs 121–140 current API review
+
+The live Slides API confirms 206 slides at revision `u-4XkVoQ3O5_Sg`. Inspected outputs 121–140 from the exact-current Round 1742 API PDF and compared the Strong-versus-Weak and Mutation Testing endpoint compositions with selected source PDF pages 32–37. All 20 slides are legible and within the canvas. In particular, the historical “rightmost Coverage Report label clipped at slide edge” note for output 140 is cleared by the current render; do not carry it forward as an active visual defect. Fresh Slides API notes-page readback confirms one professor-ready Soundtrack section, exactly one `=====`, a blank original-note suffix, and only 9 pt runs on each slide; scripts range from 77 to 170 spoken words. Per-output findings are in the [Round 1743 ledger](final-batches/batch-06-round1743-outputs121-140-review.csv). Updated the matching source-map rows and current checkpoint files. This focused pass does not resolve the remaining source/build follow-ups or certify Batch 6: continue at output 141, then complete independent full-deck review, package QA, and acceptance. No files were deleted.
+### Batch 6 Round 1751 — outputs 55–64 current API visual/source and notes review
+
+The live Google Slides API confirmed 206 slides at revision `OFHw3rtR-5vEUw`. Reviewed outputs 55–64 from the retained exact-revision API PDF (SHA256 `4e4dfae1e1ea163b8788beeb3179c5a409fa79e70683c9c21d94966b3bad37fb`) at 110 dpi, inspecting all ten output pages and selected Fall Mutation Testing pages 20–23. Outputs 55–57 are the invalid, trivial, and equivalent `snoc` mutant examples and map to selected pages 20, 21, and 22 respectively; corrected the stale map values 28, 29, and 23. Outputs 58–63 are the Order 28 baseline and five cumulative explanatory bullets on page 23. Output 64 is the endpoint; its tilted takeaway card covers some M1 code exactly as in the selected source page, so this is source-native composition. Text/code remains readable and all content is within the canvas.
+
+Direct Slides API notes readback for all ten IDs confirms exactly one `Soundtrack:`, one `=====`, a nonempty preserved original-note suffix (312–584 characters), and 9 pt text runs. Soundtracks range from 73 to 147 words. Results are in the [Round 1751 ledger](final-batches/batch-06-round1751-outputs055-064-current-review.csv); the [current source map](final-batches/batch-06-wip-source-map.csv) has 206 rows, 206 unique live IDs, and one API revision. No live slide content changed and no files were deleted. Whole source/build chronology, a source-note preservation comparison across the deck, independent review, package QA, and acceptance remain open.
+### Batch 6 Round 1770 — outputs 129–136 current visual and notes review
+
+The live Google Slides API confirmed the 206-slide canonical WIP at revision
+`5sS9UBh9rU3w6Q`. Reviewed output pages 129–136 from the retained 206-page
+Google Slides API export at that same revision. These are the eight cumulative
+Order 38 states following the selected page-33 Strong-versus-Weak endpoint.
+Compared their layout and content against selected local source PDF page 33
+(the deck bytes were retrieved only through the Slides API). Code panels,
+highlighted mutation, headings, conditions, test examples, and the cumulative
+state progression are readable and within the canvas. The final test example
+is close to the lower margin but remains legible and in bounds. No new visual
+defect was confirmed.
+
+Direct per-slide Slides API readback verifies outputs 129–136 each have a
+stage-specific Soundtrack of 78–96 words, exactly one `=====`, an empty suffix
+after the separator, and explicit 9 pt runs. Individual notes contain no
+non-9-pt text runs. The map has 206 consecutive rows,
+206 unique native IDs in the exact live API order, and now records revision
+`5sS9UBh9rU3w6Q` throughout. Outputs 119–120 remain flagged for event/source
+chronology because their current rendered pages are pixel-identical. Current
+focused visual review covers 76–136 except no new visual defects in 96–118 and
+121–136; 20 confirmed typography/placement fixes remain in outputs 76–95.
+Whole-deck source/build and original-note preservation audits, Order 31 Pilot
+bullet sizing, independent review, package QA, and acceptance remain open.
+The attempt to refresh Drive STATUS was blocked by a Google Docs API 429
+`ReadRequestsPerMinutePerProject`; no blind write was attempted. No canonical
+slide content changed and no files were deleted.
+
+### Batch 6 Round 1771 — outputs 137–144 current visual and notes review
+
+Confirmed the live 206-slide deck at revision `5sS9UBh9rU3w6Q`. Reviewed outputs
+137–144 from the matching current API PDF and compared each with selected local
+Fall PDF pages 34–41. The workflow diagrams, meme, PIT overview, two-column
+mutator list, test-log screenshot, Major framework screenshot, and summary
+diagram are readable and within the canvas. Raster screenshots are naturally
+softer than native text but remain legible and match the selected source. No
+new visual defect was confirmed. Current per-slide Slides API notes readback
+verifies each Soundtrack has 76–181 words, exactly one `=====`, a blank suffix,
+and 9 pt runs. Results are recorded in the
+[Round 1771 ledger](final-batches/batch-06-round1771-outputs137-144-current-review.csv)
+and source map. The map was checked to contain 206 consecutive output rows and
+206 unique IDs matching the live API order and revision. No canonical slide
+content changed and no files were deleted.
+
+### Batch 6 Round 1772 — outputs 145–152 current visual and notes review
+
+Reviewed the exact-current API-export pages 145–152 and compared them with the
+selected local source PDF pages 42 and 1–6. Output 145 is the Mutation Testing
+recap; 146 is the randomized-testing divider; 147–148 are the cover and game
+plan; 149–150 are the automated-testing recap and its arrow reveal; 151–152
+show the Last Time and Today states of the next Game Plan. Text, cover art,
+diagram, and arrows are readable and within slide bounds. Output 150’s arrows
+cover some recap text, but the same overlap is present in the selected source
+page 4, so no new defect was counted. Current API note readback on all eight
+confirms one Soundtrack (70–163 words), one `=====`, blank suffix, and 9 pt
+runs. Per-slide evidence is in the
+[Round 1772 ledger](final-batches/batch-06-round1772-outputs145-152-current-review.csv).
+No canonical slide content changed and no files were deleted.
+
+### Batch 6 Rounds 1773–1775 — outputs 153–176 current visual and notes review
+
+The live Slides API confirmed the 206-slide canonical WIP at revision
+`5sS9UBh9rU3w6Q`. Reviewed outputs 153–176 from the retained API export and
+compared relevant content with local source PDF pages 6–10. Outputs 153–165
+show the Automated Testing and Property-Based Testing framework sequence;
+outputs 166–176 enter the Hypothesis example and its generated-input reveal
+states. All 24 slides remain readable and within their canvas. The JavaScript
+line and fast-check logo on output 158 overlap as in the selected source; it is
+logged as a source design issue and not counted as a new regression. Output
+166’s final bullet is close to the lower edge but fully visible, matching
+source page 8. No new confirmed defects were found.
+
+Direct Slides API notes readback verifies each of these 24 slides has one
+stage-specific Soundtrack, exactly one `=====`, a blank suffix, and 9 pt runs.
+The scripts range from 72 to 116 words. Updated source map page attribution for
+outputs 153 and 166 to source pages 6 and 8 respectively. The map still has 206
+rows and follows current API order/revision. Ledgers:
+[Round 1773](final-batches/batch-06-round1773-outputs153-160-current-review.csv),
+[Round 1774](final-batches/batch-06-round1774-outputs161-168-current-review.csv),
+and [Round 1775](final-batches/batch-06-round1775-outputs169-176-current-review.csv).
+The 20 confirmed typography/placement fixes remain in outputs 76–95. Source
+build chronology, preservation of original note suffixes, Order 31 Pilot bullet
+sizing, independent review, package QA, and acceptance remain open. No
+canonical slide content changed and no files were deleted.
+
+### Batch 6 Rounds 1853–1854 — Order 8 cumulative reveal pilot
+
+Source Order 8 (`10-408st-randomized-testing.key`, slide ID `2143526`, selected
+Fall PDF page 8) has one By Paragraph event with nine chunks, IDs
+`2160045`–`2160053`. The canonical Batch 6 WIP remains unchanged at 206 slides,
+revision `8pVNf-IyPZaAiQ`; output 166 / `p52` is still its selected full
+endpoint.
+
+Copied the canonical deck into the verified Drive `Pilots` folder as
+`1AEj8SUQZW6eQLDKJ2B3CX1HCa3w4RqjN0LUgmy_bqzg`. In the Pilot, duplicated the
+selected endpoint to build five cumulative text states before it. The staged
+groups are definition, framework availability, Hypothesis identification,
+generated inputs, and strategies, with the code example persistent. Each stage
+has an 80-ish word professor script; fresh Slides API readback confirmed one
+`=====`, a blank original-note suffix, and 9 pt notes text on every staged
+slide. A first API batch was rejected atomically due to stale cloned element
+IDs; a fresh slide read supplied the valid IDs, and the corrected revision-
+guarded batch succeeded. No retry loop was used.
+
+Exported the Pilot PDF using the connected Drive API and received its returned
+base64 bytes through the documented framed stdin receiver, with a finite
+five-second marker deadline. The receiver committed 6,539,529 bytes; SHA256 is
+`c2cab1cb932b1a48d347c7fd121789ba20b8f9aa6cdcbabeffd2396016807324`. Pages
+166–172 were rendered at 120 dpi and individually inspected. Text accumulates
+in readable, in-bounds states. The complete final state cloned the selected
+endpoint exactly; removed that redundant Pilot slide through the Slides API.
+The Pilot now has four partial frames at positions 166–170 and the selected
+endpoint `p52` at 171, 211 slides total, revision `eh7G54NCEWqFlQ`.
+
+This is measurable Pilot progress, not a completed source build. The nine
+source chunks are not yet mapped exactly to the five partial frames plus the
+selected endpoint. In particular, source paragraph structure in the imported
+PPTX includes two paragraphs within the first PBT bullet and grouped nested
+Hypothesis bullets; the current grouping does not yet prove each native chunk
+boundary. Do not integrate into canonical until that mapping and the source
+frame count are reconciled. Order 3/output 149 and Order 9/output 172 remain
+separate open source/build tasks. Full source/build sweep, original-note
+preservation, narration quality, independent review, package/order QA, and
+acceptance remain open. Updated the randomized source-order inventory and
+current source-map output-166 note. No project files were deleted.

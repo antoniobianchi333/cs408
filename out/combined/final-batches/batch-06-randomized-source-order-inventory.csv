@@ -1,12 +1,12 @@
 source_order,source_slide_id,selected_fall_page,skipped,decoded_events,decoded_chunks,current_output_candidates,evidence_status
 1,2132696,1,0,0,0,211,Mapped from current WIP map and focused review
 2,1227763,2,0,1,7,212,Mapped from current WIP map and focused review
-3,2137805,3,0,47,51,213,Live output 213 (p47) is the selected recap endpoint. Output 214 (p48) is source order 4 and must not be included. The decoded source has 51 chunks: 12 marked manual and 39 automatic; cumulative intermediate states still need mapping.
+3,2137805,3,0,47,51,213,"Live WIP output 149 (p47) is the selected static recap endpoint, after separate source-order 1/2 title and game-plan slides. Exact intermediate mapping of 51 chunks/47 events remains open; decoded object-to-output membership and sequencing still need reconciliation."
 4,2139201,4,0,3,3,215-216,Mapped from current WIP map and focused review
 5,1720828,5,0,1,2,215-216,Mapped from current WIP map and focused review
 6,2209768,6,0,0,0,217,Mapped from current WIP map and focused review
-7,2143528,7,0,5,12,147–157; endpoint 158,"Round 1681 reconciles all 12 chunks in playback order to 12 cumulative frames: outputs 147–157 add framework lead, Python, fast-check text/logo, Haskell/QuickCheck text/logo, Java/jqwik, dragonfly, Rust/proptest, and proptest logo; output 158 is the complete “… and many more” endpoint. Fresh API render/object counts and Round 1486 visual/event crosswalk agree."
-8,2143526,8,0,1,9,219,Mapped from current WIP map and focused review
+7,2143528,7,0,5,12,154–164; endpoint 165,Round 1852: current live API outline and PDF place Order 7 states 1–11 at outputs 154–164 and its 12th complete framework-list endpoint at 165. Each incremental page has the ordered preceding list; output 165 adds “… and many more”. The older outputs 147–157 / endpoint 158 locator is superseded. All 12 chunks are accounted for; visual/event mapping remains supported by Rounds 1484/1486/1681.
+8,2143526,8,0,1,9,166 (p52); Pilot states 166–170; 5/9 source chunks explicitly grouped; output 171 endpoint,Round 1853 inspected all nine source chunks; five source text groups were used to create five cumulative presentation states in Pilot 1AEj8SUQZW6eQLDKJ2B3CX1HCa3w4RqjN0LUgmy_bqzg. Round 1854 rendered Pilot slides 166–172 from a fresh API PDF: cumulative progression is readable and in bounds, but current chunk-to-state grouping is not exact and the Pilot's last clone duplicated the complete p52 endpoint; that redundant clone was removed. Pilot now has four staged frames at 166–170 before p52 endpoint 171. Canonical output 166 remains unchanged. Further exact source chunk grouping/narration review and any canonical integration remain open; output 166 is not Order 3.
 9,2157760,9,0,7,10,220-225,Mapped from current WIP map and focused review
 10,2176462,10,0,7,7,226-233,Mapped from current WIP map and focused review
 11,2185795,11,0,2,2,234-235,Mapped from current WIP map and focused review

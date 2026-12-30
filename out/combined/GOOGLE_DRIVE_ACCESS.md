@@ -1,3 +1,4 @@
+**Current Batch 6 access/review checkpoint — 2026-12-30 05:14 EST / 11:14 CET (America/Indiana/Indianapolis / Europe/Rome):** The canonical native Slides API confirms 206 slides at revision `8pVNf-IyPZaAiQ`; all live IDs match the local map. Round 1853–1854 created and API-rendered a five-frame Order 8 Pilot. Its cumulative text stages are readable and in bounds, but exact correspondence to all nine Keynote chunks remains open. Pilot ID `1AEj8SUQZW6eQLDKJ2B3CX1HCa3w4RqjN0LUgmy_bqzg` is in the verified `Pilots` folder and has 211 slides at `eh7G54NCEWqFlQ`; canonical is unchanged. The fresh PDF came from the connected Drive API and was materialized by the documented framed receiver in `out/.build` (6,539,529 bytes; SHA256 `c2cab1cb932b1a48d347c7fd121789ba20b8f9aa6cdcbabeffd2396016807324`). The receiver completed within a finite deadline; no retry loop or process operation was used. Current visual coverage remains 1–206 and the 11 confirmed repairs (76–87) are cleared. Next reconcile exact Order 8 source-chunk boundaries, then audit Orders 3 and 9. Full source/build sweep, note-preservation and script-quality audits, independent review, package/order QA, acceptance remain open. Drive STATUS was last read back at 04:29 EST / 10:29 CET; no files deleted. See Round 1854 in `SLIDE_CONVERSION.md` and the updated source inventory/map.
 **Live API check — 2026-12-29 02:52 EST / 08:52 CET:** One connected Drive search succeeded, and one native Slides outline read returned all 199 slides at revision `jlr8D-C8zL9rnQ`. One Docs text read of STATUS also succeeded; it reported its previous update at 02:17 EST / 08:17 CET. These calls show the sampled Drive, Slides, and Docs paths are currently reachable, not their remaining quota. The prior Docs read 429 remains direct evidence of a rate-limited request window; no timestamped request trace links it to the reported CPU event. A waiting receiver consumes no Drive quota because it only reads framed stdin; a caller retry loop could consume API quota, and a faulty 429 handler could cause sustained CPU, but neither process behavior is established by the historical `htop` snapshot. Current process inspection shows no active receiver/export workload. Keep transfers single-attempt, deadline-bounded, and log API response status plus receiver byte count/exit; on 429, stop that attempt and wait before any separately authorized retry. No process action, slide mutation, or file deletion occurred.
 
 **Live API check — 2026-12-29 01:34 EST / 07:34 CET:** One native Slides API `get_slide` call for Batch 6 output `p5` succeeded at revision `2OKl0EwfNsrorA`, returning its page elements and notes. One connected Docs API text read of STATUS also succeeded; STATUS reported its last update at 01:13 EST / 07:13 CET and the same 199-slide revision. These single successful calls show the sampled Slides and Docs paths are reachable after the earlier quota refusals. They do not measure quota headroom or establish whether repeated requests consumed quota, a 429 activated a retry loop, or the CPU and quota incidents were unrelated. No automatic retry, process action, slide change, or file deletion occurred.
@@ -1042,6 +1043,21 @@ SHA-256 before publishing the output. Therefore a receiver can remain asleep
 if its caller is interrupted after startup but before the protocol completes.
 This is a possible orphan-process mechanism, not evidence that such a process
 caused the app-server CPU observed on 2026-12-28.
+
+**Operational timeout rule:** launch future receiver sessions under GNU
+`timeout` with a finite total deadline, for example
+`timeout --foreground --signal=TERM --kill-after=5s 300s perl ...slides-stdin-receiver.pl ...`.
+Use the exact API response byte count and a workspace path for the output; do
+not change the receiver's framing. A 300-second deadline bounds the wait even
+if the API caller disappears before sending all frames. The wrapper's exit
+status is part of the transfer record. If it expires, preserve the partial
+stream and receiver output files under the no-deletion rule, mark the transfer
+incomplete, and continue with API-verifiable reads or a separately initiated
+single export attempt after checking current state. Do not retry automatically.
+Round 1848 sent 73 sequenced 120,000-character frames for a 6,522,391-byte
+PDF and the receiver committed its expected byte count/hash in about 70
+seconds; this successful case does not test the timeout path or prove the
+receiver safe from a future stall.
 
 **Quota/loop hypothesis follow-up:** The sequence “a retry/poll loop exhausted
 Docs quota” and the reverse sequence “quota errors triggered a repeated
