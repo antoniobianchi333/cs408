@@ -2,6 +2,8 @@
 
 Scope: current Batch 6 canonical WIP, Orders 20–24 opening sequence, Order 22 build chronology, the retained Order 22 Pilot, and project status records. This is an evidence-based log of mismatches discovered in this review. It does not assert whole-batch acceptance.
 
+**Historical snapshot:** Counts, revision IDs, and Pilot dispositions in this report describe the 2026-12-28 evidence only. They are superseded by the current 236-slide Batch 6 checkpoint in the [top-level README](../../../README.md#current-project-status). Keep this mismatch report as the dated record for its inspected revision.
+
 ## Executive result
 
 Canonical Batch 6 is still 195 slides at revision `oFNZaA00L6WkxQ`. No canonical slide was changed during this review. The fresh 195-page canonical PDF export was received through the Google Drive API and reviewed for outputs 34–43. The output-35 key-hypothesis callout overlaps prior text exactly as selected source PDF page 16 does; it is source-matched. No visible defect was found in this ten-slide window.

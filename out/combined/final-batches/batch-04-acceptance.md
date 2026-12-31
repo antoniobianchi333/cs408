@@ -5,7 +5,7 @@
 **Drive ID:** `100HzfcYswlw208vUyzIezyGOA0bfEleFd0XCrIUH3lw`  
 **Slides API revision at acceptance:** `S5XiTW1_UhOf9g`
 
-**Current project sync — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted; Batches 6–16 remain WIP, with Batch 6 active. This sync does not change Batch 4's acceptance evidence. See the [current status](../../../README.md#current-project-status) and [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
+**Historical project-sync snapshot — 2026-12-11 22:33 EST (America/Indiana/Indianapolis):** This recorded the then-current batch lineup only; it does not change Batch 4's acceptance evidence. For current batch statuses, see the [top-level README](../../../README.md#current-project-status) and [Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory).
 
 ## Source and state coverage
 

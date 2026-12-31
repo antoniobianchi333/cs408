@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Current project sync — 2026-12-12 13:28 EST (America/Indiana/Indianapolis):** Batches 1–5 are accepted in the conversion pipeline. Batch 1 Pass 2 is complete on the same native deck; Batch 2 Pass 2 is next. Batches 6–16 remain WIP, with Batch 6 conversion source/build reconciliation to resume after Batch 2 Pass 2. See the [current plan](../../PLAN.md), [verified Drive inventory](../GOOGLE_DRIVE_ACCESS.md#verified-16-batch-drive-inventory), and [speaker-note soundtrack standard](../../MANUALLYCONVERT.md#speaker-note-soundtracks).
+**Historical project-sync snapshot — 2026-12-12 13:28 EST (America/Indiana/Indianapolis):** At that time, Batch 2 Pass 2 was next and Batch 6 work was queued behind it. That sequencing is superseded. Current project status is in the [top-level README](../../README.md#current-project-status) and [plan](../../PLAN.md). This diagnostic and Batch 1 acceptance evidence remain unchanged.
 
 **Batch 1 status:** The source/build order is decoded and all 52 build-bearing source slides are classified: 37 expand into 198 cumulative states and 15 remain static. The 272-row source/build map matches the 272-slide accepted native deck. Batch 1 has no open acceptance exception.
 
