@@ -5,7 +5,7 @@
 **Mandatory Google Drive access — latest user reaffirmation, 2026-12-27:** Every Google Drive file download/retrieval must be performed by the connected Drive/Slides API itself. Never download slide, source, PDF, image, thumbnail, or other Drive bytes by another route, and never fetch an API-returned URL separately with a browser, shell, script, `curl`, `wget`, Python/JavaScript network client, or other downloader. The documented receiver may materialize only the API response; it must not fetch the URL itself. If API transfer fails, document the blocker and continue API-verifiable work. See the [full rule](GOOGLE_DRIVE_ACCESS.md#mandatory-google-drive-byte-access-rule).
 
 
-## Live Batch 6 checkpoint — 2026-12-31 04:58 EST / 10:58 CET
+## Live Batch 6 checkpoint — 2026-12-31 05:04 EST / 11:04 CET
 
 The canonical Drive WIP has 236 slides at revision `N52BRHa2Q61NCA`; its current source map has 236 contiguous rows and unique API slide IDs. Orders 13–14 are integrated at outputs 203–215. Their 11 new Soundtracks have distinct stage-matched scripts and passed API readback for one separator and 9 pt notes. The all-slide overview screen is not the required individual 120 dpi review. Batch 6 remains WIP pending full-resolution visual/narration review, source/build and original-note reconciliation, package/order QA, and independent acceptance. The top-level [README](../../README.md#current-project-status) and [plan](../PLAN.md) are authoritative for live status.
 
