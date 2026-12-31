@@ -1,8 +1,66 @@
-### Batch 6 Round 1864 — Order 4 reveal sequence audit
+**Current Batch 6 checkpoint — 2026-12-30 18:04 EST / 2026-12-31 00:04 CET (America/Indiana/Indianapolis / Europe/Rome):** The canonical Drive WIP has 236 slides at Slides API revision `N52BRHa2Q61NCA`; the 236-row map has sequential positions, unique live IDs, and this revision. Orders 13–14 remain integrated at outputs 203–215. Round 1893 independently screened all 236 pages in four 45 dpi overview sheets, then inspected likely anomalies at full size: outputs 35–38 contain source-native black bands in the meme image, outputs 65–66 contain a source-native struck-through heading, and outputs 107–114 are cumulative code-reveal states. None of these checks confirmed a new conversion defect. This is an overview screen, not the required full individual 120 dpi review. Corrected all 11 integrated Order 13–14 scripts through a revision-guarded Slides API update; readback confirms distinct stage-matched Soundtracks of 68–85 words, exactly one `=====`, and 9 pt formatting. Estimated remaining visual fixes: 0–5% (0–12 slides); 0 are confirmed by this screen, but the range remains provisional pending the full-resolution pass. Open: full source/build and original-note reconciliation; individual full-resolution independent visual/narration pass; package/order QA and acceptance. Drive STATUS update is pending because Docs API returned HTTP 429 rate limiting on its read. No files were deleted.
 
-The current canonical API outline is revision `pZ9feLxfhV2J0g` with 222 slides. Output 161 / `p48` is one full-slide image (`b6_r361_p48_reuploaded_source_page`), and its fresh 120 dpi frame is the selected randomized PDF page 4 with the three annotations already visible. The source Keynote audit for slide order 4 identifies three manual `All at Once` pop-in events: build event 1 adds `Last Time` (drawable 2143953; source PPTX arrow/label shapes 325/326), event 2 adds `Also Today!` (drawable 2144149; shapes 329/330), and event 3 adds `Today!` (drawable 2143943; shapes 327/328). The source-audit row order is not the event chronology; the mapped reveal sequence is Last Time, Also Today, Today. Thus the current slide preserves the final appearance but has no intermediate reveal frames. To represent these reveals, add three cumulative frames after output 160 and retain the page-4 endpoint after them; the current `p48` endpoint will then shift from output 161 to 164. No canonical Slides edits were made in Round 1864. The focused event map is [Round 1864 Order 4 event audit](final-batches/batch-06-round1864-order4-event-audit.csv); the source/build inventory and current 222-row map remain WIP pending integration, full visual and notes audits, package/order checks, and acceptance.
+### Batch 6 Round 1893 — independent overview screen and stage-specific note repair
 
-### Batch 6 Round 1863 — Order 3 integration and fresh visual repair
+At 2026-12-30 18:04 EST / 2026-12-31 00:04 CET (America/Indiana/Indianapolis / Europe/Rome), the canonical WIP is 236 slides at revision `N52BRHa2Q61NCA`. The local map has 236 sequential rows, unique live IDs, and the current revision.
+
+The independent screen rendered all 236 pages from the Google Slides API PDF to four 45 dpi overview sheets, then inspected the apparent anomalies at full size. Outputs 35–38 contain black areas inside the source meme image; outputs 65–66 have the source-native struck-through heading; outputs 107–114 are cumulative code-reveal states. None is a newly confirmed conversion defect. The 45 dpi screen does not satisfy the required individual 120 dpi review and is not acceptance evidence.
+
+The screen found an actual notes issue in the prior integration: each group of new states had inherited the same script. Replaced those copied notes through a revision-guarded Slides API batch update. Current API readback confirms all 11 slides now have distinct stage-matched Soundtracks (68–85 words), exactly one `=====`, and 9 pt text. No visual slide content changed. The estimated additional visual-fix range remains provisional at 0–5% (0–12 slides); none of the individually inspected candidates is a confirmed conversion defect.
+
+The Drive STATUS read returned Docs API HTTP 429 rate limiting, so the live STATUS write is pending. Continue with full-resolution individual independent visual and narration review, source/build/original-note reconciliation, then package/order QA and acceptance. No files were deleted.
+
+
+### Historical Batch 6 Round 1890 — Order 13–14 Pilot review
+
+At 2026-12-30 16:50 EST / 2026-12-30 22:50 CET (America/Indiana/Indianapolis / Europe/Rome), the canonical WIP remained at 225 slides and revision `wl8BtXzxkW9tsQ`. The 13-slide Order 13–14 Pilot was rendered from Google Slides API. Its 11 added states remained Pilot-only at that checkpoint. All 13 notes were stage-matched, had one `=====`, blank original-note suffixes, and 9 pt text. Pilot evidence is retained under `out/.build/wip-batch-06/round1890-order13-14-pilot-render/`.
+
+
+### Historical Batch 6 Round 1875 — output 204 repair
+
+At 2026-12-30 13:51 EST / 2026-12-30 19:51 CET (America/Indiana/Indianapolis / Europe/Rome), the live Google Slides outline confirmed 225 slides at revision `wl8BtXzxkW9tsQ`. The local source map has 225 contiguous output rows and every mapped native slide ID/position matches the current API outline.
+
+A fresh 225-page Google Slides API PDF was rendered and output 204 (`p58`) compared with selected Fall PDF page 14. The answer-card text “Answer: Demo!” no longer clips the right card edge after changing only that text from 48 pt to 42 pt. Its notes were left unchanged. PDF SHA-256: `5d12407a671f41c2e159b892fda63829639ab295d663f44e7c488df0f84a69fc`. The live map now records current revision and this visual finding.
+
+The prior 27/222 candidate screen is stale, not a current defect estimate. Orders 4–7 have focused current checks, but full source/build and original-note reconciliation, independent whole-batch review, package/order QA, and acceptance remain open. Batch 6 stays WIP. No files were deleted.
+
+Review artifact: `out/.build/wip-batch-06/round1874-output204-repair-check/presentation-42.pdf`.
+
+### Historical Batch 6 Round 1872 — Order 4 integration
+
+At 2026-12-30 12:10 EST / 2026-12-30 18:10 CET (America/Indiana/Indianapolis / Europe/Rome), a fresh Google Slides API outline confirms the canonical WIP has 225 slides at revision `9yVjSXYoLSrK_w`. Order 4 now has three integrated, cumulative source-playback states: Last Time at output 161, Today! at 162, and Also Today! at 163. Selected page-4 endpoint `p48` follows at output 164. Outputs 161–164 were checked from a fresh 225-page API PDF at 120 dpi; the three reveal frames are readable and in bounds with the source-native annotation placement. Each new frame has a professor-ready Soundtrack, exactly one `=====`, and 9 pt runs.
+
+The 225-row source map is contiguous and its native IDs align with the current API outline; the randomized order inventory and Order 4 event audit now reflect the insertion. The previous independent screen of the 222-slide deck flagged 27 candidates (12.2%), which remains an unconfirmed full-size/source-review candidate count. It does not mean 27 slides are confirmed defective. The Order 4 sequence gap is resolved. Full-deck source/build reconciliation, original-note preservation, independent second-pass review, and package/order acceptance remain open. No files were deleted.
+
+See the [current source map](final-batches/batch-06-wip-source-map.csv), [randomized order inventory](final-batches/batch-06-randomized-source-order-inventory.csv), [Order 4 event audit](final-batches/batch-06-round1864-order4-event-audit.csv), and [independent screening counts](../.build/wip-batch-06/round1865-independent-review/estimate-counts.csv).
+
+### Historical Batch 6 Round 1873 — randomized Orders 5–6 source/build and visual review
+
+At 2026-12-30 12:17 EST / 2026-12-30 18:17 CET, reviewed current API outputs 165–167 from the exact-revision 225-page Google export (API revision `9yVjSXYoLSrK_w`; PDF SHA256 `fdc367d8a4604562557aa97a16c1ff7b60d64f18403259dda601431440366815`). Compared outputs 165–167 at 120 dpi against exact selected Fall PDF pages 5 and 6 (source PDF SHA256 `3b55f3d3fa6a36d653f4fc09e1aafebab131f4046ba6063e951c27de25b6252a`). The baseline Game Plan at output 165 matches page 5 with the Today question hidden; output 166 has the Today question and matches the completed page-5 composition. The Keynote audit confirms Order 5's two By Bullet Group chunks: manual chunk 1 and automatic chunk 2. Output 167 matches page 6's static Automated Testing overview. All three renders are legible and in bounds; the cropped article image's content overlap is in the exact source and remains unchanged.
+
+Slides API notes-page readback at the current revision confirms outputs 165–167 each have one professor-ready Soundtrack, exactly one `=====`, and only 9 pt runs. Source suffixes are blank on these three notes, but a deck-wide original-note preservation comparison remains open. Updated source-map rows 164–167 and randomized inventory orders 5–6 with current output positions; the 225-row map still has unique contiguous outputs and matches the current API revision. Batch-wide source/build reconciliation, independent review, package/order checks, and acceptance remain open. No files were deleted.
+
+Visual evidence is under ignored `out/.build/wip-batch-06/round1873-order5-review/current-source/`: current outputs `current-165.png` through `current-167.png`, selected sources `source-05.png` and `source-06.png`.
+
+### Batch 6 Round 1874 — randomized Order 7 current visual and state-map audit
+
+At 2026-12-30 12:32 EST / 2026-12-30 18:32 CET, inspected current API outputs 168–179 from revision `9yVjSXYoLSrK_w` in the matching 225-page API PDF. All 12 progressively reveal the PBT definition, framework heading, Python/Hypothesis, JavaScript/fast-check, the fast-check logo, Haskell/QuickCheck, the QuickCheck logo, Java/jqwik, the dragonfly graphic, Rust/proptest, the proptest logo, and the final “… and many more” line. Output 179/p51 is the selected page-7 complete endpoint. The contact and high-resolution render checks show the cumulative content is legible and within the canvas, with no conversion-only clipping or overlap defect found. The logo placements appear in the same source composition as the selected page-7 PDF.
+
+Current Slides API outline readback at the same revision confirms the exact 12 IDs and positions 168–179. Notes-page readback for all 12 states confirms a professor Soundtrack, one `=====`, and only 9 pt runs; existing source-note suffix text is present and has not been replaced. The retained source chunk audit has 12 chunks, 1–4 manual and 5–12 automatic, with slide build orders not equivalent to playback order. The 12 current frames follow source chunk order, not the source slide-build-order numbers. Updated the live map and Order 7 inventory locator. This focused render pass does not complete the independent whole-batch audit or acceptance. No files were deleted.
+
+Visual evidence is in ignored `out/.build/wip-batch-06/round1873-order7-review/`; the order inventory and live source map record current output positions.
+
+### Historical Batch 6 Round 1867 — Order 4 chronology correction
+
+
+
+The current canonical WIP remains 222 slides at revision `pZ9feLxfhV2J0g`; no canonical edits have been made for Order 4. Fresh Slides API reads confirm output 160/`p47` is the editable Order 3 endpoint and output 161/`p48` is a single full-slide image for randomized PDF page 4. The outline reports zero elements for `p48`, but the slide payload confirms the image object `b6_r361_p48_reuploaded_source_page`; the existing map's annotation description is still valid.
+
+Corrected Order 4 playback from the source audit's `build_chunk_order` (and event trigger): cumulative states are **Last Time** (drawable 2143953; source shapes 325/326) at planned output 161, **Today!** (drawable 2143943; shapes 327/328) at 162, and **Also Today!** (drawable 2144149; shapes 329/330) at 163. The existing page-4 endpoint `p48` then belongs at output 164. The earlier Round 1864 text and event-audit output assignments incorrectly followed CSV row order and are superseded by this correction. These three reveal states are not yet integrated or visually verified, so no canonical slide-count change has occurred.
+
+The live deck remains at 222 slides, and the current map has 222 unique slide IDs and output numbers. Order 3's 11 cumulative states at outputs 149–159 plus endpoint 160 were freshly rendered and checked in Round 1863. At least three additional Order 4 reveal slides remain. Batch-wide source/build and original-note preservation audits, independent visual/notes review, package/order QA, and acceptance remain open. See the [corrected Round 1864 Order 4 event audit](final-batches/batch-06-round1864-order4-event-audit.csv) and [Batch 6 map](final-batches/batch-06-wip-source-map.csv). No files were deleted.
+
+### Historical Batch 6 Round 1863 — Order 3 integration and fresh visual repair
 
 At 2026-12-30 09:15 EST / 2026-12-30 15:15 CET, the canonical Slides API outline confirms 222 slides at final revision `pZ9feLxfhV2J0g`. Integrated the 11 cumulative native states from the retained Order 3 Pilot at outputs 149–159 and retained the selected page-3 recap endpoint `p47` at output 160. Source state/chunk mapping: manual pauses 1, 2, 4, 5, 12, 17, 22, 23, 44, 45, and 47 are represented at their corresponding cumulative states; automatic chunks through 47 are included in the following state, with chunks 48–51 retained at the selected endpoint.
 

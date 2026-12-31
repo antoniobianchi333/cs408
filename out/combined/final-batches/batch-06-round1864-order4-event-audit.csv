@@ -1,5 +1,5 @@
 source_order,source_slide_id,source_pptx_slide,slide_build_order,build_id,build_chunk_order,drawable_id,source_object_id,source_object_text,source_event,canonical_current_output,planned_cumulative_output,planned_visible_state,canonical_integration
-4,2139201,4,1,2143939,1,2143953,325/326,arrow and label text: Last Time,manual all-at-once pop-in,161,161,Last Time arrow and label visible; later events hidden,not integrated
-4,2139201,4,2,2144141,3,2144149,329/330,arrow and label text: Also Today!,manual all-at-once pop-in,161,162,Last Time plus Also Today! arrow and label visible,not integrated
-4,2139201,4,3,2143940,2,2143943,327/328,arrow and label text: Today!,manual all-at-once pop-in,161,163,Last Time plus Also Today! plus Today! visible,not integrated
-4,2139201,4,endpoint,, ,,,selected Fall PDF page 4 / canonical slide p48,static endpoint after all three reveals,161,164,completed page-4 recap with all three annotations,existing canonical endpoint must shift after insertion
+4,2139201,4,1,2143939,1,2143953,325/326,arrow and label text: Last Time,manual all-at-once pop-in,161,161,Last Time arrow and label visible; later events hidden.,Integrated at output 161; current map revision oqKRfqX-BLhxUQ.
+4,2139201,4,2,2144141,3,2144149,329/330,arrow and label text: Also Today!,manual all-at-once pop-in,162,162,Last Time plus Today! arrow and label visible.,Integrated at output 162; current map revision oqKRfqX-BLhxUQ.
+4,2139201,4,3,2143940,2,2143943,327/328,arrow and label text: Today!,manual all-at-once pop-in,163,163,"Last Time, Today!, then Also Today! are visible.",Integrated at output 163; current map revision oqKRfqX-BLhxUQ.
+4,2139201,4,endpoint,, ,,,selected Fall PDF page 4 / canonical slide p48,static endpoint after all three reveals,164,164,Completed page-4 recap with all three annotations.,Integrated at output 164; current map revision oqKRfqX-BLhxUQ.
