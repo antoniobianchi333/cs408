@@ -1,0 +1,27 @@
+batch,output_slide,native_slide_id,source_pdf_page,visual_check_120dpi,source_comparison_or_disposition,fix_status
+06,177,SLIDES_API1768887950_30,7,Individually checked on exact-revision API PDF; readable and in bounds,Framework endpoint context; no new conversion-only defect found,No visual fix identified
+06,178,SLIDES_API1768887950_0,7,Individually checked on exact-revision API PDF; readable and in bounds,Framework endpoint context; no new conversion-only defect found,No visual fix identified
+06,179,p51,7,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-7 framework endpoint; readable and in bounds,No visual fix identified
+06,180,b6o8r1857_s1,8,Individually checked on exact-revision API PDF; readable and in bounds,Order 8 first text state; progressive accumulation is legible,No visual fix identified
+06,181,b6o8r1857_s2,8,Individually checked on exact-revision API PDF; readable and in bounds,Order 8 second text state; progressive accumulation is legible,No visual fix identified
+06,182,b6o8r1857_s3,8,Individually checked on exact-revision API PDF; readable and in bounds,Order 8 third text state; progressive accumulation is legible,No visual fix identified
+06,183,b6o8r1857_s4,8,Individually checked on exact-revision API PDF; readable and in bounds,Order 8 fourth text state; progressive accumulation is legible,No visual fix identified
+06,184,b6o8r1857_s5,8,Individually checked on exact-revision API PDF; readable and in bounds,Order 8 fifth text state; progressive accumulation is legible,No visual fix identified
+06,185,p52,8,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-8 endpoint; no new conversion-only defect found,No visual fix identified
+06,186,SLIDES_API1786966942_0,9,Individually checked on exact-revision API PDF; readable and in bounds,Order 9 baseline state; no new conversion-only defect found,No visual fix identified
+06,187,SLIDES_API1786966942_62,9,Individually checked on exact-revision API PDF; readable and in bounds,Order 9 cumulative state; no new conversion-only defect found,No visual fix identified
+06,188,SLIDES_API1786966942_124,9,Individually checked on exact-revision API PDF; readable and in bounds,Order 9 cumulative state; no new conversion-only defect found,No visual fix identified
+06,189,SLIDES_API1786966942_186,9,Individually checked on exact-revision API PDF; readable and in bounds,Order 9 cumulative state; no new conversion-only defect found,No visual fix identified
+06,190,SLIDES_API1786966942_248,9,Round 1940 exact-revision API PDF at 120 dpi; enlarged three-line Question card is readable and in bounds; compared with selected source PDF page 9,Question card now uses source-matched larger tilted frame; three lines fit and remain legible,Question-card size/fit repaired and visually verified at revision ZNm0Xfq0RuRzIA
+06,191,p53,9,Round 1940 exact-revision API PDF at 120 dpi; Question and Answer cards legible and distinct; Answer is clear of footer; compared with selected source PDF page 9,"Question card enlarged; Answer card relocated to right side of lower blank margin, separated from footer text and within slide bounds",Question-card size and Answer/footer collision repaired and visually verified at revision ZNm0Xfq0RuRzIA
+06,192,SLIDES_API11269375_0,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 first cumulative result state; no new conversion-only defect found,No visual fix identified
+06,193,SLIDES_API11269375_31,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,194,SLIDES_API11269375_62,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,195,SLIDES_API11269375_93,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,196,SLIDES_API11269375_124,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,197,SLIDES_API11269375_155,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,198,SLIDES_API11269375_186,10,Individually checked on exact-revision API PDF; readable and in bounds,Order 10 cumulative result state; no new conversion-only defect found,No visual fix identified
+06,199,p54,10,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-10 endpoint; no new conversion-only defect found,No visual fix identified
+06,200,b6r478_order11_question,11,Individually checked on exact-revision API PDF; readable and in bounds,Order 11 question state; no new conversion-only defect found,No visual fix identified
+06,201,p55,11,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-11 endpoint; source-native overlap remains legible,No visual fix identified
+06,202,p56,12,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-12 endpoint; no new conversion-only defect found,No visual fix identified

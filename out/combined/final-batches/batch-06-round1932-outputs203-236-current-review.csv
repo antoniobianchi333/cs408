@@ -1,0 +1,35 @@
+batch,output_slide,native_slide_id,source_pdf_page,visual_check_120dpi,source_comparison_or_disposition,fix_status
+06,203,r1891_o13_base,13,Individually checked on exact-revision API PDF; readable and in bounds,Order 13 baseline state; no new conversion-only defect found,No visual fix identified
+06,204,r1891_o13_python,13,Individually checked on exact-revision API PDF; readable and in bounds,Order 13 Python reference reveal; no new conversion-only defect found,No visual fix identified
+06,205,r1891_o13_python_java,13,Individually checked on exact-revision API PDF; readable and in bounds,Order 13 Java reference reveal; no new conversion-only defect found,No visual fix identified
+06,206,p57,13,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-13 endpoint; no new conversion-only defect found,No visual fix identified
+06,207,r1891_o13_code,13,Individually checked on exact-revision API PDF; readable and in bounds,Code-over-screenshot overlap is visible on selected source page 13,Source-native overlap; no conversion fix
+06,208,r1891_o14_base,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 baseline; no new conversion-only defect found,No visual fix identified
+06,209,r1891_o14_s1,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 1; no new conversion-only defect found,No visual fix identified
+06,210,r1891_o14_s2,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 2; no new conversion-only defect found,No visual fix identified
+06,211,r1891_o14_s3,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 3; no new conversion-only defect found,No visual fix identified
+06,212,r1891_o14_s4,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 4; no new conversion-only defect found,No visual fix identified
+06,213,r1891_o14_s5,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 5; no new conversion-only defect found,No visual fix identified
+06,214,r1891_o14_s6,14,Individually checked on exact-revision API PDF; readable and in bounds,Order 14 reveal 6; no new conversion-only defect found,No visual fix identified
+06,215,p58,14,Individually checked on exact-revision API PDF; readable and in bounds,Selected page-14 endpoint; no new conversion-only defect found,No visual fix identified
+06,216,b6r1341_o15_state00,15,Individually checked on exact-revision API PDF; readable and in bounds,Order 15 baseline; no new conversion-only defect found,No visual fix identified
+06,217,b6r1341_o15_state01,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 bullet spacing repair remains clear in current exact-revision render,Repaired and visually verified
+06,218,b6r1341_o15_state02,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 bullet spacing repair remains clear in current exact-revision render,Repaired and visually verified
+06,219,b6r1341_o15_state03,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 bullet spacing repair remains clear in current exact-revision render,Repaired and visually verified
+06,220,b6r1341_o15_state04,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 bullet spacing repair remains clear in current exact-revision render,Repaired and visually verified
+06,221,b6r1341_o15_state05,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 But and Recipe bullet positions remain source-aligned,Repaired and visually verified
+06,222,b6r1341_o15_observe_reveal,15,Individually checked on exact-revision API PDF; readable and in bounds,Round 1931 But and Recipe bullet positions remain source-aligned,Repaired and visually verified
+06,223,p59,16,Individually checked on exact-revision API PDF; readable and in bounds,Source endpoint; no new conversion-only defect found,No visual fix identified
+06,224,p60,16,Individually checked on exact-revision API PDF; readable and in bounds,Observe callout geometry matches source after earlier repair,Repaired and source-checked
+06,225,p61,17,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,226,p62,18,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,227,p63,19,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,228,b6_order20_question_only_final,20,Individually checked on exact-revision API PDF; readable and in bounds,Question overlay corresponds to source page 20,Source-native overlap; no conversion fix
+06,229,p64,20,Individually checked on exact-revision API PDF; readable and in bounds,Question and answer overlay corresponds to source page 20,Source-native overlap; no conversion fix
+06,230,p65,21,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,231,p66,22,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,232,p67,23,Individually checked on exact-revision API PDF; readable and in bounds,Selected source endpoint; no new conversion-only defect found,No visual fix identified
+06,233,b6p67_myturn,23,Individually checked on exact-revision API PDF; readable and in bounds,Supplemental solution state; no new conversion-only defect found,No visual fix identified
+06,234,p68,24,Individually checked on exact-revision API PDF; readable and in bounds,Visible shrinking overlap is present on selected source page 24,Source-native overlap; no conversion fix
+06,235,p69,25,Individually checked on exact-revision API PDF; readable and in bounds,Selected recap endpoint; no new conversion-only defect found,No visual fix identified
+06,236,b6_order45_final_midterm,25,Individually checked on exact-revision API PDF; readable and in bounds,Supplemental final midterm-prep state; no new conversion-only defect found,No visual fix identified
