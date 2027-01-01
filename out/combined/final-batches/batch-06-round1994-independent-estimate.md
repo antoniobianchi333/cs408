@@ -1,10 +1,12 @@
-# Batch 6 independent visual-fix estimate — Round 1994 (historical, superseded by Round 1997)
+**Historical report:** For live status, see the [README checkpoint](../../../README.md#current-project-status).
 
-**Historical snapshot; current status:** See [Round 1997](batch-06-round1997-independent-estimate.md).
+# Batch 6 independent visual-fix estimate — Round 1994 (historical, superseded by later visual review)
+
+**Historical snapshot; current status:** See the [live README checkpoint](../../../README.md#current-project-status).
 
 **Checked:** 2027-01-01 05:31 EST / 2027-01-01 11:31 CET (America/Indiana/Indianapolis / Europe/Rome)  
 **Canonical WIP:** 237 slides, live Slides API revision `PwifjJBb3olzvQ`  
-**Best-effort estimate:** **0 of 237 slides (about 0%) have a currently confirmed visible layout/source-typography defect in the reviewed evidence.** This is a visual estimate, not a completion percentage.
+**Round 1994 estimate:** **0 of 237 slides (about 0%) had a confirmed visible layout/source-typography defect in the evidence for revision `PwifjJBb3olzvQ`.** This is a historical visual estimate, not the current remaining-fix count or a completion percentage.
 
 ## Evidence
 
@@ -14,7 +16,7 @@
 - The long bottom guard-condition example on outputs 90–96 comes near the Original panel in horizontal alignment, but it remains well above the panel top. The source page 27 has the same arrangement. It is not a collision or overflow, so those slides are not counted as defects.
 - The earlier independent full-deck screen of the same 237-slide canonical deck found no other confirmed conversion/layout defect outside outputs 82–96. Its method and limits are documented in [Round 1963](batch-06-round1963-independent-estimate.md). The 1994 focused pass rechecked the only group changed since that screen.
 
-**Calculation:** 0 currently confirmed slides ÷ 237 × 100 = **0%**. This is an observed-defect count, not proof that every subtle visual issue has been ruled out.
+**Calculation for the Round 1994 revision:** 0 confirmed slides ÷ 237 × 100 = **0%**. This is an observed-defect count, not proof that every subtle visual issue has been ruled out.
 
 ## Scope limits and project status
 

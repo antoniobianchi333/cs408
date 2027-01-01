@@ -1,3 +1,5 @@
+**Historical report:** For live status, see the [README checkpoint](../../../README.md#current-project-status).
+
 # Batch 6 independent mismatch and correction log — 2026-12-28
 
 Scope: the Batch 6 canonical WIP as observed on 2026-12-28, Orders 20–24 opening sequence, Order 22 build chronology, the retained Order 22 Pilot, and project status records. This is an evidence-based log of mismatches discovered in that review. It does not assert whole-batch acceptance.

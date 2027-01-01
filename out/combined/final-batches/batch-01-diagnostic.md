@@ -1,6 +1,6 @@
 # Batch 1 diagnostic: Week 1
 
-**Historical project-sync snapshot — 2026-12-12 13:28 EST (America/Indiana/Indianapolis):** At that time, Batch 2 Pass 2 was next and Batch 6 work was queued behind it. That sequencing is superseded. Current project status is in the [top-level README](../../README.md#current-project-status) and [plan](../../PLAN.md). This diagnostic and Batch 1 acceptance evidence remain unchanged.
+**Historical project-sync snapshot — 2026-12-12 13:28 EST (America/Indiana/Indianapolis):** At that time, Batch 2 Pass 2 was next and Batch 6 work was queued behind it. That sequencing is superseded. Current project status is in the [top-level README](../../../README.md#current-project-status) and [plan](../../PLAN.md). This diagnostic and Batch 1 acceptance evidence remain unchanged.
 
 **Batch 1 status:** The source/build order is decoded and all 52 build-bearing source slides are classified: 37 expand into 198 cumulative states and 15 remain static. The 272-row source/build map matches the 272-slide accepted native deck. Batch 1 has no open acceptance exception.
 

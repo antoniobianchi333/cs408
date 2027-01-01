@@ -1,6 +1,8 @@
+**Historical report:** For live status, see the [README checkpoint](../../../README.md#current-project-status).
+
 # Batch 6 independent visual/source-fidelity estimate — Round 1992 (historical)
 
-**Historical snapshot; current status:** See [Round 1997](batch-06-round1997-independent-estimate.md).
+**Historical snapshot; current status:** See the [live README checkpoint](../../../README.md#current-project-status).
 
 **Checked:** 2027-01-01 04:52 EST / 2027-01-01 10:52 CET (America/Indiana/Indianapolis / Europe/Rome)  
 **Canonical WIP:** 237 slides at Slides API revision `NKbQxNdFTzG2rw`  

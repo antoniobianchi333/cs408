@@ -1,3 +1,5 @@
+**Historical report:** For live status, see the [README checkpoint](../../../README.md#current-project-status).
+
 # Batch 6 independent visual-fix estimate — Round 1963
 
 **Checked:** 2026-12-31 21:56 EST / 2027-01-01 03:56 CET (America/Indiana/Indianapolis / Europe/Rome)

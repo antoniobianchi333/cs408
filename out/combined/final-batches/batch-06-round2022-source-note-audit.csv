@@ -1,0 +1,5 @@
+batch,output_range,slides,soundtrack_present,one_separator,notes_9pt,original_suffix_result,api_revision,notes
+06,21-60,40,40,40,40,30 restored exact source notes; 10 source orders had blank notes (59-60 are blank by source; others in the range restored as keyed),vp0vE-AXEPlWcQ,"Source notes checked against local converted Keynote notes for orders 12-15 and 22, 24-27."
+06,81-121,41,41,41,41,41 restored/confirmed exact source notes,vp0vE-AXEPlWcQ,"Mutation Keynote orders 31-36, exact output mapping recorded in source map."
+06,122-160,39,39,39,39,open: original-note presence/absence keyed to slide order; no topic-based copy,vp0vE-AXEPlWcQ,Batch note suffixes are blank in this range; exact source-map reconciliation remains open.
+06,161-237,77,77,77,77,selected randomized Keynote notes restored/verified where source order is established; remaining selected endpoint notes unresolved,vp0vE-AXEPlWcQ,Exact known output/order mappings are documented in the local source map. Output 223 original note restored.

@@ -1,3 +1,5 @@
+**Historical report:** For live status, see the [README checkpoint](../../../README.md#current-project-status).
+
 # Batch 6 independent visual/source-fidelity estimate — Round 1992
 
 **Checked:** 2027-01-01 04:52 EST / 2027-01-01 10:52 CET (America/Indiana/Indianapolis / Europe/Rome)  
