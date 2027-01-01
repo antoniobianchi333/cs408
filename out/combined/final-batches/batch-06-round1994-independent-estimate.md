@@ -1,4 +1,6 @@
-# Batch 6 independent visual-fix estimate — Round 1994
+# Batch 6 independent visual-fix estimate — Round 1994 (historical, superseded by Round 1997)
+
+**Historical snapshot; current status:** See [Round 1997](batch-06-round1997-independent-estimate.md).
 
 **Checked:** 2027-01-01 05:31 EST / 2027-01-01 11:31 CET (America/Indiana/Indianapolis / Europe/Rome)  
 **Canonical WIP:** 237 slides, live Slides API revision `PwifjJBb3olzvQ`  

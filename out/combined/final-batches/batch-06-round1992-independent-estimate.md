@@ -1,4 +1,6 @@
-# Batch 6 independent visual/source-fidelity estimate — Round 1992
+# Batch 6 independent visual/source-fidelity estimate — Round 1992 (historical)
+
+**Historical snapshot; current status:** See [Round 1997](batch-06-round1997-independent-estimate.md).
 
 **Checked:** 2027-01-01 04:52 EST / 2027-01-01 10:52 CET (America/Indiana/Indianapolis / Europe/Rome)  
 **Canonical WIP:** 237 slides at Slides API revision `NKbQxNdFTzG2rw`  
