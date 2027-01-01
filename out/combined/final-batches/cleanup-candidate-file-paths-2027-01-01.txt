@@ -1,0 +1,3 @@
+# Cleanup candidate manifest — 2027-01-01
+# Exact absolute paths below. No files have been deleted; separate user approval is required.
+# Candidate files: 0; total bytes: 0.

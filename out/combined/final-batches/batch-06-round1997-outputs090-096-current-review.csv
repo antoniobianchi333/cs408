@@ -1,0 +1,8 @@
+batch,output_slide,native_slide_id,source_pdf_page,api_revision,visual_review_120dpi,source_and_fix_disposition
+06,90,b6r1541_order32_s0,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; no-mutant baseline. Guard examples fit and have no mutant-panel collision.","Source page 27 baseline; no visible layout fix currently outstanding."
+06,91,b6r1541_order32_s1,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; upper arrow state. Guard line is clear of the later mutant-panel area.","Source page 27 progressive state; no visible layout fix currently outstanding."
+06,92,b6r1541_order32_s2,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; upper arrow and M2 code panel. Guard line now stops before the M2 panel boundary.","29 pt local text-size correction verified in current render; no visible collision/overflow."
+06,93,b6r1541_order32_s3,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; M2 label state. Guard line now stops before the M2 panel boundary.","29 pt local text-size correction verified in current render; no visible collision/overflow."
+06,94,b6r1541_order32_s4,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; lower arrow state. Guard line now stops before the M2 panel boundary.","29 pt local text-size correction verified in current render; no visible collision/overflow."
+06,95,b6r1541_order32_s5,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; M3 code/label reveal after the M2 state. Guard line and all panel elements are readable/in bounds.","29 pt local text-size correction verified in current render; no visible collision/overflow."
+06,96,b6r1541_order32_s6,27,bo1r64o3v1scsw,"Fresh 237-page API PDF; final M3 label state. Guard line and all panel elements are readable/in bounds.","29 pt local text-size correction verified in current render; no visible collision/overflow."
