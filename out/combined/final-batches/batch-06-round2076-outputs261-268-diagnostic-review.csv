@@ -1,0 +1,9 @@
+output,native_slide_id,visual disposition,content disposition,sequence disposition
+261,p46_pilotcheck,"Readable full duplicate of completed Order 2 endpoint p46/output 163.",Duplicate; no unique content.,Retained diagnostic after content output 260.
+262,b6_order45_final_midterm,"Readable recap frame showing only the last bullet.",Superseded by repaired cumulative recap endpoint at output 260.,Retained diagnostic after content output 260.
+263,b6r2054o2s2_pilotcheck,"Readable and visually duplicate of b6r2054o2s2/output 158.",Duplicate of Order 2 state 2.,Retained diagnostic after content output 260.
+264,b6r2054o2s3_pilotcheck,"Readable and visually duplicate of b6r2054o2s3/output 159.",Duplicate of Order 2 state 3.,Retained diagnostic after content output 260.
+265,b6r2054o2s4_pilotcheck,"Readable and visually duplicate of b6r2054o2s4/output 160.",Duplicate of Order 2 state 4.,Retained diagnostic after content output 260.
+266,b6r2054o2s5_pilotcheck,"Readable and visually duplicate of b6r2054o2s5/output 161.",Duplicate of Order 2 state 5.,Retained diagnostic after content output 260.
+267,b6r2054o2s6_pilotcheck,"Readable and visually duplicate of b6r2054o2s6/output 162.",Duplicate of Order 2 state 6.,Retained diagnostic after content output 260.
+268,b6r2054o2s1_pilotcheck,"Readable and visually duplicate of b6r2054o2s1/output 157.",Duplicate of Order 2 state 1.,Retained diagnostic after content output 260.

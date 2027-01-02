@@ -1,0 +1,18 @@
+output,native_slide_id,source_pdf_page,source_build_state,visual_observation,disposition
+201,SLIDES_API1786966942_0,9,Order 9 state 1/5,Compute example and opening metrics introduction are readable and in bounds.,PASS; no conversion-only defect confirmed
+202,SLIDES_API1786966942_62,9,Order 9 state 2/5,First metric and two green result marks are readable and in bounds.,PASS; no conversion-only defect confirmed
+203,SLIDES_API1786966942_124,9,Order 9 state 3/5,All-use coverage statement and green emphasis are readable and in bounds.,PASS; no conversion-only defect confirmed
+204,SLIDES_API1786966942_186,9,Order 9 state 4/5,PIT result and question-state card are legible; card overlaps code area similarly to source composition.,PASS; source-like overlap no conversion-only defect confirmed
+205,SLIDES_API1786966942_248,9,Order 9 state 5/5,Question card is readable and in bounds; blank answer-card shape is present before answer reveal.,PASS; staged blank card preserved pending source-frame comparison
+206,p53,9,Selected page-9 endpoint,Question plus Answer Demo are present in current render; card/code and card/bullet overlaps resemble selected source page 9.,PASS; no conversion-only defect confirmed
+207,SLIDES_API11269375_0,10,Order 10 state 1/7,Implicit-oracle code baseline is readable and in bounds.,PASS; no conversion-only defect confirmed
+208,SLIDES_API11269375_31,10,Order 10 state 2/7,First arrow/check reveal is visible and in bounds.,PASS; no conversion-only defect confirmed
+209,SLIDES_API11269375_62,10,Order 10 state 3/7,Second arrow/check reveal is visible and in bounds.,PASS; no conversion-only defect confirmed
+210,SLIDES_API11269375_93,10,Order 10 state 4/7,Third arrow reveal is visible and in bounds.,PASS; no conversion-only defect confirmed
+211,SLIDES_API11269375_124,10,Order 10 state 5/7,First green check is visible beside its code position.,PASS; no conversion-only defect confirmed
+212,SLIDES_API11269375_155,10,Order 10 state 6/7,Top green check and lower red failure mark are visible and in bounds.,PASS; no conversion-only defect confirmed
+213,SLIDES_API11269375_186,10,Order 10 state 7/7,Three result marks are visible readable and in bounds.,PASS; no conversion-only defect confirmed
+214,p54,10,Selected page-10 endpoint,Endpoint key-idea banner and result marks fit within slide bounds.,PASS; no conversion-only defect confirmed
+215,b6r478_order11_question,11,Order 11 question-only state,Question card and two code examples are legible; source-native overlap retained.,PASS; no conversion-only defect confirmed
+216,p55,11,Order 11 answer endpoint,Answer Demo card is visible after question state; composition matches selected source frame.,PASS; no conversion-only defect confirmed
+217,p56,12,Selected page-12 endpoint,Permutation examples and key-idea panel are readable and in bounds; exact source-native overlaps remain visible.,PASS; no conversion-only defect confirmed

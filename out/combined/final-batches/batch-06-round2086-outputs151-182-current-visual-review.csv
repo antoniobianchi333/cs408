@@ -1,0 +1,33 @@
+output,native_slide_id,source_pdf_page,source_build_state,visual_observation,disposition
+151,p40,39,Selected Mutation Testing page 39,Spring Boot console/image is legible as source artwork and remains within slide bounds.,PASS; source artwork
+152,p41,40,Selected Mutation Testing page 40,Major website screenshot and title fit; small screenshot text is embedded source image.,PASS; source artwork
+153,p42,41,Selected Mutation Testing page 41,Mutation-testing pros/cons and workflow diagram are readable and in bounds.,PASS; no layout defect confirmed
+154,p43,42,Selected Mutation Testing page 42,Recap text readable with normal margins; no overflow.,PASS; no layout defect confirmed
+155,p44,,Generated Randomized Testing divider,Centered file/topic label on pale background; readable and in bounds.,PASS; generated divider
+156,p45,1,Randomized Testing title cover,Title and quotation fit over photo; source image is legible.,PASS; source cover
+157,b6r2054o2s1,,Order 2 cumulative state 1/6,Intentional instructional Game Plan state 1/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+158,b6r2054o2s2,,Order 2 cumulative state 2/6,Intentional instructional Game Plan state 2/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+159,b6r2054o2s3,,Order 2 cumulative state 3/6,Intentional instructional Game Plan state 3/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+160,b6r2054o2s4,,Order 2 cumulative state 4/6,Intentional instructional Game Plan state 4/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+161,b6r2054o2s5,,Order 2 cumulative state 5/6,Intentional instructional Game Plan state 5/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+162,b6r2054o2s6,,Order 2 cumulative state 6/6,Intentional instructional Game Plan state 6/6; readable and in bounds. Output 163 is the complete selected endpoint.,PASS; instructional cumulative state (not diagnostic)
+163,p46,2,Selected Randomized Testing page 2,Full Game Plan announcements are readable and in bounds.,PASS; endpoint
+164,b6o3s01,3,Order 3 state 1/11,Opening recap and first ingredient bullet are readable and in bounds.,PASS; cumulative state
+165,b6o3s02,3,Order 3 state 2/11,System Under Test bullet and panel added; readable and in bounds.,PASS; cumulative state
+166,b6o3s03,3,Order 3 state 3/11,Input-generator bullet added; readable and in bounds.,PASS; cumulative state
+167,b6o3s04,3,Order 3 state 4/11,Generated-input label/arrows and Black-Box flows visible and legible.,PASS; cumulative state
+168,b6o3s05,3,Order 3 state 5/11,Grey-Box panel and arrows added; readable/in bounds.,PASS; cumulative state
+169,b6o3s06,3,Order 3 state 6/11,White-Box panel and arrows added; readable/in bounds.,PASS; cumulative state
+170,b6o3s07,3,Order 3 state 7/11,Test-oracle bullet added; readable/in bounds.,PASS; cumulative state
+171,b6o3s08,3,Order 3 state 8/11,Oracle panels and pass/fail marks appear; readable/in bounds.,PASS; cumulative state
+172,b6o3s09,3,Order 3 state 9/11,Optional minimizers bullet appears; readable/in bounds.,PASS; cumulative state
+173,b6o3s10,3,Order 3 state 10/11,Shrinker arrows appear; readable/in bounds.,PASS; cumulative state
+174,b6o3s11,3,Order 3 state 11/11,Shrinker label appears; readable/in bounds.,PASS; cumulative state
+175,p47,3,Selected Randomized Testing page 3,Full recap endpoint with all diagram elements; readable and in bounds.,PASS; endpoint
+176,b6r1872o4s1,4,Order 4 state 1/3,Last Time arrow state; overlap with recap content matches source and is legible.,PASS; source-like composition
+177,b6r1872o4s2,4,Order 4 state 2/3,Today and Last Time arrows overlap source text as source composition; remain legible/in bounds.,PASS; source-like composition
+178,b6r1872o4s3,4,Order 4 state 3/3,Today/Last Time/Also Today arrows visible; source-like overlap remains legible/in bounds.,PASS; source-like composition
+179,p48,4,Selected Randomized Testing page 4,Complete annotated recap endpoint; readable all annotations within bounds.,PASS; endpoint
+180,b6p81state1,5,Order 5 state 1/2,Last Time Game Plan state is readable and in bounds.,PASS; cumulative state
+181,p49,5,Order 5 endpoint,Game Plan endpoint adds Today question; readable and in bounds.,PASS; endpoint
+182,p50,6,Selected Randomized Testing page 6,Automated Testing overview and embedded paper image fit; small paper text is source artwork.,PASS; source artwork

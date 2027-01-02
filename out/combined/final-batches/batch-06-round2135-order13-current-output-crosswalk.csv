@@ -1,0 +1,6 @@
+source_filename,source_order,source_slide_id,selected_source_pdf,selected_pdf_page,chunk_order,chunk_archive_id,current_output,current_slide_id,visible_state,evidence
+10-408st-randomized-testing.key,13,1305628,10-408st-randomized-testing.pdf,13,0,,218,r1891_o13_base,baseline before four source events,Round 2074 exact source-target ledger and current API outline revision pNSO9gam3lkiQQ.
+10-408st-randomized-testing.key,13,1305628,10-408st-randomized-testing.pdf,13,1,2099958,219,r1891_o13_python,Python random documentation,Round 2074: build 2099597/drawable 1781610; exact object match and source bbox.
+10-408st-randomized-testing.key,13,1305628,10-408st-randomized-testing.pdf,13,2,2099959,220,r1891_o13_python_java,Java Random reference added,Round 2074: build 2099598/drawable 1779796; exact object position and bbox.
+10-408st-randomized-testing.key,13,1305628,10-408st-randomized-testing.pdf,13,3,2099960,221,p57,C rand reference; selected page endpoint,Round 2074: build 2099599/drawable 1782532; exact object bbox and current selected endpoint.
+10-408st-randomized-testing.key,13,1305628,10-408st-randomized-testing.pdf,13,4,2214062,222,r1891_o13_code,editable no-crash code,Round 2074: build 2213472/drawable 2212481 maps to native code object b6r1891_o13_codebox.

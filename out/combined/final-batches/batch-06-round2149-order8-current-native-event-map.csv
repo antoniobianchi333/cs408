@@ -1,0 +1,10 @@
+source_chunk,chunk_archive_id,source_drawable_id,source_visible_change,current_output,current_slide_id,new_api_element_ids,visible_state,api_revision,evidence
+1,2160045,2143553,Initial definition and code setup,195,b6o8r1857_s1,"b6o8r1857_s1_i1;b6o8r1857_s1_i2;b6o8r1857_s1_i3;b6o8r1857_s1_i4",Hypothesis title and opening definition with source example,pNSO9gam3lkiQQ,Decoded Keynote audit plus current native API element delta from previous slide
+2,2160046,2143553,Framework heading,196,b6o8r1857_s2,"b6o8r1857_s2_i5;b6o8r1857_s2_i6",Adds “PBT frameworks exist for most mainstream languages”,pNSO9gam3lkiQQ,Decoded Keynote audit plus current native API element delta
+3,2160047,2143553,Whitespace paragraph; no visible change,,,,No new visible state,pNSO9gam3lkiQQ,Round 1857 decoded source text audit; no matching current output needed
+4,2160048,2143553,Whitespace paragraph; no visible change,,,,No new visible state,pNSO9gam3lkiQQ,Round 1857 decoded source text audit; no matching current output needed
+5,2160049,2143553,Whitespace paragraph; no visible change,,,,No new visible state,pNSO9gam3lkiQQ,Round 1857 decoded source text audit; no matching current output needed
+6,2160050,2143553,Hypothesis identification,197,b6o8r1857_s3,"b6o8r1857_s3_i7;b6o8r1857_s3_i8",Adds “Hypothesis is a PBT library for python where”,pNSO9gam3lkiQQ,Decoded Keynote audit plus current native API element delta
+7,2160051,2143553,Generated-input explanation,198,b6o8r1857_s4,"b6o8r1857_s4_i9;b6o8r1857_s4_i10;b6o8r1857_s4_i11",Adds that one property is checked against hundreds of generated inputs,pNSO9gam3lkiQQ,Decoded Keynote audit plus current native API element delta
+8,2160052,2143553,Strategies explanation,199,b6o8r1857_s5,"b6o8r1857_s5_i12;b6o8r1857_s5_i13",Adds that input generators are called strategies,pNSO9gam3lkiQQ,Decoded Keynote audit plus current native API element delta
+9,2160053,2143553,Shrinking explanation,200,p52,"SLIDES_API936715919_14;SLIDES_API936715919_15;SLIDES_API936715919_18",Adds that Hypothesis shrinks a failing test to its smallest failing version,pNSO9gam3lkiQQ,Selected source endpoint and current native API element delta

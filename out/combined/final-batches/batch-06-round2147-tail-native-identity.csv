@@ -1,0 +1,12 @@
+tail_output,tail_native_id,comparison_output,comparison_native_id,api_revision,comparison_result,evidence
+264,p46_pilotcheck,163,p46,pNSO9gam3lkiQQ,Same instructional text and element count; tiny transform precision differences; near-duplicate state,Fresh full Slides API object read at revision pNSO9gam3lkiQQ; exact tail placement is retained diagnostic copy after Order 45 output 263
+265,b6_order45_final_midterm,263,SLIDES_API1844760800_0,pNSO9gam3lkiQQ,Distinct composition; includes the final midterm-prep bullet as its own text object,Fresh full Slides API object read at revision pNSO9gam3lkiQQ; same final manual reveal as output 263, retained diagnostic copy
+266,b6r2054o2s2_pilotcheck,158,b6r2054o2s2,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+267,b6r2054o2s3_pilotcheck,159,b6r2054o2s3,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+268,b6r2054o2s4_pilotcheck,160,b6r2054o2s4,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+269,b6r2078_order45_state1,259,b6r2080_order45_state1,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+270,b6r2078_order45_state2,260,b6r2080_order45_state2,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+271,b6r2078_order45_state3,261,b6r2080_order45_state3,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+272,b6r2054o2s5_pilotcheck,161,b6r2054o2s5,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+273,b6r2054o2s6_pilotcheck,162,b6r2054o2s6,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ
+274,b6r2054o2s1_pilotcheck,157,b6r2054o2s1,pNSO9gam3lkiQQ,Exact native element content and geometry match,Fresh full Slides API object read at revision pNSO9gam3lkiQQ

@@ -1,0 +1,26 @@
+output,native_slide_id,source/build state,focused visual/source observation,result and remaining check
+33,b6p10s1,Order 14 diagram-only baseline; intro text intentionally withheld,"Mutation Testing title and underline are centered, readable, and within canvas.",PASS focused visual; confirm baseline event attribution separately.
+34,SLIDES_API1419_ORDER14_S1,Order 14 state 1/9,Opening definition text is readable and in bounds.,PASS focused visual; exact build chronology remains open.
+35,SLIDES_API1419_ORDER14_S2,Order 14 state 2/9,Adds first explanation paragraph; prior title/text remain readable and in bounds.,PASS focused visual; exact build chronology remains open.
+36,b6r1424_o14_s03,Order 14 state 3/9,Adds the Program Mutator label; content is readable and within canvas.,PASS focused visual; exact build chronology remains open.
+37,b6r1424_o14_s05,Order 14 state 4/9,Adds program/flow elements; labels and arrow remain legible and in bounds.,PASS focused visual; source event mapping remains open.
+38,b6r1424_o14_s06,Order 14 state 5/9,Adds the faulty-mutants label; composition remains readable and in bounds.,PASS focused visual; source event mapping remains open.
+39,b6r1424_o14_s07,Order 14 state 6/9,Adds the second explanatory paragraph; readable and in bounds.,PASS focused visual; source event mapping remains open.
+40,b6r1424_o14_s08,Order 14 state 7/9,Adds Test Runner and connectors; diagram labels/arrows remain distinct.,PASS focused visual; source event mapping remains open.
+41,b6r1424_o14_s09,Order 14 state 8/9,Adds Same Result and Coverage Report; full diagram remains legible and in bounds.,PASS focused visual; source event mapping remains open.
+42,p10,Order 14 selected static endpoint; source page 9,Six intro lines and complete workflow diagram fit within canvas and remain readable.,PASS focused visual; exact source/build chronology remains open.
+43,p11,Order 15 selected static endpoint; source page 10,Two question cards overlap mutant code panels; exact selected source page shows the same overlap and readable code.,"PASS focused visual/source; overlap is source-authentic, no conversion repair."
+44,p12,Order 16 selected meme frame; source page 11,Source meme artwork is preserved and contained within the slide.,PASS focused visual; compare source artwork if needed for pixel-level fidelity.
+45,p13,Order 17 selected meme frame; source page 12,Cumulative meme panels remain legible and in bounds.,PASS focused visual; source artwork preserved.
+46,p14,Order 18 selected meme frame; source page 13,Four-panel meme is contained and legible; no overflow observed.,PASS focused visual; source artwork preserved.
+47,p15,Order 19 selected meme frame; source page 14,Three-panel meme arrangement remains contained and legible.,PASS focused visual; source artwork preserved.
+48,r1362_order20_question_state,Order 20 state 1/3; source page 15,"Question, code panel, and test marks are readable and within canvas.",PASS focused visual; progression mapping remains open.
+49,r1362_order20_coupling_state,Order 20 state 2/3; source page 15,Coupling Effect paragraph/citation and code panel are readable and in bounds.,PASS focused visual; progression mapping remains open.
+50,p16,Order 20 selected static endpoint; source page 15,Completed explanation and citations fit; no clipping or collision observed.,PASS focused visual; exact endpoint/build relationship remains open.
+51,p17,Order 21 callout endpoint; source page 16,Blue arrow callout overlaps title/body text as in selected source page 16; callout text is legible.,"PASS focused visual/source; overlap is source-authentic, no conversion repair."
+52,SLIDES_API1634936374_0,Order 22 state 1/4,"Baseline text, tests, and code regions are readable and in bounds.",PASS focused visual; exact chronology audit remains open.
+53,SLIDES_API1634936374_103,Order 22 state 2/4,Original code appears; code and tests are legible and in bounds.,PASS focused visual; exact chronology audit remains open.
+54,SLIDES_API1634936374_206,Order 22 state 3/4,M1 result marks are visible; no clipping or overlap obscures content.,PASS focused visual; exact chronology audit remains open.
+55,SLIDES_API1634936374_309,Order 22 state 4/4,M2 result marks are visible; content remains readable and in bounds.,PASS focused visual; exact chronology audit remains open.
+56,p18,Order 22 selected endpoint; source page 17,Complete coupling example is legible and within canvas.,PASS focused visual; source/build endpoint relationship remains open.
+57,p19,Order 23 selected endpoint; source page 18,Two blue arrow callouts overlap body text and test examples as on the selected source; their text remains legible.,PASS focused visual/source; overlaps are source-authentic.

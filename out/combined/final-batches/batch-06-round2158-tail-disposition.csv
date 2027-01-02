@@ -1,0 +1,4 @@
+output,native_slide_id,api_revision,source_order,relation,disposition,evidence
+263,SLIDES_API1844760800_0,pNSO9gam3lkiQQ,45,Final manual reveal after selected endpoint output 262; separate text element adds “But mostly midterm prep”,Retain as canonical Order 45 final reveal,Per-slide Slides API object read; matched against retained Order 45 crosswalk and output 265
+264,p46_pilotcheck,pNSO9gam3lkiQQ,2,Near-duplicate of output 163 with same instructional content/count and tiny transform precision differences,Retain as diagnostic copy,Round 2147 full native-object comparison and current tail position cross-check
+265,b6_order45_final_midterm,pNSO9gam3lkiQQ,45,Duplicate of final manual reveal at output 263,Retain as diagnostic copy,Per-slide Slides API object read; text and distinct final reveal match output 263

@@ -1,0 +1,23 @@
+output,slide_id,source_pdf_page,source/build state,exact-current visual/source observation,result
+218,r1891_o13_base,13,Order 13 baseline,Readable title/body/code and in-bounds documentation images; source chronology across four events remains unresolved,No visual defect confirmed
+219,r1891_o13_python,13,Order 13 Python reference reveal,Python reference image and baseline are legible and within bounds,No visual defect confirmed
+220,r1891_o13_python_java,13,Order 13 Java reference reveal,Python and Java references are legible and within bounds,No visual defect confirmed
+221,p57,13,Selected source endpoint before code reveal,References match source composition and remain in bounds,No visual defect confirmed
+222,r1891_o13_code,13,Editable no-crash test code reveal,Code is legible and inside its frame; source event-to-frame attribution remains open,No visual defect confirmed
+223,r1891_o14_base,14,Structured Inputs baseline,Title/tree are readable and in bounds,No visual defect confirmed
+224,r1891_o14_s1,14,Order 14 reveal 1/6,Adds “But: We care about more things than integers”; readable/in bounds,No visual defect confirmed
+225,r1891_o14_s2,14,Order 14 reveal 2/6,Adds Lists; cumulative content readable/in bounds,No visual defect confirmed
+226,r1891_o14_s3,14,Order 14 reveal 3/6,Adds Tuples; cumulative content readable/in bounds,No visual defect confirmed
+227,r1891_o14_s4,14,Order 14 reveal 4/6,Adds Strings; cumulative content readable/in bounds,No visual defect confirmed
+228,r1891_o14_s5,14,Order 14 reveal 5/6,Adds Trees; cumulative content readable/in bounds,No visual defect confirmed
+229,r1891_o14_s6,14,Order 14 reveal 6/6,Adds question card; readable/in bounds,Source Order 14 mapping resolved against seven source chunks; no visual defect confirmed
+230,p58,14,Selected endpoint,Question and answer cards plus tree are readable/in bounds,No visual defect confirmed; Order 14 mapping resolved
+231,b6r1341_o15_state00,15,Order 15 title baseline,Title only, readable/in bounds,No visual defect confirmed; Order 15 chunk 1
+232,b6r1341_o15_state01,15,Order 15 reveal 1/6,Adds structured-input motivation; readable/in bounds,No visual defect confirmed; Order 15 chunk 2
+233,b6r1341_o15_state02,15,Order 15 reveal 2/6,Adds recursive construction recipe; readable/in bounds,No visual defect confirmed; Order 15 chunk 3
+234,b6r1341_o15_state03,15,Order 15 reveal 3/6,Adds binary-tree example; readable/in bounds,No visual defect confirmed; Order 15 chunk 4
+235,b6r1341_o15_state04,15,Order 15 reveal 4/6,Adds internal-node option; readable/in bounds,No visual defect confirmed; Order 15 chunk 5
+236,b6r1341_o15_state05,15,Order 15 reveal 5/6,Adds leaf option; readable/in bounds,No visual defect confirmed; Order 15 chunk 6
+237,b6r1341_o15_observe_reveal,15,Order 15 reveal 6/6,Adds recursive coin-choice generator statement; readable/in bounds,No visual defect confirmed; Order 15 all-at-once endpoint
+238,p59,16,Selected Hypothesis Strategies baseline,Code and tree diagram are readable and in bounds,Order 16 all-at-once event; source-native overlap
+239,p60,16,Order 16 all-at-once Observe callout,Callout overlaps code exactly as in selected source page 16; layout remains in bounds,Source-native overlap; no conversion repair indicated

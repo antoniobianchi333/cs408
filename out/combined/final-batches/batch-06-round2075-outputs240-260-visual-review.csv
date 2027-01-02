@@ -1,0 +1,22 @@
+output,native_slide_id,source_pdf_page,source/build state,exact-current visual/source observation,result
+240,p61,17,Order 17 / selected source p61,"Code and Java Random documentation image are legible and in bounds; matches source page 17.",No conversion-only visual defect confirmed
+241,p62,18,Order 18 / selected source p62,"Precondition state is legible and in bounds; matches source page 18.",No conversion-only visual defect confirmed
+242,SLIDES_API1680181094_0,19,Order 19 event 1/2 before table,"Explanatory text is legible; table is absent as expected before event 2.",No conversion-only visual defect confirmed
+243,p63,19,Order 19 selected endpoint event 2,"Table is legible and in bounds. Close spacing with preceding bullet is also present in source.",No conversion-only visual defect confirmed
+244,b6_order20_question_only_final,20,Order 20 question-only state,"Rotated question card overlaps body/table but remains in bounds and matches source composition.",Source-native overlap; no conversion repair indicated
+245,p64,20,Order 20 question-and-answer endpoint,"Question and answer cards overlap body/table as in source; card text is readable.",Source-native overlap; no conversion repair indicated
+246,p65,21,Selected custom-generator solution,"Body/code and Java Random image are readable and in bounds; tiny screenshot is source-native.",No conversion-only visual defect confirmed
+247,SLIDES_API1098569391_128,22,Order 24 cumulative state 1/6,"First recap point and diagram are readable and in bounds.",No conversion-only visual defect confirmed
+248,SLIDES_API1098569391_96,22,Order 24 cumulative state 2/6,"Permissive-precondition point is readable; cumulative state is present.",No conversion-only visual defect confirmed
+249,SLIDES_API1098569391_64,22,Order 24 cumulative state 3/6,"Strict-precondition point is readable and in bounds.",No conversion-only visual defect confirmed
+250,SLIDES_API1098569391_32,22,Order 24 cumulative state 4/6,"Structured-datatype heading is readable and in bounds.",No conversion-only visual defect confirmed
+251,SLIDES_API1098569391_0,22,Order 24 cumulative state 5/6,"Constructor point is visible, readable, and in bounds.",No conversion-only visual defect confirmed
+252,p66,22,Order 24 selected endpoint,"Recap text and tree-generator diagram are readable and in bounds; matches source page 22.",No conversion-only visual defect confirmed
+253,SLIDES_API1423648454_100,23,Order 25 cumulative code state 1/4,"First code line appears in panel, readable and in bounds.",No conversion-only visual defect confirmed
+254,SLIDES_API1423648454_50,23,Order 25 cumulative code state 2/4,"First two code lines are visible, readable, and in bounds.",No conversion-only visual defect confirmed
+255,SLIDES_API1423648454_0,23,Order 25 cumulative code state 3/4,"First three code lines are visible, readable, and in bounds.",No conversion-only visual defect confirmed
+256,p67,23,Order 25 selected endpoint,"Complete code and prompt are readable and in bounds; matches source page 23.",No conversion-only visual defect confirmed
+257,b6p67_myturn,23,Order 26 supplemental solution,"BST-generator solution code is readable and in bounds.",No conversion-only visual defect confirmed
+258,p68,24,Order 27 shrinking slide,"Question/answer cards overlap diagram/body as on source page 24; card text is readable.",Source-native overlap; no conversion repair indicated
+259,p69,25,Order 27 completed recap endpoint,"Recap text and hierarchy are readable and within bounds; matches source page 25.",No conversion-only visual defect confirmed
+260,SLIDES_API1844760800_0,25,Order 45 repaired endpoint,"Added midterm-prep bullet is readable and in bounds.",No conversion-only visual defect confirmed

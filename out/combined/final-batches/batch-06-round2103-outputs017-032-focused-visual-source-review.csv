@@ -1,0 +1,17 @@
+output,native_slide_id,source/build state,focused visual/source observation,result and remaining check
+17,r1720_o10_s3,Order 10 cumulative state 3/7; source page 5,Code and Big Idea/Today content remain legible and in bounds.,PASS focused visual; exact build-event chronology remains open.
+18,r1720_o10_s4,Order 10 cumulative state 4/7; source page 5,Adds the “buggy program under test” statement; all text remains legible and in bounds.,PASS focused visual; exact build-event chronology remains open.
+19,r1720_o10_s5,Order 10 cumulative state 5/7; source page 5,Adds the invalid-inputs statement; prior content persists and is in bounds.,PASS focused visual; exact build-event chronology remains open.
+20,r1720_o10_s6,Order 10 cumulative state 6/7; source page 5,Adds the holiday-toy example; the dense text is readable and within the canvas.,PASS focused visual; compare exact source build event separately.
+21,r1720_o10_s7,Order 10 cumulative state 7/7; source page 5,Source strike-through over holiday-toy line is preserved; readable and in bounds.,PASS focused visual; strike-through is source-authentic.
+22,p6,Order 10 selected static endpoint; source page 5,Endpoint text and strike-through are readable and in bounds.,PASS focused visual/source endpoint; sequence chronology remains open.
+23,b6p7state1,Order 11 baseline; source page 6,"Original min code, three test inputs, and prompt are readable and in bounds.",PASS focused visual; exact build-event chronology remains open.
+24,b6p7state2,Order 11 state 2/3; source page 7,M1 and M2 panels appear; text/code remain readable and in bounds.,PASS focused visual; exact build-event chronology remains open.
+25,b6p7state3,Order 11 state 3/3; source page 8,"M1, M2, and M3 panels are readable and in bounds.",PASS focused visual; exact build-event chronology remains open.
+26,p7,Order 11 selected endpoint; source page 9,Complete mutant/test composition is readable and in bounds.,PASS focused visual; source/build endpoint comparison remains open.
+27,b6p8state1,Order 12 baseline; source page 7,Original and three mutant code panels plus tests are visible; no result marks; all readable/in bounds.,PASS focused visual; intended pre-result state retained.
+28,b6p8state2,Order 12 state 2/3; source page 7,M1/M2 result marks visible and M3 withheld; content remains readable/in bounds.,PASS focused visual; intended cumulative state retained.
+29,b6p8state3,Order 12 state 3/3; source page 7,All three result groups visible; panels remain readable/in bounds.,PASS focused visual; intended cumulative state retained.
+30,p8,Order 12 selected endpoint; source page 7,Complete result frame is readable and in bounds.,PASS focused visual; source/build endpoint comparison remains open.
+31,b6p9state1,Order 13 baseline; source page 8,Baseline prompt and code/result panels are readable and in bounds.,PASS focused visual; intended pre-callout state retained.
+32,p9,Order 13 final Observe-callout endpoint; source page 8,Observe callout is fully inside canvas and legible; panels remain visible.,PASS focused visual; source/build endpoint comparison remains open.

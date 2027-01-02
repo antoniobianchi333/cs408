@@ -1,6 +1,29 @@
 **Live project status:** See the authoritative Batch 6 checkpoint in the [README](../README.md#current-project-status) and the Drive [`STATUS`](https://docs.google.com/document/d/1TAFn9A9Nkkr8YU8R0Hpfge4Q7MBOvBPT4F7XHiDG9UU/edit). Dated records below retain historical evidence.
 
-**Batch 6 live checkpoint — 2027-01-01 14:36 EST / 2027-01-01 20:36 CET (America/Indiana/Indianapolis / Europe/Rome):** The canonical WIP has 245 slides at Slides API revision `EtVAl4-fpifdgw`; its 245-row local source map matches live IDs/order. Current work is conversion review and source/build reconciliation; Pass 2 soundtrack writing and accuracy review are deferred. Fresh API-export tail screening covered outputs 209–245. Full-size inspection of outputs 237–238 beside selected source PDF page 20 did not establish a current-revision geometry defect because output 237 is question-only while the endpoint contains both cards. Historical source-native-overlap reviews remain a lead, not a current exact-source proof. No slide edit was made. Outputs 209–245 have screen-level or prior targeted evidence; source/build chronology and exact coverage still need reconciliation. Source/build chronology, remaining detailed visual checks, package/order QA, and independent acceptance remain open. No files were deleted. See [Round 2040](combined/SLIDE_CONVERSION.md#batch-6-round-2040--tail-screen-and-page-20-comparison-remains-open), [focused review](combined/final-batches/batch-06-round2040-tail-237-238-source-visual-review.csv), and [source map](combined/final-batches/batch-06-wip-source-map.csv).
+**Batch 6 live checkpoint — 2027-01-02 04:38 EST / 2027-01-02 10:38 CET (America/Indiana/Indianapolis / Europe/Rome):** Canonical WIP remains 274 Slides API slides at revision `n6fDXQhTNAIZsA`. Order 19 outputs 242–243 correspond to its explanation and automatic table-appearance events. The explanation’s four progressive paragraphs and source title are mapped to live editable elements; the selected endpoint’s 40 table-cell text objects match the 10×4 source values, including 786/4,000 = 19.7%. Exact source/API cell geometry and styling and full explanation frame/run comparison remain open. Orders 17–18 still need per-line geometry/font and small-object/run comparison. Batch-wide Pass 1 still requires remaining source/object/event mapping, native order/tail reconciliation, package QA, independent full-batch review, findings resolution, and acceptance. Soundtrack writing/checking remain Pass 2 and outside current work. No files were deleted. See [Round 2246](combined/SLIDE_CONVERSION.md#batch-6-round-2246--order-19-table-and-reveal-correspondence) and the [Order 19 map](combined/final-batches/batch-06-round2175-order19-source-object-map.csv).
+**Batch 6 Round 2238:** Order 11 title/prompt, mystery-code lines, redaction overlays, question card, and answer card are mapped to live API elements. The two card frames match their source geometry; question text concatenates exactly across editable lines and Answer: Demo! is present on output 216. Remaining Pass 1 work and the 274-slide API revision remain as checkpointed above; soundtrack stays Pass 2. See the [Order 11 source-object map](combined/final-batches/batch-06-round2167-order11-source-object-map.csv) and [Round 2238](combined/SLIDE_CONVERSION.md#batch-6-round-2238--order-11-source-object-and-card-mapping).
+**Batch 6 Round 2239:** Order 12 title, prompt, divider, both permutation-property examples, and Key Idea are mapped to editable API text objects at the current revision. Source order and wording match; full geometry/grouping review remains open. See the [Order 12 source-object map](combined/final-batches/batch-06-round2168-order12-source-object-map.csv). Soundtrack notes remain Pass 2 work.
+**Batch 6 Round 2240:** Order 13 title/body, Python/Java/C reference images, and output 222 code are mapped to current API elements. Image resources match in reveal order, code frame is within 120 EMU of source, and the title rule is 17,700 EMU shorter. See the [Order 13 source-object map](combined/final-batches/batch-06-round2169-order13-source-object-map.csv). Pass 2 remains separate.
+**Batch 6 Round 2241:** Order 14’s title, cumulative structured-type list, question and answer cards, and tree image map to current API elements. Both card frames and the tree image match source frames; Answer text is legible but its box is shifted from the source text frame. See the [Order 14 source-object map](combined/final-batches/batch-06-round2170-order14-source-object-map.csv). Soundtrack work remains Pass 2.
+**Batch 6 Round 2243:** Compared Order 16 output 239 with exact source PDF page 16. The large tilted Observe card crossing the code panel is present in both source and API render, so the overlap is source-native. Source callout text maps to editable API text with emphasis preserved. See the [Order 16 map](combined/final-batches/batch-06-round2172-order16-source-object-map.csv). Pass 2 remains separate.
+**Batch 6 Round 2129 update — 2027-01-01 21:49 EST / 2027-01-02 03:49 CET:** Resolved Order 5's apparent ID mismatch by checking source filenames: `1720828` is Order 5 in the randomized-testing Keynote and separately appears as Order 3 in the Mutation Testing Keynote. The randomized audit records one build event, manual chunk 1 → output 180 Last Time state and automatic chunk 2 → output 181 Today endpoint. Updated the map and inventory and added the two-row crosswalk. Next audit Order 6. Pass 2 soundtrack work remains excluded.
+**Batch 6 Round 2130 update — 2027-01-01 21:51 EST / 2027-01-02 03:51 CET:** Order 6 source ID `2209768` has zero decoded builds and maps to the static Automated Testing overview at output 182. Corrected stale source-map positions for Order 7: 12 states map to outputs 183–194, ending with selected endpoint `p51`. Map and inventory updated; [Order 6 crosswalk](combined/final-batches/batch-06-round2130-order6-current-output-crosswalk.csv) added. Next audit Order 8. Pass 2 remains excluded.
+**Batch 6 Round 2131 update — 2027-01-01 21:53 EST / 2027-01-02 03:53 CET:** Reconciled Order 8’s nine chunks with current API outputs 195–200: five cumulative visible states at 195–199, then endpoint `p52` at 200 adding shrinking. Chunks 3–5 have no visible change. Corrected stale map and inventory. Next audit Order 9; Pass 2 remains excluded.
+**Batch 6 Round 2132 update — 2027-01-01 21:55 EST / 2027-01-02 03:55 CET:** Order 9’s ten chunks map to six current states 201–206: baseline (chunks 1–2), paired arrows/checks (3–6), all-use (7), PIT (8), Question (9), and Answer (10) at endpoint `p53`. Map and inventory refreshed; [10-row crosswalk](combined/final-batches/batch-06-round2132-order9-current-output-crosswalk.csv) added. Next audit Order 10. Pass 2 excluded.
+**Batch 6 Round 2133 update — 2027-01-01 21:57 EST / 2027-01-02 03:57 CET:** Mapped Order 10’s seven chunks to the baseline output 207 plus result states 208–213; selected page-10 endpoint `p54` is output 214 with the completed Key Idea. Updated current map/inventory and added the [seven-row crosswalk](combined/final-batches/batch-06-round2133-order10-current-output-crosswalk.csv). Next audit Order 11. Pass 2 excluded.
+**Batch 6 Round 2134 update — 2027-01-01 21:59 EST / 2027-01-02 03:59 CET:** Order 11’s two chunks map to question-only/answer outputs 215–216. Order 12’s one all-at-once chunk maps to selected permutation-property endpoint 217. Corrected map/inventory and added a [combined crosswalk](combined/final-batches/batch-06-round2134-orders11-12-current-output-crosswalk.csv). Next audit Order 13; Pass 2 excluded.
+**Batch 6 Order 13 correction:** Round 2074 confirms baseline output 218; source chunks 1–3 map to Python, Java Random and C `rand()` references at 219–221; chunk 4 maps to editable no-crash code at 222. Output 221/p57 is the selected endpoint. This corrects the initial Round 2135 summary; see the [five-row crosswalk](combined/final-batches/batch-06-round2135-order13-current-output-crosswalk.csv).
+**Batch 6 Round 2136 update — 2027-01-01 22:03 EST / 2027-01-02 04:03 CET:** Orders 14–16 are reconciled to outputs 223–239: Order 14 baseline plus seven steps through Answer; Order 15 title baseline plus six text reveals and the tree-code endpoint; Order 16 Observe callout at 239. Corrected current map/inventory and added [combined crosswalk](combined/final-batches/batch-06-round2136-orders14-16-current-output-crosswalk.csv). Next audit Orders 17–18. Pass 2 excluded.
+**Batch 6 Round 2137 update — 2027-01-01 22:05 EST / 2027-01-02 04:05 CET:** Orders 17–21 map to outputs 240–246: single endpoints 240/241, Order 19 table baseline/populated state 242/243, Order 20 question/answer 244/245, and Order 21 solution 246. Refreshed map/inventory and created the [crosswalk](combined/final-batches/batch-06-round2137-orders17-21-current-output-crosswalk.csv). Orders 22–23 skipped; next audit Orders 24–28 and tail. Pass 2 excluded.
+**Batch 6 Round 2138 correction:** Orders 24–27 map to outputs 247–258. Order 28 is skipped. Outputs 259–263 belong to supplemental Order 45/source 1962841; 262 is the selected page-25 endpoint and 263 adds midterm prep. This corrects the earlier Round 2138 report, which wrongly assigned the recap to Order 28. See Round 2087/951; preserve all.
+**Batch 6 Round 2149 — Order 8 native event mapping:** Mapped decoded source chunks to current API additions at outputs 195–200. Chunks 3–5 add whitespace only; chunks 1, 2, and 6–9 map to six visible states. API element IDs for each newly added visible group are recorded. Order 8 event/state mapping is closed; source-PPTX object IDs and full-deck identity remain open. See the [nine-row event map](combined/final-batches/batch-06-round2149-order8-current-native-event-map.csv).
+
+**Batch 6 Round 2148 — Order 7 native object identity:** Slides API image elements at outputs 187, 189, 191, and 193 match source PPTX picture objects 347, 345, 346, and 348 within 0.290 pt. Source drawables 2143534, 2143529, 2143533, and 2143547 are verified at the expected reveal positions. Order 7's logo identity gate is closed; full-deck native identity remains open. See the [four-row API element ledger](combined/final-batches/batch-06-round2148-order7-api-element-identity.csv).
+
+**Batch 6 Round 2147 tail follow-up:** Current API evidence confirms 266–274 are native duplicates of earlier slides; 264 is a near-duplicate of 163; and 265 repeats Order 45's final reveal at 263. Output 263 follows the selected recap endpoint 262. The extra copies remain preserved as diagnostic tail slides pending full native order/package QA; no slide was removed. See the [11-row ledger](combined/final-batches/batch-06-round2147-tail-native-identity.csv).
+
+**Historical checkpoint — 2027-01-01 16:34 EST / 22:34 CET:** Superseded by the 17:00 / 23:00 Batch 6 checkpoint above; the 258-slide revision and 251–253 copy descriptions are no longer current.
+
 **Historical record note:** Round/checkpoint entries below preserve evidence at the revision and time stated. Terms such as “current” inside an older round refer to that round’s inspected revision; they do not supersede this live checkpoint.
 
 **No file deletion outside an approved cleanup — reaffirmed 2026-12-31:** Never delete, trash, unlink, or otherwise remove a local or Google Drive project file during ordinary work, troubleshooting, failed operations, or review. Keep temporary, failed, zero-byte, duplicate, obsolete, and superseded files, including files created by the assistant. Deletion is allowed only after the user explicitly requests a cleanup, receives the exact full-path manifest, and separately approves those exact paths. Then remove only the approved paths and retain the manifest. A cleanup request or list alone is not permission. Do not run `rm`, `unlink`, Drive trash/delete, or any equivalent removal outside that procedure.
@@ -24,6 +47,97 @@ The earlier disk-space and API-render snapshot is superseded by the current Roun
 This checkpoint is historical and superseded by the current plan checkpoint at the top of this file.
 
 
+## Immediate next steps — Batch 6 conversion work (Pass 2 excluded)
+
+1. Complete source-event-to-output and native object-identity reconciliation
+   for all selected material. Inventory pointers for Orders 1–3 and
+   crosswalks through Order 27 were corrected/rechecked in Rounds 2140–2157;
+   Round 2157 rechecks Orders 24–27 against current API outputs 247–258.
+   Round 2156 rechecks Orders 17–21 against current API output 240–246.
+   Round 2155 closes Order 15's visible state mapping at outputs 231–238 and
+   confirms Order 16's static baseline at 239.
+   Round 2154 closes Order 14's visible event/state mapping at outputs 223–230.
+   Round 2153 closes Order 13's visible event/state mapping at outputs 218–222.
+   Round 2152 closes Order 11's question/answer states and Order 12's endpoint
+   at outputs 215–217.
+   Round 2151 closes Order 10's visible event/state mapping at outputs 207–214.
+   Round 2150 closes Order 9's visible event/state mapping at outputs 201–206
+   and corrects stale inventory positions. Round 2149 closes Order 8's visible event/state mapping and records current
+   API element additions, while source-PPTX object identity remains open.
+   Round 2148 closes Order 7 logo identity.
+   Order 28 is skipped. Round 2143 reconciles Order 45's nine manual chunks
+   to grouped states 259–263. Round 2147 confirms tail outputs 266–274 are
+   exact native duplicates, 264 is a near-match, and 265 repeats the distinct
+   final reveal at 263. Tail source/event identity is classified; preserve all
+   tail slides pending overall native-order/package QA. Do not delete duplicates
+   or near-duplicates.
+   Output 155’s divider role and output 257’s supplemental-answer fit are
+   already resolved. Order 45’s grouped cumulative states are an intentional
+   static conversion choice; exact source playback grouping is unavailable.
+2. Run the full native slide order/map/package checks. Investigate the prior
+   connected Slides API PPTX-export 403; do not claim package verification
+   until API evidence succeeds.
+3. Perform an independent full-batch visual review against the current live
+   API revision, collect concrete defects, repair and re-render as needed.
+4. Keep Batch 6 WIP until source/order, package, independent-review, and
+   acceptance gates pass. Soundtrack writing and accuracy review are Pass 2,
+   not part of this current conversion pass.
+
+**Batch 6 Round 2123:** Reconciled the current open-work list against the live
+source map and the latest randomized-order inventory. Closed output 155’s
+divider-role question, output 257’s source-size/fit question, and Order 45’s
+exact-frame-grouping question (the five grouped cumulative states are an
+intentional conversion choice, and decoded source chronology does not expose
+the same intermediate grouping). The Round 2123 Slides API outline also
+confirmed output 242 as Order 19’s table build state, outputs 247–251 as
+Order 24 recap states, and outputs 253–255 as Order 25 code reveals; the
+stale diagnostic labels were corrected in the 274-row source map.
+
+**Batch 6 Round 2124:** Updated the randomized-order inventory for the current
+output sequence: Orders 17–21 map to outputs 240–246; Orders 22–23 are
+skipped; Order 24 maps to outputs 247–252; Order 25 maps to 253–256; Order 26
+is supplemental output 257; and Order 27 is composed at output 258. Retried
+the direct connected Drive API PPTX export for the current canonical deck; it
+returned HTTP 403 Forbidden again, with no package bytes returned. Do not use
+a URL fallback. Package verification remains open. The 274-slide WIP remains
+unaccepted pending the complete source event-to-output crosswalk, final
+diagnostic disposition, native order/package QA, independent full-batch
+review, and acceptance checks. Pass 2 soundtrack writing and accuracy review
+are excluded.
+
+**Batch 6 Round 2125 (tail conclusion corrected by Round 2141):** Re-read the
+live 274-slide outline and verified all source-map IDs. Current text comparison
+shows all eleven tail slides duplicate earlier states: 264, 266–268, 272–274
+match outputs 157–163; 269–271 match 259–261; and 265 matches 263. Preserve
+all pending order/package disposition. Event-to-output reconciliation is
+incomplete. PPTX export via Drive API returned 403 in Round 2124, so package
+verification is open. Independent review and acceptance remain open. Pass 2
+excluded.
+
+**Batch 6 Round 2126:** Reconciled Order 2’s seven manually triggered
+paragraph chunks with cumulative API text on outputs 157–163. Each state adds
+the corresponding announcement in order; the selected endpoint adds the
+final Homework 3 solutions announcement. This order’s event crosswalk is now
+closed. Continue at Order 3. No slide content changed; Pass 2 excluded.
+
+**Batch 6 Round 2127:** Mapped Order 3’s eleven source reveal states to
+outputs 164–174, followed by selected endpoint p47 at output 175. The current
+Slides API text confirms the cumulative additions; source chunk IDs and
+automatic groupings are in the Round 2127 crosswalk. Continue at Order 4.
+
+**Batch 6 Round 2128:** Reconciled Order 4 to current outputs 176–179. The
+source event chunk order 1, 3, 2 yields visible states Last Time, Today!,
+and Also Today!, followed by selected endpoint p48. Round 2018 visual repair
+evidence confirms the cumulative states; current API visual review covers
+these positions. Continue at Order 5.
+
+**Batch 6 Round 2122:** Live API confirms 274 slides at `pNSO9gam3lkiQQ`.
+Current-revision renders for outputs 161–239 and 259–274 were individually
+reviewed; no conversion-only layout defect was confirmed. The visual review
+now covers all 274 outputs. Output 174’s Shrinker label is on-canvas and within
+its frame. See the [95-row ledger](combined/final-batches/batch-06-round2122-outputs161-239-and259-274-current-visual-review.csv)
+and [conversion record](combined/SLIDE_CONVERSION.md#batch-6-round-2122--current-revision-visual-review-of-outputs-161239-and-259274).
+
 ## Historical checkpoint — 2026-12-24, Round 993
 
 **Live STATUS cadence:** Update the Google Drive `STATUS` document about once per hour during sustained work and after major milestones. Its first line must be `Last updated:` followed by the current local date/time and named zone for Indianapolis (`America/Indiana/Indianapolis`) and Italy (`Europe/Rome`). Keep those two times synchronized with the document edit and verify the first line by reading the document back through the Docs API. Per the user's later request, keep STATUS short: a current dual-zone timestamp, permissions/usage fields, concise Batch 6 checkpoint and links to README, this plan, MANUALLYCONVERT, and the Drive runbook. Do not append full local documents. Preserve the detailed records locally.
@@ -32,12 +146,12 @@ The active objective remains all 16 batches. Drive root previously verified the 
 
 ## Immediate next steps — Batch 6 remains WIP
 
-1. Continue current API visual/source review from output 130 and reconcile the remaining source/build map entries, beginning with the exact build-state attribution noted at output 124.
-2. Fix confirmed conversion defects and keep the source map synchronized to the 245-slide live API order; Pass 2 soundtrack accuracy remains deferred.
-3. Complete package/order validation and an independent acceptance review. Pass 2 soundtrack writing and accuracy review is deferred until conversion acceptance.
-4. After Batch 6 is accepted, continue with the remaining WIP batches in numerical order, keeping partial or intermediate decks in Drive `Pilots`.
+1. Continue detailed source/build reconciliation and current-revision visual review for ranges not yet individually checked. Output 253 is a retained partial diagnostic that approaches the lower frame edge; resolve its source/build state and intended fit without deleting it. Preserve all other diagnostics pending disposition.
+2. Order 45’s nine chunk-to-paragraph mappings are reconciled; index 8 is a numbering gap. Keep outputs 259–263 and preserve diagnostics 269–271. The decoded build audit does not expose intermediate frame grouping beyond the selected endpoint, so exact source-frame grouping remains open.
+3. Synchronize the 274-row map after each API revision. Complete package/order validation, investigate the prior 403 PPTX export, and perform an independent full-batch review. Pass 2 soundtrack writing and accuracy remain deferred.
+4. After Batch 6 is accepted, continue the remaining WIP batches in numerical order; keep partial/intermediate decks in Drive `Pilots`.
 
-The active objective remains all 16 batches. Batch 6 remains WIP; its complete visual, source/build, package, and acceptance checks are not finished.
+The active objective remains all 16 batches. Batch 6 remains WIP; its whole-deck visual, source/build, package, and acceptance checks are not finished.
 
 **Round 809 access/export check:** Verified Drive root contains exactly the 16 deliverable batch presentations: 1–5 accepted, 6–16 WIP. Corrected the earlier false 404: `XgeFJOtkE8Ob1A` is the canonical revision, not the file ID. Canonical file ID is `1h2BhM9_G87rUAfkOZkqWbKtp5qITSzrTVnsfcYiaGpg`; API outline confirms 213 slides and revision `XgeFJOtkE8Ob1A`. The Pilot PDF export remains stalled: API returns 8,041,816 bytes inline, but active receiver process `6885` has no materialized file. Continue with source/API review; do not claim visual QA.
 
@@ -213,7 +327,7 @@ Round 195 continued the fresh PDF review at outputs 65–73; all nine were scree
 
 **User's explicit reminder — 2026-12-22:** Never delete files unless the user specifically tells us to during an explicit cleanup. First provide the exact full-path list and get specific approval for that list; delete only approved files. A cleanup list alone never grants permission.
 
-**Batch 6 next actions:** Order 9 outputs 175–180 and Order 10 outputs 181–188 have passed focused current-revision API-copy renders. Order 31 outputs 55–66 have a current focused render; endpoint 66 was repaired and rechecked. Next reconcile the five earlier panel-state bullet objects to source build events, then continue the broader source/build audit. Then continue the full source/build crosswalk. Resolve Order 32 roles at outputs 137–149 and Mutation pages 29–34 at outputs 151–156, using the live map, decoded Keynote event/chunk ledgers, exact selected Fall PDF, and current API render. Preserve recovery copies; don’t infer canonical sequence from their current order. Continue through remaining Mutation/Randomized pages and annotations. Finish a fresh full-deck notes audit, independent source/visual pass, editability and package/order checks before acceptance. All slide/PDF bytes must come via Slides/Drive APIs; keep Batch 6 WIP until every gate passes.
+**Historical next-action note (superseded by current Batch 6 Pass 1 checklist above):** This dated note used stale output positions. Use the live checklist near the beginning of this file and the latest Round 2150 evidence instead.
 
 The Round 180 source-map audit matched all 102 native IDs and corrected the Randomized PDF page offset: output 77 is the divider, and outputs 78–102 map to pages 1–25. All CSV revision cells now use current deck revision `sX6Y63WY6DyGjQ`. Do not rerun `combined/refresh_batch06_source_map.py`; its old hard-coded offsets/revisions are not a current authoritative refresh.
 

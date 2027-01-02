@@ -1,0 +1,6 @@
+source_chunk,source_chunk_archive_id,source_drawable_id,current_output,current_slide_id,current_api_element_ids,visible_state,api_revision,evidence
+0,,,218,r1891_o13_base,r1891_o13_base_i3280;r1891_o13_base_i3282;r1891_o13_basend314p57_body_continuation,Title + random bit strings baseline,pNSO9gam3lkiQQ,Decoded Order 13 audit and current Slides API object/text readback
+1,2099958,1781610,219,r1891_o13_python,r1891_o13_python_i3285,Adds Python random-module reference image,pNSO9gam3lkiQQ,Decoded Order 13 audit and current Slides API object/text readback
+2,2099959,1779796,220,r1891_o13_python_java,r1891_o13_python_java_i3284,"Adds Java Random reference image, retaining Python",pNSO9gam3lkiQQ,Decoded Order 13 audit and current Slides API object/text readback
+3,2099960,1782532,221,p57,p57_i3284;p57_i3285;p57_i3286,Adds C rand reference; selected endpoint,pNSO9gam3lkiQQ,Decoded Order 13 audit and current Slides API object/text readback
+4,2214062,2212481,222,r1891_o13_code,b6r1891_o13_codebox,Adds editable implicit-oracle test code after selected endpoint,pNSO9gam3lkiQQ,Decoded Order 13 audit and current Slides API object/text readback

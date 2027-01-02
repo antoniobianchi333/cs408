@@ -1,6 +1,1201 @@
-### Batch 6 Round 2040 — tail screen and page-20 comparison remains open
+### Batch 6 Round 2170 — Order 14 source-object mapping
 
-Screened the fresh current API-export contact sheets for outputs 209–245 and inspected outputs 237–238 at full size beside the selected randomized-testing source PDF page 20. The page-20 endpoint includes both question and answer callouts, while output 237 is question-only; that content difference makes the current visual comparison insufficient to establish a geometry mismatch. Earlier Round 1932/2014 records call the overlaps source-native at their revisions. No confirmed defect or slide edit resulted from this round. Outputs 209–245 still need source/build chronology and exact source review where earlier evidence does not cover the current revision; package/order and independent acceptance remain open. No files were deleted. Pass 2 soundtrack writing/accuracy remains out of scope. Evidence: [Round 2040 focused review](final-batches/batch-06-round2040-tail-237-238-source-visual-review.csv), [current 245-row source map](final-batches/batch-06-wip-source-map.csv).
+Compared source Order 14 slide `2139832` (`ppt/slides/slide14.xml`) with
+current baseline and cumulative states 223–230, revision `pNSO9gam3lkiQQ`.
+The source title and grouped “lists, tuples, strings, trees” text map to
+editable API text, with the latter split into cumulative bullet/paragraph
+objects across 224–228. The question at 229–230 is split into editable text
+elements. The selected endpoint 230 includes the source Answer: Demo image
+and editable answer label. The [four-row map](final-batches/batch-06-round2170-order14-source-object-map.csv)
+records these object relationships. No slide or notes changed; no files were
+deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2169 — Order 13 source-object mapping
+
+Compared source Order 13 slide `1305628` (`ppt/slides/slide13.xml`) with
+current output 221/`p57` and the added code state 222/`r1891_o13_code` at
+revision `pNSO9gam3lkiQQ`. Source objects 410/411 (title and explanation) map
+to editable text; the long body continues across a second text element. Source
+picture objects 416–418 map in order to Python, Java Random, and C `rand`
+references across outputs 219–221, retaining earlier images as the cumulative
+states advance. Source code object 419 is added as an editable code box at
+output 222, after the selected page endpoint. See the
+[three-row map](final-batches/batch-06-round2169-order13-source-object-map.csv).
+No slides or notes changed, and no files were deleted. Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2168 — Order 12 source-object mapping
+
+Compared source Order 12 slide `2200308` (`ppt/slides/slide12.xml`) with the
+current all-at-once endpoint `p56`/output 217 at revision
+`pNSO9gam3lkiQQ`. Source title/prompt objects correspond to editable API
+text; the grouped property-test source object is split into editable
+line-number and code elements for mysteryA and mysteryB; the Key Idea summary
+is split into three editable text elements and retains its complete sentence.
+This confirms the static endpoint’s main source content at object level. See
+the [three-row mapping](final-batches/batch-06-round2168-order12-source-object-map.csv).
+No slide or notes changed and no files were deleted. Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2167 — Order 11 question/answer source-object mapping
+
+Compared source Order 11 slide `2185795` (`ppt/slides/slide11.xml`) with
+current question state 215/`b6r478_order11_question` and endpoint 216/`p55`
+at revision `pNSO9gam3lkiQQ`. Source title and prompt objects match editable
+API text. The source mystery-code objects remain represented in the question
+state; its question text is split across multiple API text elements. The
+selected endpoint replaces the “Answer: Demo!” source state with editable
+property-based tests and a Key Idea rather than preserving that answer label.
+This agrees with the source event map. See the
+[four-row mapping](final-batches/batch-06-round2167-order11-source-object-map.csv).
+No slide or notes changed and no files were deleted. Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2166 — Order 10 source-object comparison
+
+Compared source Order 10 slide `2176462` (`ppt/slides/slide10.xml`) with
+current endpoint `p54` and cumulative states 207–214 at revision
+`pNSO9gam3lkiQQ`. Source objects 372/373 are title and prompt, 378 is the
+implicit-oracle code, and 380 is the Key Idea. The endpoint API has editable
+title/prompt, code-line, and Key Idea text; the source code text object maps
+to multiple code-line objects. The six progressive result events remain
+mapped to outputs 208–213 by Round 2133; this check did not establish exact
+per-object arrow/check/X geometry. See the
+[four-row source-object map](final-batches/batch-06-round2166-order10-source-object-map.csv).
+No slide or notes changed, no files were deleted, and Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2165 — Order 9 source-object comparison
+
+Compared source Keynote Order 9/source slide `2176462` with selected endpoint
+`p53` and cumulative states 201–206 at revision `pNSO9gam3lkiQQ`. Source
+objects 356–357 are title/introduction; 362 is the compute example; 363 groups
+coverage results and PIT survivors; 365/371 are question/answer; the remaining
+objects provide framing/diagram components. Current API text maps to editable
+title, paragraph, code-line, result, question and answer elements. The source
+code object is split into line-number/code shapes; result text is also split
+across cumulative states. Custom/image-backed diagram identity remains open.
+The [five-row map](final-batches/batch-06-round2165-order9-source-object-map.csv)
+records these matches and limits. No slide or notes changed; no files were
+deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2164 — Order 8 source-object comparison
+
+Compared source Keynote Order 8/source slide `2143526` with endpoint `p52`
+and cumulative states 195–200 at revision `pNSO9gam3lkiQQ`. Source object
+349 is the title, 350 groups the recap/framework/Hypothesis/shrinking text,
+354 is the Python example, and 351/355 are pictures. The current endpoint
+uses editable title/list/code text, with the source code split into line
+number/code shapes; the two source pictures correspond in role to current
+framework imagery and a full-page image, but exact image identity is not
+established. Chunk-to-state chronology remains as mapped in Round 2149.
+See the [four-row source-object map](final-batches/batch-06-round2164-order8-source-object-map.csv).
+No live slide or notes changed, no files were deleted, and Pass 2 remains out
+of scope.
+
+### Batch 6 Round 2163 — Order 6 static source-object check
+
+Compared source Keynote Order 6/source slide `2209768` with current output
+182/`p50`, revision `pNSO9gam3lkiQQ`. The decoded audit has zero build events.
+The source PPTX has two full-frame picture objects (IDs 338 and 339), while
+the current API slide contains repeated image elements plus native background
+and text shapes. The current visual review confirms the overview is legible,
+but does not prove exact source-image object identity; leave that identity
+check open. The [source-object map](final-batches/batch-06-round2163-order6-source-object-map.csv)
+records the limit. No slide or notes changed and no files were deleted.
+Pass 2 remains out of scope.
+
+### Batch 6 Round 2184 — Order 25 composite decorator restored
+
+Re-read output 256 after the Round 2182 edit and found the empty decorator
+element above `def bsts(...)`. Restored `@st.composite` in that existing
+editable code element. Current API readback at revision `hS2PoBpFdGVrMw`
+confirms the BST heading, composite decorator, and ten intended function
+lines. The function now has the decorator required for a Hypothesis composite
+strategy. Fresh rendered visual verification is still open; no notes changed.
+No files were deleted.
+
+### Batch 6 Round 2185 — Order 27 duplicate prompt source-object disposition
+
+Compared the current API endpoint 258/`p68` at revision `hS2PoBpFdGVrMw`
+with the exact selected randomized-testing PDF page 24 and imported source
+PPTX slide 27. Source object 535 repeats the BST exercise prompt and hints
+from source slide 25 object 521 at the same position, but the prompt is not
+visible on selected PDF page 24 and has no matching element on current API
+endpoint `p68`. The decoded two build chunks target the shrinking question
+and answer; the source/API comparison confirms that the prompt is a stale,
+non-rendering duplicate object, not content missing from the endpoint.
+The question and `Answer: Demo!` are present as editable API elements. No
+slide was changed. Findings and closure are recorded in the [Order 27 prompt
+reconciliation](final-batches/batch-06-round2185-order27-prompt-state-reconciliation.csv).
+No files were deleted; Pass 2 remains out of scope.
+
+### Batch 6 Round 2186 — supplemental BST solution code cross-check
+
+Compared source Keynote Order 26 object 533 on imported PPTX slide 26 with
+API output 257/`b6p67_myturn_solution` at revision `hS2PoBpFdGVrMw`. The full
+source and API code agree on `@st.composite`, `bsts(draw, lo=-1000, hi=1000,
+max_depth=5)`, the depth/bounds base case, the depth-dependent random stop,
+the bounded integer draw, and both recursive subtree calls. API code uses
+different line wrapping but retains the complete statements. Corrected the
+[Order 26 source-object map](final-batches/batch-06-round2180-order26-source-object-map.csv);
+code-content reconciliation is closed. Exact code typography/run styling and
+decorative/code-frame object geometry remain open. No Slides content changed;
+no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2187 — Order 18 code-content comparison
+
+Compared source Order 18 code object 463 on imported PPTX slide 18 with API
+output 241/`p62` at revision `hS2PoBpFdGVrMw`. The complete API text matches
+both source examples, including the nonzero-divisor filter, the nonnegative
+`assume` precondition, decorators, settings, test names, and assertions. The
+source’s grouped code object is split into editable line-number/code objects
+in Slides; only object grouping and typography correspondence remain open.
+Updated the [Order 18 map](final-batches/batch-06-round2174-order18-source-object-map.csv).
+No Slides content changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2191 — restore Order 25 exercise generator and verify current render
+
+Exact source review showed output 256 had been changed from the Order 25
+exercise endpoint to the separate Order 26 BST answer. Restored output 256
+to the exercise's depth-biased binary-tree generator: the original
+`@st.composite` decorator, `trees_depth_biased` signature, depth base case,
+constant-probability `st.booleans()` stop, and recursive tuple. Output 257
+remains the separate BST solution. Source-matched code parses successfully,
+and the Slides API readback confirms each code line at revision
+`GtKuLSitM3i38w`. A fresh 274-page PDF was retrieved through the connected
+Slides API and verified at 120 dpi: SHA256
+`fb76c6a12d95fdd19f04c59a638520b560f3fb7c3d9f7ebd49a012864cbd25de`.
+Output 256 is readable, non-overlapping, and within its code frame; output
+257 retains the separate BST answer. Updated the [Order 25 map](final-batches/batch-06-round2179-order25-source-object-map.csv)
+and [Orders 24–27 crosswalk](final-batches/batch-06-round2157-orders24-27-current-native-map.csv).
+The prior Round 2182 BST-at-output-256 edit is superseded. Exact source
+typography and code-row mapping remain for follow-up. No notes changed and
+no files were deleted; Pass 2 remains out of scope.
+
+### Batch 6 Round 2162 — Order 5 source-object and automatic-event mapping
+
+Compared source Keynote Order 5 slide `1720828` (`ppt/slides/slide5.xml`)
+with current API outputs 180–181 at revision `pNSO9gam3lkiQQ`. Source text
+object 336 groups the Last Time recap, four bullets, and Today prompt; the WIP
+splits those into editable labels, bullet markers, and paragraph objects.
+Decoded chunk 1 is the manual Last Time state at output 180; automatic chunk 2
+adds the Today heading/question at endpoint 181. Individual API reads of
+`b6p81state1` and `p49` confirm the visible content and object split. This
+source object maps many-to-many across cumulative output states. See the
+[three-row map](final-batches/batch-06-round2162-order5-source-object-map.csv).
+No slide or notes changed and no files were deleted; Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2161 — Order 4 source-object and event-state mapping
+
+Compared local source slide 4 (`2139201`) with current API endpoint `p48`
+and cumulative outputs 176–178 at revision `pNSO9gam3lkiQQ`. The selected
+endpoint `p48` consists of one full-page source image element, so its diagram,
+text, and three arrow annotations are rasterized together rather than mapped
+one-to-one to native API text/shapes. The three source manual all-at-once
+events remain separately represented by cumulative editable states 176
+(Last Time), 177 (adds Today!), and 178 (adds Also Today!); output 179 is the
+static endpoint. The current API endpoint and Round 2122 render ledger confirm
+the page image is legible and in bounds, with crowded arrows as in the source.
+The [three-row mapping](final-batches/batch-06-round2161-order4-source-object-map.csv)
+records the mixed conversion. No slide content or notes changed; no files were
+deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2160 — Order 3 source-object mapping
+
+Compared local authorized source Keynote Order 3/source slide `2137805`
+(`ppt/slides/slide3.xml`) with current API endpoint `p47` and first cumulative
+state `b6o3s01` at revision `pNSO9gam3lkiQQ`. The source has separate title,
+diagram labels, and a large text object containing the recap bullets. In the
+current endpoint, recap title and paragraph material are editable text
+elements split across the incremental states; diagram regions include the
+two native image elements `b6_r359_p47_diagram_exact` and
+`b6_r360_p47_full_source_page`, alongside editable labels. Thus this is a
+mixed grouped-to-editable/raster-region mapping, not one-to-one native object
+identity. The source-event crosswalk still maps states 164–175. Existing
+current-revision visual evidence covers the block. Detailed source-object
+mapping is in the [three-row ledger](final-batches/batch-06-round2160-order3-source-object-map.csv).
+No slide or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2159 — Order 2 source-object mapping
+
+Compared randomized Keynote Order 2/source slide `1227763` with the current
+Slides API states at outputs 157–163, revision `pNSO9gam3lkiQQ`. The retained
+source PPTX has 45 slides; source Order 2 is `slide2.xml`, where text object
+250 contains the full announcement body and its seven paragraph chunks. The
+current endpoint `p46` contains the same complete text distributed across
+editable heading, bullet, and paragraph objects; its seven cumulative states
+are at the mapped IDs/positions. Thus the source text-object-to-output mapping
+is grouped-to-editable, not one-to-one. The current visual review found no
+conversion-only layout defect for this block. Source object coverage for other
+Orders remains open. No slide or note changed and no files were deleted.
+Pass 2 remains out of scope.
+
+### Batch 6 Round 2158 — current Order 45 and retained-tail disposition
+
+Re-read slides `p69` (output 262), `SLIDES_API1844760800_0` (output 263),
+and `b6_order45_final_midterm` (output 265) individually through the connected
+Slides API at revision `pNSO9gam3lkiQQ`. Output 263 contains the separate
+“But mostly midterm prep” final Order 45 reveal after selected endpoint 262;
+output 265 is a retained duplicate of that reveal. The current native-object
+ledger also confirms output 264 is a near-duplicate of Order 2 endpoint 163,
+while outputs 266–274 match earlier native objects exactly. Updated the source
+map and tail ledger with these dispositions. Every tail slide remains in
+place. The attempted direct PPTX export again returned HTTP 403, so package
+verification remains open. Source conversion of the local Keynote to an
+editable PPTX also failed in the current sandbox invocation; no output package
+was produced. No Slides content or notes changed, no files were deleted, and
+Pass 2 soundtrack work was not performed. Next, continue Pass 1 native
+source-object checks from locally available evidence and resolve package QA
+through a supported API path.
+
+### Batch 6 Round 2157 — Orders 24–27 current API crosswalk check
+
+Compared current API states 247–258 with the decoded Order 24–27 source
+crosswalk at revision `pNSO9gam3lkiQQ`. Order 24 outputs 247–252 show the
+recap and cumulative valid-input guidance, ending with constructor choice.
+Order 25 outputs 253–256 contain the BST-generator prompt, hints, progressive
+code, and complete selected endpoint. Order 26 output 257 is the separate
+supplemental BST solution. Order 27 output 258 is the composed shrinking
+Question/Answer endpoint. API text and IDs match the crosswalk; the sequence
+preserves the supplemental answer and composed endpoint. Updated current
+inventory evidence. This closes event/output mapping for Orders 24–27;
+native geometry/object identity, package/order QA, and independent review
+remain open. No slides or notes changed; no files were deleted. See the
+[12-row current API map](final-batches/batch-06-round2157-orders24-27-current-native-map.csv).
+
+### Batch 6 Round 2156 — Orders 17–21 current API crosswalk check
+
+Re-read the current API states at outputs 240–246 and cross-checked the
+Orders 17–21 source crosswalk at revision `pNSO9gam3lkiQQ`. Order 17 output
+240 contains the valid-input Hypothesis tests; Order 18 output 241 contains
+the filtered-input/precondition solution. Order 19 outputs 242–243 show the
+explanation/table baseline and populated editable table (786 of 4,000 sorted,
+19.7%). Order 20 output 244 is question-only and output 245 adds the answer.
+Order 21 output 246 contains the custom positive-integer strategy and test.
+Current API positions, slide IDs, and text match the crosswalk. Updated the
+randomized-order inventory with these current positions and evidence. These
+checks close the source/event-to-current-output mapping for Orders 17–21;
+native source geometry/object identity and batch-wide package/order QA and
+independent review remain open. No slide content or notes changed; no files
+were deleted. See the [seven-row crosswalk](final-batches/batch-06-round2137-orders17-21-current-output-crosswalk.csv).
+
+### Batch 6 Round 2155 — Orders 15–16 current native event mapping
+
+Compared Order 15's seven decoded chunks with the current native API sequence
+at outputs 231–238. Output 231 is the title baseline; outputs 232–236
+cumulatively add the recursive-construction recipe and binary-tree choices;
+237 adds the recursive generator observation; and 238 adds the complete
+all-at-once tree-generator code at selected endpoint `p59`. API text and
+current slide IDs follow the decoded order. Order 16 is the static generator
+code baseline at output 239, before its separate observation content. This
+closes visible event/state mapping for Order 15 and confirms Order 16's
+baseline placement for Pass 1. Full native object identity/geometry and
+batch-wide package/order QA, independent review, and acceptance remain open.
+No slide content or notes changed; no files were deleted. See the
+[Orders 14–16 crosswalk](final-batches/batch-06-round2136-orders14-16-current-output-crosswalk.csv).
+
+### Batch 6 Round 2154 — Order 14 current native event mapping
+
+Compared Order 14's seven decoded chunks with current API states 223–230 at
+revision `pNSO9gam3lkiQQ`. Output 223 is the selected structured-input
+baseline. Chunks 1–5 appear cumulatively at outputs 224–228: the “more than
+integers” prompt followed by Lists, Tuples, Strings, and Trees. Chunk 6 adds
+the question at 229; chunk 7 adds “Answer: Demo!” at endpoint 230. Current
+API text, order, slide IDs, and shared imported logo image match the source
+sequence. The existing [crosswalk](final-batches/batch-06-round2136-orders14-16-current-output-crosswalk.csv)
+records each chunk/output pair. This closes Order 14's visible event/state
+mapping for Pass 1; native source geometry/object identity and batch-wide
+package/order QA and independent review remain open. No slide content or
+notes changed; no files were deleted.
+
+### Batch 6 Round 2153 — Order 13 current native event mapping
+
+Compared Order 13's four decoded source chunks with current API content at
+outputs 218–222. Output 218 is the random-bit-string baseline; 219 adds the
+Python random-module reference image; 220 adds Java Random while retaining
+Python; 221 adds the C `rand` reference and is the selected Fall page-13
+endpoint; output 222 adds the editable implicit-oracle test code after that
+selected endpoint. Current Slides API images, text, order, and slide IDs match
+the decoded source crosswalk at revision `pNSO9gam3lkiQQ`. The five-row
+[mapping ledger](final-batches/batch-06-round2153-order13-current-native-event-map.csv)
+records source drawable IDs and current API elements. This closes Order 13's
+event/state mapping for Pass 1. Full source geometry, package/order QA,
+independent review, and batch acceptance remain open. No slide content or
+notes changed; no files were deleted.
+
+### Batch 6 Round 2152 — Orders 11–12 current native event mapping
+
+Compared decoded source events and current API content for outputs 215–217
+at revision `pNSO9gam3lkiQQ`. Order 11 chunk 1 maps to output 215, the
+question-only state with both mystery function panels and the prompt asking
+which properties to test. Chunk 2 maps to endpoint 216, which adds “Answer:
+Demo!” while preserving the question and panels. Order 12's single all-at-once
+chunk maps to output 217: the permutation-property implementations for both
+mystery functions and the partial-specification Key Idea. API text matches
+the exact source PPTX objects and decoded chunk order. This closes the visible
+event/state mapping for Orders 11 and 12; native source geometry/object
+identity and full-batch order/package/independent-review gates remain open.
+No slide content or notes changed; no files were deleted. See the
+[three-row crosswalk](final-batches/batch-06-round2134-orders11-12-current-output-crosswalk.csv).
+
+### Batch 6 Round 2151 — Order 10 current native event mapping
+
+Compared the current API objects and cumulative slide states for outputs
+207–214 with the seven decoded Order 10 source chunks. Output 207 is the
+pre-event Key Idea and implicit-oracle code baseline. Outputs 208–210 add
+the top, middle, and bottom result arrows. Output 211 adds the top green
+check; 212 adds the bottom red X; 213 adds the middle green check; and 214
+is the selected endpoint with the completed Key Idea. Current API native
+objects preserve the code/Key Idea across all states and add the expected
+arrow and marker objects cumulatively. The eight-row source crosswalk's IDs,
+order, text, and visible-state progression agree with current API readback at
+revision `pNSO9gam3lkiQQ`. This closes Order 10's event/state mapping for
+Pass 1. The [current crosswalk](final-batches/batch-06-round2133-order10-current-output-crosswalk.csv)
+records the sequence. Full source geometry/object identity, package/order QA,
+independent review, and batch acceptance remain open. No slide content or
+notes changed; no files were deleted.
+
+### Batch 6 Round 2150 — Order 9 current native event mapping
+
+Compared the decoded Order 9 source chronology with current native API
+elements on outputs 201–206 at revision `pNSO9gam3lkiQQ`. Chunks 1–2 form
+the baseline compute/coverage state at 201; chunks 3–6 are represented by
+the grouped top/middle/bottom arrow/check result state at 202; chunk 7 adds
+the all-use result at 203; chunk 8 adds the PIT survivor text and prompt at
+204; chunk 9 adds the complete Question card at 205; chunk 10 adds “Answer:
+Demo!” at endpoint 206. The source PPTX contains the same text objects and
+grouped additions. Updated the randomized-order inventory and source map to
+current positions and corrected stale Order 9 output pointers. The
+[ten-row mapping ledger](final-batches/batch-06-round2150-order9-current-native-event-map.csv)
+records source chunk IDs, current slide IDs, and matching text elements.
+This closes the Order 9 event/state mapping for Pass 1; full source-object
+geometry, native order/package QA, independent review, and batch acceptance
+remain open. No slide content or notes changed; no files were deleted.
+
+### Batch 6 Round 2149 — Order 8 current native event mapping
+
+Compared live API element sets for outputs 195–200 with the decoded
+nine-chunk source audit. Source chunks 3–5 add whitespace only and require no
+static slide. Chunk 1's definition/code opening appears at 195; chunk 2 adds
+the frameworks heading at 196; chunk 6 adds the Hypothesis introduction at
+197; chunk 7 adds the generated-input explanation at 198; chunk 8 adds the
+strategies bullet at 199; and chunk 9 adds the shrinking explanation at the
+selected endpoint 200. API object IDs for each newly appearing visible text
+group are recorded in the [nine-row mapping ledger](final-batches/batch-06-round2149-order8-current-native-event-map.csv).
+The current visual ledger confirms all six states are legible and in bounds.
+This maps native API additions to decoded event order; source-PPTX object IDs
+remain unverified. Order 8 event/state mapping is closed for Pass 1. No live
+slide changed, no soundtrack was written, and no files were deleted.
+
+### Batch 6 Round 2147 — retained tail native-object comparison
+
+Read the complete current presentation through the connected Slides API at
+revision `pNSO9gam3lkiQQ`, then compared page-element counts, order, text,
+types, styles, transforms, and line properties for outputs 264–274 against
+their candidate earlier states. Outputs 266–274 match earlier slides in
+native element content and geometry: 266→158, 267→159, 268→160, 269→259,
+270→260, 271→261, 272→161, 273→162, and 274→157. Output 264 has the same
+instructional content and 19-element count as output 163; transform fields
+differ only at small floating-point precision, so record it as a near-duplicate
+rather than exact structural identity. Output 265 is distinct from 263: its
+final midterm-prep bullet is a separate text object, and the page-element
+counts differ (29 versus 30). Thus Round 2141’s text-only duplicate claim is
+too broad for outputs 264–265 and is now superseded by this object-level
+comparison. All tail slides remain in place; no edit or deletion was made.
+The [11-row comparison ledger](final-batches/batch-06-round2147-tail-native-identity.csv)
+records each comparison. The Round 2158 follow-up confirms output 263 is the
+final manual Order 45 reveal, 265 repeats it, and 264 is a near-duplicate of
+output 163. Tail source/event identity is classified; complete package/order
+disposition. This is
+Pass 1; no soundtrack work was done.
+
+### Batch 6 Round 2148 — Order 7 current logo element identity
+
+Compared the current API slide objects for outputs 187, 189, 191, and 193
+against the source-PPTX geometry locators in Round 537. The four current image
+element IDs are `SLIDES_API1768887950_205`, `_143`, `_82`, and `_24`, matching
+source PPTX objects 347, 345, 346, and 348 for source drawables 2143534,
+2143529, 2143533, and 2143547. Their bounding-box maximum deltas are 0.011,
+0.290, 0.008, and 0.007 pt respectively. This confirms each source logo's
+native image-object identity at the expected automatic reveal state. The
+[four-row API/source element ledger](final-batches/batch-06-round2148-order7-api-element-identity.csv)
+records native slide IDs, element IDs, and geometries. Combined with the
+Round 537 source/PPTX comparison and Round 2122 current visual screen, all four
+Order 7 logo graphics pass component identity. Text remains matched by source
+text content and cumulative API readback. Full-deck object identity,
+sequence/package QA, and independent review remain open. No slide content
+changed; Pass 2 excluded; no files were deleted.
+
+### Batch 6 Round 2140 — live map and event crosswalk validation
+
+Read the canonical presentation through the connected Slides API at revision
+`pNSO9gam3lkiQQ`. The outline has 274 ordered slides. Compared each position
+and native slide ID with the local source map: all 274 rows match in sequence,
+with no ID mismatch. This verifies map identity only; it does not establish
+source fidelity, package validity, or batch acceptance.
+
+Corrected the Order 10 event crosswalk. The prior file assigned chunk 1 to the
+pre-event baseline and left the selected endpoint unmapped. The current mapping
+is baseline output 207, chunks 1–7 at outputs 208–214, and selected endpoint
+`p54` at 214. Rebuilt the Orders 14–16 and Orders 17–21 crosswalks to remove
+duplicate rows; they now contain 14 and 7 event rows, respectively. Order 13
+crosswalk remains five rows, including baseline 218 and chunks 1–4 at 219–222.
+Also corrected two stale candidate ranges in the randomized-order inventory:
+Order 1 is selected source page 1 at output 156 (147 is the Mutation Testing
+meme), and Order 3 is outputs 164–175 rather than 149–160. Its source event
+crosswalk independently records the 11 cumulative states at 164–174 and the
+selected endpoint at 175.
+
+Pass 1 scope only: no speaker notes were written or checked. No Slides content
+changed and no files were deleted. Next, continue validating current output
+positions against decoded event evidence, starting with Orders 24–28 and the
+retained tail, then package and independent-review gates.
+
+### Batch 6 Round 2142 — Orders 24–28 event-to-output and API position verification
+
+Re-read the 274-slide canonical outline through the Slides API at revision
+`pNSO9gam3lkiQQ`. Checked each current event-crosswalk row for Orders 24–27
+against its one-based API position and native ID; all 13 event rows match.
+Order 24 has chunks 1–6 at 247–252; Order 25 chunks 1–4 at 253–256; Order 26
+is supplemental solution 257; Order 27 has two source pop events represented
+by one composed selected endpoint at 258. Added an explicit no-output row for
+skipped Order 28, bringing the crosswalk to 14 rows. Current API text confirms
+the displayed cumulative states and endpoint content for 247–258. The prior
+per-slide visual review remains the evidence for graphical fit; this pass
+does not claim new render inspection.
+
+Updated the inventory/crosswalk references and corrected the Round 2138
+conversion-log link to the existing `batch-06-round2138-orders24-28-current-output-crosswalk.csv`.
+No Slides content or speaker notes changed; no files were deleted. Next
+reconcile Order 45 chunk grouping against the selected endpoint and retained
+duplicates, then continue native order/package QA. Pass 2 remains separate.
+
+### Batch 6 Round 2143 — Order 45 source chunk reconciliation
+
+Reconciled the nine manually triggered Order 45 chunks from the decoded
+source audit and Round 951 object crosswalk with the current grouped sequence
+at outputs 259–263. Outputs 259–261 represent chunks 1–3, 1–5, and 1–6;
+selected endpoint `p69`/output 262 contains chunks 1–7 and 9 (the ninth
+decoded record carries source chunk index 9, “Mutation-based input generation
+and fuzzing”). Output 263 adds chunk index 10, “But mostly midterm prep.”
+The non-contiguous indices 1–7, 9, 10 are all manual; 8 is absent, not an
+automatic event. This matches the current API text and selected page-25 build
+evidence. Tail output 265 duplicates output 263; outputs 269–271 duplicate
+259–261. Updated the Order 45 source/build review and event crosswalk. Grouped
+states are the intentional static-slide conversion choice; source has no
+evidence requiring one slide per click. All duplicate copies remain preserved.
+
+Order 45 source grouping is now reconciled for Pass 1. A fresh per-slide API
+read in the follow-up confirms output 263 contains the final midterm-prep text
+object after selected endpoint 262; retained output 265 contains the same
+separate reveal. Output 264 is a near-duplicate of Order 2 endpoint 163, with
+only floating-point transform precision differences. These tail positions are
+now classified as retained duplicates/near-duplicates, not missing source
+events. Native order/package QA, independent review, and acceptance remain
+open. Pass 2 soundtrack writing and accuracy review were not performed. No
+slide content changed and no files were deleted.
+
+### Batch 6 Round 2144 — Randomized Order 2 current crosswalk and stale-map correction
+
+Re-read the canonical presentation through the connected Slides API at
+revision `pNSO9gam3lkiQQ`. Its 274-slide outline confirms positions 157–163
+have IDs `b6r2054o2s1` through `b6r2054o2s6`, then selected endpoint `p46`.
+Current API text confirms seven cumulative states: headings; HW3 due
+tomorrow; Midterm 1; practice exam; review date; Homework 1+2 solutions; then
+Homework 3 solutions coming soon. The decoded source audit identifies one
+By-Paragraph build (ID `1975465`) with seven chunks (`1976208`, `1976209`,
+`1976210`, `1976211`, `2136952`, `2136953`, `2136954`), all targeting source
+drawable `1227840`. This matches Round 2054's source/render comparison and
+Round 2122's current-revision visual review. Added a seven-row source-to-output
+crosswalk and corrected the inventory/map, whose evidence text was stale and
+incorrectly claimed render verification pending. All seven map rows now
+consistently identify Randomized Testing PDF page 2. The visual screen for
+this range is complete; package/object identity and independent acceptance
+remain separate gates. No slide content changed. Pass 2 soundtrack
+writing/accuracy was not performed. No files were deleted.
+
+### Batch 6 Round 2145 — Randomized Order 4 event order crosswalk
+
+The decoded Order 4 source audit lists manual chunks in playback order 1, 2,
+3, while their build IDs and `slide_build_order` rows occur as 1, 3, 2. The
+`build_chunk_order` therefore resolves the sequence: chunk 1/build 2143939
+adds Last Time at output 176; chunk 2/build 2143940 adds Today at 177; chunk
+3/build 2144141 adds Also Today at 178. Selected Fall page 4 endpoint `p48`
+is output 179. The current API map gives IDs `b6r1872o4s1`–`s3` and `p48`
+at revision `pNSO9gam3lkiQQ`; Round 2122's current-render visual review found
+all four frames legible and in bounds. Added the four-row crosswalk. Preserve
+the source-native annotation overlaps. This reconciles event chronology and
+IDs; it does not close full native object/package QA or independent review.
+No live slide or speaker note changed. Pass 2 soundtrack work was not
+performed. No files were deleted.
+
+### Batch 6 Round 2146 — Randomized Order 7 current output crosswalk
+
+Mapped all 12 decoded Order 7 chunks (source slide `2143528`) to current API
+outputs 183–194. The first manual reveal is output 183; manual chunks 2–4 map
+to 184–186; automatic logo/framework continuations map to 187–193; final
+automatic text chunk 12 reaches selected endpoint `p51` at 194. Source
+drawable `2143599` is the paragraph sequence; logo/graphic chunks resolve to
+drawables `2143534`, `2143529`, `2143533`, and `2143547`. This follows
+`build_chunk_order`, including automatic continuations, and matches the
+existing cumulative-state map and current API slide IDs. The source text
+locator in Round 537 was inherited from the converted source crosswalk; the
+current object-level mapping for every imported logo/diagram component is
+still a native-identity gate, so this event/output crosswalk does not claim
+full object equivalence. The exact-current visual review found the sequence
+legible and in bounds. Added a 12-row crosswalk; continue native object
+mapping. No slide or note changed; Pass 2 excluded. No files were deleted.
+
+### Batch 6 Round 2141 — duplicate tail state reconciliation
+
+Compared the current Slides API text at revision `pNSO9gam3lkiQQ` for tail
+outputs 264–274 with the corresponding earlier states. Every tail slide has
+text equal to an already represented state: outputs 264 and 266–268, 272–274
+match Order 2 states at 157–163; outputs 269–271 match Order 45 states at
+259–261; output 265 matches the final Order 45 state at 263. This corrects
+Round 2139’s unsupported claim that output 265 was a distinct extra state.
+The equality is based on extracted text, not a complete element-by-element
+package comparison. All 11 tail slides remain in place; no slide or file was
+deleted or reordered.
+
+The source-order inventory was restored after an unsuccessful local write
+left only its header, then rebuilt and validated at 45 rows. Its positions
+now align with the current API map: Orders 1–3 at 156 and 164–175, Orders
+4–21 at 176–246, Orders 24–27 at 247–258, and supplemental Order 45 at
+259–263. Orders 22–23 and 28–44 remain skipped. Prior pointers in those rows
+were historical and are superseded by the current output mapping.
+
+Pass 1 only. No speaker notes were written or checked. Continue exact event
+and element-level reconciliation for the remaining source orders, then native
+order/package QA and independent review. Batch 6 remains WIP.
+
+### Batch 6 Round 2123 — source-map diagnostic-label reconciliation
+
+Compared the 274-row map with the latest randomized-order inventory and the
+current Slides API outline at revision `pNSO9gam3lkiQQ`. The outline content
+confirms that output 242 is Order 19’s generated-input efficiency-table
+endpoint, outputs 247–251 are Order 24 input-generator recap build states,
+and outputs 253–255 are Order 25 BST-generator code-reveal states. Corrected
+these ten source-map rows from stale “retained diagnostic” labels to the
+instructional states already assigned by the order inventory. The separate
+tail outputs 264–274 remain the 11 retained diagnostics. No Slides content,
+position, or notes changed; no files were deleted. The updated source map and
+order inventory now agree on these positions. Native order/package QA,
+independent full-batch review, remaining event-to-output crosswalks, and
+acceptance checks remain open. Pass 2 soundtrack writing and accuracy review
+are outside this conversion pass.
+
+### Batch 6 Round 2124 — current Order 17–27 crosswalk and package retry
+
+Aligned the randomized-order inventory with the current API outline and map:
+Orders 17–21 map to outputs 240–246; Orders 22–23 are skipped; Order 24 maps
+to cumulative recap states 247–251 and selected endpoint 252; Order 25 maps
+to code states 253–255 and selected exercise endpoint 256; Order 26 is the
+supplemental solution at 257; Order 27 is the composed question/answer frame
+at 258. Retried direct PPTX export through the connected Drive API for the
+canonical presentation; Google returned HTTP 403 Forbidden and no package
+bytes. No URL fallback was attempted. Package verification remains open.
+No Slides content changed and no files were deleted. Pass 2 soundtracks and
+accuracy remain out of scope. The next source/build work is the remaining
+event-to-output crosswalk and final diagnostic disposition, followed by
+native order/package checks and independent review.
+
+### Batch 6 Round 2125 — tail diagnostic confirmation and full map identity check
+
+Re-read the canonical 274-slide outline at revision `pNSO9gam3lkiQQ`; every
+source-map native ID matches the API slide ID at the same position (274/274).
+Compared tail text through the Slides API: positions 264, 266–268, and
+272–274 duplicate known instructional states at 157–163; positions 269–271
+duplicate Order 45 grouped states 259–261. Position 265 matches the complete
+Order 45 final midterm-prep state at output 263. Thus all eleven tail slides
+duplicate earlier represented text states. Keep every slide in place under
+the no-deletion rule. This text comparison does not prove element-level
+identity or settle final native order/package disposition.
+
+The current output map and randomized Order 1–27 inventory are aligned on
+positions; Orders 28–44 are marked skipped by the decoded inventory. Several
+source events still need evidence-based event-to-output review;
+the full inventory must not be treated as completed merely because positions
+now line up. Source-map/API identity and tail text comparisons pass. Native
+order/package QA remains open; direct PPTX export still returned 403 in Round
+2124. Independent full-batch review and acceptance remain open. Pass 2 is
+excluded. No Slides content changed and no files were deleted.
+
+### Batch 6 Round 2126 — Order 2 announcement event crosswalk
+
+Compared the source build record for Keynote Order 2 (seven manually triggered
+paragraph chunks) with live API text on outputs 157–163. The cumulative states
+align: 157 has the heading/baseline; 158 adds HW3 due tomorrow; 159 adds the
+Midterm 1 date; 160 adds practice-exam availability; 161 adds next-Tuesday
+review; 162 adds Homework 1/2 solutions; and selected endpoint 163 adds
+Homework 3 solutions coming soon. This crosswalk is verified from source
+chunk order plus live slide text. The source map now names each state. No
+Slides content changed and no files were deleted. Continue with Order 3
+event/chunk mapping, then the remaining orders. Pass 2 is excluded.
+
+### Batch 6 Round 2127 — Order 3 cumulative event crosswalk
+
+Aligned the decoded Round 1110 Order 3 source chunk map to the current API
+output sequence. Its 11 cumulative states are outputs 164–174, with selected
+page-3 endpoint p47 at output 175. The event map covers manual chunks 1, 2,
+4, 5, 12, 17, 22, 23, 44, 45 and 47; automatic chunks are grouped after
+manual triggers as recorded in the crosswalk. The current API outline text
+confirms the cumulative progression from the three-ingredients paragraph
+through SUT, input-generator, oracle, minimizer, arrows, and Shrinker content.
+Updated the 274-row source map and randomized-order inventory. The 12-row
+[current crosswalk](final-batches/batch-06-round2127-order3-current-output-crosswalk.csv)
+retains source build/chunk IDs and current output IDs. No Slides content
+changed and no files were deleted. Next source-event audit is Order 4. Pass 2
+is excluded.
+
+### Batch 6 Round 2122 — current-revision visual review of outputs 161–239 and 259–274
+
+Confirmed the canonical WIP through the Slides API: 274 slides at revision
+`pNSO9gam3lkiQQ`. Retrieved the complete matching PDF through the connected
+Drive API (7,094,519 bytes; SHA256
+`aaf58d8cbaa0b221d5df1c62d21e8919f1ae61c6d54266ae5803f2fa2215b03a`) and
+rendered the outstanding 95 positions at 110 dpi. Individually inspected all
+95 output frames. Outputs 161–239 show the Game Plan, automated-testing recap,
+property-based testing examples, generator screenshots and structured-input
+states; outputs 259–263 show the cumulative recap and 264–274 are retained
+diagnostics. No confirmed conversion-only off-canvas, overflow, unreadable-text,
+or unintended overlap defect was found in this screen. Output 174’s Shrinker
+label is inside its tilted frame and on-canvas; the earlier placement concern
+is closed. Crowded/source-overlap compositions remain subject to exact source
+comparison where the ledger says so. The
+[95-row ledger](final-batches/batch-06-round2122-outputs161-239-and259-274-current-visual-review.csv)
+records each frame. Pass 1 visual coverage now reaches all 274 positions, but
+this does not close source/build/order reconciliation, diagnostic disposition,
+package QA, or independent full-batch review. Speaker soundtrack writing and
+accuracy checking are Pass 2 and were not performed. No slide was edited or
+deleted.
+
+### Batch 6 Round 2139 — retained tail origin and disposition audit
+
+Compared current API text for outputs 264–274 at revision `pNSO9gam3lkiQQ`
+with mapped instructional states. Outputs 264, 266–268, and 272–274 are
+duplicate/partial Order 2 announcement states; 269–271 duplicate Order 45
+states already present at 259–261; 265 matches the Order 45 final state at
+263. This corrects the earlier claim that 265 was distinct. The current
+source map and inventory record these duplicates separately from skipped
+Orders 29–30. Preserve all eleven in place. The current-render
+ledger (Round 2122) inspected each tail frame, and Round 2076 documents the
+earlier duplicate diagnosis for the Order 2 copies. Native order/package
+checks and the final decision on extra states remain open. No Slides content
+changed; no files were deleted. Pass 2 excluded.
+
+### Batch 6 Round 2138 — Orders 24–28 and retained recap states
+
+Mapped Orders 24–28 against the current API outline and decoded Round 1164
+source audit. Order 24’s six paragraph chunks map to outputs 247–252; Order
+25’s four chunks map to 253–256; supplemental Order 26 maps to 257; Order
+27’s two pop events remain within its selected composed endpoint at 258. Added
+an explicit skipped row for Order 28, whose five decoded chunks have no
+selected Fall output.
+Corrected stale output positions for Orders 24–27 to 247–258. Order 28 is
+skipped in the decoded audit; it is not the selected page-25 recap. The recap
+at 259–263 belongs to supplemental Order 45/source ID `1962841`, with grouped
+states 259–261, selected page-25 endpoint 262, and extra midterm-prep state
+263. The [14-row crosswalk](final-batches/batch-06-round2138-orders24-28-current-output-crosswalk.csv)
+records Orders 24–27; Round 2087/951 records Order 45. All slides remain
+preserved. Orders 22–23 and 28–44 are skipped. Tail 264–274 retains duplicate
+Order 2/Order 45 artifacts and remains in place pending native order/package
+review.
+Pass 2 soundtrack writing and accuracy review remain out of scope.
+
+### Batch 6 Round 2137 — Orders 17–21 current output crosswalk
+
+Reconciled randomized source orders 17–21 with current positions 240–246.
+Orders 17 and 18 are single all-at-once endpoints at 240 and 241. Order 19
+has the baseline at 242 and automatic populated table at 243. Order 20 has
+Question-only at 244 and Question+Answer at selected endpoint 245. Order 21
+is a single custom-generator solution at 246. Current API text at revision
+`pNSO9gam3lkiQQ`, decoded source audit, and prior Round 354/350/376 source
+object checks agree. Updated source map and inventory; added the
+[14-row crosswalk](final-batches/batch-06-round2137-orders17-21-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Orders 22–23 remain
+skipped by selected-source scope. Next: reconcile Orders 24–28 and audit the
+retained tail. Pass 2 is separate.
+
+### Batch 6 Round 2136 — Orders 14–16 current output crosswalk
+
+Aligned source IDs 2210969, 2213617 and 2283579 to current outputs 223–239.
+Order 14 has a static baseline at 223, five bullet additions at 224–228,
+Question at 229, and Answer at its page-14 endpoint 230. Order 15 has its
+title baseline at 231, six paragraph reveals at 232–237, then the
+all-at-once tree-generator code at output 238. Order 16’s single all-at-once
+chunk adds the Observe callout at 239. The current outline at revision
+`pNSO9gam3lkiQQ` confirms visible cumulative content; decoded source audit
+provides chunk identities and order. Corrected map and inventory rows 223–239.
+Added the [Order 14–16 event crosswalk](final-batches/batch-06-round2136-orders14-16-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Orders
+17–18. Pass 2 soundtrack writing and accuracy review remain out of scope.
+
+### Batch 6 Round 2135 — Order 13 current output crosswalk
+
+Round 2074 source-target evidence maps Order 13 source slide `1305628` to
+outputs 218–222: output 218 is the baseline; chunks 1–3 add Python, Java
+Random, and C `rand()` references at 219–221; chunk 4 adds editable no-crash
+test code at 222. Output 221 (`p57`) is the selected page-13 endpoint. The
+current API outline at revision `pNSO9gam3lkiQQ` confirms the slide positions.
+The [five-row crosswalk](final-batches/batch-06-round2135-order13-current-output-crosswalk.csv)
+records the decoded chunk archive IDs and exact native targets. This corrects
+the first Round 2135 summary, which misidentified the baseline as chunk 1 and
+misattributed output 222.
+No Slides content changed and no files were deleted. Next: reconcile Order
+14. Pass 2 soundtrack writing and accuracy review remain outside this pass.
+
+### Batch 6 Round 2134 — Orders 11–12 current output crosswalk
+
+The current outline at revision `pNSO9gam3lkiQQ` and decoded source records
+place Order 11’s two states at outputs 215–216: question-only, then the
+answer/revealed-property endpoint at `p55`. Order 12 has one all-at-once
+chunk and maps to output 217 (`p56`), the selected page-12
+permutation-property endpoint. Corrected map and inventory pointers that
+still referred to older output positions, and added the
+[three-row crosswalk](final-batches/batch-06-round2134-orders11-12-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Order
+13. Pass 2 soundtrack writing and accuracy review remain outside this pass.
+
+### Batch 6 Round 2133 — Order 10 current output crosswalk
+
+Mapped Order 10 source slide `2176462` to the current API sequence. Its seven
+chunks show baseline output 207, then one new result mark per output at
+208–213. Selected page-10 endpoint `p54` is output 214 and replaces the
+baseline Key Idea wording with the completed statement “Write a single oracle,
+use Hypothesis to test many inputs.” The current API outline confirms the
+marks’ visible progression and selected endpoint. Updated map/inventory and
+added the [seven-row event crosswalk](final-batches/batch-06-round2133-order10-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Order
+11. Pass 2 soundtrack writing and accuracy review remain outside this pass.
+
+### Batch 6 Round 2132 — Order 9 current output crosswalk
+
+Reconciled source slide `2157760` to current outputs 201–206. The decoded
+source has seven events and ten chunks, grouped into six visible states:
+chunks 1–2 form the compute/coverage baseline at 201; chunks 3–6 reveal the
+paired arrows/checks at 202; chunk 7 adds the all-use result at 203; chunk 8
+adds PIT survivors at 204; chunk 9 adds Question at 205; chunk 10 adds
+Answer: Demo! at selected endpoint `p53` / 206. The current API outline
+confirms those cumulative contents; Rounds 1450/1455 provide exact event
+chronology and Round 2122 current visual coverage. Updated map and inventory
+and added the [10-row crosswalk](final-batches/batch-06-round2132-order9-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Order
+10. Pass 2 soundtrack writing and accuracy review remain outside this pass.
+
+### Batch 6 Round 2131 — Order 8 current output crosswalk
+
+Refreshed Order 8 against the current API outline at revision
+`pNSO9gam3lkiQQ`. Source slide `2143526` has one nine-chunk By Paragraph
+build. Chunks 1–2 introduce the PBT definition and frameworks heading;
+chunks 3–5 are whitespace; chunks 6–8 add Hypothesis, generated inputs, and
+strategies; chunk 9 adds shrinking on selected endpoint `p52`. Outputs
+195–199 are the five visible cumulative states and output 200 is the complete
+page-8 endpoint. This replaces stale output pointers 177–181/endpoint 171.
+Updated current source-map rows 195–200 and the randomized-order inventory.
+No Slides content changed and no files were deleted. Next: reconcile Order 9.
+Pass 2 soundtrack writing and accuracy review remain outside this conversion
+pass.
+
+### Batch 6 Round 2130 — Order 6 static endpoint and Order 7 position correction
+
+The randomized Keynote audit identifies Order 6, source ID `2209768`, as a
+static slide with zero decoded build events. Its selected page-6 Automated
+Testing overview is current API output 182 (`p50`). Order 7 begins at output
+183, not 182: its 12 cumulative states map to 183–194 and end at selected
+page-7 endpoint `p51`. The API outline text confirms each reveal, while the
+decoded Order 7 sequence and Round 1681 record provide the chunk semantics.
+Corrected map rows 182–194 and inventory rows 6–7 to remove stale Order 7
+labels and positions. Added the [Order 6 crosswalk](final-batches/batch-06-round2130-order6-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Order 8.
+Pass 2 soundtrack writing and accuracy review remain outside this conversion
+pass.
+
+### Batch 6 Round 2129 — Order 5 current output crosswalk
+
+Resolved the apparent source-ID mismatch by including the Keynote filename in
+the comparison. Numeric ID `1720828` is Order 5 in
+`10-408st-randomized-testing.key`; the same numeric ID independently occurs
+in `10-408st-mutation-testing.key` as that other deck's Order 3. The Round
+1164 randomized-deck build audit records one `By Bullet Group` event with two
+chunks: manual chunk 1 maps to output 180 (`b6p81state1`), the Last Time
+baseline; automatic chunk 2 maps to output 181 (`p49`), which adds Today and
+is the selected page-5 endpoint. The current API outline and Rounds 2086 and
+2122 visual reviews agree with this progression. Updated the current source
+map and randomized-order inventory, and added the
+[two-row current crosswalk](final-batches/batch-06-round2129-order5-current-output-crosswalk.csv).
+No Slides content changed and no files were deleted. Next: reconcile Order 6
+and continue in source order. Pass 2 soundtrack writing and accuracy review
+remain outside this conversion pass.
+
+### Batch 6 Round 2128 — Order 4 current output crosswalk
+
+Reconciled the decoded source audit with current outputs 176–179. The three
+manual click events have source chunk orders 1, 3, 2, but their visible
+cumulative states are Last Time at 176, Today! at 177, and Also Today! at
+178; the selected page-4 endpoint p48 is 179. Round 2018's repaired render
+ledger confirms the three cumulative states and their visual fit; the latest
+Round 2122 full-frame API PDF review covers the current 176–179 positions.
+Corrected the historical Round 1864 event-audit positions and randomized
+order inventory, and removed stale Order 7 descriptions from the current map.
+No Slides content changed and no files were deleted. Next: reconcile Order 5
+and then continue in source order. Pass 2 is excluded.
+
+### Batch 6 Round 2110 — focused visual review of outputs 131–160
+
+Individually inspected all 30 outputs from the exact-current Slides API PDF at
+110 dpi. Outputs 131–145 show the Strong versus Weak text progression; 146–154
+cover the mutation-testing workflow, examples, tool images, and recap; 155–160
+cover the divider, randomized-testing title, and first cumulative Game Plan
+states. Text, diagrams, and images remain within slide bounds and are legible
+at full frame. Small lettering in screenshots is part of the source images.
+No conversion-only visual defect was confirmed. Output 155’s role/order still
+needs source/build reconciliation. The [30-row ledger](final-batches/batch-06-round2110-outputs131-160-focused-visual-review.csv)
+records each result. Pass 2 soundtrack review was not performed. No files were
+deleted.
+
+### Batch 6 Round 2109 — focused visual review of outputs 101–130
+
+Individually inspected outputs 101–130 from the exact-current API PDF at 110
+dpi. The Order 32–36 progression, code panels, arrows, labels, exercise prompt,
+and Order 36 table states are legible and within slide bounds. The selected
+endpoints at outputs 104, 110, 118, and 129 remain readable. Output 130 is
+Order 37 instructional reveal 1/6, readable and retained as an instructional
+state; its exact source/build and package/order disposition remain open. No conversion-only layout defect was confirmed. The
+[30-row ledger](final-batches/batch-06-round2109-outputs101-130-focused-visual-review.csv)
+records individual checks. Exact source/build chronology remains open; Pass 2
+soundtrack writing and accuracy review were not performed. No files were
+deleted.
+
+### Batch 6 Round 2108 — selected-source comparison for outputs 252–257
+
+Rendered the selected source PDF pages 22–23 locally and compared them with
+the exact-current API PDF. Output 252 matches the full Fall page 22 recap;
+output 256 matches the Fall page 23 exercise. Output 257 is a supplemental
+My Turn answer not present in the selected PDF, so its smaller code is
+intentional supplemental content and is still legible within its large
+response panel; no source-size replacement is justified. The diagnostic
+output 253 is a separate partial reveal, not the selected endpoint; its code
+approaches the lower border, so source/build staging remains unresolved and
+it stays classified as a retained diagnostic. No slide was changed or
+deleted. Pass 2 was not performed.
+
+### Batch 6 Round 2107 — focused visual review of outputs 240–258
+
+Inspected each output at full frame from the current Slides API PDF at revision
+`FQaR-xXKXOINqw`. Outputs 240–246 and 252, 256, and 258 are readable and in
+bounds. The large question/answer card overlaps on outputs 244–245 and 258
+match the selected source composition. Outputs 242 and 247–251, 253–255 are
+retained diagnostics; output 253’s code reaches the lower frame edge and needs
+source/build-role and frame-fit diagnosis. Output 257’s supplemental solution
+code fits; compare its smaller treatment with source before considering any
+change. No files or slides were deleted. Pass 2 soundtrack work is out of
+scope. The [19-row ledger](final-batches/batch-06-round2107-outputs240-258-focused-visual-review.csv)
+records the individual findings.
+
+### Batch 6 Round 2106 — focused visual review of outputs 81–100
+
+Inspected all 20 output frames individually from the exact-current Drive API
+PDF (revision `FQaR-xXKXOINqw`, rendered at 110 dpi). The Order 30/31
+paragraphs, Original code panel, arrows, mutant panels, labels, and Order 32
+opening states are readable and in bounds. No conversion-only layout defect
+was confirmed. The [20-row ledger](final-batches/batch-06-round2106-outputs081-100-focused-visual-review.csv)
+records each result. Detailed source/build chronology remains open. Pass 2
+soundtrack writing and accuracy review were not performed. No files were
+deleted.
+
+### Batch 6 Round 2102 — focused visual/source review of outputs 1–16
+
+Confirmed the canonical Batch 6 presentation through the Slides API at 274
+slides, revision `FQaR-xXKXOINqw`, and inspected current-revision full-frame
+renders for outputs 1–16. Outputs 1–2, 11–14, and 15–16 are readable and in
+bounds; output 2 matches the selected source cover. Outputs 3–10 are the
+eight cumulative Order 2 Game Plan states: each state retains prior content,
+adds the next announcement, and remains readable/in bounds. Output 11 matches
+the full source endpoint. No conversion-only visual defect was confirmed in
+this range. The [16-row ledger](final-batches/batch-06-round2102-outputs001-016-focused-visual-source-review.csv)
+records these observations. The visual check does not complete source/build
+reconciliation, package/order QA, or independent batch review. No speaker
+notes were changed; Pass 2 soundtrack writing and accuracy review remain
+deferred. No files were deleted.
+
+### Batch 6 Round 2094 — Outputs 1–57 current visual overview
+
+Verified the canonical deck still has 274 slides at revision `FQaR-xXKXOINqw`, then reviewed outputs 1–57 from its matching Drive API PDF rendered at 144 dpi in contact sheets. All 57 are represented, and their text/artwork/build progression appears within the slide frames. Existing source comparisons explain the visible meme frames and callout overlaps as source-authentic; no new conversion-only defect was confirmed. This overview does not substitute for focused detail or source/build verification. Added a 57-row ledger and refreshed the source-map visual evidence. Pass 2 was not performed. No files were deleted.
+
+### Batch 6 Round 2095 — Outputs 240–263 current visual overview
+
+Reviewed outputs 240–263 from the same exact-current API PDF at 144 dpi. The valid-input examples, progressive recap, generator code states, and final midterm-prep recap content appear within the slide frames. Outputs 259–263 retain prior 120 dpi focused review evidence; unresolved Order 45 chunk grouping remains a source/build question. Added a 24-row ledger and refreshed the source map. No new conversion-only defect was confirmed in this overview; detailed source/event reconciliation and acceptance remain open. Pass 2 was not performed. No files were deleted.
+
+### Batch 6 Round 2093 — Outputs 218–239 current visual screen
+
+Rendered outputs 218–239 from the exact-current 274-page Drive API PDF at 144 dpi and screened the continuous range. Text, code, source screenshots, table/tree diagrams, and cumulative overlays are visible within the slide frames at this screening scale. Previously documented source-authentic callout overlaps remain; this overview does not replace focused full-size source comparison. Added per-slide visual-screen evidence and refreshed the current source map. Pass 2 soundtrack work was not performed. No files were deleted.
+
+### Batch 6 Round 2090 — Outputs 111–129 current visual screen
+
+Rendered outputs 111–129 from the exact-current 274-page Drive API PDF at 144 dpi and screened each slide in sequence. The operator-insertion examples and the Your Turn mutant/table sequence remain legible and within the slide frames. Corrected the source map’s stale Order 36 endpoint reference: its four states are outputs 125–128 and the selected full table endpoint is output 129. No conversion-only layout defect was confirmed. Pass 2 soundtrack work was not performed. Added the 19-row Round 2090 ledger and refreshed current map evidence. No files were deleted.
+
+### Batch 6 Round 2091–2092 — Outputs 58–100 current visual screen
+
+Rendered outputs 58–100 from the exact-current 274-page Drive API PDF at 144 dpi. Screened outputs 58–73 and 74–100 in continuous ranges; individually checked the source-authentic struck-through-title and staged diagram region at outputs 74–79 plus representative detailed code/diagram output 60, 65, and 66. Text and diagrams are within their frames; the title strike-through at outputs 74–79 matches the exact source page composition and is not a conversion defect. No conversion-only layout defect was confirmed. Added per-slide ledgers and refreshed source-map visual records. Pass 2 soundtrack work was not performed. No files were deleted.
+
+### Batch 6 Round 2089 — Outputs 130–150 current visual screen
+
+Rendered outputs 130–150 from the exact-current 274-page Drive API PDF at 144 dpi. Screened the full range and inspected representative text-heavy, code-heavy, diagram, screenshot, and list slides at full frame (including outputs 135, 137–138, 145, and 148–150). Text, code and artwork remain legible and within the slide frame; no conversion-only graphical defect was confirmed. This does not close detailed source/build chronology or independent acceptance. Pass 2 soundtrack work was not performed. Added the Round 2089 ledger and refreshed corresponding source-map evidence. No files were deleted.
+
+### Batch 6 Round 2088 — Outputs 101–110 current visual and source screen
+
+Rendered outputs 101–110 from the exact-current 274-page Drive API PDF at 144 dpi and inspected each individually. Order 32’s M2/M3 code panels and arrows are legible and in bounds; endpoint output 104 matches selected source page 27. Order 33’s M5/M6 code panels and arrows are legible and in bounds; endpoint output 110 matches selected source page 28. The state sequence follows the current source map. No conversion-only repair was indicated. Pass 2 soundtrack writing/accuracy review was not performed. Updated the per-slide Round 2088 ledger and current source map. Broader source/build reconciliation, visual review, package/order QA, independent review and acceptance remain open. No files were deleted.
+
+### Batch 6 Round 2083 — retained tail diagnostic visual screen
+
+Used the same fresh 274-page current-revision API PDF from Round 2081 to render
+outputs 264–274 at 72 dpi for a diagnostic overview. This screen confirms the
+tail contains one separate complete Order 45 duplicate at 265, duplicate
+copies of staged recap states at 269–271, and seven retained partial Game Plan
+recovery states at 264, 266–268, and 272–274. Outputs 264–273 are legible and
+within slide bounds at overview scale; output 274 is visibly incomplete, with
+only the Announcements heading. These are retained diagnostics and are not
+counted as instructional slides. They remain untouched under the no-deletion
+rule. Updated map rows 264–274. This diagnostic overview does not replace
+full-size instructional visual review. No slides or files were deleted.
+
+### Batch 6 Round 2082 — Order 45 source chunk index reconciliation
+
+Re-read all nine rows for source slide 1962841 in the retained decoded
+Randomized Keynote build audit and compared them with the Round 951 object
+crosswalk, current native map, and current API PDF review. The single
+By-Paragraph event has nine manually triggered chunks with source indexes
+1–7, 9, and 10. Therefore index 8 is a numbering gap, not an omitted
+automatic chunk. The current state grouping shows chunks 1–3 at output 259,
+4–5 added by 260, and 6 added by 261; selected endpoint 262 adds the Next Time
+heading and fuzzing bullet (chunks 7 and 9), and output 263 adds chunk 10.
+Outputs 259–263 are visually readable and in bounds in the fresh current API
+PDF. Exact grouping of chunks 7 and 9 into the selected endpoint remains
+unproven without source-frame evidence; this is the remaining Order 45
+chronology question. Updated the source map, Round 951 crosswalk, Round 2078
+review CSV, randomized order inventory, and live checkpoint. No notes changed
+and no files were deleted.
+
+### Batch 6 Round 2103 — focused visual/source review of outputs 17–32
+
+Rendered outputs 17–32 from the exact-current 274-slide Slides API PDF and
+inspected each full frame. Outputs 17–22 are Order 10 cumulative states and
+its selected static endpoint; outputs 23–26 cover Order 11; outputs 27–30
+cover Order 12; outputs 31–32 cover Order 13. All displayed text, code,
+result marks, and the Observe callout are readable and inside the slide
+canvas. The Order 10 strike-through and dense code/result compositions match
+their selected source artwork. No conversion-only layout defect was
+confirmed. The per-output findings are in the
+[Round 2103 ledger](final-batches/batch-06-round2103-outputs017-032-focused-visual-source-review.csv).
+This pass does not close exact source/build chronology, package/order QA,
+independent full-batch review, or acceptance. Pass 2 soundtrack writing and
+accuracy review are separate and deferred. No files were deleted.
+
+### Batch 6 Round 2104 — focused visual/source review of outputs 33–57
+
+Re-read the canonical WIP through the Slides API: 274 slides at revision
+`FQaR-xXKXOINqw`, matching the exact-revision PDF rendered for this pass.
+Individually inspected outputs 33–57. Text, diagrams, code, test results,
+references, and meme artwork are readable and in bounds. Output 43's question
+cards overlap the mutant panels, output 51's key-hypothesis arrow overlaps
+body text, and output 57's two explanatory arrows overlap body/test content;
+each same composition is present on its selected source PDF page, so these
+are source-authentic and were not changed. No conversion-only defect was
+confirmed. The [Round 2104 ledger](final-batches/batch-06-round2104-outputs033-057-focused-visual-source-review.csv)
+records the 25 observations. Exact source-event chronology, package/order QA,
+independent full-batch review, and acceptance remain open. Pass 2 soundtrack
+writing and accuracy review are separate. No files were deleted.
+
+### Batch 6 Round 2105 — focused visual review of outputs 58–80
+
+Using the same exact-current API PDF at revision `FQaR-xXKXOINqw`, individually
+inspected outputs 58–80. The Order 24 “Uninteresting Mutants” category
+sequence, selected category examples, Order 28 takeaway progression, Order 29
+cons/snoc explanation and diagram endpoint, and Order 30 baseline are
+readable and in bounds. The smaller equation text on output 79 remains
+readable at full frame. No conversion-only layout defect was confirmed. The
+[Round 2105 ledger](final-batches/batch-06-round2105-outputs058-080-focused-visual-review.csv)
+contains per-output evidence. Detailed source/build chronology and batch
+acceptance gates remain open; Pass 2 soundtrack writing and accuracy review
+remain separate. No files were deleted.
+
+### Batch 6 Round 2087 — Order 45 mapping and frame-grouping disposition
+
+Reopened the nine retained rows in the decoded Keynote build audit alongside
+the Round 951 object crosswalk and current outputs 259–263. This closes the
+chunk-index question: nine manual chunks have indexes 1–7, 9, and 10; index 8
+is only a numbering gap. The object crosswalk maps chunks 1–7 to Today and
+its five recap statements plus the Next Time heading; index 9 maps to the
+following fuzzing bullet; index 10 maps to “But mostly midterm prep.” The
+selected endpoint at output 262 contains the Next Time heading and fuzzing
+bullet together, and output 263 adds chunk 10. Outputs 259–261 are intentional
+grouped cumulative states (1–3, 1–5, and 1–6), with current API-PDF visual
+evidence already recorded in Round 2081.
+
+The exact intermediate playback frames are not encoded in the decoded build
+audit. They are not claimed as recovered source chronology: these grouped
+static states precede the preserved selected endpoint. Updated the Round 2078
+ledger, randomized source-order inventory, and current checkpoints to close
+the mapping question while retaining that limit. Round 2101 rendered outputs
+259–263 at 144 dpi. Output 262 was compared full-frame against selected source
+PDF page 25 at the same resolution; all headings, body content, hierarchy and
+wrapping match closely and remain in bounds. Outputs 259–261 show their
+documented cumulative groups, and 263 preserves the endpoint plus the final
+bullet. Updated their Round 2095 ledger entries. Pass 2 soundtrack writing
+and accuracy remain deferred. No slide was changed and no file was deleted.
+
+### Batch 6 Round 2077 — randomized source/build reconciliation update
+
+Rechecked the current randomized-order inventory against the retained decoded Keynote audit, current 268-row map, recent exact-revision visual reviews, and prior event crosswalks. Orders 17 and 18 each have one click-triggered All-at-Once event and map to their complete endpoints at outputs 240 and 241. Order 19's two events map to the explanation at 242 and automatic efficiency-table endpoint at 243; the source drawable-to-table identity is already established. Order 20 maps question-only and question-plus-answer events to outputs 244–245. Order 21's one All-at-Once event maps to the complete endpoint at 246. Order 24's six paragraph chunks map to five cumulative states and endpoint at 247–252. Order 25's four chunks map to three progressive code states and endpoint at 253–256. Order 26 maps its single supplemental solution event to output 257.
+
+Order 27 is resolved as a selected composed endpoint: its two pop events introduce the Question and Answer overlays within output 258 (`p68`); output 259 (`p69`) is the following recap, not another Order 27 state. The selected Fall endpoint is the composed frame, so the two build events do not by themselves require two separate slides. For Order 45, repaired cumulative endpoint 260 adds the final midterm-prep bullet to base recap output 259; output 262 remains a classified partial diagnostic. The exact nine source chunks' grouping and trigger chronology against the recap frames remains open. Updated the inventory to distinguish resolved mappings from this remaining Order 45 audit. This is source/build conversion work only; soundtrack writing or review is Pass 2 and was not performed. No Slides content changed and no files were deleted.
+
+### Batch 6 Round 2078 — Order 45 cumulative recap states
+
+Decoded Order 45 uses one `By Paragraph` event with nine manually triggered, non-contiguous chunk indices (1–7, 9, 10); index 8 is a numbering gap, not an automatic chunk. The retained Round 951 object crosswalk maps body chunks to the selected recap endpoint `p69`; chunk 10 is the separate “But mostly midterm prep” addition. To represent meaningful cumulative progress without creating a slide for every paragraph, duplicated the complete editable `p69` endpoint three times and hid later paragraph objects: chunks 1–3, 1–5, and 1–6. Each retains title and preceding body content. The live sequence is outputs 259–261, followed by selected full recap `p69` at 262 and final bullet state at 263. Current PDF review is complete; exact source-frame grouping of chunks 7 and 9 into the selected endpoint remains open.
+
+Placement corrections created three additional copies, which remain preserved at outputs 269–271 as diagnostics under the no-deletion rule. The current Slides API outline confirms 274 slides at revision `FQaR-xXKXOINqw`; the 274-row source map was refreshed by native ID and order. The [Round 2078 review CSV](final-batches/batch-06-round2078-order45-source-build-review.csv) identifies the main states and duplicate diagnostics; the fresh 120 dpi current PDF visual review is recorded in Round 2081. No speaker notes were changed or reviewed; that is Pass 2. No project files or slides were deleted.
+
+### Batch 6 Round 2076 — retained diagnostic disposition
+
+The exact-current 268-page API PDF at revision `9WRM99fJVzy3qA` was inspected at 120 dpi for outputs 261–268. Outputs 261 and 263–268 are readable duplicates of the Order 2 states already in the instructional sequence at outputs 157–163. Output 262 shows only the final midterm-prep bullet from Order 45 and is superseded by the repaired complete endpoint at output 260. These eight slides contain no unique instructional state. They remain in the native deck under the no-deletion rule; this round only classifies them, and does not remove or reorder them. The [Round 2076 diagnostic ledger](final-batches/batch-06-round2076-outputs261-268-diagnostic-review.csv) records each ID and disposition, and the current source map rows 261–268 were corrected. The canonical deck therefore still has 268 slides, 260 content plus 8 retained diagnostics. Pass 2 is out of scope. No files or slides were deleted.
+
+### Batch 6 Round 2075 — current-revision visual review of outputs 240–260
+
+The live Slides API outline reconfirmed canonical revision `9WRM99fJVzy3qA` and 268 slides. The retained API PDF at that revision was inspected at 120 dpi for outputs 240–260; selected source PDF pages 17–25 were rendered locally for comparison. The 21-row [Round 2075 ledger](final-batches/batch-06-round2075-outputs240-260-visual-review.csv) records per-output observations. No conversion-only visual repair was confirmed. The overlaps on outputs 244–245 and 258 are present in the selected source composition; the small Java Random screenshots on outputs 240 and 246 are also source content. Event/chunk reconciliation for all of Orders 17–27 and 45 was not completed by this visual pass. Current source-map rows 240–260 were refreshed, including question-only output 244, answer endpoint 245, and repaired Order 45 endpoint 260. Eight diagnostics at outputs 261–268 remain preserved and still need disposition. No slide content changed; no speaker notes were written or reviewed because Pass 2 is out of scope. No files were deleted.
+
+### Batch 6 Round 2074 — Order 13 source-event chronology resolved
+
+Decoded Order 13’s four event/chunk records and compared their native source-object geometry with current Slides API element IDs on outputs 219–222. The crucial ordering field is `build_chunk_order`; serialized `slide_build_order` does not represent the visible event sequence in this group. Source order is baseline output 218, then Python reference image at 219, Java Random image at 220, C `rand()` image at selected endpoint p57/output 221, and editable no-crash code at output 222. Native source bboxes match the current image transforms (Python picture 417 delta 0.0148 pt; C `rand()` image matches to rounding), and the Java image is confirmed by its source bbox and exact current visual placement. Code text matches the decoded source drawable. Current full-size renders show readable, in-bounds content throughout. The earlier Order 13 mapping concern is resolved; no slide reorder or repair is indicated.
+
+Updated the source-order inventory and current source-map rows 218–222. Detailed evidence is in the [Round 2074 source-target ledger](../.build/wip-batch-06/round2074-order13-source-targets.txt), with current visual evidence in the [Round 2073 per-slide ledger](final-batches/batch-06-round2073-outputs218-239-visual-source-review.csv). A full-deck Pilot copy was created and verified in Drive `Pilots` for this investigation; it remains unchanged and is not part of the canonical batch. No canonical slide content changed and no files were deleted. Pass 2 soundtrack work remains out of scope.
+
+### Batch 6 Round 2073 — exact-current visual/source review of outputs 218–239
+
+Reviewed outputs 218–239 individually from the retained 268-page Google Slides API PDF at revision `9WRM99fJVzy3qA` and compared the relevant Randomized Testing frames with selected local source PDF pages 13–16. Outputs 218–222 show the Order 13 baseline, Python/Java reference images, selected page-13 endpoint, and editable no-crash code. They are legible and within bounds. Round 2074 resolved the four source events against outputs 219–222 using `build_chunk_order` (rather than `slide_build_order`): Python reference, Java Random reference, C `rand()` reference at selected endpoint p57, then no-crash code. Output 221 includes the C reference image and is the proper selected page-13 endpoint. Direct Slides API element IDs and transforms confirm the source-object mapping; no sequence repair is needed. Outputs 223–230 show Order 14’s structured-input baseline, five cumulative paragraph chunks at 224–228, question-only build at 229, and answer endpoint at 230; this is corroborated by its seven decoded source chunks and is resolved. Outputs 231–238 show Order 15’s title baseline, six cumulative paragraph chunks at 232–237, and its all-at-once code/tree endpoint at 238; this matches the seven decoded chunks across two builds and is resolved. Output 239 is the Order 16 Observe-callout state. Its single all-at-once source build maps to this output. The large callout overlaps generator code exactly as it does on selected source PDF page 16, so that overlap is source-native and no conversion repair is indicated.
+
+The [Round 2073 ledger](final-batches/batch-06-round2073-outputs218-239-visual-source-review.csv) records per-slide evidence. Updated the 268-row live source map with the focused review scope. This closes the focused visual/source-layout screen for outputs 218–239, not the remaining whole-deck event/chunk reconciliation or Batch 6 acceptance. Pass 2 soundtrack writing and accuracy review were not performed. No slides were edited and no files were deleted.
+
+### Batch 6 Round 2068 — Focused current API review of outputs 119–129
+
+Rendered outputs 119–129 from the exact-current 268-page API PDF at 100 dpi. Inspected the assignment text, original and mutant code panels, mutation table, and successive data entries full size. The small table values are readable, panel boundaries and slide bounds are intact, and no conversion-only overflow or clipping was found. This is visual QA; Pass 2 soundtrack work remains out of scope. No files were deleted. Evidence is appended to the Round 2060 ledger and current source map.
+
+### Batch 6 Round 2067 — Randomized source-order inventory refreshed to current API positions
+
+Refreshed all 27 non-skipped randomized source-order candidate positions, plus Order 45, against the current 268-slide Slides API outline at revision `9WRM99fJVzy3qA` and the 268-row live map. The inventory now records the current sequence from Order 1 at output 156 through Order 27 at outputs 258–259, and Order 45 at output 260. Orders 22 and 23 and the remaining explicitly skipped source Orders stay marked skipped. Earlier position values retained in historical evidence text are explicitly superseded by the current candidate field. This is a position refresh, not a claim that every event/chunk has been reconciled. Pass 2 excluded. No files were deleted.
+
+### Batch 6 Round 2066 — Exact-source resolution for output 147
+
+Compared output 147 with selected Fall Mutation Testing PDF page 35 at full size. The tall meme image, black side margins, and visible crop match the source page; no repair is needed. Updated the Round 2060 ledger and current map. Pass 2 excluded. No files were deleted.
+
+### Batch 6 Round 2065 — Focused current API review of outputs 111–118
+
+Rendered outputs 111–118 from the exact-current 268-page Drive API PDF at 110 dpi and inspected each full size. The “Inserting Operators” explanation, original example, arrows, and progressive M3/M4 code frames and labels are readable and within slide bounds. No conversion-only layout repair is indicated for these states. This resolves the Round 2060 legibility flag for outputs 111–117. Pass 2 excluded. No files were deleted. Evidence is appended to the Round 2060 per-slide ledger and live source map.
+
+### Batch 6 Round 2064 — Exact-source resolution for output 1
+
+Compared output 1 at full size with selected Fall Mutation Testing PDF page 1. The pale divider, small filename label, and “Mutation Testing” title match the source composition; no repair is needed. This closes the Round 2057 output-1 follow-up. Output 2 was also compared at full size with selected Fall PDF page 2 and its artwork/text match. Pass 2 excluded. No files were deleted.
+
+### Batch 6 Round 2063 — Focused current API review of outputs 51–57
+
+Rendered outputs 51–57 from the exact-current 268-page API PDF at 110 dpi and inspected each page full size. The code, test labels, citations, and cumulative mutant panels are legible and in bounds. Output 51’s question mark and three-test layout match selected Fall source page 15. The smaller panels that looked faint in the 70 dpi overview are readable at presentation size; no conversion-only repair is indicated in this range. Pass 2 excluded. No files were deleted. Evidence is appended to the Round 2059 per-slide ledger and current source map.
+
+### Batch 6 Round 2062 — Full-size current API screen of outputs 151–155
+
+Viewed all five pages at full size from the exact-current 268-page Drive API PDF. Each page fits within the slide frame. Output 151 is the selected Spring Boot console screenshot, so its small console lettering is part of the source image; output 155 is the randomized-testing divider. No conversion-only defect was confirmed in this focused screen. Source/build reconciliation and broader full-size checks remain open. Pass 2 excluded. No files were deleted. Evidence: `out/combined/final-batches/batch-06-round2062-outputs151-155-review.csv`.
+
+### Batch 6 Round 2061 — Exact-source resolution for outputs 74–79
+
+Compared outputs 74–79 against selected Fall Mutation Testing PDF page 24. The struck-through “Uninteresting Factoids” title and staged list diagrams are part of the selected source composition. Updated the Round 2059 ledger and live source map; this is not a conversion defect. Other small code areas and full-size current visual coverage remain open. Pass 2 is excluded. No files were deleted.
+
+### Batch 6 Round 2060 — Current API visual screen of outputs 101–150
+
+Screened outputs 101–150 from the exact-current 268-page Drive API PDF at revision `9WRM99fJVzy3qA`, rendered at 70 dpi into a 50-slide contact sheet. Progressive code and diagram states are visible and appear within the slide frame at this scale. Outputs 111–117 were subsequently inspected full size at 110 dpi; their code, labels and arrows are legible and in bounds. Output 147 was compared against selected Fall PDF page 35; its tall image and black side margins are source-authentic. Small code and table areas elsewhere also need appropriate focused review. This contact screen does not prove detailed visual acceptance. Pass 2 soundtrack review was not performed. No files were deleted. Evidence: `out/combined/final-batches/batch-06-round2060-outputs101-150-review.csv`; contact sheet: `out/.build/wip-batch-06/round2060-current-review-101-150/contact-101-150.png`.
+
+### Batch 6 Round 2059 — Current API visual screen of outputs 51–100
+
+Screened outputs 51–100 from the exact-current 268-page Drive API PDF at revision `9WRM99fJVzy3qA`, rendered at 70 dpi into a 50-slide contact sheet. Progressive content is visible and the reviewed pages appear within the slide frame at this scale. Outputs 74–79 show a struck-through title treatment; exact comparison with selected Fall PDF page 24 confirms it is source-authentic, so no repair is needed. The small code and mutant panels in outputs 51–57 also need focused legibility checks. No Pass 2 soundtrack review was performed. No files were deleted. Evidence: `out/combined/final-batches/batch-06-round2059-outputs051-100-review.csv`; contact sheet: `out/.build/wip-batch-06/round2059-current-review-051-100/contact-051-100.png`.
+
+### Batch 6 Round 2058 — Exact-source resolution for outputs 45–47
+
+Compared current WIP outputs 45–47 against the selected Fall Mutation Testing PDF pages 12–14 (the local source PDF is the authorized exact source). The wide staged-meme bands and large black lower regions match the source page compositions; these are not conversion defects and need no repair. Updated the Round 2057 visual ledger and per-slide source map to close that question. Output 1’s small section label and remaining broad-screen pages still require their appropriate detailed/source checks. Pass 2 remains out of scope. No files were deleted.
+
+### Batch 6 Round 2057 — Current API visual screen of outputs 1–50
+
+Screened outputs 1–50 from the exact-current 268-page Drive API PDF at revision `9WRM99fJVzy3qA`, rendered at 70 dpi into a 50-slide contact sheet. The visible text, diagrams, and progressive states are legible and appear within the slide frame at contact-sheet scale. Outputs 45–47 are staged meme-artwork states in a wide band with a large black lower region. An exact comparison against selected Fall PDF pages 12–14 confirms that the staged artwork framing and black lower region are source-authentic; no repair is needed there. Output 1’s small section label remains for source-intent confirmation during detailed review. No Pass 2 soundtrack work was performed. No files were deleted. Evidence: `out/combined/final-batches/batch-06-round2057-outputs001-050-review.csv`; rendered contact sheet: `out/.build/wip-batch-06/round2057-current-review-001-050/contact-001-050.png`.
+
+### Batch 6 Round 2056 — Current API visual review of outputs 156–182
+
+Re-read the canonical WIP outline through the Slides API at revision `9WRM99fJVzy3qA` (268 slides). Rendered outputs 156–182 from the 268-page PDF previously exported through the Drive API at the same revision. Screened all 27 pages in a contact sheet at 80 dpi; separately inspected outputs 180 and 182 full size. Output 156 is the Randomized Testing cover. Outputs 157–163 are the six cumulative Order 2 states and complete `p46` endpoint. Outputs 164–175 are the eleven cumulative Order 3 states and endpoint. Outputs 176–179 are Order 4’s three cumulative states and endpoint. Output 180 is the Last Time baseline, 181 adds Today, and 182 is the static Automated Testing overview. The visible additions match the current source map and remain inside the slide frame. Source-native arrow overlaps in Order 4 are retained. No conversion-only graphical defect was confirmed in this screen; this is not a full-size audit of every slide.
+
+Updated the randomized source-order inventory for Orders 5 and 6 to current outputs 180–181 and 182, respectively, and added per-slide current-screen evidence to the source map. Pass 2 soundtrack writing/accuracy was not performed and remains out of scope. Remaining WIP work includes source/build reconciliation for other Orders, detailed visual coverage not yet established at the current revision, package/order QA, and independent acceptance review. No files were deleted. Evidence: `out/combined/final-batches/batch-06-round2056-outputs156-182-review.csv`; current PDF: `out/.build/wip-batch-06/round2055-current268-api/presentation.pdf`.
+
+### Batch 6 Round 2054 — Randomized Testing Order 2 states integrated and visually checked
+
+At Round 2054 start, the current Slides API outline showed 255 slides at revision `IgqZOn5jkqZe3w`. The Randomized Testing source inventory incorrectly assigned Order 2 to output 148, which the live map identifies as Mutation Testing selected page 36. The actual randomized Order 2 is source slide ID `1227763`, selected page 2, at `p46` / output 157. Its source audit (`round2020-source-notes/randomized-keynote-build-audit.csv`) records one By Paragraph build with seven chunks.
+
+Duplicated `p46` six times through the revision-guarded Slides API. Each progressive state preserves the title and original object styling and reveals the next paragraph group: (1) Game Plan and Announcements headings; (2) HW3 due tomorrow; (3) Midterm 1 date; (4) practice exam availability; (5) review date; (6) Homework 1+2 solutions. The retained original endpoint adds “Solutions for Homework 3 coming soon.” The six states are positioned immediately before `p46` at outputs 157–162, with the full endpoint at 163. Native API text readback confirms the seven cumulative states in source order.
+
+A fresh 261-page PDF was obtained from the connected Drive API (7,070,566 bytes; SHA256 `e677ca16d8647558a338c49fb0c8e5526cc299990c3781e34d024f51163a6ae2`) and pages 157–163 were rendered at 110 dpi. All seven are readable, progressively cumulative, and within the slide bounds. No soundtrack work was performed; soundtrack writing and accuracy belong to Pass 2 and are out of scope.
+
+During visual verification, seven additional full-slide copies were created and retained under the no-deletion rule. They are grouped after the instructional sequence; together with the pre-existing Order 45 partial diagnostic, eight diagnostic slides occupy outputs 261–268. The live presentation has 268 slides at revision `9WRM99fJVzy3qA`: 260 intended content slides plus those eight diagnostics, all represented in the 268-row contiguous unique-ID source map. The source-order inventory reflects current output positions. Fresh render review of shifted Order 3 outputs 164–175 and Order 4 outputs 176–179 confirms cumulative states are readable and within bounds; Order 4 arrow overlays match the selected source composition. Other Orders’ source/build reconciliation, remaining shifted-range review, unchecked visual ranges, package/order QA, and independent acceptance remain open. No files were deleted.
+
+### Batch 6 Round 2051 — Order 25 duplicate-state cleanup and current API verification
+
+The fresh Slides API export at revision `hrJL0K9iVzcYUA` showed outputs 247–250 as the four source-supported cumulative code states for Order 25: line 1, lines 1–2, lines 1–3, and complete selected endpoint `p67`. The source audit has exactly four By-Paragraph chunks (indices 1, 18, 19, 20), all mapped by those four states. Three later copies at old outputs 251–253 repeated already represented states and had no additional source event. Compared their full Slides API page-element structures with `p67`: content, type, and geometry matched after normalizing object IDs and transform rounding.
+
+Removed only those three redundant slide objects from the canonical WIP with a revision-guarded Slides API batch update. This was slide-sequence cleanup; no local or Drive files were deleted. Fresh API outline confirms 255 slides at revision `IgqZOn5jkqZe3w`; output 251 is the supplemental My Turn solution, 252 is `p68` shrinking, and 253 onward continues the recap. A fresh Drive API PDF (255 pages, 7,061,383 bytes, SHA256 `f9efa07e738092e9229b6ce57e5c6b5d6de29ed2e3a7d367c1a12eaeef65209a`) was rendered at 90 dpi; outputs 247–252 show the expected progression and no overflow. Order 25 is reconciled.
+
+Pass 2 soundtrack writing/accuracy remains out of scope. Remaining Batch 6 WIP work: finish source/build correspondence for other Orders, complete detailed visual coverage beyond inspected ranges, run package/order QA, and conduct independent acceptance review. No files were deleted.
+
+### Batch 6 Round 2052 — Mutation Testing Order 2 current-revision visual review
+
+Rendered outputs 3–11 from the exact-current 255-page Slides API PDF at 90 dpi. This is the Mutation Testing source deck's Keynote Order 2, not Randomized Testing Order 2. Compared the eight cumulative states with the Mutation Testing source audit's eight By-Paragraph chunks (visible paragraph indices 1, 2, 3, 5, 6, 7, 8, 9). Outputs 3–10 add, in order: Announcements heading; HW2; HW3; Midterm 1; accommodated-testing registration; practice exam; Project 1 release timing; and its due-date sub-bullet. Output 11 is the complete selected endpoint. All nine inspected states are readable and inside the slide; their cumulative text matches source chronology. Updated the nine current map rows at revision `IgqZOn5jkqZe3w`. No slide edits were needed. Pass 2 soundtrack work remains deferred. The separate Randomized Testing Order 2 was subsequently corrected and verified in Round 2054. No files were deleted.
+
+### Batch 6 Round 2053 — Corrected Order 2 source-deck attribution
+
+Corrected Round 2052's heading and explicit attribution: its verified outputs 3–11 are Mutation Testing Keynote Order 2, supported by `batch-06-round1418-mutation-build-sequences.csv`. They are not Randomized Testing Order 2. Restored the Randomized Testing source-order inventory row 2 to its actual output-148 candidate and unresolved seven-chunk status. Batch 6 slide content and order did not change. Continue with the distinct randomized Order 2 at output 148. Pass 2 remains deferred; no files were deleted.
+
+### Batch 6 Round 2048 — Orders 24–25 reveal-state repair and API review
+
+**Correction (Round 2049):** The first Round 2048 inspection missed that output 245’s body text did not render; only the newly restored “identify constructors” line appeared. Rebuilt the body as editable native text runs at the selected endpoint’s measured source positions and 33 pt styles, retained emphasis and syntax styling, and removed the corresponding original body shapes to prevent overlap. A fresh Drive API PDF (7,073,542 bytes; 258 pages) was rendered, then outputs 241–246 were focused-rendered at 110 dpi. Output 245 now shows the full cumulative recap cleanly and within bounds, verified directly from `out/.build/wip-batch-06/round2049-output245-final-retry/focus-245.png`. The earlier sentence claiming outputs 241–258 all passed is narrowed: output 245’s initial render failed; outputs 241–244 and 246–258 passed the earlier focused screen.
+
+Historical live Slides API revision `Srfmo9mnY0cKlQ` confirmed 258 slides at Round 2048. After Round 2051, the verified current sequence has 255 slides at revision `IgqZOn5jkqZe3w`: Order 24 outputs 241–246; Order 25 outputs 247–250; the supplemental BST-generator solution is output 251; shrinking is output 252; recap continues at 253–255. Outputs 251–253 from the former sequence were redundant copies of states already covered at 247–250 and have been removed from the slide sequence.
+
+Decoded Order 24’s six By Paragraph chunks and compared each cumulative text set with the selected endpoint. The five intermediate slides had lost separate bullet markers during an earlier edit; restored all markers at positions/style read from `p66`, and restored the “identify the constructors” line on state 5. The full `p66` endpoint at output 246 supplies the final “flip a coin” bullet. Round 2049 then rebuilt output 245 body text as native editable runs and removed only the seven underlying duplicate text shapes. The fresh 110 dpi focused render confirms output 245 clean, complete, and in bounds. Order 25’s source audit has four chunks (indices 1, 18, 19, 20). Trimmed the three cloned exercise slides to show lines 1, lines 1–2, and lines 1–3, respectively; the selected `p67` at output 250 supplies the complete code.
+
+Retrieved the exact-current 258-page PDF through the Drive API. Focused output renders are documented below.
+
+At Round 2048, the 258-row source map was updated through outputs 241–258. Round 2051 supersedes the stale 258-row map with a 255-row current map. Pass 2 soundtracks remain out of scope and unchanged. Output 255’s then-current card overlap matched source page 24; it is now output 252 after the verified three-slide sequence correction. Whole-deck detailed visual coverage, other source/build audit, package/order QA, and independent acceptance remain open. No files were deleted.
+
+### Batch 6 Round 2047 — Order 19 intermediate state added and verified
+
+Reconciled the two decoded Order 19 events against the current native slides and their API PDF render. Event 1 (build 2271317, drawable 2240009) is the editable explanation, “This table shows the distribution of 4000 randomly generated trees, filtered by sortedness,” and maps to source PPTX shape 471. Event 2 (build 2271328, drawable 2233585) is the automatic appearance of the efficiency table. Before this round, output 236 / `p63` contained both states, so the source chronology had no separate event-1 frame.
+
+Duplicated the verified `p63` endpoint through Slides API and retained the pre-table explanation on the clone while removing the table and its 19.7% total. Inserted the clone at output 236; the selected full `p63` endpoint now follows at output 237. This is a source-faithful cumulative sequence: output 235 is the precondition baseline, output 236 adds the distribution explanation, and output 237 adds the complete table. Live Slides API outline confirms 247 slides, unique ordered IDs, and final revision `ElK82FPBzPA8Hw`.
+
+Retrieved the fresh 247-page PDF only through the connected Drive API (7,041,764 bytes; SHA256 `27507aacf526376988a646a9ec9cb49fd3bb8f986628768e12730cf684cf2c7b`). Individually rendered and inspected outputs 236–237 at 120 dpi. The intermediate explanation and complete table are legible and within the slide bounds, and the visual progression matches the two source events. The full-deck renderer stopped after page 70; no retry loop was used. The focused pages came from the same API-returned PDF. Updated the 247-row map and randomized-source inventory. Outputs after 236 shifted by one; Order 20 is now 238–239. Orders 24 and 25 still require chunk-to-state reconciliation. Pass 2 remains deferred. Batch 6 remains WIP; remaining source/build and detailed visual checks, package/order QA, and independent acceptance remain open. No files were deleted.
+
+### Batch 6 Round 2046 — Order 45 recapping state rebuilt and verified
+
+The fresh exact-revision Round 2045 API PDF (245 pages, SHA256 `e4828f870049211d5787c95dd5a76d9ae7bf4e9be0eefcf8bb89696405501898`) showed output 245 rendering only “But mostly midterm prep”; the native slide contained recap objects, but they did not render. This confirmed the historical Round 1369 issue remained. Preserved output 245 unchanged as a diagnostic.
+
+Decoded source evidence establishes Order 45 as a cumulative By-Paragraph sequence with nine chunks (indices 1–7, 9, 10): the selected `p69` endpoint contains the complete recap through chunk 9, while the final state adds “But mostly midterm prep” (chunk 10). Duplicated verified `p69` into a repair candidate and appended an editable bullet and text matching the source placement/style. Live API now confirms 246 ordered slides at revision `y1QQ-KjphmutPg`; output 246 has ID `SLIDES_API1844760800_0`. Retrieved the fresh 246-page PDF through Drive API and the documented receiver (7,039,316 bytes; SHA256 `d209e833a8866df0def0131bd77853f1f158703371f4fb6cba0b38a5188a2020`). Individually rendered output 246 at 144 dpi; the whole recap and final bullet are visible, readable, and within slide bounds. The [two-row review ledger](final-batches/batch-06-round2046-order45-output-246-review.csv) records diagnostic 245 and repaired 246. The [source-order inventory](final-batches/batch-06-randomized-source-order-inventory.csv) now distinguishes them. Updated the source map to 246 contiguous unique IDs/positions and the current revision. Batch 6 remains WIP; other source/build chronology, detailed visual checks, package/order QA, and independent acceptance remain open. Pass 2 is deferred. No files were deleted.
+
+### Batch 6 Round 2044 — randomized-source inventory reconciled to current order
+
+Refreshed the stale randomized-source order inventory against the current 245-slide WIP map. The live Slides API confirms revision `RfgFaYeJMDnRGA`, 245 slides, and outputs 237–245 in the expected IDs/order. Updated current output candidates for source Orders 13–21, 24–27, and supplemental Order 45. The resolved tail positions are: Order 13 outputs 212–216; Order 14 outputs 217–224; Order 15 outputs 225–232; Order 16 output 233; Orders 17–21 outputs 234–239; Order 24 output 240; Order 25 output 241; Order 26 output 242; Order 27 outputs 243–244; Order 45 output 245.
+
+The source audit records outstanding correspondence questions, not an automatic slide-count requirement: Order 19 has two source events with only selected endpoint p63 mapped at output 236; Orders 24 and 25 have six and four paragraph chunks respectively but currently map to selected endpoints 240 and 241; Order 45 has nine paragraph chunks but currently maps to one supplemental state at 245. These need object/chunk-to-visible-state reconciliation before deciding whether any cumulative slides are missing. The inventory now states that distinction. Order 20’s two current states are 237–238; both Question cards were repaired and verified in Round 2043. Pass 2 soundtrack writing/accuracy remains deferred. Batch 6 remains WIP pending source/build reconciliation, broader detailed visual checks, package/order QA, and independent acceptance. No files were deleted.
+
+### Batch 6 Round 2043 — Order 20 question-card geometry repair verified
+
+Used the retained API-received source PPTX slide 20 and earlier measured source geometry to correct the Question card on output 237 (question-only Order 20 state) and output 238 (`p64`, Question+Answer endpoint). The custom blue/white polygon frames now use the source Question frame `(5,236,200, 4,173,840, 7,503,840, 3,376,080)` EMU. Replaced each three-fragment, displaced question string with one editable centered text paragraph in the source text frame `(5,236,200, 4,727,880, 7,503,480, 2,267,280)` EMU, Source Sans Pro at 42 pt (48 pt source style with 87% autofit); bold emphasis on “valid” and “effectively” is preserved. Output 237 retains only the question; output 238 retains the answer card at its existing source-measured location. All mutations were guarded by the live Slides API revision.
+
+Fresh Slides API readback confirms 245 slides and final revision `RfgFaYeJMDnRGA`. The fresh API PDF was received through Drive API inline bytes and the documented receiver: 7,036,520 bytes, SHA256 `e4828f870049211d5787c95dd5a76d9ae7bf4e9be0eefcf8bb89696405501898`. Full-size 120 dpi renders of outputs 237–238 show the card/text source geometry, legible three-line text, correct reveal progression, and source-native overlap with table/body. No other slide changed in this repair. Updated the live map revisions and Round 2040 review ledger. Batch 6 remains WIP: remaining source/build chronology, detailed checks not covered by exact-source evidence, package/order QA, and independent acceptance remain open. Pass 2 soundtrack writing and accuracy review remain deferred. No files were deleted. Evidence: [Round 2040/2043 focused visual ledger](final-batches/batch-06-round2040-tail-237-238-source-visual-review.csv), [current source map](final-batches/batch-06-wip-source-map.csv), [final API PDF and renders](../.build/wip-batch-06/round2043-page20-card-pair/).
 
 ### Batch 6 Round 2039 — outputs 209–245 current API source-tail review
 
@@ -8896,3 +10091,734 @@ project files were deleted.
 Using the retained fresh 237-page Slides API PDF at revision `XFi4-xsqMUDJnw`, individually inspected outputs 181–200 at 120 dpi. Outputs 181–186 show the Hypothesis list-reversal property and the progressive explanation; output 186 matches selected Fall PDF page 8. Outputs 187–192 show the compute example, existing coverage results, and question/answer endpoint; source-native callout overlaps remain legible. Outputs 193–200 show the implicit-oracle test, progressive arrows/checks/failure mark, and key-idea endpoint; the marks remain within the slide and point to their intended rows. No conversion-only visual-fit defect was confirmed in this range.
 
 Slides API notes-page readback for all 20 confirms a `Soundtrack:` section, exactly one `=====`, and 9 pt runs. These notes have no text after the separator, so no original-note suffix was preserved on this block. Source-map descriptions for outputs 180, 186, 191, 192, and 200 were corrected to match the current output sequence. The [20-row Round 2012 ledger](final-batches/batch-06-round2012-outputs181-200-review.csv) records the slide-by-slide evidence. The following Round 2013 continues at output 201. Batch 6 remains WIP; source/build chronology, remaining visual/note review, package/order QA, and independent acceptance remain open. No files were deleted.
+### Batch 6 Round 2081 — Current Order 45 render review
+
+Fetched the current canonical PDF through the Slides/Drive API and rendered
+outputs 259–263 at 120 dpi. The three new recap states carry the Today content
+cumulatively: 259 has the opening bullets, 260 adds the nondeterministic
+functions/precondition content, and 261 adds the structured-data content.
+Output 262 adds Next Time/fuzzing; 263 adds “But mostly midterm prep.”
+Full-frame inspection confirms readable text and in-bounds content on all five
+slides. The earlier apparent omission on output 260 was a partial image-view
+artifact; PDF text extraction and complete-frame inspection confirm the prior
+content is present. Updated the Round 2078 review CSV and randomized source
+inventory. Exact chunk/trigger chronology and absent chunk 8 still need source
+evidence. Outputs 269–271 remain preserved duplicate diagnostics. No speaker
+notes were changed; soundtrack writing and accuracy review remain Pass 2.
+No files were deleted.
+
+### Batch 6 Round 2084 — focused current API visual review of outputs 201–217
+
+Rendered outputs 201–217 from the fresh 274-page current Slides API PDF at
+105 dpi and inspected the sequence/contact sheet. Outputs 201–214 are the
+Order 9 metrics/question sequence and Order 10 implicit-oracle result-mark
+sequence. Their text, code and markers are readable and within slide bounds.
+Output 206 visibly includes both Question and Answer Demo cards; overlaps
+among cards, code and bullets match the selected page-9 composition. Output
+205 is the intended Question-only state and retains a blank Answer card before
+the answer reveal. Outputs 215–216 show Order 11’s question/answer states;
+output 217 is the permutation-property/key-idea endpoint. These are readable
+and in bounds; remaining panel overlaps match the source composition. The
+[17-row visual ledger](final-batches/batch-06-round2084-outputs201-217-current-visual-review.csv)
+records the focused observations. No confirmed conversion-only defect was
+found in this range. This review does not replace exact source/build
+reconciliation or full-deck independent review. No speaker notes were changed
+and no files were deleted.
+
+### Batch 6 Round 2085 — focused current API visual review of outputs 183–200
+
+Rendered outputs 183–200 from the fresh current Slides API PDF at 105 dpi and
+inspected the 18-slide sequence. Outputs 183–194 cover the cumulative Order 7
+framework list and selected endpoint; outputs 195–199 are the five cumulative
+Order 8 states and output 200 is the selected Hypothesis endpoint. All visible
+text, code, framework marks and bullets are readable and remain in slide
+bounds. Logo/label and code/list overlaps match the selected source
+compositions and remain legible. No conversion-only layout repair was
+confirmed. The [18-row review ledger](final-batches/batch-06-round2085-outputs183-200-current-visual-review.csv)
+records the output-specific observations. This is a focused visual screen;
+full source/build and batch acceptance gates remain open. No notes were
+changed and no files were deleted.
+
+### Batch 6 Round 2086 — current API visual review of outputs 151–182
+
+Rendered the current 274-page API PDF at 90 dpi and inspected outputs 151–182.
+Outputs 151–156 cover the Mutation Testing tail, generated divider and
+Randomized Testing cover; content is in bounds and screenshot text remains
+source artwork. Outputs 157–162 are six intentional cumulative Order 2 instructional
+states, each readable and in bounds; output 163 is the complete Game Plan
+endpoint. The previous Round 2086 ledger misclassified these six states as
+diagnostics; its six rows and the live source map have been corrected. The
+11 retained diagnostics are outputs 264–274. Outputs 164–175 show all eleven progressive Order 3 states and the
+selected recap endpoint. Outputs 176–179 show Order 4’s Last Time, Today and
+Also Today annotations; their overlap with recap content is source-like and
+remains legible. Outputs 180–181 show Order 5’s two Game Plan states, and
+output 182 is the static Automated Testing overview. No conversion-only
+layout defect was confirmed. The [32-row visual ledger](final-batches/batch-06-round2086-outputs151-182-current-visual-review.csv)
+records the dispositions; diagnostics remain preserved. This visual screen
+does not close source/build reconciliation or batch acceptance. No notes were
+changed and no files were deleted.
+### Batch 6 Round 2171 — Order 15 source-object mapping
+
+Compared source Order 15 slide `2213617` (`ppt/slides/slide15.xml`) with the
+current Slides API sequence at revision `pNSO9gam3lkiQQ`. The current sequence
+contains a title-only baseline at output 231, six cumulative text/reveal
+states at outputs 232–237, and the full tree-generator code endpoint at output
+238. This corrects the prior Order 14–16 crosswalk, which omitted output 231
+from Order 15. Source text object 432 is represented by editable API text
+elements across the states; source code object 437 is represented by editable
+code lines at 238. The source object's non-text visual identity at 438 is not
+proven by text extraction; the current endpoint has a tree image, so exact
+source image identity and per-reveal visibility remain open. Source wording
+including “combing” and “which to constructor to use” matches the API and is
+not a conversion-only wording defect. See the [three-row source-object map](final-batches/batch-06-round2171-order15-source-object-map.csv).
+No slides or notes changed and no files were deleted. Pass 2 remains out of
+scope.
+
+### Batch 6 Round 2171 — Order 15 source-object mapping
+
+Compared source Order 15 slide `2213617` (`ppt/slides/slide15.xml`) with the
+current Slides API sequence at revision `pNSO9gam3lkiQQ`. The sequence contains
+a title-only baseline at output 231, six cumulative text/reveal states at
+outputs 232–237, and the full tree-generator code endpoint at output 238. This
+completes the previous crosswalk by adding the omitted title-only baseline at
+231. Source text object 432 is represented by editable API text elements across
+the states; source code object 437 is represented by editable code lines at
+238. The source object's non-text visual identity at 438 is not proven by text
+extraction; the current endpoint has a tree image, so exact source image
+identity and per-reveal visibility remain open. Source wording including
+“combing” and “which to constructor to use” matches the API and is not a
+conversion-only wording defect. See the [three-row source-object
+map](final-batches/batch-06-round2171-order15-source-object-map.csv). No slides
+or notes changed and no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2172 — Order 16 source-object mapping
+
+Compared source Order 16 slide `2283579` (`ppt/slides/slide16.xml`) with current
+API endpoint 239 (`p60`) at revision `pNSO9gam3lkiQQ`. The title, progressive
+structured-input text, and generator code are represented by editable API text
+objects. The final Observe callout is split into two editable elements. The
+source picture also has an API image counterpart, but exact image identity and
+geometry are not established. The five-row object map records the findings.
+No slide or notes changed; no files were deleted. Pass 2 remains out of scope.
+See [Order 16 map](final-batches/batch-06-round2172-order16-source-object-map.csv).
+
+### Batch 6 Round 2173 — Order 17 source-object mapping
+
+Compared source Order 17 slide `1784027` (`ppt/slides/slide17.xml`) with the
+current API endpoint 240 (`p61`) at revision `pNSO9gam3lkiQQ`. The title,
+structured-input explanation, and two generated-test examples are represented
+by editable API text. A source picture and decorative rules are also present;
+exact source-to-API image/shape identity and geometry remain open. The API image effective transform (about 2.20M × 1.61M EMU at x=10.45M, y=4.80M) differs from the source picture transform (3.56M × 5.52M EMU at x=9.37M, y=6.59M); this needs visual/source-asset follow-up before the image can be called matched. The source
+object inventory is recorded in the [Order 17 map](final-batches/batch-06-round2173-order17-source-object-map.csv).
+No slides or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2174 — Order 18 source-object mapping
+
+Compared source Order 18 slide `1791174` (`ppt/slides/slide18.xml`) with API
+endpoint 241 (`p62`) at revision `pNSO9gam3lkiQQ`. The “Generating Valid
+Inputs” title, explanation, and partial-solution prompt map to editable API
+text. API code includes the nonzero-divisor filter and the addition
+precondition example. Exact source picture identity and geometry remain open;
+the source code shape needs a complete comparison because its extracted text
+was truncated in the initial inspection. See the [Order 18 map](final-batches/batch-06-round2174-order18-source-object-map.csv).
+No slides or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2175 — Order 19 source-object mapping
+
+Compared Order 19 source slide `1801487` (`ppt/slides/slide19.xml`) with its
+current API states 242–243 at revision `pNSO9gam3lkiQQ`. The title, progressive
+precondition explanation and efficiency caveat map to editable text. The source
+graphic-frame table is represented in the API by editable text cells and
+separate line/shape objects; headers, rows, counts and percentages match the
+source table content, including the 19.7% overall sorted yield. Exact
+cell-by-cell source geometry correspondence remains open. The source
+explanation at object 471 is also retained as editable text at the endpoint.
+See the [Order 19 map](final-batches/batch-06-round2175-order19-source-object-map.csv).
+No slides or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2176 — Order 20 source-object mapping
+
+Compared source Order 20 slide `2242946` with current API question/answer states
+244–245 at revision `pNSO9gam3lkiQQ`. Title, invalid-input explanation,
+precondition efficiency caveat, table and table description are editable API
+objects. The table values match the previous source table. The question-only
+state and Answer: Demo label are represented in the expected states. Exact
+source graphic-frame geometry, question styling, and Answer Demo media identity
+remain open. See the [Order 20 map](final-batches/batch-06-round2176-order20-source-object-map.csv).
+No slide or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2177 — Order 21 source-object mapping
+
+Compared Order 21 source slide `1808567` (`ppt/slides/slide21.xml`) with API
+endpoint 246 (`p65`) at revision `pNSO9gam3lkiQQ`. Title and narrative map to
+editable text; the `pos_ints` custom generator and addition test map to
+editable code lines. The source picture and API image are present, but exact
+identity/geometry remain open. See the [Order 21 map](final-batches/batch-06-round2177-order21-source-object-map.csv).
+No slides or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2178 — Order 24 source-object mapping
+
+Compared source Order 24 slide `1860340` with current API states 247–252 at
+revision `pNSO9gam3lkiQQ`. The source recap starts with “Input generators are
+just random functions”; successive states add filtering guidance, a strict
+precondition recommendation, and recursive constructor guidance. The current
+API outline shows the same progression across the six states and retains a
+`binary_tree_gen()` illustration. Source objects 508–519 include narrative,
+illustration, ellipsis and picture objects; exact source-object/image identity
+and per-step event mapping are not yet established. Continue source geometry
+and visible media reconciliation before closing this order.
+
+### Batch 6 Round 2179 — Order 25 source-object mapping
+
+Compared source Order 25 slide `1870673` (`ppt/slides/slide25.xml`) with API
+states 253–256 at revision `pNSO9gam3lkiQQ`. The exercise prompt and both
+hints are editable API text; the recursive tree-generator code is progressively
+revealed across the four states. Source objects 520–526 include title,
+instructions, code and picture elements. Exact source picture identity and
+code-run/build-event mapping remain open. The API displays the code from the
+source example; the next independent correctness pass should compare the
+completed implementation at endpoint 256 against the exercise's stated BST
+requirement.
+
+### Batch 6 Round 2180 — supplemental Order 26 source-object mapping
+
+Compared supplemental source slide `2262179` (`ppt/slides/slide26.xml`) with
+current API output 257 (`b6p67_myturn`) at revision `pNSO9gam3lkiQQ`. The
+“My Turn” label and BST-generator exercise prompt map to editable API text.
+The solution appears as one editable code block with low/high bounds and
+recursive subtree generation. Source extraction truncates the grouped code
+shape; full source/endpoint line comparison is still required. Decorative and
+code-frame source object identity/geometry are also open. See the [Order 26
+map](final-batches/batch-06-round2180-order26-source-object-map.csv). No slide
+or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2181 — Order 25 syntax repair
+
+Source/API comparison found the malformed code line `if draw(st.booleans():`
+at output 256. Corrected it through the Slides API to
+`if draw(st.booleans()):` and read back the exact corrected API text at revision
+`KzvxwbScAEQBgQ`. This is a concrete Pass 1 syntax fix. The function still
+uses the generic `trees_depth_biased` generator and does not constrain node
+values to BST ordering despite the prompt, so endpoint correctness remains an
+open finding. The [Order 25 source-object map](final-batches/batch-06-round2179-order25-source-object-map.csv)
+records the correction and remaining issue. No other slide or notes changed.
+No files were deleted.
+
+### Batch 6 Round 2182 — Order 25 BST generator repair
+
+Replaced the generic tree example at output 256 with a bounded BST generator.
+Each node is selected from `[lo, hi]`; recursion constrains the left subtree
+to `[lo, v-1]` and the right subtree to `[v+1, hi]`; recursion stops when
+`max_depth <= 0` or the bounds cross. The malformed trailing line is gone.
+Slides API readback at revision `OAC4pSb3X03LEQ` confirms the ten code lines
+from `def bsts(...)` through the right-subtree draw. The top two displayed
+lines still say “A generator for binary trees” and `@st.composite`, while the
+revised function is named `bsts` and currently lacks the `@st.composite`
+decorator. Align the header/decorator and confirm the final code layout in a
+fresh API-rendered slide before closing the repair. No notes changed and no
+files were deleted.
+
+### Batch 6 Round 2183 — Order 27 source-object mapping
+
+Compared source Order 27 slide `2275850` (`ppt/slides/slide27.xml`) with the
+current API endpoint 258 (`p68`) at revision `TwQ44RpfmPdFhA`. Source title
+“Hypothesis: Shrinking,” the black-box test labels, the three automated-testing
+ingredients, shrinker label, and Question/Answer prompt are present in the API
+outline. Source object 535 also contains the preceding BST exercise prompt and
+two hints, but those words do not appear in endpoint 258. They are represented
+on earlier output 253–256, where the Order 25 exercise occurs. This likely
+reflects source content from the composed recap slide, but exact mapping of
+object 535 across the preceding states and the actual image/diagram identities
+remains to be reconciled. No slide or notes changed; no files were deleted.
+Pass 2 remains out of scope.
+
+### Batch 6 Round 2192 — Order 18 code and Javadoc image comparison
+
+Compared source PPTX slide 18 object 463's individual paragraph/run text with
+live Slides API output 241/`p62` at revision `GtKuLSitM3i38w`. The two examples
+match line-for-line. Source paragraphs 1–5 and 7–12 correspond to the 13
+visible code lines; paragraph 6 is the blank separator. The source and API
+code both use Arial 20 pt. Source image object 462 resolves to
+`ppt/media/image21.png`, a 1192x870 Java Random Javadoc screenshot. Direct
+comparison of selected source PDF page 18 and API output 241 shows the image
+at the same small lower-right position. The raw PPTX picture-frame metadata
+is anomalous, so it was not used as the rendered placement target. A
+revision-guarded transform experiment was reverted to the original API
+transform. A fresh PDF from the connected Slides API (274 pages; SHA256
+`fb76c6a12d95fdd19f04c59a638520b560f3fb7c3d9f7ebd49a012864cbd25de`) matches
+the prior verified render exactly. Image identity and rendered placement are
+closed; other decorative objects and exact grouped explanatory-text mapping
+remain open. See the [Order 18 map](final-batches/batch-06-round2174-order18-source-object-map.csv).
+No notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2193 — Orders 19–20 table content and visible-state check
+
+Compared selected source PDF pages 19–20 with the current Slides API render,
+outputs 242–245. The table values and visible row/column rules match. Order
+19 reveals it at output 243. Order 20 preserves the question and answer card
+layers over it at outputs 244–245, as in the source. The raw source PPTX graphic frame extends beyond the 13.33 by 10 inch slide
+canvas (x=8.678, y=5.583, w=5.833, h=6.875 inches), reflecting the imported
+frame representation. Pixel inspection of the selected source PDF and current
+API PDF table crops confirms matching visible outer bounds and canvas-edge
+clipping, as well as the same table values, rules, and question/answer overlays.
+No conversion-only visible geometry defect is established. The
+[Order 19 map](final-batches/batch-06-round2175-order19-source-object-map.csv)
+and [Order 20 map](final-batches/batch-06-round2176-order20-source-object-map.csv)
+record the closed render check and the raw PPTX metadata context. No Slides content or notes changed; no files
+were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2196 — Order 18 visible decorative-object mapping
+
+Inspected source PPTX objects 458–461 and current Slides API output 241/`p62`
+at revision `X-7J_y83PZJwTw`. Source object 459 is the blue title rule; it corresponds to API line object
+`p62_i3461` in the same title region. Source object 458 is a blank-period text
+shape and corresponds to API `p62_i3453`. Objects 460 and 461 are empty
+no-fill, zero-width-line rectangles and have no visible rendering, so no API
+counterparts are required. Closed the visible decorative-object mapping;
+source explanatory text object 457 is closed separately in Round 2197. Updated the
+[Order 18 map](final-batches/batch-06-round2174-order18-source-object-map.csv).
+No slide or notes changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2197 — Order 18 explanation text mapping
+
+Compared source PPTX object 457's three paragraphs and formatting with current
+Slides API output 241/`p62` at revision `X-7J_y83PZJwTw`. Text matches exactly.
+The first paragraph maps to API text elements `p62_i3456` and `p62_i3457`
+across two rendered lines; the second maps to `p62_i3459`, and the third to
+`p62_i3477`. Source/API narrative text uses Arial 33 pt. Visible emphasis
+matches: bold “But:”, green bold “valid”, bold “Partial Solution”, and purple
+bold “precondition”. Closed the explanatory-text run mapping. The
+[Order 18 map](final-batches/batch-06-round2174-order18-source-object-map.csv)
+records it. No slide or notes changed; no files were deleted. Pass 2 remains
+out of scope.
+
+### Batch 6 Round 2200–2202 — Order 21 screenshot placement repair
+
+Compared selected source PDF page 21 with API output 246/`p65`. Source object
+490 resolves to `ppt/media/image22.png`, a Java Random Javadoc screenshot
+(1192x870; SHA256
+`a49652eb78f91d3d594b2b8e3a37ebc771a15035b4de78703357ea3e750cb0bb`). The
+current API image `p65_i3730` has matching intrinsic aspect ratio and identity,
+but its prior transform (scale 160, x=10,400,000, y=6,350,000 EMU) rendered it
+substantially smaller and inset from the source composition. Updated only that
+image with a revision-guarded Slides API transform to scale 300 at x=8,778,240,
+y=6,172,200 EMU. A fresh API PDF has 274 pages and SHA256
+`d6655199eaf2a34f171805337749ac9aa21d09938b9bee40850439a0f8377013`; focused
+output 246 inspection confirms the screenshot now fills the lower-right source
+region and clips at the right/bottom slide edges like the selected source page.
+The repair is closed for visible image identity and placement. No files were
+deleted; Pass 2 remains out of scope.
+
+The same focused reconciliation matched Order 21 source objects 485 and 491
+to editable API objects at output 246: the five narrative paragraphs map to
+`p65_i3717`/`i3718`, `i3720`, `i3722`, `i3724`–`i3727`, and `i3741`; all
+wording and order match. The nine source code paragraphs map to
+`p65_i3743`, `i3745`, `i3747`, `i3749`, `i3751`, `i3753`, `i3755`, `i3757`,
+and `i3761`. The blank source paragraph is preserved as the visible line
+number jump from 3 to 5. Source and API code are Arial 20 pt and line numbers
+are Arial 15 pt. This closes the Order 21 text/code object-content mapping;
+the exact graphical-rule correspondence and broader native/order audit remain
+separate Pass 1 work.
+
+### Batch 6 Round 2203–2204 — Order 17 screenshot placement repair
+
+Compared selected source PDF page 17 with API output 240/`p61`. Source picture
+object 454 resolves to `ppt/media/image20.png`, a 1192x870 Java Random Javadoc
+screenshot (SHA256
+`a49652eb78f91d3d594b2b8e3a37ebc771a15035b4de78703357ea3e750cb0bb`). It
+matches API image `p61_i3414` by intrinsic ratio and content. The old API
+transform (scale 148, x=10,450,000/y=4,800,000 EMU) made it much smaller and
+higher than the source. A revision-guarded Slides API update changed only this
+image to scale 300 at x=8,778,240/y=6,172,200 EMU. Fresh API PDF SHA256
+`9c2b45decc2dbb042860d9a7a81cc1bd71438173fd263e36165ced33e6b2a006` (274
+pages) and focused output 240 inspection confirm the lower-right source-like
+placement and right/bottom edge clipping. The image mismatch is closed. No
+files were deleted; Pass 2 remains out of scope.
+
+### Batch 6 Round 2206–2207 — Order 15 tree image identity and endpoint size repair
+
+Matched source object 438 to `ppt/media/image18.png`, the transparent 250x266
+binary-tree diagram (SHA256
+`82d4d9f0c9ac101aed018e6a91bfb2f1e52664fd6a5b5be8372de6f2c596d9c6`). The
+same tree is present as API image `b6_r313_p59_tree`, but at selected source
+page 15 / output 238 its prior API footprint was about half the source size.
+Applied a revision-guarded API transform to scale 506.7 at
+x=9,933,120/y=6,510,240 EMU, matching the source PPTX frame. The fresh 274-page
+API PDF SHA256 is
+`3e434494100d405847441018e4a81ea3cd656b40db94148805ecfab089402452`; focused
+render confirms the larger source-sized tree at lower right. Endpoint image
+identity and geometry are closed. Per-reveal visibility across outputs 231–238
+remains to be checked. No files were deleted; Pass 2 remains out of scope.
+
+Live Slides API readback at revision `LnDGy_gjC81vcw` confirms the tree image
+object is absent on reveal outputs 231–237 and appears only on endpoint 238,
+matching the source endpoint-only visibility. This closes the remaining
+Order 15 image visibility check.
+
+### Batch 6 Round 2205 — Order 16 binary-tree image identity and render check
+
+Matched source object 446 to `ppt/media/image19.png` (250x266 RGBA;
+SHA256 `82d4d9f0c9ac101aed018e6a91bfb2f1e52664fd6a5b5be8372de6f2c596d9c6`),
+a transparent binary-tree diagram. Compared selected source PDF page 16 with
+current API output 239/`p60`: the diagram's node values and topology match,
+and its visible lower-right placement and overlap beneath the Observe card
+match the selected source render. This closes Order 16 image identity/render
+mapping; no placement repair was needed. No files were deleted; Pass 2 remains
+out of scope.
+### Batch 6 Round 2211 — Order 6 duplicate image overlay repair
+
+At canonical output 182 / `p50`, current API revision `rnVyPOyE9ZkWdw`
+contained two copies of the native text/image element sequence. A full-slide
+white shape separates the groups, hiding the first screenshot set; two small
+images in the later group overlay the intended article screenshot. Compared
+with the selected source PDF page, which contains one article screenshot,
+removed only the two extra later image objects `p50_i3047` and `p50_i3048`
+using a revision-guarded Slides API update. The resulting revision is
+`ITynml8AYzBI5g`; API readback confirms the larger screenshot object remains.
+The fresh API PDF transfer returned bytes but its receiver did not materialize
+them, so the visual repair is provisional pending a new API render or
+thumbnail inspection. No notes were changed and no files were deleted. Pass 2
+soundtrack writing and accuracy checking are outside this work.
+
+### Batch 6 Round 2212 — Order 6 render verification and remaining overlap
+
+The documented Slides API receiver successfully materialized a fresh
+274-page PDF at revision `ITynml8AYzBI5g` (7,022,194 bytes; SHA256
+`787e119f02ca1de3da5352b92e6d075bca7c41458afe8aec24eb12d896fe4f56`). The
+render confirmed removing the two extra lower image objects eliminated their
+duplicate layer but also removed the article author panels, so the two
+corresponding source image objects were restored through Slides API. A second
+fresh API export at revision `cOcBiT4zO-8jAA` (7,022,245 bytes; SHA256
+`4e502b14c092f63197f8aa2aac402e64de19e9e84169e2c6f23c25100755701b`) shows
+the left restored image moved lower than the source placement: citation and
+portrait still overlap article text, and the author portrait is duplicated.
+The right panel is still at its original position. Do not mark output 182
+fixed. Next compare the three distinct source image elements, native frame
+geometry and layer order, then make one measured correction and render again.
+No files were deleted; Pass 2 remains excluded.
+
+### Batch 6 Round 2213 — Order 6 duplicated layer removal and current render
+
+Fresh API render at revision `cOcBiT4zO-8jAA` still showed a white cover and
+duplicated source group. Removed the full-slide white shape `p50_i3033` and
+the later repeated text/decorative elements `p50_i3035`–`p50_i3045`,
+`p50_i3046`, and `p50_i3049`, plus two test-restored image objects. The
+revision-guarded update produced revision `uwudBFWDVWBb1w`. A fresh 274-page
+Drive-API PDF was materialized by the documented receiver (6,964,897 bytes;
+SHA256 `3566da6e90f913281129be90cc06062bc39e6b4612cab055243e92505aaf787a`).
+The page now contains one title/list and three images, and the white overlay
+is gone. Visual comparison of output 182 with the selected source still shows
+duplicated/overlapping article content around the author profiles; do not
+close the issue. Next resolve image identities/crops and z-order for the
+remaining three image elements against the single source article composition.
+No files were deleted; Pass 2 remains excluded.
+
+### Batch 6 Round 2226 — Order 6 source crop verified
+
+Rechecked the live canonical presentation through the Slides API: 274 slides,
+revision `NRmEoaid7J-XDw`; output 182 is `p50`. Compared the fresh API-rendered
+page 182 in `out/.build/wip-batch-06/round2225-order6-source-crop/` with the
+selected source render `round2208-order6-source-page-06.png`. The single
+source-matched article crop shows the article heading, body and both author
+profiles once, in the same lower-page region and at matching scale/position.
+The former duplicate/overlap is closed. This review did not establish all
+source-object mapping elsewhere in Batch 6 or complete independent full-batch
+review. Remaining Pass 1 gates are source-object/geometry reconciliation,
+comprehensive native order/tail disposition, package QA (the Slides API PPTX
+export previously returned 403), independent current-revision full-batch
+review, findings resolution and acceptance. Pass 2 soundtrack work remains
+excluded. No files were deleted.
+
+### Batch 6 Round 2227 — Order 8 image identity mapping
+
+At canonical revision `NRmEoaid7J-XDw`, compared the two Order 8 source
+picture objects in `slide8.xml` with the current output 200 endpoint (`p52`).
+Source object 351 resolves through `slide8.xml.rels` to `image12.png`
+(1600×1210 RGBA). It maps to API image `p52_i3077`: intrinsic ratios match,
+and the API’s negative horizontal scale preserves the source’s mirrored
+orientation and frame bounds. Source object 355 resolves to `image13.png`
+(150×152 RGBA) and maps to API image `SLIDES_API936715919_30`; intrinsic size
+and frame bounds match within sub-point transform precision. Updated the
+[Order 8 source-object map](final-batches/batch-06-round2164-order8-source-object-map.csv)
+with the identities and evidence. This closes the two image identity/geometry
+rows for Order 8; remaining orders and the batch-wide source/object audit stay
+open. No Slides content or notes changed; no files were deleted. Pass 2
+remains out of scope.
+
+### Batch 6 Round 2228 — Order 10 partial frame mapping
+
+Compared source PPTX `slide10.xml` frames for Order 10 with current endpoint
+`p54` at Slides API revision `NRmEoaid7J-XDw`. Source object 375, the long
+blue result divider, matches API line `p54_i3173` by x/y/width (maximum delta
+360 EMU). Source decorative objects 381–386 map by their frame coordinates to
+API elements `p54_i3187`, `p54_i3188`, `p54_i3189`, `p54_i3190`, `p54_i3192`,
+and `p54_i3194`, each within 120 EMU in x/y/width/height. This is a partial
+frame-based mapping; source objects 376, 377, and 379 and the visual identity
+of the individual cumulative checks/arrows remain open. Updated the
+[Order 10 source-object map](final-batches/batch-06-round2166-order10-source-object-map.csv)
+with the measured matches and current revision. No slide or notes changed; no
+files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2229 — Order 10 remaining-shape disposition
+
+Completed the visual-property check for Order 10 source objects 376, 377, and
+379. Objects 376 and 377 are empty rectangles with no fill and no line; they
+have no visible source output and require no API counterparts. Object 379 is
+the original blue custom Key Idea banner. The selected endpoint `p54` instead
+uses the clearly visible blue banner/text pair `r568_p54_keyidea_box` and
+`r568_p54_keyidea_text`, so it is a deliberate rebuilt equivalent rather
+than an identity-preserved object. The endpoint render also confirms the
+three green arrows align with the corresponding top-check, second-check, and
+X rows. Source object 380's Key Idea wording differs from the endpoint copy,
+so its content disposition remains open. Updated the [Order 10 source-object
+map](final-batches/batch-06-round2166-order10-source-object-map.csv). The order
+mapping remains partial; no slide or notes changed. No files were deleted.
+Pass 2 remains out of scope.
+
+### Batch 6 Round 2230 — Order 10 Key Idea content and composition disposition
+
+Compared selected source PDF page 10 with the fresh current API render of
+output 214 / endpoint `p54` and read source objects 379–380 from the authorized
+PPTX. The source’s oversized tilted blue banner is intentionally rebuilt as
+upright endpoint card `r568_p54_keyidea_box` plus editable text
+`r568_p54_keyidea_text`; both are visible, readable, and on-slide. Source
+object 380 reads “Key idea: Write a single oracle, use hypothesis to test on a
+bunch of inputs.” The endpoint reads “Key idea: Write a single oracle, use
+Hypothesis to test many inputs.” The instructional claim is preserved while
+the product name is capitalized and the phrase is tightened. This closes the
+source-content/composition disposition for objects 379–380. Order 10 still
+needs detailed per-event object correspondence across all reveal states and
+remains part of the broader native/source audit. Updated the
+[Order 10 map](final-batches/batch-06-round2166-order10-source-object-map.csv).
+No slide or notes changed. No files were deleted; Pass 2 remains out of scope.
+
+### Batch 6 Round 2234 — Order 9 answer-card text repair and render check
+
+A source comparison of selected page 9 and the current API render found that
+output 206 / `p53` included the blue Answer card but its editable “Answer:
+Demo!” text was only 13 pt and not visible at presentation scale. Readback
+confirmed the source PPTX label is 48 pt with autofit, and the API text was
+present but undersized. A revision-guarded Slides API update set the label to
+24 pt and adjusted its text-box transform to fit the compact rebuilt endpoint
+card. The final API revision is `n6fDXQhTNAIZsA`; a fresh full 274-page API
+PDF was received via the documented receiver (6,941,235 bytes, SHA256
+`0277140950b5a70cde7d935e9452a55ccefc100b8b8f0d986caaadc618b80702`). At
+120 dpi, output 206 shows “Answer: Demo!” clearly within its card, with no
+clipping or overlap. This closes the output 206 answer-card legibility/fit
+defect. No speaker notes changed and no files were deleted. Pass 2 remains
+out of scope.
+
+### Batch 6 Round 2235 — Order 9 source-object mapping follow-up
+
+Read source `ppt/slides/slide9.xml` from the authorized local PPTX and fetched
+endpoint `p53` through the Slides API at revision `n6fDXQhTNAIZsA`. The source
+blue divider (object 359) maps to API line `p53_i3114` at the same x/y and
+7,868,520 EMU length. Source objects 358, 360, and 361 are no-fill/no-line
+placeholders and do not need visible counterparts. Green custom checks 366
+and 367 map by color, shape, and frame to `p53_i3159` and `p53_i3160` (maximum
+frame delta 360 EMU). Green arrows 368 and 369 correspond to line-plus-tip
+pairs `p53_i3161`/`p53_i3162` and `p53_i3163`/`p53_i3164`; the fresh output
+206 render shows them aligned with the two checks. The blue Question frame
+(364) is rebuilt as layers `p53_i3154`/`p53_i3155`, and Answer frame (370) as
+`p53_i3165`/`p53_i3166`; the source text mappings are recorded in the map.
+These card/frame relationships are visually and semantically confirmed, but
+their exact source-object identity and transforms are not established. Updated
+the [Order 9 source-object map](final-batches/batch-06-round2165-order9-source-object-map.csv).
+No Slides content or notes changed, and no files were deleted. Soundtrack
+writing and accuracy remain Pass 2 work.
+
+### Batch 6 Round 2236 — Order 10 endpoint source-object recheck
+
+Read selected source slide 10 from the authorized randomized-testing PPTX and
+endpoint `p54` through the Slides API at the unchanged revision
+`n6fDXQhTNAIZsA`. Reconfirmed title/prompt as editable text elements
+`p54_i3171`/`p54_i3179`, the four Python code lines as
+`p54_i3180`/`p54_i3181`/`p54_i3182`/`p54_i3185`, and the result arrows and
+marks as the six mapped elements `p54_i3187`–`i3195` recorded in the map.
+The current endpoint render remains legible and in bounds. This establishes
+endpoint content correspondence; it does not establish exact object identity
+and geometry for every cumulative reveal state. Updated the
+[Order 10 source-object map](final-batches/batch-06-round2166-order10-source-object-map.csv)
+to the current API revision and sharpened the remaining scope. No slide
+content or notes changed; no files were deleted. Soundtrack writing and
+accuracy remain Pass 2 work.
+
+### Batch 6 Round 2237 — Order 10 reveal-state object crosswalk
+
+Fetched all eight current API states 207–214 individually at revision
+`n6fDXQhTNAIZsA` and compared their page-element IDs with decoded source
+chunks and source slide 10. The sequence is now explicit: outputs 208, 209,
+and 210 add the top, middle, and bottom arrows; output 211 adds the top
+green check; 212 adds the red X; 213 adds the middle green check; 214 is the
+selected endpoint with the Key Idea. API element additions are recorded in
+the [eight-row crosswalk](final-batches/batch-06-round2133-order10-current-output-crosswalk.csv).
+At the endpoint, source line 375 and decorative objects 381–386 map by frame
+to `p54_i3173` and `p54_i3187`–`p54_i3195`; source frames differ by at most
+360 EMU for the divider and 120 EMU for the decorative objects. Empty source
+objects 376–377 require no visible counterparts. This closes the reveal
+addition crosswalk and endpoint frame comparison for those objects, but not
+full native identity/transform comparison across every state. The Order 10
+source-object map now reflects that distinction. No slide content or notes
+changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2238 — Order 11 source-object and card mapping
+
+Read source slide 11 from the authorized randomized-testing PPTX and both
+Order 11 API states, outputs 215 and 216, at revision `n6fDXQhTNAIZsA`.
+Source title/prompt objects 387/388 map to `p55_i3199`/`p55_i3206`; source
+divider 390 maps to `p55_i3201`. The two source mystery-function code blocks
+are editable as `p55_i3208`/`i3212` and `p55_i3219`/`i3223`, with separate
+line numbers and redaction text elements. Source Question frame 397 and
+Answer frame 399 map to layered API frame pairs `p55_i3224`/`i3225` and
+`p55_i3230`/`i3231`, respectively, with exact measured frame coordinates.
+Question text object 398 maps to four editable lines `p55_i3227`–`i3232`;
+Answer object 400 maps to `p55_i3233`. This confirms source wording and
+frame correspondence for the selected endpoint and supports the question-only
+state mapping. The source/API map and Order 11 event crosswalk now record the
+current revision. No slides or notes changed; no files were deleted. Pass 2
+remains out of scope.
+
+### Batch 6 Round 2239 — Order 12 endpoint source-object mapping
+
+Read selected source slide 12 from the authorized randomized-testing PPTX and
+endpoint `p56` through the Slides API at revision `n6fDXQhTNAIZsA`. Source
+title and prompt map to editable `p56_i3236` and `p56_i3251`; divider object
+404 maps to `p56_i3238` at the same x/y and line length. Source code object
+407’s comment, two property-test examples, loops, and assertions map in order
+to editable API line objects `p56_i3253`–`p56_i3274`, including a blank line
+object between tests. Source Key Idea object 409 maps exactly, in order, to
+`p56_i3275`/`i3276`/`i3277`. Updated the
+[Order 12 source-object map](final-batches/batch-06-round2168-order12-source-object-map.csv)
+with this current revision and the object correspondence. This is an endpoint
+text/content mapping; the entire slide’s source geometry and object grouping
+have not yet been frame-compared. No slide content or notes changed; no files
+were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2240 — Order 13 source-object and image mapping
+
+Read source slide 13 from the authorized randomized-testing PPTX and current
+API states 218–222 at revision `n6fDXQhTNAIZsA`. Source title/body map to
+editable text `p57_i3280`, `p57_i3282`, and the continuation text object;
+source title rule 413 maps to `round314p57_titleRule`, with a measured
+17,700 EMU length difference. Source reference images 416/417/418 map in
+Python/Java/C order to API image elements `p57_i3284`/`p57_i3285`/`p57_i3286`;
+their API image resources persist through the expected cumulative states and
+the source-target ledger records the original bounds. Source code object 419
+maps to editable `b6r1891_o13_codebox` on output 222; its frame differs from
+the source by no more than 120 EMU. Updated the
+[Order 13 source-object map](final-batches/batch-06-round2169-order13-source-object-map.csv)
+to the current revision. The source media and code identities are established;
+the title rule has the noted small length difference. No slides or notes
+changed; no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2241 — Order 14 source-object and answer composition check
+
+Read source slide 14 from the authorized randomized-testing PPTX and API
+states 223–230 at revision `n6fDXQhTNAIZsA`. Title object 420 maps to
+`p58_i3300`; source title rule 423 maps to `p58_i3310` within 360 EMU. The
+intro/list object 421 maps to editable prompt and cumulative list items
+`p58_i3302`–`i3313`, in source order. Empty source objects 424–425 have no
+visible counterpart. Source Question frame 426 maps to `p58_i3311`/`i3312`
+at the exact source frame, and its text 427 maps to editable lines
+`p58_i3314`/`i3315`/`i3318`. Answer frame 428 maps to `p58_i3316`/`i3317`
+at the exact source frame. Answer text 429 maps to `p58_i3320`; its text box
+is shifted from the source frame, but the fresh reviewed output 230 render
+shows “Answer: Demo!” legible and contained. Source tree image 430 maps to
+`p58_i3319` at its matching frame and is visible within the slide. Updated
+the [Order 14 source-object map](final-batches/batch-06-round2170-order14-source-object-map.csv).
+No slide content or notes changed; no files were deleted. Pass 2 remains out
+of scope.
+
+### Batch 6 Round 2242 — Order 15 source-object and reveal audit
+
+Read source slide 15 and current API states 231–238 at revision
+`n6fDXQhTNAIZsA`. Verified the progressive text sequence: output 231 title;
+232 structured-input motivation; 233 recursive recipe; 234 binary-tree
+example; 235 internal node; 236 leaf; 237 recursive coin-choice. The source
+text is preserved, including its wording “combing” and “which to constructor
+to use”; source image 438 is absent from 231–237 as expected. Compared source
+code object 437 with endpoint `p59`: all twelve non-empty code lines appear
+in the same order as editable objects `p59_i3352`–`i3361` and `i3363`. The
+tree image identity/frame and endpoint-only visibility from prior evidence
+remain confirmed. Updated the
+[Order 15 map](final-batches/batch-06-round2171-order15-source-object-map.csv)
+at the current revision. Remaining here: measure each code line’s frame
+against the grouped source object; resolve exact text-run mapping within the
+cumulative states. No slide content or notes changed; no files were deleted.
+Pass 2 remains out of scope.
+
+### Batch 6 Round 2243 — Order 16 Observe callout source comparison
+
+Compared the authorized selected source PDF page 16 with the current Google
+Slides API render of output 239 at revision `n6fDXQhTNAIZsA`. The large tilted
+blue Observe card crosses the code panel in both images with the same visible
+coverage and placement; this is source-native composition, not a conversion
+defect. Source object 448 is a single 42 pt mixed-bold text box; current
+editable text `p60_i3409`/`p60_i3410` preserves its wording and bold emphasis.
+The text was rebuilt in separate elements over the blue card. Updated the
+[Order 16 source-object map](final-batches/batch-06-round2172-order16-source-object-map.csv)
+to close the visual-composition concern. No Slides content or notes changed;
+no files were deleted. Pass 2 remains out of scope.
+
+### Batch 6 Round 2244 — Order 17 source-object correspondence
+
+Rechecked source slide 17 (`1784027`) against the current Slides API endpoint
+`p61` at revision `n6fDXQhTNAIZsA`, and inspected its current API thumbnail.
+Source object 450’s two paragraphs map in order to editable text elements
+`p61_i3448`/`i3449` and `p61_i3451`, with separate visible bullet elements
+`p61_i3447` and `p61_i3450`; wording and the green emphasis on “valid” are
+retained. Source code panel object 455 maps to panel `p61_i3415` (frame within
+720 EMU) and ten code lines in order, `p61_i3428`, `i3430`, `i3432`, `i3434`,
+`i3436`, `i3438`, `i3440`, `i3442`, `i3444`, and `i3446`. Separate line-number
+elements preserve the shown sequence 1–5 and 7–11. The title rule 452 maps to
+`p61_title_rule_restored`, matching source position, length (within 120 EMU),
+blue color, and stroke. The small period source object 451 maps to text
+element `p61_i3412`; its exact transform/visibility identity remains unclear,
+with no visible defect in the current thumbnail. Object 453 is empty and has
+no visible counterpart. Updated the
+[Order 17 source-object map](final-batches/batch-06-round2173-order17-source-object-map.csv).
+Remaining Order 17 Pass 1 work is per-code-line frame/font comparison and the
+tiny period object’s exact identity; no soundtrack work was performed. No
+Slides content or notes changed; no files were deleted.
+
+### Batch 6 Round 2245 — Order 18 code-source mapping
+
+Read current endpoint `p62` at revision `n6fDXQhTNAIZsA` and compared source
+code object 463 from Order 18. Source paragraphs 1–5 map in order to editable
+API code elements `p62_i3479`, `i3481`, `i3483`, `i3485`, and `i3487`; source
+paragraphs 7–12 map to `i3489`, `i3491`, `i3493`, `i3495`, the split source
+paragraph 10 across `i3497`/`i3499`, and `i3518`. Source paragraph 6 is the
+blank separator. Separate line-number, syntax-color fragment, and underline
+elements preserve the visible source presentation, including numbering 1–5
+and 7–13. Current API line metadata reports 20 pt code. Remaining checks are
+per-line frame comparison and exact source font-family/style-run mapping,
+especially the split paragraph and its underline marks. The source/API image
+and visible title-rule/period mappings were already closed in the Order 18 map;
+no new render defect was confirmed here. Updated the
+[Order 18 source-object map](final-batches/batch-06-round2174-order18-source-object-map.csv).
+No Slides content or notes changed; no files were deleted. Pass 2 remains out
+of scope.
+
+### Batch 6 Round 2246 — Order 19 table and reveal correspondence
+
+Read current API states 242 (`SLIDES_API1680181094_0`) and 243 (`p63`) at
+revision `n6fDXQhTNAIZsA`. The live outline confirms the baseline and selected
+table endpoint occupy these two positions. The selected endpoint’s table data
+matches the source 10-row, four-column table: lengths 1–7, 8–12, and all,
+counts, sorted counts, and percentages, including 786 of 4,000 (19.7%). The
+source table’s 40 cells are rebuilt as editable text and native rules/shapes.
+Current source/API render review confirms the intended table is legible in the
+lower right, with the same clipped source boundary. Source title object 464
+maps to editable 59 pt title text on both API states. Source explanation 465
+maps to the four progressive 33 pt paragraphs on endpoint `p63`, with the
+original bold/color emphasis preserved; source object 471’s distribution
+explanation maps to baseline elements `SLIDES_API1680181094_91`–`i93` and
+endpoint elements `p63_i3609`–`i3611`. The source build crosswalk confirms
+object 471 belongs to event 1; the current baseline contains this explanation
+without the table and endpoint contains both, while event 2 automatically
+adds the table. The 10×4 source table maps to 40 editable endpoint text cells
+and native rules. Visible values match row by row, but exact source-to-API
+cell frame/style metrics remain open. The Order 19 map now distinguishes the
+title, progressive explanation, table, distribution explanation, and
+decorations. No content or notes changed; no files were deleted. Pass 2 is
+out of scope.

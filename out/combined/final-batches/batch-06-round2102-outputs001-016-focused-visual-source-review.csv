@@ -1,0 +1,17 @@
+output,native_slide_id,source/build state,focused visual/source observation,result and remaining check
+1,p1,Editable section divider.,Full-frame current-revision render is centered, readable, and in bounds; no defect found.,PASS visual; source/build/order acceptance remains part of batch gates.
+2,p2,Selected source PDF page 1 mutation-testing cover.,Full-frame current-revision render is readable and in bounds; title/artwork match selected source cover.,PASS visual/source endpoint; source build chronology still needs reconciliation.
+3,b6o2s1,Order 2 cumulative build state 1/8.,Game Plan title and Announcements heading are visible; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+4,b6o2s2,Order 2 cumulative build state 2/8.,Adds HW2 due Friday line; prior content persists; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+5,b6o2s3,Order 2 cumulative build state 3/8.,Adds HW3 due next Friday; previous lines persist; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+6,b6o2s4,Order 2 cumulative build state 4/8.,Adds midterm date line; previous lines persist; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+7,b6o2s5,Order 2 cumulative build state 5/8.,Adds accommodated-testing registration line; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+8,b6o2s6,Order 2 cumulative build state 6/8.,Adds practice-exam line; prior content persists; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+9,b6o2s7,Order 2 cumulative build state 7/8.,Adds Project 1 release line; prior content persists; readable and in bounds.,PASS focused visual; check progressive state against source build map.
+10,b6o2s8,Order 2 cumulative build state 8/8.,Adds due-date sub-bullet; all displayed content remains in bounds.,PASS focused visual; check progressive state against source build map.
+11,p3,Selected source PDF page 2 full endpoint.,Current render compared to local selected source page 2; content, hierarchy, and line wrapping match closely; readable and in bounds.,PASS endpoint visual/source comparison; reconcile all intermediate states separately.
+12,r1944_output04_baseline,Order 6 pre-event baseline with title, definition, and parent turtle.,Full-frame render is readable and in bounds; no collision or clipping found.,PASS focused visual; source/build object membership remains tracked separately.
+13,p4,Order 6 endpoint, seven chunks delivered All at Once.,Full-frame endpoint is readable and in bounds; parent and mutant imagery plus arrows remain distinct.,PASS focused visual; source/build endpoint reconciliation remains tracked separately.
+14,p5,Selected source PDF page 4 static artwork.,Full-frame image is legible and fills the intended canvas without clipping.,PASS visual; source page mapping is known.
+15,r1720_o10_s1,Order 10 state 1/7, Big Idea only.,Text is readable and in bounds with substantial whitespace consistent with this first reveal.,PASS focused visual; check cumulative sequence against source build map.
+16,r1720_o10_s2,Order 10 state 2/7, adds Today statement.,Text is readable and in bounds; prior Big Idea persists.,PASS focused visual; check cumulative sequence against source build map.
